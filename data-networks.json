@@ -1,0 +1,1049 @@
+[
+  {
+    "id": "taboola",
+    "name": "Taboola",
+    "category": "Native",
+    "markets": "US CA GB AU DE FR ES IT BR JP IL IN",
+    "description": "Promote articles and products in recommendation feeds on news and media sites.",
+    "pricing": "CPC / CPM",
+    "url": "https://www.taboola.com/",
+    "account": "Apply for a Realize account through Taboola with your domain, company details, billing country and payment method. Include spend by market when requesting managed support.",
+    "rules": "The headline and thumbnail must match the destination. Identify the advertiser on sponsored articles and check local restrictions for financial or health claims.",
+    "steps": [
+      "Install the Taboola Pixel and test a signup or purchase.",
+      "Group ads by language and device. Pair several headlines with each image.",
+      "Compare qualified conversions by site and placement before changing bids."
+    ],
+    "policy": "https://www.taboola.com/help/en-us/"
+  },
+  {
+    "id": "mgid",
+    "name": "MGID",
+    "category": "Native",
+    "markets": "US GB PL IT ES DE BR MX IN ID VN TH UA",
+    "description": "Distribute localized buying guides across multilingual publisher feeds.",
+    "pricing": "CPC",
+    "url": "https://www.mgid.com/",
+    "account": "Register as an advertiser, give the team your website and target markets, and confirm funding options and account currency before depositing funds.",
+    "rules": "Avoid fabricated news stories, endorsements and countdowns. Match the creative language, price and delivery area to the local offer.",
+    "steps": [
+      "Build a campaign for each language with its own destination.",
+      "Connect the MGID Pixel or a server postback and verify the click ID.",
+      "Compare completed actions by widget ID before scaling placements."
+    ],
+    "policy": "https://help.mgid.com/"
+  },
+  {
+    "id": "revcontent",
+    "name": "Revcontent",
+    "category": "Native",
+    "markets": "US CA GB AU",
+    "description": "Test long-form buying guides and lead magnets on publisher recommendation widgets.",
+    "pricing": "CPC",
+    "url": "https://www.revcontent.com/",
+    "account": "Contact advertiser services with a sample page, audience and projected volume. Confirm funding requirements, reporting time zone and supported conversion events.",
+    "rules": "Avoid sensational thumbnails and false engagement counts. Comparison pages should disclose paid relationships and explain ranking criteria.",
+    "steps": [
+      "Select devices and regions for the content campaign.",
+      "Add distinct thumbnails, headlines and widget tracking parameters.",
+      "Compare engaged visits and qualified leads by widget."
+    ]
+  },
+  {
+    "id": "dianomi",
+    "name": "Dianomi",
+    "category": "Native",
+    "markets": "US GB CA AU SG",
+    "description": "Reach investment professionals and business readers on financial media sites.",
+    "pricing": "CPC / Custom",
+    "url": "https://www.dianomi.com/",
+    "account": "Send the sales team target job roles, markets and a sample article or research report. Financial firms should include a local compliance contact.",
+    "rules": "Check financial promotion permissions and risk disclosures in each jurisdiction. Distinguish professional from retail audiences when selecting content.",
+    "steps": [
+      "Confirm publisher context, reader profile and placement options.",
+      "Test the report download form, privacy notice and tracking parameters.",
+      "Run approved headlines and assess leads by role and qualification."
+    ]
+  },
+  {
+    "id": "nativo",
+    "name": "Nativo",
+    "category": "Native",
+    "markets": "US CA GB",
+    "description": "Publish sponsored stories inside editorial sites and measure reading depth.",
+    "pricing": "Custom",
+    "url": "https://www.nativo.com/",
+    "account": "Brief Nativo on the brand, target markets, content rights and budget. Agree on the publishing partners, article format and editorial responsibilities.",
+    "rules": "Retain clear sponsorship labels and secure rights to quotations and images. Agree with the publisher on how any reader data will be handled.",
+    "steps": [
+      "Choose an on-site story or outbound placement.",
+      "Check mobile formatting, sponsorship labels and action buttons in the preview.",
+      "Track story opens, deep reads and outbound clicks separately."
+    ]
+  },
+  {
+    "id": "teads",
+    "name": "Teads",
+    "category": "Native",
+    "markets": "US GB FR DE IT ES BR MX AU JP AE",
+    "description": "Blend editorial video placements, recommendations and connected TV campaigns.",
+    "pricing": "CPM / CPC",
+    "url": "https://www.teads.com/",
+    "account": "Contact Teads with a market plan, video specifications and buying preferences. Confirm which platform and commercial agreement cover the selected placements.",
+    "rules": "Video and recommendation units use different billing and review criteria. Confirm publisher limits on sound, interactive elements and third-party tags.",
+    "steps": [
+      "Choose recommendations, in-article video or TV inventory by objective.",
+      "Check captions, cropping, landing links and TV QR codes.",
+      "Compare viewable impressions, completed plays or visits by format."
+    ]
+  },
+  {
+    "id": "the-trade-desk",
+    "name": "The Trade Desk",
+    "category": "Programmatic",
+    "markets": "US CA MX BR GB DE FR ES IT NL AU NZ IN JP SG KR",
+    "description": "Buy open-web, audio and connected TV inventory across a unified media plan.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.thetradedesk.com/",
+    "account": "Discuss planned media spend, staffing and first-party data needs with sales. Compare direct access with an agency seat, including platform and data fees.",
+    "rules": "Ensure the right to activate customer audiences. Confirm territory limits and add-on fees for external data, private deals and cross-device controls.",
+    "steps": [
+      "Set up an advertiser, campaign and separate ad groups by channel.",
+      "Configure conversion events, deal IDs and frequency caps.",
+      "Check deal delivery and incremental reach before raising budgets."
+    ]
+  },
+  {
+    "id": "stackadapt",
+    "name": "StackAdapt",
+    "category": "Programmatic",
+    "markets": "US CA GB IE AU NZ DE FR SG",
+    "description": "Coordinate native, display, video and audio buying across the customer journey.",
+    "pricing": "CPM / CPC",
+    "url": "https://www.stackadapt.com/",
+    "account": "Request a demo with advertiser domains, expected spend, channel mix and data sources. Agree on account roles and the level of campaign support.",
+    "rules": "Use audience data only with permission. Avoid inferring sensitive traits from page visits and check each publisher's creative specifications.",
+    "steps": [
+      "Install the StackAdapt Pixel for one brand and validate events.",
+      "Test contextual audiences against first-party segments in separate groups.",
+      "Compare audience overlap and incremental conversions across channels."
+    ]
+  },
+  {
+    "id": "basis",
+    "name": "Basis Technologies",
+    "category": "Programmatic",
+    "markets": "US CA",
+    "description": "Manage programmatic buys, direct media orders and client billing for agencies.",
+    "pricing": "CPM / Custom",
+    "url": "https://basis.com/",
+    "account": "Share client count, expected media spend and billing workflow during a demo. Agree on managed versus self-service responsibilities and invoice timing.",
+    "rules": "Direct orders and auctions may use different cancellation and delivery terms. Separate each client's data, tracking and cost reports.",
+    "steps": [
+      "Create advertiser records and enter media plan line items.",
+      "Attach inventory and tracking. Reconcile media rates and service fees.",
+      "Compare spend, delivery and invoices for each order."
+    ]
+  },
+  {
+    "id": "adform",
+    "name": "Adform",
+    "category": "Programmatic",
+    "markets": "GB DE FR IT ES NL DK SE NO FI PL US",
+    "description": "Combine ad serving, audience management and media buying for European markets.",
+    "pricing": "CPM / Custom",
+    "url": "https://site.adform.com/",
+    "account": "Ask the regional team which DSP, ad server and audience modules fit your markets. Include agency partners, domains and existing data integrations.",
+    "rules": "Validate the consent platform and data processing terms before deploying tracking. Check vendor permissions for external tags and private deals.",
+    "steps": [
+      "Create an advertiser and test conversion tracking points.",
+      "Import deals and assets. Set geographic, site and device limits.",
+      "Reconcile impression counts between the ad server and the buying report."
+    ]
+  },
+  {
+    "id": "simplifi",
+    "name": "Simpli.fi",
+    "category": "Programmatic",
+    "markets": "US CA",
+    "description": "Plan neighborhood-level display, video and TV buys for multi-location brands.",
+    "pricing": "CPM / Custom",
+    "url": "https://simpli.fi/",
+    "account": "Send store counts, service areas, asset requirements and budget to sales. Specify whether visits, managed support or franchisee reports are required.",
+    "rules": "Respect restrictions on sensitive locations and location data. Confirm minimum sample sizes and what counts as a measured store visit.",
+    "steps": [
+      "Map service areas and review overlaps and exclusions.",
+      "Match each store to local creative, addresses and destinations.",
+      "Compare measured visits against store sales or control areas."
+    ]
+  },
+  {
+    "id": "viant",
+    "name": "Viant",
+    "category": "Programmatic",
+    "markets": "US",
+    "description": "Manage household-level reach and frequency across TV and digital devices.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.viantinc.com/",
+    "account": "Book a Viant DSP demo with household reach goals, spend and available customer data. Confirm onboarding options, data matching and reporting access.",
+    "rules": "A household match does not establish individual exposure. Check consent and opt-out procedures and agree on measurement windows.",
+    "steps": [
+      "Set reach targets and separate TV inventory from other devices.",
+      "Apply eligible audiences or contextual rules and set frequency limits.",
+      "Compare unique households and repeat exposure with conversion reports."
+    ]
+  },
+  {
+    "id": "quantcast",
+    "name": "Quantcast",
+    "category": "Programmatic",
+    "markets": "US CA GB IE AU NZ DE FR IT ES",
+    "description": "Find prospective customers using open-web audience and contextual signals.",
+    "pricing": "CPM",
+    "url": "https://www.quantcast.com/",
+    "account": "Request advertiser access with your domain, conversion goals and traffic estimates. Confirm which tag and customer data options your site can support.",
+    "rules": "Respect consent choices and keep personal information out of page URLs and event fields. Audience models need consistent, meaningful events.",
+    "steps": [
+      "Check tag behavior for visits, signups and sales.",
+      "Define acquisition audiences, customer exclusions and inventory controls.",
+      "Monitor new customer share alongside cost per qualified conversion."
+    ]
+  },
+  {
+    "id": "criteo",
+    "name": "Criteo",
+    "category": "Programmatic",
+    "markets": "US CA GB DE FR IT ES NL BR MX JP KR AU IN",
+    "description": "Serve dynamic product ads based on catalog data and shopping behavior.",
+    "pricing": "CPC / CPM",
+    "url": "https://www.criteo.com/",
+    "account": "Provide your store platform, monthly visits, product count and markets. Ask the advertiser team about website acquisition, retargeting and product feeds.",
+    "rules": "Sync prices, stock and currency with product pages. Respect consent for personalized advertising and filter out restricted products.",
+    "steps": [
+      "Import the catalog and align item IDs, pricing and stock fields.",
+      "Test Criteo OneTag for views, baskets and completed orders.",
+      "Preview dynamic units and review sales after refunds and exclusions."
+    ]
+  },
+  {
+    "id": "rtb-house",
+    "name": "RTB House",
+    "category": "Programmatic",
+    "markets": "US CA GB DE FR PL ES IT BR MX JP KR IN AU",
+    "description": "Retarget shoppers with dynamic product recommendations from large catalogs.",
+    "pricing": "Custom",
+    "url": "https://www.rtbhouse.com/",
+    "account": "Share markets, conversion volume, product count and existing retargeting arrangements. Agree with the team on fees, reporting and an incrementality test.",
+    "rules": "Product IDs must match feed records. Deduplicate orders and agree on attribution scope if multiple retargeting partners are active.",
+    "steps": [
+      "Connect catalog and event tags. Inspect product matches.",
+      "Group shoppers by intent and preview localized ads.",
+      "Compare incremental orders in a holdout test and reconcile returns."
+    ]
+  },
+  {
+    "id": "adroll",
+    "name": "AdRoll",
+    "category": "Programmatic",
+    "markets": "US CA GB AU NZ DE FR NL",
+    "description": "Bring store visitors back with display ads tailored to their shopping stage.",
+    "pricing": "CPM / Subscription",
+    "url": "https://www.adroll.com/",
+    "account": "Create a business profile and add your site. Select a commerce integration or pixel installation and review the plan's inclusion of media spend before billing.",
+    "rules": "Audience size and consent affect eligibility. Check opt-outs, buyer exclusions and any subscription charges separately from media spend.",
+    "steps": [
+      "Verify that the AdRoll Pixel recognizes product visits.",
+      "Separate product viewers from cart abandoners and exclude purchasers.",
+      "Launch banners or catalog ads and check attributed net revenue."
+    ],
+    "policy": "https://help.adroll.com/"
+  },
+  {
+    "id": "choozle",
+    "name": "Choozle",
+    "category": "Programmatic",
+    "markets": "US CA",
+    "description": "Run self-service display, video and audio campaigns for small agency teams.",
+    "pricing": "CPM / Custom",
+    "url": "https://choozle.com/",
+    "account": "Confirm account terms and budget requirements with Choozle. Register advertiser domains, legal billing details and team members requiring platform access.",
+    "rules": "Include paid audience, safety and tracking costs in spend estimates. Narrow geographic targets can restrict delivery when combined with additional segments.",
+    "steps": [
+      "Set up tracking for the client's conversion page.",
+      "Compare contextual and paid audiences using separate bid limits.",
+      "Check daily delivery and calculate CPM including data charges."
+    ]
+  },
+  {
+    "id": "yahoo-dsp",
+    "name": "Yahoo DSP",
+    "category": "Programmatic",
+    "markets": "US CA GB AU DE FR IT",
+    "description": "Buy display and video across Yahoo properties and open-exchange inventory.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.yahooinc.com/",
+    "account": "Ask Yahoo Advertising about DSP access. Supply markets, media volume, agency credentials and preferred formats to confirm inventory availability.",
+    "rules": "Owned placements and third-party deals may have separate eligibility rules. Confirm local data access, headline limits and native image specifications.",
+    "steps": [
+      "Create an advertiser profile and test website conversions.",
+      "Allocate separate line items to Yahoo and open-web inventory.",
+      "Preview ads and compare placement delivery and unique reach."
+    ]
+  },
+  {
+    "id": "applovin",
+    "name": "AppLovin AppDiscovery",
+    "category": "Mobile apps",
+    "markets": "US CA GB DE FR JP KR AU BR IN MX",
+    "description": "Acquire paying mobile users through in-app video, playable and full-screen ads.",
+    "pricing": "Auction / CPI",
+    "url": "https://www.applovin.com/",
+    "account": "Request AppDiscovery access with your app store links, operating systems, monthly spend and measurement partner. Clarify which optimization goals are available.",
+    "rules": "Use authentic app footage and clear controls. Revenue optimization requires reliable purchase or ad revenue events, plus the required privacy permissions.",
+    "steps": [
+      "Connect the measurement partner and map installs, purchases and revenue.",
+      "Separate iOS and Android campaigns and upload gameplay or product demos.",
+      "Evaluate retention and cohort revenue after the attribution window matures."
+    ]
+  },
+  {
+    "id": "unity-ads",
+    "name": "Unity Ads",
+    "category": "Mobile apps",
+    "markets": "US CA GB DE FR AU JP KR BR IN ID MX",
+    "description": "Acquire app users through rewarded video and interactive ads in mobile games.",
+    "pricing": "CPI / CPM",
+    "url": "https://unity.com/",
+    "account": "Create a Unity organization, add your app in the user acquisition dashboard and confirm billing permissions. Have store listings and attribution details ready.",
+    "rules": "Playable demos should accurately represent the product. Review close controls, store destination and age restrictions, especially in child-directed inventory.",
+    "steps": [
+      "Register the store listing and authorize measurement callbacks.",
+      "Upload portrait and landscape videos, end cards or playable assets.",
+      "Launch a country test and compare retained installs by creative pack."
+    ]
+  },
+  {
+    "id": "liftoff",
+    "name": "Liftoff",
+    "category": "Mobile apps",
+    "markets": "US CA GB FR DE JP KR SG BR IN AU",
+    "description": "Optimize mobile acquisition for downstream actions such as paid subscriptions.",
+    "pricing": "Custom / CPI",
+    "url": "https://liftoff.io/",
+    "account": "Contact the growth team with app listings, target regions, event volume and acquisition costs. Confirm the measurement partner integration and creative services.",
+    "rules": "A trial start and a charged subscription are distinct events. Keep values, refunds and renewal rules consistent with how the platform receives postbacks.",
+    "steps": [
+      "Choose a high-volume event that predicts paid activity.",
+      "Send test installs and post-install events through your measurement partner.",
+      "Compare creative cohorts on paid conversion and renewal quality."
+    ]
+  },
+  {
+    "id": "moloco",
+    "name": "Moloco Ads",
+    "category": "Mobile apps",
+    "markets": "US CA GB DE FR JP KR AU IN ID BR MX VN",
+    "description": "Buy mobile app inventory with bidding tied to purchase value or in-app events.",
+    "pricing": "Auction / CPM",
+    "url": "https://www.moloco.com/",
+    "account": "Request Moloco Ads access with app IDs, recent event volume, markets and growth targets. Agree on measurement integration, billing and creative onboarding.",
+    "rules": "Revenue models depend on accurate currency, timestamps and value mapping. Keep app identifiers and tracking signals within consent and operating system limits.",
+    "steps": [
+      "Connect an attribution partner and map revenue by operating system.",
+      "Separate install and return objectives with independent budget limits.",
+      "Validate event coverage, then compare revenue by acquisition cohort."
+    ],
+    "policy": "https://help.moloco.com/"
+  },
+  {
+    "id": "mintegral",
+    "name": "Mintegral",
+    "category": "Mobile apps",
+    "markets": "US GB DE JP KR ID TH VN PH IN BR MX",
+    "description": "Test localized game demos and short video ads on international app inventory.",
+    "pricing": "CPI / CPM",
+    "url": "https://www.mintegral.com/",
+    "account": "Choose the advertiser route and provide store URLs, operating systems, target countries, estimated budget and attribution setup. Confirm supported video and playable formats.",
+    "rules": "Verify third-party asset rights and store eligibility by country. Playables must use accurate interaction prompts and respect permitted loading behavior.",
+    "steps": [
+      "Create app records and validate tracking links and postbacks.",
+      "Localize videos, playable instructions and end cards for each market.",
+      "Compare retention by placement, language and asset type."
+    ]
+  },
+  {
+    "id": "inmobi",
+    "name": "InMobi",
+    "category": "Mobile apps",
+    "markets": "IN ID PH VN TH SG AU US GB DE JP",
+    "description": "Reach mobile audiences with in-app video, rich media and interactive display.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.inmobi.com/",
+    "account": "Contact InMobi Advertising with your brand, mobile audience, app or website destination, markets and creative requirements. Confirm the regional buying route.",
+    "rules": "Check permissions for device and location data. Rich media should provide clear controls and cannot rely on unsupported device features to complete an action.",
+    "steps": [
+      "Select the campaign outcome and eligible in-app formats.",
+      "Test interactive assets and deep links on both major phone platforms.",
+      "Review viewability, completed plays and downstream actions by supply source."
+    ]
+  },
+  {
+    "id": "bigo-ads",
+    "name": "BIGO Ads",
+    "category": "Mobile apps",
+    "markets": "ID TH VN PH MY SA AE EG BR MX PK",
+    "description": "Reach mobile-first audiences through BIGO's entertainment and social inventory.",
+    "pricing": "CPC / CPM",
+    "url": "https://www.bigoads.com/",
+    "account": "Request an advertiser account with business identity, website or app links, destination markets and product category. Confirm available placements with the regional team.",
+    "rules": "Social and livestream placements may have different moderation requirements. Localize language, creator rights and claims, and check category restrictions by country.",
+    "steps": [
+      "Choose a website or app objective and test the conversion connection.",
+      "Create separate language groups and preview vertical videos.",
+      "Compare qualified actions across the available social placements."
+    ]
+  },
+  {
+    "id": "digital-turbine",
+    "name": "Digital Turbine",
+    "category": "Mobile apps",
+    "markets": "US CA GB DE FR BR MX IN ID",
+    "description": "Promote mobile apps through device manufacturers, carriers and in-app ads.",
+    "pricing": "CPI / Custom",
+    "url": "https://www.digitalturbine.com/",
+    "account": "Brief the advertiser team on your Android package, store availability, device compatibility and target markets. Ask which carrier or manufacturer programs are open.",
+    "rules": "Device discovery inventory depends on local carrier agreements and user choice. Separate downloads, installs and first opens in the measurement contract.",
+    "steps": [
+      "Confirm eligible carriers, devices and operating system versions.",
+      "Validate attribution for each device discovery or in-app placement.",
+      "Compare first opens and retained users across partners."
+    ]
+  },
+  {
+    "id": "smadex",
+    "name": "Smadex",
+    "category": "Mobile apps",
+    "markets": "US CA GB DE FR ES JP KR BR MX IN",
+    "description": "Run mobile acquisition, app retargeting and connected TV-to-app campaigns.",
+    "pricing": "CPM / Custom",
+    "url": "https://smadex.com/",
+    "account": "Provide the DSP team with app IDs, acquisition or reactivation goals, supported regions and attribution partner. Request a test plan for the intended buying channels.",
+    "rules": "Cross-device attribution relies on the agreed measurement method. Keep reactivation audiences separate and confirm consent and inactivity windows before matching.",
+    "steps": [
+      "Connect conversion postbacks and define active-user exclusions.",
+      "Test TV-to-app measurement or mobile deep links for the selected campaign.",
+      "Compare new users and reactivated users using separate cohort reports."
+    ]
+  },
+  {
+    "id": "remerge",
+    "name": "Remerge",
+    "category": "Mobile apps",
+    "markets": "US CA GB DE FR JP KR SG AU BR MX",
+    "description": "Reactivate lapsed app users with ads linked to relevant screens and offers.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.remerge.io/",
+    "account": "Contact the app retargeting team with active user counts, event taxonomy, markets and a deep-link example. Confirm how eligible users enter and leave audiences.",
+    "rules": "Apply user consent and opt-outs to identifiers and event sharing. Exclude recent converters from recovery offers and set a clear inactivity threshold.",
+    "steps": [
+      "Define lapsed, browsing and cart-abandonment segments.",
+      "Test links to the correct in-app screen and the fallback if uninstalled.",
+      "Measure incremental returns with a randomized holdout where available."
+    ]
+  },
+  {
+    "id": "appier",
+    "name": "Appier",
+    "category": "Mobile apps",
+    "markets": "JP TW KR SG TH VN ID MY HK AU US",
+    "description": "Target paying users and repeat buyers across app and web acquisition campaigns.",
+    "pricing": "Custom",
+    "url": "https://www.appier.com/",
+    "account": "Ask the performance advertising team about CrossX and available local services. Submit app or site URLs, purchase volume, supported currencies and launch markets.",
+    "rules": "Match revenue events to business outcomes and avoid sharing raw personal data in event fields. Check local requirements for matching audiences between devices.",
+    "steps": [
+      "Map purchases, subscriptions or other high-value events.",
+      "Separate app acquisition and web conversion goals by market.",
+      "Compare net new buyers and order value after deduplicating events."
+    ]
+  },
+  {
+    "id": "mistplay",
+    "name": "Mistplay",
+    "category": "Mobile apps",
+    "markets": "US CA GB DE FR AU JP KR",
+    "description": "Acquire mobile game players through loyalty rewards tied to game engagement.",
+    "pricing": "Custom / CPI",
+    "url": "https://www.mistplay.com/",
+    "account": "Approach the game partner team with title, genre, store territories, retention data and integration details. Confirm eligible devices and the reward model.",
+    "rules": "Rewarded acquisition needs accurate disclosure and permission from any downstream offer partners. Reconcile engagement milestones with verified play signals.",
+    "steps": [
+      "Agree on eligible player actions and reward conditions.",
+      "Test install attribution and progression events on supported devices.",
+      "Compare retention and purchases after the reward period."
+    ]
+  },
+  {
+    "id": "adjoe",
+    "name": "adjoe",
+    "category": "Mobile apps",
+    "markets": "US CA GB DE FR IT ES JP KR BR",
+    "description": "Offer mobile game discovery through Playtime's rewarded engagement placements.",
+    "pricing": "Custom / CPI",
+    "url": "https://adjoe.io/",
+    "account": "Choose advertiser access for Playtime and share the game listing, user acquisition markets, target costs and measurement partner. Ask about supported reward events.",
+    "rules": "Users should see the reward terms before participating. Ensure the campaign permits incentivized acquisition and check duplicate or invalid progression events.",
+    "steps": [
+      "Select regions and define rewarded engagement milestones.",
+      "Test attribution from the offer through install and verified play.",
+      "Compare active days and payer rates after incentives end."
+    ]
+  },
+  {
+    "id": "kayzen",
+    "name": "Kayzen",
+    "category": "Mobile apps",
+    "markets": "US CA GB DE FR ES IN JP BR ID",
+    "description": "Give in-house app growth teams direct control over programmatic mobile buying.",
+    "pricing": "CPM / Platform fee",
+    "url": "https://kayzen.io/",
+    "account": "Request a DSP demo with monthly media spend, measurement integrations and the team's bidding experience. Clarify platform fees and self-service support.",
+    "rules": "Check exchange rules for each format and confirm device consent signals. Distinguish ad exchange costs, platform fees and measurement charges when setting a ceiling.",
+    "steps": [
+      "Connect app attribution and define event optimization targets.",
+      "Split inventory by exchange and format, with independent spend limits.",
+      "Review win rates, invalid traffic and downstream value by source."
+    ]
+  },
+  {
+    "id": "roku",
+    "name": "Roku Advertising",
+    "category": "Video & audio",
+    "markets": "US CA GB MX",
+    "description": "Reach streaming households on Roku devices and measure TV-driven site visits.",
+    "pricing": "CPM / Custom",
+    "url": "https://advertising.roku.com/",
+    "account": "Check Roku Ads Manager eligibility for your billing location or contact regional sales. Supply a brand domain, TV-ready video and preferred measurement method.",
+    "rules": "Roku device availability and ad purchasing access differ by market. Clear television usage rights for music, footage and talent before uploading.",
+    "steps": [
+      "Choose eligible streaming inventory and household targeting.",
+      "Validate the video file, QR destination and site event tracking.",
+      "Compare unique household reach, frequency and qualified visits."
+    ]
+  },
+  {
+    "id": "samsung-ads",
+    "name": "Samsung Ads",
+    "category": "Video & audio",
+    "markets": "US CA GB DE FR IT ES AU BR IN",
+    "description": "Place ads on Samsung smart TV home screens and free streaming channels.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.samsung.com/us/business/samsungads/",
+    "account": "Ask the local Samsung Ads team about smart TV placements, supported markets, creative lead times and data access. Specify whether you need home screen or video units.",
+    "rules": "Home-screen interactions and in-stream spots have distinct creative specs and billing. Confirm audience consent controls and how device-level activity is measured.",
+    "steps": [
+      "Reserve placements by region, device and available streaming channel.",
+      "Review TV-safe text and test the remote-control or QR action.",
+      "Measure reach and interactions separately by screen experience."
+    ]
+  },
+  {
+    "id": "lg-ad-solutions",
+    "name": "LG Ad Solutions",
+    "category": "Video & audio",
+    "markets": "US CA GB DE FR IT ES AU",
+    "description": "Run smart TV campaigns on LG home screens and ad-supported streaming content.",
+    "pricing": "CPM / Custom",
+    "url": "https://lgads.tv/",
+    "account": "Contact the regional team with an audience brief, desired TV environments, flight dates and target reach. Confirm creative production options and minimum commitment.",
+    "rules": "Home-screen assets and in-stream spots require different approvals. Verify market-specific rights and how opted-in viewing data may be used for measurement.",
+    "steps": [
+      "Select markets and reserve home-screen or video inventory.",
+      "Review artwork and text from normal TV viewing distance.",
+      "Assess incremental reach and engagement by environment."
+    ]
+  },
+  {
+    "id": "disney-advertising",
+    "name": "Disney Advertising",
+    "category": "Video & audio",
+    "markets": "US CA GB FR DE IT ES AU BR MX",
+    "description": "Buy premium streaming video around eligible Disney+, Hulu and sports content.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.disneyadvertising.com/",
+    "account": "Contact the Disney sales office for the target market. Describe the brand, preferred properties, audience age, flight dates and whether you need direct or programmatic buying.",
+    "rules": "Property availability varies by country and ad tier. Family content, sports rights and category exclusivity can restrict eligible creatives and delivery dates.",
+    "steps": [
+      "Check the property and ad tier offered for each market.",
+      "Supply broadcast-ready video and clear all territory-specific rights.",
+      "Review completed views, audience reach and delivery by property."
+    ]
+  },
+  {
+    "id": "netflix-ads",
+    "name": "Netflix Ads",
+    "category": "Video & audio",
+    "markets": "US CA GB FR DE IT ES AU JP KR BR MX",
+    "description": "Reach viewers on Netflix's ad-supported plan through premium streaming spots.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.netflix.com/ads/",
+    "account": "Approach Netflix Ads or an eligible buying partner with markets, dates and proposed creative. Confirm buying access, delivery terms and compatible verification vendors.",
+    "rules": "Only eligible viewing sessions carry ads. Category restrictions, title suitability, measurement integrations and creative lead times can vary by market.",
+    "steps": [
+      "Choose an eligible market, audience and direct or programmatic route.",
+      "Submit master files and any approved tracking for technical review.",
+      "Check unique reach, frequency and video completion by market."
+    ]
+  },
+  {
+    "id": "paramount-advertising",
+    "name": "Paramount Advertising",
+    "category": "Video & audio",
+    "markets": "US",
+    "description": "Reach US streaming audiences on eligible Paramount+ and Pluto TV inventory.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.paramountadvertising.com/",
+    "account": "Request access through Paramount Advertising with your business details, audience, spend and dates. Confirm whether the campaign fits a self-service or reserved buy.",
+    "rules": "Rights and ad eligibility differ by program and product tier. Confirm approved video lengths, category clearance and tracking support before committing.",
+    "steps": [
+      "Select eligible streaming placements and geographic coverage.",
+      "Submit video, captions and any approved verification tags.",
+      "Review completed impressions and delivery across streaming properties."
+    ]
+  },
+  {
+    "id": "nbcuniversal",
+    "name": "NBCUniversal Advertising",
+    "category": "Video & audio",
+    "markets": "US",
+    "description": "Plan premium streaming, entertainment and sports campaigns including Peacock.",
+    "pricing": "CPM / Custom",
+    "url": "https://together.nbcuni.com/",
+    "account": "Send a brand brief, audience and desired programming to NBCUniversal's advertising team. Ask about Peacock inventory, programmatic deals and creative deadlines.",
+    "rules": "Live sports, sponsorships and standard streaming spots can have different rights, cancellation terms and category exclusivity. Confirm details on the order.",
+    "steps": [
+      "Select eligible programming and negotiate delivery terms.",
+      "Traffic cleared television assets to the agreed technical specification.",
+      "Reconcile delivery by property and verify any shortfall arrangements."
+    ]
+  },
+  {
+    "id": "acast",
+    "name": "Acast",
+    "category": "Video & audio",
+    "markets": "US GB CA AU SE NO DE FR IE NZ",
+    "description": "Book host-read podcast endorsements or insert produced audio across shows.",
+    "pricing": "CPM / Sponsorship",
+    "url": "https://www.acast.com/",
+    "account": "Use Acast's advertiser entry to explore self-service or managed sales. Specify languages, listener markets, brand restrictions and whether hosts should voice the ad.",
+    "rules": "Host-read copy needs presenter approval and transparent sponsorship disclosure. Agree on edits, usage rights and whether placement is dynamic or permanent.",
+    "steps": [
+      "Shortlist shows or listener segments and select ad positions.",
+      "Submit a recorded spot or host brief with pronunciation and offer details.",
+      "Match measured delivery to vanity URLs, codes and listener surveys."
+    ]
+  },
+  {
+    "id": "siriusxm-media",
+    "name": "SiriusXM Media",
+    "category": "Video & audio",
+    "markets": "US",
+    "description": "Buy streaming audio and podcast inventory across Pandora and partner networks.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.siriusxmmedia.com/",
+    "account": "Brief SiriusXM Media on the desired audience, audio properties, geographic scale and production support. Confirm whether a direct or self-service route fits the buy.",
+    "rules": "Podcast downloads, streaming impressions and satellite placements have different measurement methods. Confirm music rights and third-party tracking permissions.",
+    "steps": [
+      "Allocate spend by listening environment and placement type.",
+      "Deliver audio and companion visuals or approve a produced script.",
+      "Evaluate reach, frequency and response for each listening environment."
+    ]
+  },
+  {
+    "id": "iheartmedia",
+    "name": "iHeartMedia",
+    "category": "Video & audio",
+    "markets": "US",
+    "description": "Coordinate broadcast radio, digital audio and podcast sponsorships in the US.",
+    "pricing": "Custom / Sponsorship",
+    "url": "https://www.iheartmedia.com/",
+    "account": "Contact the sales team with station markets, desired time slots, audience profile and budget. Tell them whether you need recorded spots or presenter endorsements.",
+    "rules": "Talent reads require approval and appropriate sponsorship disclosure. Confirm station schedules, makegood terms and separate rights for reusing presenter audio.",
+    "steps": [
+      "Pick markets, stations or podcast series and negotiate a schedule.",
+      "Approve the recorded commercial or presenter talking points.",
+      "Reconcile broadcast logs and digital delivery with offer responses."
+    ]
+  },
+  {
+    "id": "audiogo",
+    "name": "AudioGO",
+    "category": "Video & audio",
+    "markets": "US CA",
+    "description": "Launch self-service streaming audio campaigns with optional voice production.",
+    "pricing": "CPM",
+    "url": "https://www.audiogo.com/",
+    "account": "Create an advertiser profile, enter business and billing information, and select an available location. Bring an audio spot or a script for the production service.",
+    "rules": "Check eligibility by billing country and available audio partners. Clear sound effects, voice and music rights for the full campaign territory and duration.",
+    "steps": [
+      "Select listener geography, audience and flight dates.",
+      "Upload audio or request a voice recording and add a companion banner.",
+      "Preview the ad and compare frequency, completed listens and responses."
+    ]
+  },
+  {
+    "id": "gumball",
+    "name": "Gumball",
+    "category": "Video & audio",
+    "markets": "US",
+    "description": "Book host-read podcast ads and manage creative briefs and air dates by show.",
+    "pricing": "CPM / Sponsorship",
+    "url": "https://gumball.fm/",
+    "account": "Request advertiser or agency access and provide the brand, product and campaign dates. Ask about inventory availability, talent fit and host approval times.",
+    "rules": "Hosts may decline products or require samples. Agree on talking points, sponsorship disclosure and whether any recorded clip can be reused outside the show.",
+    "steps": [
+      "Shortlist episodes by audience fit and available read positions.",
+      "Send a concise brief with offer terms and a show-specific promo code.",
+      "Review delivered reads and compare redemptions against booked episodes."
+    ]
+  },
+  {
+    "id": "audioboom",
+    "name": "Audioboom",
+    "category": "Video & audio",
+    "markets": "US GB CA AU",
+    "description": "Reach podcast audiences with host endorsements or dynamically inserted audio.",
+    "pricing": "CPM / Sponsorship",
+    "url": "https://audioboom.com/",
+    "account": "Send the advertising team audience interests, listener territories and preferred show genres. Agree on episodic sponsorship or dynamic insertion and budget.",
+    "rules": "A show's audience can span countries. Confirm whether delivery is geographically targeted and how downloads, inserted impressions and replacement spots are counted.",
+    "steps": [
+      "Choose shows and an insertion method that fits regional rights.",
+      "Supply recorded audio or an approved host-read brief.",
+      "Reconcile delivery and track show-specific links or redemption codes."
+    ]
+  },
+  {
+    "id": "propellerads",
+    "name": "PropellerAds",
+    "category": "Display",
+    "markets": "US BR MX IN ID PH TH ZA NG TR",
+    "description": "Test push notifications, in-page messages and fullscreen traffic by zone.",
+    "pricing": "CPM / CPC",
+    "url": "https://propellerads.com/",
+    "account": "Open an advertiser account and add your destination domain, billing details and tracking configuration. Check permitted offers and funding methods before making a deposit.",
+    "rules": "Clearly identify commercial messages. Avoid deceptive browser alerts, fake system warnings or unexpected downloads. Distinguish web push from in-page units.",
+    "steps": [
+      "Choose a format and separate devices and countries for testing.",
+      "Pass click and zone IDs into your tracker and verify the conversion postback.",
+      "Compare qualified conversions by zone and cap repeat impressions."
+    ],
+    "policy": "https://help.propellerads.com/"
+  },
+  {
+    "id": "adsterra",
+    "name": "Adsterra",
+    "category": "Display",
+    "markets": "US CA BR MX IN ID PH VN ZA",
+    "description": "Buy display, Social Bar and popunder traffic with placement-level reporting.",
+    "pricing": "CPM / CPC",
+    "url": "https://adsterra.com/",
+    "account": "Register as an advertiser, describe the offer and select a payment method. Confirm that the destination and every redirect meet the rules for the selected inventory.",
+    "rules": "Match creatives to permitted audience categories. Avoid impersonating chats, system messages or security warnings, and check brand suitability at placement level.",
+    "steps": [
+      "Choose a traffic format, country and compatible devices.",
+      "Add placement IDs to tracking and submit the complete landing path for review.",
+      "Assess real engagement and order quality before increasing spend."
+    ],
+    "policy": "https://help-advertisers.adsterra.com/"
+  },
+  {
+    "id": "richads",
+    "name": "RichAds",
+    "category": "Display",
+    "markets": "US GB BR MX IN ID PH VN NG ZA",
+    "description": "Test subscription-based push ads and popup inventory with source controls.",
+    "pricing": "CPC / CPM",
+    "url": "https://richads.com/",
+    "account": "Select advertiser registration and discuss your vertical, destination markets and landing page with support. Confirm bid model and conversion tracking for each format.",
+    "rules": "Avoid misleading alerts and unsubstantiated claims. Follow permission standards for push notifications and review each intermediate page for policy compliance.",
+    "steps": [
+      "Split push and popup tests into separate campaigns.",
+      "Configure click tracking, source IDs and frequency limits.",
+      "Review verified actions by publisher source and operating system."
+    ]
+  },
+  {
+    "id": "rollerads",
+    "name": "RollerAds",
+    "category": "Display",
+    "markets": "US GB BR IN ID VN TH MX",
+    "description": "Promote opt-in web push messages and test in-page ads by device or audience.",
+    "pricing": "CPC / CPM",
+    "url": "https://rollerads.com/",
+    "account": "Register on the advertiser side and prepare the product URL, country list, icons and promotional copy. Check the accepted campaign categories and payment options.",
+    "rules": "Keep the message recognizable as advertising and avoid false account notifications. Verify that the landing page works on the operating systems selected.",
+    "steps": [
+      "Pick web push or in-page placement and define a test budget.",
+      "Add localized copy, icons and a tracked destination.",
+      "Check click quality and completed events by publisher zone."
+    ]
+  },
+  {
+    "id": "adcash",
+    "name": "Adcash",
+    "category": "Display",
+    "markets": "US GB DE FR IT ES BR IN ID",
+    "description": "Buy banners, interstitials and popunder ads with controls for individual zones.",
+    "pricing": "CPM / CPC",
+    "url": "https://adcash.com/",
+    "account": "Sign up for the advertiser platform with business and billing information. Prepare each destination, desired format and tracking parameters for the review team.",
+    "rules": "Submit the full landing flow. Forced downloads, misleading controls and hidden redirects can trigger rejection. Verify that each format fits your brand rules.",
+    "steps": [
+      "Select a format and group compatible browsers and devices.",
+      "Test source and click identifiers through the complete funnel.",
+      "Compare approved orders and invalid traffic indicators by zone."
+    ]
+  },
+  {
+    "id": "buysellads",
+    "name": "BuySellAds",
+    "category": "Display",
+    "markets": "US CA GB DE AU",
+    "description": "Reserve display and sponsorship inventory on specialist sites and newsletters.",
+    "pricing": "CPM / Flat fee",
+    "url": "https://www.buysellads.com/",
+    "account": "Send BuySellAds the audience niche, campaign period, product and budget. Ask for available publications, placement specs, estimated delivery and booking terms.",
+    "rules": "Publisher approvals and cancellation deadlines vary. Confirm whether the price covers impressions, a time-based placement or a dedicated newsletter issue.",
+    "steps": [
+      "Shortlist publishers and compare audience overlap before booking.",
+      "Deliver creative in each publisher's requested size and add placement tags.",
+      "Reconcile booked delivery and compare qualified visits by title."
+    ]
+  },
+  {
+    "id": "ethicalads",
+    "name": "EthicalAds",
+    "category": "Display",
+    "markets": "US CA GB DE FR NL AU IN",
+    "description": "Reach developers on technical documentation sites with contextual display ads.",
+    "pricing": "CPM",
+    "url": "https://www.ethicalads.io/",
+    "account": "Contact advertiser sales with your developer product, relevant technologies, preferred markets and target spend. Prepare a compact graphic and concise technical copy.",
+    "rules": "Inventory relies on page context and publisher approval. Respect restrictions on tracking technologies and avoid unsupported product or performance claims.",
+    "steps": [
+      "Select documentation topics and target countries.",
+      "Pair a compact image with a specific technical benefit and tagged link.",
+      "Measure qualified documentation visits, signups and developer activation."
+    ]
+  },
+  {
+    "id": "vistar-media",
+    "name": "Vistar Media",
+    "category": "Out of home",
+    "markets": "US CA GB AU DE FR NL SG",
+    "description": "Buy digital out-of-home screens by venue, geography and time of day.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.vistarmedia.com/",
+    "account": "Contact the DSP team with campaign cities, venue preferences, dates and spend. Ask which screen networks, data partners and measurement options are available locally.",
+    "rules": "A screen play and an estimated audience impression are different measures. Confirm venue exclusions, impression multipliers and the basis for location measurement.",
+    "steps": [
+      "Map priority venues, geographic exclusions and time windows.",
+      "Upload creative for each screen ratio and check playback specifications.",
+      "Reconcile play logs with audience estimates and exposure studies."
+    ]
+  },
+  {
+    "id": "broadsign",
+    "name": "Broadsign",
+    "category": "Out of home",
+    "markets": "US CA GB AU FR DE ES NL",
+    "description": "Plan digital billboard and place-based media buys across screen networks.",
+    "pricing": "CPM / Custom",
+    "url": "https://broadsign.com/",
+    "account": "Contact Broadsign's media buying team with target cities and venue types. Confirm access through a supported DSP or direct planning partner and request screen specs.",
+    "rules": "Screen owners control creative policy and playback rules. Verify public-space restrictions, motion allowances, daypart definitions and estimated audience methodology.",
+    "steps": [
+      "Select screens and time slots using audience and venue criteria.",
+      "Obtain deal access and submit correctly sized artwork for owner review.",
+      "Verify proof-of-play records and delivery by screen network."
+    ]
+  },
+  {
+    "id": "hivestack",
+    "name": "Hivestack",
+    "category": "Out of home",
+    "markets": "US CA GB DE FR AU JP SG MX BR",
+    "description": "Target digital outdoor screens near relevant venues and measure exposure.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.hivestack.com/",
+    "account": "Send the buying team a list of markets, audience goals and preferred screen types. Discuss direct access or external DSP deals and local measurement partners.",
+    "rules": "Venue coverage depends on the country and screen owner. Verify local privacy requirements for mobility data and any restrictions on sensitive points of interest.",
+    "steps": [
+      "Choose screen networks and establish location or time-based triggers.",
+      "Test creative variants and any approved dynamic feeds.",
+      "Compare play logs with estimated reach and control-market outcomes."
+    ]
+  },
+  {
+    "id": "blip",
+    "name": "Blip Billboards",
+    "category": "Out of home",
+    "markets": "US",
+    "description": "Schedule digital billboard spots with a daily budget and individual sign bids.",
+    "pricing": "Per play",
+    "url": "https://www.blipbillboards.com/",
+    "account": "Create a billboard advertiser account, select available signs on the map and enter billing information. Prepare high-contrast artwork for each requested dimension.",
+    "rules": "The sign owner must approve the artwork. Roadside rules may limit animation, detailed text and driver interaction. Auction bids affect how often the ad plays.",
+    "steps": [
+      "Choose signs along relevant routes and review visibility direction.",
+      "Set dayparts, a daily limit and a bid for each play.",
+      "Submit artwork and verify actual plays and cost by sign."
+    ],
+    "policy": "https://help.blipbillboards.com/"
+  },
+  {
+    "id": "adquick",
+    "name": "AdQuick",
+    "category": "Out of home",
+    "markets": "US CA GB AU",
+    "description": "Compare traditional and digital outdoor placements in a single market plan.",
+    "pricing": "Flat fee / CPM",
+    "url": "https://www.adquick.com/",
+    "account": "Request a media plan with cities, target customer profile, desired dates and total spend. Ask for printing, installation and production costs alongside media rates.",
+    "rules": "Static placements require production lead time and may have fixed booking periods. Digital plays and posted physical units need different delivery evidence.",
+    "steps": [
+      "Compare mapped inventory, visibility photos and vendor quotes.",
+      "Reserve units and submit print-ready or digital artwork.",
+      "Collect posting photos or play logs and compare outcomes by geography."
+    ]
+  },
+  {
+    "id": "jcdecaux",
+    "name": "JCDecaux",
+    "category": "Out of home",
+    "markets": "FR GB DE ES IT BE AU SG BR AE US",
+    "description": "Plan street furniture, transit and airport campaigns through local concessions.",
+    "pricing": "Custom",
+    "url": "https://www.jcdecaux.com/",
+    "account": "Use the country selector to contact the local advertising office. Include city, airport or transit line, dates and interest in static, digital or experiential formats.",
+    "rules": "Local public authorities and airport operators can impose stricter category rules. Confirm site permissions, production lead times and installation costs.",
+    "steps": [
+      "Request a site list and coverage estimates for the chosen market.",
+      "Approve the posting schedule and format-specific creative proofs.",
+      "Review proof of posting or digital playback against the contract."
+    ]
+  },
+  {
+    "id": "lamar",
+    "name": "Lamar Advertising",
+    "category": "Out of home",
+    "markets": "US CA",
+    "description": "Book roadside billboards, transit displays and digital signs by local market.",
+    "pricing": "Flat fee / Custom",
+    "url": "https://www.lamar.com/",
+    "account": "Choose the local sales office and request available units for your route, dates and budget. Ask for visibility photos and quotes that include production and installation.",
+    "rules": "Local laws govern restricted products and roadside creative. Confirm viewing direction, illumination hours, posting periods and replacement terms for unavailable units.",
+    "steps": [
+      "Compare nearby signs, traffic patterns and sight lines.",
+      "Book locations and send artwork to the local production team.",
+      "Verify posting photos or digital display records and compare store traffic."
+    ]
+  },
+  {
+    "id": "paved",
+    "name": "Paved",
+    "category": "Content & media",
+    "markets": "US CA GB AU",
+    "description": "Buy email newsletter placements from specialist publishers by reader interest.",
+    "pricing": "CPM / Sponsorship",
+    "url": "https://www.paved.com/",
+    "account": "Create an advertiser profile and add your brand, destination and reader interests. Ask about direct sponsorships versus network buys, availability and publication deadlines.",
+    "rules": "Review permitted categories and approval terms for each newsletter. Email privacy features can distort opens, so agree on delivery and click reporting in advance.",
+    "steps": [
+      "Shortlist newsletters by reader role, geography and issue frequency.",
+      "Book dates and submit subject-appropriate copy with unique campaign tags.",
+      "Review delivered issues, qualified clicks and attributed signups."
+    ]
+  },
+  {
+    "id": "beehiiv-ads",
+    "name": "beehiiv Ad Network",
+    "category": "Content & media",
+    "markets": "US CA GB AU",
+    "description": "Sponsor relevant creator newsletters through beehiiv's advertising network.",
+    "pricing": "CPC / CPM",
+    "url": "https://www.beehiiv.com/",
+    "account": "Choose the advertiser route for the Ad Network and provide your website, ideal reader, budget and sample offer. Confirm available pricing and targeting with the team.",
+    "rules": "Newsletter operators can decline sponsorships. Check how clicks are validated and which impressions qualify for billing before comparing publication reports.",
+    "steps": [
+      "Define the audience and choose a trackable landing page.",
+      "Supply headline, image and copy variants for newsletter placements.",
+      "Compare validated results against activated users by publication."
+    ]
+  },
+  {
+    "id": "liveintent",
+    "name": "LiveIntent",
+    "category": "Content & media",
+    "markets": "US CA GB",
+    "description": "Place display ads in publisher email newsletters through programmatic buys.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.liveintent.com/",
+    "account": "Contact the advertising team with audience, geographic coverage, DSP and budget. Confirm direct or programmatic access, approved asset sizes and reporting options.",
+    "rules": "Email clients handle images and tracking differently. Agree on measurement under image caching and privacy protection and confirm permission for any audience matching.",
+    "steps": [
+      "Select eligible email inventory and connect the buying seat or deal.",
+      "Preview static assets and tagged links in representative email clients.",
+      "Compare measured impressions and qualified site sessions by source."
+    ]
+  },
+  {
+    "id": "product-hunt",
+    "name": "Product Hunt",
+    "category": "Content & media",
+    "markets": "US GB CA IN DE AU",
+    "description": "Put software launches and developer products in front of early adopters.",
+    "pricing": "CPM / Sponsorship",
+    "url": "https://www.producthunt.com/advertise/",
+    "account": "Contact Product Hunt's advertising team with a product URL, launch calendar and growth objective. Ask for current site or newsletter inventory and ad approval lead time.",
+    "rules": "Sponsored visibility is distinct from organic launch rankings. Avoid paying for votes or implying an editorial endorsement and disclose any promotional offer terms.",
+    "steps": [
+      "Select a placement suited to the product's audience and launch date.",
+      "Submit product visuals and a concise benefit with a tracked signup link.",
+      "Monitor qualified signups and first meaningful product actions."
+    ]
+  },
+  {
+    "id": "tldr",
+    "name": "TLDR",
+    "category": "Content & media",
+    "markets": "US CA GB DE IN AU",
+    "description": "Sponsor developer, product and technology newsletters by professional niche.",
+    "pricing": "Sponsorship",
+    "url": "https://tldr.tech/",
+    "account": "Request a sponsorship package from TLDR and describe the target job function, product and available dates. Confirm publication options, issue rates and production deadlines.",
+    "rules": "Each newsletter has its own reader mix and editorial approval. Confirm whether the booking includes rewrites, a dedicated slot or exclusivity within the issue.",
+    "steps": [
+      "Select the newsletter that best matches the buyer's job role.",
+      "Submit a compact technical pitch and an issue-specific tracking link.",
+      "Compare referral quality, demos and trials across sponsored issues."
+    ]
+  },
+  {
+    "id": "morning-brew",
+    "name": "Morning Brew Inc.",
+    "category": "Content & media",
+    "markets": "US CA",
+    "description": "Sponsor business news and specialist newsletters for professional audiences.",
+    "pricing": "Sponsorship / Custom",
+    "url": "https://www.morningbrew.com/",
+    "account": "Contact the advertising team with a business audience brief, preferred titles and campaign dates. Ask for available newsletter positions, custom content and reporting.",
+    "rules": "Paid editorial integrations require clear sponsorship identification. Verify approval deadlines, audience estimates, distribution rights and exclusivity across titles.",
+    "steps": [
+      "Choose a business or specialist publication and reserve send dates.",
+      "Review the publisher's proposed copy, offer terms and landing links.",
+      "Assess performance by send and reconcile qualified leads with CRM records."
+    ]
+  }
+]

@@ -1,0 +1,923 @@
+[
+  {
+    "id": "awin",
+    "name": "Awin",
+    "category": "Affiliate network",
+    "markets": "GB DE FR IT ES NL US",
+    "description": "Connects content and comparison sites with European retailers and service brands.",
+    "pricing": "CPS / CPL",
+    "url": "https://www.awin.com/",
+    "account": "Apply as a publisher with your website, social profile, or tool. Describe where your audience is based and request access to each advertiser from your dashboard. Brands can apply through the advertiser intake.",
+    "rules": "Approval by Awin and acceptance by a brand are separate steps. Review each program's rules for markets, voucher codes, paid search, and trademark bidding. Returns can reverse tracked commissions.",
+    "steps": [
+      "Complete your publisher profile and list your main markets.",
+      "Filter advertisers by country and read their terms before applying.",
+      "Create a product deep link and add a click reference for the placement.",
+      "Check reported clicks and confirmed orders."
+    ]
+  },
+  {
+    "id": "cj",
+    "name": "CJ Affiliate",
+    "category": "Affiliate network",
+    "markets": "US CA GB DE FR",
+    "description": "Offers enterprise retail and services programs for established content publishers.",
+    "pricing": "CPS / CPL",
+    "url": "https://www.cj.com/",
+    "account": "Create a publisher account, register the properties where you will promote offers, and complete tax and payment details. Request approval from individual advertisers. Brand teams can contact CJ about running a program.",
+    "rules": "Use links associated with the property you registered. Confirm program permission before using paid search, email, software, or cashback. Advertisers can reverse actions before they lock.",
+    "steps": [
+      "Register your property and describe your audience.",
+      "Apply to relevant brands in the advertiser directory.",
+      "Publish links tied to that property.",
+      "Compare action reports with locked commissions."
+    ]
+  },
+  {
+    "id": "rakuten-advertising",
+    "name": "Rakuten Advertising",
+    "category": "Affiliate network",
+    "markets": "US CA GB AU JP",
+    "description": "Connects shopping publishers with retail, fashion, and consumer brands.",
+    "pricing": "CPS / CPL",
+    "url": "https://rakutenadvertising.com/",
+    "account": "Register as a publisher with your content format, audience, and promotional channels. Look for advertisers in the publisher dashboard and apply to programs that serve your readers. Brands have a separate sales intake.",
+    "rules": "Check each advertiser's product and market eligibility before posting. Confirm that any coupon or promotion you quote is authorized. Orders are subject to validation and adjustments.",
+    "steps": [
+      "Complete your publisher and channel profiles.",
+      "Request access to programs that serve your readers' market.",
+      "Use the program's product links and approved assets.",
+      "Check click and transaction reports for confirmed orders."
+    ]
+  },
+  {
+    "id": "impact",
+    "name": "impact.com",
+    "category": "Affiliate network",
+    "markets": "US CA GB AU DE SG",
+    "description": "Pairs a partner marketplace with contract management for brands and creators.",
+    "pricing": "CPS / CPA / CPL",
+    "url": "https://impact.com/",
+    "account": "Create a partner profile with your media properties and business details. Browse brands in the Marketplace or accept an invitation from a brand. Advertisers can use impact.com to manage their own partner programs.",
+    "rules": "Each brand contract defines payable actions, markets, commission terms, and lock dates. Confirm trademark, channel, and disclosure requirements before using the offer.",
+    "steps": [
+      "Register the properties you plan to use.",
+      "Apply to a brand and read its contract before accepting.",
+      "Create a tracking link and label the placement with a sub ID.",
+      "Review pending, locked, and reversed actions in reports."
+    ]
+  },
+  {
+    "id": "partnerize",
+    "name": "Partnerize",
+    "category": "Affiliate network",
+    "markets": "US GB DE AU JP",
+    "description": "Supports direct brand partnerships in sectors such as retail and travel.",
+    "pricing": "CPS / CPA",
+    "url": "https://partnerize.com/",
+    "account": "Create a partner account or follow a target brand's invitation to join its campaign. Brand teams can contact Partnerize for program management, partner tracking, and payment options.",
+    "rules": "Each campaign sets its own entry criteria, eligible markets, assets, and commission terms. Verify campaign acceptance before publishing because advertisers can reject tracked transactions during review.",
+    "steps": [
+      "Open the target campaign and link your partner account.",
+      "Read the campaign terms and apply.",
+      "Create a tracking link tied to the campaign.",
+      "Review campaign clicks and conversion approval status."
+    ]
+  },
+  {
+    "id": "tradedoubler",
+    "name": "Tradedoubler",
+    "category": "Affiliate network",
+    "markets": "SE DE FR GB ES IT NL",
+    "description": "Serves European retailers looking for local shopping and comparison publishers.",
+    "pricing": "CPS / CPL",
+    "url": "https://www.tradedoubler.com/",
+    "account": "Register as a publisher and provide your media property and primary audience markets. Apply to advertiser programs from the dashboard. Merchants looking to recruit publishers can use the advertiser intake.",
+    "rules": "Check the program's payable actions, licensed assets, and permitted promotional methods. Local prices and deal copy should reflect current terms. Wait for program approval before publishing.",
+    "steps": [
+      "Register your site with its language and audience countries.",
+      "Find matching advertisers and apply to the relevant market programs.",
+      "Create links to the correct country store.",
+      "Monitor pending and confirmed orders."
+    ]
+  },
+  {
+    "id": "webgains",
+    "name": "Webgains",
+    "category": "Affiliate network",
+    "markets": "GB DE FR ES IT NL US",
+    "description": "Offers UK and European retail programs for reviewers and shopping publishers.",
+    "pricing": "CPS / CPL",
+    "url": "https://www.webgains.com/",
+    "account": "Register as a publisher and provide your channel, promotional methods, and operating market. Apply for specific advertisers from the program directory. Merchants can ask the advertiser team about launching a program.",
+    "rules": "Verify the approved sites, promotions, keywords, and email rules for each program. Sales reported by tracking can still be cancelled, returned, or rejected during validation.",
+    "steps": [
+      "Register the live channel and intended market.",
+      "Compare nearby programs for product fit and channel terms.",
+      "Use the application-approved links and promotional assets.",
+      "Review clicks alongside approved and reversed sales."
+    ]
+  },
+  {
+    "id": "tradetracker",
+    "name": "TradeTracker",
+    "category": "Affiliate network",
+    "markets": "NL BE DE GB FR ES PL",
+    "description": "Offers country-specific merchant programs and product feeds across Europe.",
+    "pricing": "CPS / CPL / CPA",
+    "url": "https://tradetracker.com/",
+    "account": "Choose the regional affiliate signup and describe your website and traffic type. After approval, find and apply to campaigns by country and industry. Merchants can contact the advertiser team for onboarding.",
+    "rules": "Check each campaign for channel restrictions and rules for product feeds, vouchers, and advertising. Review how the campaign attributes actions and validates orders before launch.",
+    "steps": [
+      "Register the property in the intended market.",
+      "Apply for a local retail or service program.",
+      "Use approved links or a campaign product feed.",
+      "Monitor transaction attribution and approval status."
+    ]
+  },
+  {
+    "id": "daisycon",
+    "name": "Daisycon",
+    "category": "Affiliate network",
+    "markets": "NL BE DE FR DK",
+    "description": "Offers Benelux retail and lead programs suited to comparison publishers.",
+    "pricing": "CPS / CPL",
+    "url": "https://www.daisycon.com/",
+    "account": "Create a publisher account and register each media property with its type. After media approval, apply to relevant campaigns. Brands can use the advertiser intake to discuss their market and vertical.",
+    "rules": "Media approval and campaign eligibility are reviewed separately. Lead programs may specify consent and required fields. Verify that you may use any promotional code or price you publish.",
+    "steps": [
+      "Register the site used for editorial content or comparisons.",
+      "Choose a program that accepts this media type.",
+      "Import an approved feed or create a product deep link.",
+      "Check transaction status and any lead rejection reasons."
+    ]
+  },
+  {
+    "id": "adtraction",
+    "name": "Adtraction",
+    "category": "Affiliate network",
+    "markets": "SE NO DK FI GB DE NL",
+    "description": "Connects European publishers with retail and consumer finance partners.",
+    "pricing": "CPS / CPL",
+    "url": "https://adtraction.com/",
+    "account": "Register as a partner and list the blog, social profile, or other channel you will use. Apply to eligible brand programs after review. Advertisers can contact the team that serves their intended market.",
+    "rules": "Eligibility depends on the advertiser, country, and channel. Financial promotions can require additional content approval and disclosures. Verify the policy for each program before publishing.",
+    "steps": [
+      "Submit an accessible media property and audience markets.",
+      "Apply to local brands that accept your media type.",
+      "Publish approved content with the assigned tracking link.",
+      "Review pending and approved transactions."
+    ]
+  },
+  {
+    "id": "adrecord",
+    "name": "Adrecord",
+    "category": "Affiliate network",
+    "markets": "SE",
+    "description": "Focuses on Swedish retail programs for creators and shopping publishers.",
+    "pricing": "CPS",
+    "url": "https://www.adrecord.com/",
+    "account": "Register as an affiliate and provide your active site or social channel with details about your audience. Select advertisers that fit your Swedish readers. Merchants can use the advertiser contact form.",
+    "rules": "Check program rules for content language, permitted channels, and discount codes. Confirm that the merchant ships to your audience. Returns and cancellations can reverse a tracked commission.",
+    "steps": [
+      "Submit your Swedish site or creator channel.",
+      "Choose merchants that serve your audience's region.",
+      "Use program links in reviews or shopping guides.",
+      "Review click counts and validated sales in the dashboard."
+    ]
+  },
+  {
+    "id": "dognet",
+    "name": "Dognet",
+    "category": "Affiliate network",
+    "markets": "SK CZ HU RO PL",
+    "description": "Offers local-language merchant campaigns across Central and Eastern Europe.",
+    "pricing": "CPS / CPL",
+    "url": "https://www.dognet.com/",
+    "account": "Register as a publisher with your site, social channel, or other media property. List the markets you reach and apply to suitable campaigns. Regional retailers can contact the advertiser team.",
+    "rules": "A merchant may have separate programs for different countries. Confirm the target storefront and verify permission for your preferred traffic source, including comparison, search, or cashback.",
+    "steps": [
+      "Filter programs by language, stock availability, and delivery market.",
+      "Apply with the channel you actually plan to use.",
+      "Create a link to the corresponding local product page.",
+      "Review clicks and approved orders within that campaign."
+    ]
+  },
+  {
+    "id": "ehub",
+    "name": "eHUB",
+    "category": "Affiliate network",
+    "markets": "CZ SK",
+    "description": "Offers local merchant programs for Czech and Slovak content publishers.",
+    "pricing": "CPS / CPL",
+    "url": "https://ehub.cz/",
+    "account": "Register as a publisher and provide your promotional channel and audience information. Apply to campaigns in the Czech or Slovak market. Merchants can use the advertiser contact to outline their store and goals.",
+    "rules": "Check program restrictions on comparison pages, discount codes, and search advertising. Verify current prices and promotion periods. Only advertiser-approved leads or sales count toward earnings.",
+    "steps": [
+      "Choose campaigns that match your site's language and audience.",
+      "Submit the promotion channel and request campaign access.",
+      "Create links to the appropriate local landing page.",
+      "Compare reported conversion activity with validated results."
+    ]
+  },
+  {
+    "id": "2performant",
+    "name": "2Performant",
+    "category": "Affiliate network",
+    "markets": "RO BG",
+    "description": "Offers Romanian and Bulgarian retail programs for local shopping content.",
+    "pricing": "CPS / CPL",
+    "url": "https://2performant.com/",
+    "account": "Open an affiliate account, describe your promotional methods, and apply to merchants that serve your audience. Merchants may contact 2Performant about store tracking and publisher recruitment.",
+    "rules": "Advertisers define their commission and eligibility requirements. Confirm allowed channels, voucher codes, markets, and payable actions. Check the dashboard for transaction rejections or reversals.",
+    "steps": [
+      "Document your audience and traffic sources.",
+      "Find relevant merchants and check commission terms.",
+      "Create links to products in the correct storefront.",
+      "Review approved and rejected sales in the program report."
+    ]
+  },
+  {
+    "id": "admitad",
+    "name": "Admitad",
+    "category": "Affiliate network",
+    "markets": "US DE PL IN BR AE",
+    "description": "Offers regional and cross-border ecommerce programs through one account.",
+    "pricing": "CPS / CPA / CPL",
+    "url": "https://www.admitad.com/",
+    "account": "Register as a publisher and add an ad space for each property or channel you intend to use. Specify the audience markets and use the relevant ad space to request access to individual campaigns.",
+    "rules": "Campaigns can restrict geography, promotional codes, trademark bidding, and traffic sources. Confirm the permitted store and conversion rules for each country you plan to target.",
+    "steps": [
+      "Add your actual property under the correct ad space type.",
+      "Apply to the relevant campaign from that ad space.",
+      "Generate links for the correct country store and product.",
+      "Check campaign earnings by source label and conversion status."
+    ]
+  },
+  {
+    "id": "involve-asia",
+    "name": "Involve Asia",
+    "category": "Affiliate network",
+    "markets": "MY ID TH PH VN SG",
+    "description": "Provides Southeast Asian ecommerce campaigns for shopping and social content.",
+    "pricing": "CPS / CPA",
+    "url": "https://involve.asia/",
+    "account": "Register as a publisher and add your site or social profile as a property. Describe its audience and markets. After property approval, apply to offers that accept its promotional channels.",
+    "rules": "Offers can vary by storefront, product, buyer type, or channel. Check rules for vouchers, social posting, and paid traffic. Tracked conversions require validation before they become payable.",
+    "steps": [
+      "Add the live channel as a property.",
+      "Find eligible offers by country and property type.",
+      "Create a deep link to the target country's product page.",
+      "Compare pending, approved, and declined conversions."
+    ]
+  },
+  {
+    "id": "commission-factory",
+    "name": "Commission Factory",
+    "category": "Affiliate network",
+    "markets": "AU NZ SG MY",
+    "description": "Connects shopping publishers with retailers in Australia and Asian markets.",
+    "pricing": "CPS / CPL",
+    "url": "https://www.commissionfactory.com/",
+    "account": "Register as an affiliate and submit your promotional channels and business information. Apply for brands serving the countries you cover. A separate advertiser intake handles tracking and program setup.",
+    "rules": "Review each advertiser's rules for vouchers, paid search, and branding. When promoting cross-border, verify delivery and commission eligibility. Sales are validated by the advertiser.",
+    "steps": [
+      "Register your main channel and its audience markets.",
+      "Apply to merchants by country and product category.",
+      "Link to the merchant store that ships to your readers.",
+      "Review confirmed sales and commission in the merchant report."
+    ]
+  },
+  {
+    "id": "valuecommerce",
+    "name": "ValueCommerce",
+    "category": "Affiliate network",
+    "markets": "JP",
+    "description": "Offers Japanese retail and service programs to local-language publishers.",
+    "pricing": "CPS / CPL",
+    "url": "https://www.valuecommerce.ne.jp/",
+    "account": "Use the Japanese publisher signup to register your media and business details. Check identity, bank account, and media requirements before applying to individual Japanese advertisers.",
+    "rules": "Advertisers can specify qualifying orders, placements, prices, and allowed assets. Follow Japan's advertising identification rules and verify that brand images, product copy, and promotional claims are permitted.",
+    "steps": [
+      "Check account and payment eligibility in Japan.",
+      "Submit a live Japanese-language media property.",
+      "Apply to programs and publish approved links or materials.",
+      "Check recorded conversions and their approval status."
+    ]
+  },
+  {
+    "id": "a8net",
+    "name": "A8.net",
+    "category": "Affiliate network",
+    "markets": "JP",
+    "description": "Offers Japanese programs for shopping, education, and subscription content.",
+    "pricing": "CPS / CPL",
+    "url": "https://www.a8.net/",
+    "account": "Register as a media member and add your blog, website, or social account. Check the Japanese payment and profile requirements. Merchants can use the advertiser intake to ask about opening a program.",
+    "rules": "Read each program's approval requirements, qualifying actions, and keyword limits. Publish on approved media only and reflect the advertiser's current prices and restrictions.",
+    "steps": [
+      "Register a Japanese-language media property.",
+      "Apply to advertisers that match your content topic.",
+      "Use links issued for the approved property.",
+      "Check recorded and approved actions in the member dashboard."
+    ]
+  },
+  {
+    "id": "moshimo",
+    "name": "Moshimo Affiliate",
+    "category": "Affiliate network",
+    "markets": "JP",
+    "description": "Offers Japanese retailer programs and a product-link tool for shopping articles.",
+    "pricing": "CPS / CPL",
+    "url": "https://affiliate.moshimo.com/",
+    "account": "Create a media account and register the site or channel where you will publish. Check Japan-specific account and payment rules and see whether each advertiser requires an application.",
+    "rules": "A merchant can review your media property and set rules for images, placement, and pricing. Include advertising disclosures and check which sales or signups the merchant will validate.",
+    "steps": [
+      "Register an accessible site with suitable shopping content.",
+      "Apply to the merchant that carries the product.",
+      "Create a product link with the platform's linking tool.",
+      "Review clicks and approved actions."
+    ]
+  },
+  {
+    "id": "vcommission",
+    "name": "vCommission",
+    "category": "Affiliate network",
+    "markets": "IN",
+    "description": "Runs India-focused performance programs for ecommerce, apps, and lead generation.",
+    "pricing": "CPS / CPA / CPL",
+    "url": "https://www.vcommission.com/",
+    "account": "Apply as an affiliate with your media properties, traffic sources, and promotion markets. Request access to campaigns after account review. Advertisers can contact the team about their performance goals.",
+    "rules": "Campaigns may limit country, device type, app install source, or valid registration. Review whether incentives are permitted and how duplicate leads and unapproved traffic are handled.",
+    "steps": [
+      "Submit the site or media property and actual traffic source.",
+      "Review the campaign's geographic and conversion rules.",
+      "Launch on permitted channels with separate placement labels.",
+      "Monitor campaign limits and the validity of reported actions."
+    ]
+  },
+  {
+    "id": "cuelinks",
+    "name": "Cuelinks",
+    "category": "Affiliate network",
+    "markets": "IN",
+    "description": "Helps Indian shopping publishers manage tracked links to multiple merchants.",
+    "pricing": "CPS / CPL",
+    "url": "https://www.cuelinks.com/",
+    "account": "Register as a publisher with your live website or media channel. Check available Indian merchants and create campaign links. If you run a site, review the automatic linking option for editorial pages.",
+    "rules": "Merchant links are eligible under specific activity, country, and product conditions. Before enabling automatic conversion, check how it treats existing affiliate links and disclosures.",
+    "steps": [
+      "Register your site and describe its Indian audience.",
+      "Check whether the platform covers the target merchant.",
+      "Create tracked product links and test the destinations.",
+      "Review click and conversion status for the article."
+    ]
+  },
+  {
+    "id": "dcmnetwork",
+    "name": "DCMnetwork",
+    "category": "Affiliate network",
+    "markets": "AE SA KW QA BH OM",
+    "description": "Offers Gulf ecommerce campaigns for Arabic and English shopping publishers.",
+    "pricing": "CPS / CPA",
+    "url": "https://www.dcmnetwork.com/",
+    "account": "Register as a publisher with your site, social property, and Gulf audience markets. Apply to relevant brand campaigns after account review. Merchants can contact the regional advertiser team.",
+    "rules": "Confirm the country storefront, allowed vouchers, and commission conditions. If you promote coupon codes, use an approved code and disclose its expiry, market, and product limitations.",
+    "steps": [
+      "List the Gulf markets and languages your channel serves.",
+      "Select campaigns that ship to the intended audience.",
+      "Publish links to the local store alongside any authorized code.",
+      "Check confirmed campaign transactions."
+    ]
+  },
+  {
+    "id": "optimise",
+    "name": "Optimise",
+    "category": "Affiliate network",
+    "markets": "GB IN SG MY AU",
+    "description": "Offers regional retail and finance campaigns in parts of Asia and Europe.",
+    "pricing": "CPS / CPA / CPL",
+    "url": "https://www.optimisemedia.com/",
+    "account": "Use the publisher entry for your target region. Describe your media, audience location, and promotional methods, then request access to relevant campaigns. Brands can contact their regional team.",
+    "rules": "Finance and lead offers can restrict copy, traffic sources, and customer eligibility. Read the program's permission and data collection requirements before publishing. Advertisers validate payable actions.",
+    "steps": [
+      "Submit your real audience locations and traffic types.",
+      "Review the region and qualifying action specified in the offer.",
+      "Publish approved materials on the selected channel.",
+      "Compare tracked results with validated actions."
+    ]
+  },
+  {
+    "id": "flexoffers",
+    "name": "FlexOffers",
+    "category": "Affiliate network",
+    "markets": "US CA GB",
+    "description": "Offers US merchant programs for shopping and consumer services publishers.",
+    "pricing": "CPS / CPL",
+    "url": "https://www.flexoffers.com/",
+    "account": "Register as a publisher and submit the site or channel where you plan to promote offers. After approval, browse and request access to matching programs. Advertisers can follow a separate onboarding process.",
+    "rules": "Advertisers can limit property types, markets, keywords, voucher codes, and email use. Tracked transactions remain subject to the advertiser's verification and payment process.",
+    "steps": [
+      "Complete media review and publisher payment details.",
+      "Find campaigns that approve your channel type.",
+      "Publish the campaign link within relevant content.",
+      "Review tracked, approved, and reversed orders separately."
+    ]
+  },
+  {
+    "id": "avantlink",
+    "name": "AvantLink",
+    "category": "Affiliate network",
+    "markets": "US CA AU",
+    "description": "Offers outdoor and sporting goods programs for gear reviewers and guides.",
+    "pricing": "CPS",
+    "url": "https://www.avantlink.com/",
+    "account": "Apply as an affiliate in the regional network serving your audience. Submit a live site along with the media type and proposed promotional methods. After acceptance, apply to individual retail brands.",
+    "rules": "AvantLink and each merchant can review applications. Follow asset licensing requirements and keep product details current. Check marketing terms before using vouchers or paid promotion.",
+    "steps": [
+      "Submit your active gear review site and target market.",
+      "Pick brands that deliver to the audience's country.",
+      "Use merchant-approved links in reviews or gear lists.",
+      "Check the merchant report for validated sales."
+    ]
+  },
+  {
+    "id": "skimlinks",
+    "name": "Skimlinks",
+    "category": "Affiliate network",
+    "markets": "US GB CA AU DE FR",
+    "description": "Adds merchant attribution to product links in editorial shopping articles.",
+    "pricing": "CPS",
+    "url": "https://www.skimlinks.com/",
+    "account": "Submit your content site and publisher details. After approval, evaluate the site script or use manual link creation when it better fits your publishing workflow. Verify merchant coverage before deployment.",
+    "rules": "Eligible merchants, regional storefronts, and channel permissions vary. Review disclosures and consent before installing a script, and confirm how it handles affiliate links already in your content.",
+    "steps": [
+      "Apply with the editorial site and check merchant coverage.",
+      "Start with one representative shopping guide.",
+      "Confirm link destinations and affiliate disclosure.",
+      "Check which merchant clicks and orders appear in reports."
+    ]
+  },
+  {
+    "id": "sovrn-commerce",
+    "name": "Sovrn Commerce",
+    "category": "Affiliate network",
+    "markets": "US GB CA AU",
+    "description": "Lets editorial publishers track monetized links to participating merchants.",
+    "pricing": "CPS / CPC (varies by merchant)",
+    "url": "https://www.sovrn.com/commerce/",
+    "account": "Register a Commerce account and submit your website or media channel for review. Use manual tracked links or an automatic linking integration after approval. Confirm merchant coverage for your audience.",
+    "rules": "Merchant participation and payable actions can vary by region. On a site with existing affiliate links, test consent behavior, disclosure, and attribution before rolling out sitewide link conversion.",
+    "steps": [
+      "Register the site that hosts your shopping content.",
+      "Check coverage for a few target merchants.",
+      "Test manual links on a representative article.",
+      "Review clicks and commerce activity in the dashboard."
+    ]
+  },
+  {
+    "id": "clickbank",
+    "name": "ClickBank",
+    "category": "Affiliate network",
+    "markets": "US GB CA AU",
+    "description": "Lists digital products and some physical goods for affiliate promotion.",
+    "pricing": "CPS / CPA (varies by product)",
+    "url": "https://www.clickbank.com/",
+    "account": "Create an account and complete country-specific identity and payment details. Browse the Marketplace as an affiliate and create a HopLink for a product you are approved to promote. Product owners use the seller path.",
+    "rules": "Some sellers require approval. Check evidence for any marketing claims and review restrictions on paid traffic, trademark bidding, and disclosures. Refunds and disputes can affect commissions.",
+    "steps": [
+      "Verify that your country and payment method are eligible.",
+      "Review the sales page, seller requirements, and refund policy.",
+      "Create a HopLink tagged for the content placement.",
+      "Check order, refund, and net commission records."
+    ]
+  },
+  {
+    "id": "digistore24",
+    "name": "Digistore24",
+    "category": "Affiliate network",
+    "markets": "DE AT CH US GB",
+    "description": "Offers affiliate programs for digital products, online courses, and subscriptions.",
+    "pricing": "CPS / recurring commission (varies by product)",
+    "url": "https://www.digistore24.com/",
+    "account": "Complete your affiliate account and local tax and payment details. Browse the Marketplace for eligible products and request a partnership when required. Product owners can use vendor features.",
+    "rules": "The product owner defines acceptance, eligible countries, commission terms, and promotion rules. Check the effect of a refund or chargeback in the program terms and the transaction report.",
+    "steps": [
+      "Find products suited to your audience's language and market.",
+      "Request any required seller approval.",
+      "Use the approved promotional link in relevant content.",
+      "Verify sales, renewals, and refunds in reports."
+    ]
+  },
+  {
+    "id": "hotmart",
+    "name": "Hotmart",
+    "category": "Affiliate network",
+    "markets": "BR MX CO ES PT",
+    "description": "Connects digital course and membership creators with Portuguese and Spanish publishers.",
+    "pricing": "CPS / recurring commission (varies by product)",
+    "url": "https://hotmart.com/",
+    "account": "Create an account with your country and payout details. Browse the product marketplace and request affiliate access when the creator requires approval. Product owners can use the creator onboarding flow.",
+    "rules": "Creators set program acceptance, marketing requirements, and commissions. Verify checkout availability, customer language, and refund terms for your audience. A refund can reverse earnings.",
+    "steps": [
+      "Filter courses by language, purchase market, and subject.",
+      "Review the creator's rules and request access.",
+      "Use the product's affiliate link and disclose the relationship.",
+      "Monitor paid orders and refunds."
+    ]
+  },
+  {
+    "id": "partnerstack",
+    "name": "PartnerStack",
+    "category": "Affiliate network",
+    "markets": "US CA GB AU",
+    "description": "Hosts a business software partner marketplace with vendor-run affiliate programs.",
+    "pricing": "CPA / CPL / recurring commission",
+    "url": "https://partnerstack.com/",
+    "account": "Create a partner profile with your business, media channels, and audience. Apply to individual software programs from the marketplace. Software vendors can contact PartnerStack about managing their programs.",
+    "rules": "Vendors define qualifying signups, paid accounts, repeat commissions, and eligible markets. Verify each program's permission for paid ads and trademarks before promoting its offer.",
+    "steps": [
+      "Describe your audience's industry and your acquisition channels.",
+      "Choose a software program with a qualifying action you can support.",
+      "Publish links in a tutorial or software comparison.",
+      "Review trials, converted accounts, and payable commissions."
+    ]
+  },
+  {
+    "id": "amazon-associates",
+    "name": "Amazon Associates",
+    "category": "Brand program",
+    "markets": "US GB DE FR IT ES CA AU JP BR",
+    "description": "Pays for eligible Amazon purchases referred from reviews and buying guides.",
+    "pricing": "CPS / bounty (selected actions)",
+    "url": "https://affiliate-program.amazon.com/",
+    "account": "Apply to Associates for the storefront that serves your audience, and list your promotional properties. Each country's program can have its own account and review process. Create links containing the correct store tracking ID.",
+    "rules": "Check product and promotion eligibility and include the required Associates disclosure. Follow the operating agreement for placements, product images, and price displays. An order may be excluded or reversed after tracking.",
+    "steps": [
+      "Choose the Amazon storefront where your readers shop.",
+      "Register the relevant site or social profile in that program.",
+      "Create an approved product link with a store-specific tracking ID.",
+      "Check ordered and shipped items and confirm the link's storefront."
+    ],
+    "policy": "https://affiliate-program.amazon.com/help/operating/agreement"
+  },
+  {
+    "id": "ebay-partner-network",
+    "name": "eBay Partner Network",
+    "category": "Brand program",
+    "markets": "US GB DE AU CA FR IT ES",
+    "description": "Tracks qualifying eBay transactions from listings shared by approved partners.",
+    "pricing": "CPS",
+    "url": "https://partnernetwork.ebay.com/",
+    "account": "Create an eBay Partner Network account with your eBay credentials and apply with your promotional properties. Complete business and payment details, then create campaigns to track placements across eligible eBay markets.",
+    "rules": "Earnings depend on qualifying transactions, listing categories, and applicable program terms. Check rules for paid search, automated listings, and trademarks. Avoid sending shoppers to expired or unavailable listings.",
+    "steps": [
+      "Register the website or channel you will use.",
+      "Create a campaign ID for a shopping guide or category.",
+      "Use the network's link tool for eligible live listings.",
+      "Review campaign clicks and qualifying transactions."
+    ]
+  },
+  {
+    "id": "aliexpress-portals",
+    "name": "AliExpress Portals",
+    "category": "Brand program",
+    "markets": "US GB DE FR ES BR",
+    "description": "Provides tracked links for AliExpress products in supported cross-border markets.",
+    "pricing": "CPS",
+    "url": "https://portals.aliexpress.com/",
+    "account": "Register as a publisher through AliExpress Portals and list the media channels and markets you plan to use. Complete any required review and check product eligibility before sharing links to a specific country storefront.",
+    "rules": "Products, seller listings, and countries can have different commission and shipping conditions. Confirm prices, duties, and delivery estimates on the local landing page. Rejected or refunded orders can affect earnings.",
+    "steps": [
+      "Add your promotional property in Portals.",
+      "Choose products eligible for the audience's country.",
+      "Generate links and verify destination currency and delivery.",
+      "Check reported clicks and confirmed transactions."
+    ]
+  },
+  {
+    "id": "etsy-affiliates",
+    "name": "Etsy Affiliates",
+    "category": "Brand program",
+    "markets": "US GB CA DE FR AU",
+    "description": "Offers Etsy referrals for gift guides, craft features, and independent design content.",
+    "pricing": "CPS",
+    "url": "https://www.etsy.com/affiliates",
+    "account": "Use Etsy's affiliate application for your region and register the editorial property you plan to use. Explain your audience and content. If social is your primary channel, review the route Etsy provides for creators.",
+    "rules": "Review Etsy's rules for media approval, paid channels, disclosures, and brand assets. Link to in-stock listings and avoid quoting sale prices without their conditions. Refunds and excluded orders are subject to adjustments.",
+    "steps": [
+      "Confirm the application route for your channel.",
+      "Submit the site or approved creator property.",
+      "Build Etsy listing links for the products you feature.",
+      "Check attribution and approved sales after publication."
+    ],
+    "policy": "https://www.etsy.com/legal/affiliates/"
+  },
+  {
+    "id": "walmart-affiliates",
+    "name": "Walmart Affiliates",
+    "category": "Brand program",
+    "markets": "US",
+    "description": "Offers Walmart.com product referrals for shopping content aimed at US consumers.",
+    "pricing": "CPS",
+    "url": "https://affiliates.walmart.com/",
+    "account": "Apply through the Walmart Affiliates website with your live US-facing media property. Describe how you intend to place links, complete publisher onboarding, and use the tools that are available after program approval.",
+    "rules": "Product categories and order types can have different eligibility. Verify restrictions on trademark bidding, assets, and promotions before publishing. Keep links and pricing consistent with the live Walmart.com listing.",
+    "steps": [
+      "Submit a live site with US shopping content.",
+      "Pick eligible products from the merchant's current catalog.",
+      "Create approved Walmart links and include a disclosure.",
+      "Check order and commission status after publication."
+    ]
+  },
+  {
+    "id": "target-partners",
+    "name": "Target Partners",
+    "category": "Brand program",
+    "markets": "US",
+    "description": "Offers Target.com shopping referrals for editorial and product discovery content.",
+    "pricing": "CPS",
+    "url": "https://partners.target.com/",
+    "account": "Apply through the Target partner portal and submit the website or promotional channels you intend to use. Provide information about your US audience and publishing format. After approval, use the program's own links and assets.",
+    "rules": "Rates and eligibility can vary by product category and transaction. Review channel restrictions and the rules on keyword buying, logo use, and price claims. Cancelled or returned orders can affect commissions.",
+    "steps": [
+      "Apply for the program with an accessible media property.",
+      "Check that the planned product category is eligible.",
+      "Publish a tracked Target link within a relevant shopping guide.",
+      "Review Target conversions and confirmed commissions."
+    ]
+  },
+  {
+    "id": "shopify-affiliates",
+    "name": "Shopify Affiliates",
+    "category": "Brand program",
+    "markets": "US CA GB AU IN DE FR",
+    "description": "Rewards qualified merchant referrals from ecommerce education and creator content.",
+    "pricing": "CPA",
+    "url": "https://www.shopify.com/affiliates",
+    "account": "Apply through Shopify's official affiliate page with an active site, existing audience, and examples of original commerce content. Publish referrals after approval to the affiliate program linked from that page.",
+    "rules": "Qualifying referrals need to meet Shopify's current terms and plan requirements. Check rules on trademarks, paid search, claims, and self-referrals. Trials and eligible paid subscriptions can be treated differently.",
+    "steps": [
+      "Submit live tutorials or commerce content with the application.",
+      "Read the criteria for a qualified merchant referral.",
+      "Add tracked links to relevant store-building resources.",
+      "Check clicks and qualifying merchant referrals in reports."
+    ],
+    "policy": "https://help.shopify.com/en/affiliates"
+  },
+  {
+    "id": "hubspot-affiliates",
+    "name": "HubSpot Affiliate Program",
+    "category": "Brand program",
+    "markets": "US CA GB AU DE FR",
+    "description": "Offers commissions for eligible HubSpot referrals from business software content.",
+    "pricing": "CPS / recurring commission (per program terms)",
+    "url": "https://www.hubspot.com/partners/affiliates",
+    "account": "Apply through HubSpot's affiliate page and describe how your publishing channels reach readers interested in CRM and marketing software. Submit examples of relevant content and use the affiliate tools provided after approval.",
+    "rules": "Read current terms for eligible plans, new customers, and commission duration. Check trademark, paid search, and disclosure rules. Agencies that implement HubSpot for customers can review its separate partner offerings.",
+    "steps": [
+      "Register your business content property and audience.",
+      "Request approval and read the covered product terms.",
+      "Add a tracked link to a relevant CRM guide or comparison.",
+      "Confirm qualified subscriptions in the affiliate dashboard."
+    ]
+  },
+  {
+    "id": "semrush-affiliates",
+    "name": "Semrush Affiliate Program",
+    "category": "Brand program",
+    "markets": "US CA GB AU DE FR IN",
+    "description": "Pays for eligible Semrush referrals from SEO tutorials and marketing comparisons.",
+    "pricing": "CPA",
+    "url": "https://www.semrush.com/company/affiliate-program/",
+    "account": "Apply using the program link on Semrush's website and provide your live SEO, marketing, or business media properties. Share audience details and sample content, then select assets available to approved partners.",
+    "rules": "Confirm which new-customer actions earn commission under the current plan. Follow trademark and paid advertising rules, and check restrictions on incentives, self-referrals, and promotional wording.",
+    "steps": [
+      "Present sample SEO content and audience details.",
+      "Review the definition of each eligible referral action.",
+      "Place tracked links in a relevant tutorial or comparison.",
+      "Check action and commission approval status."
+    ]
+  },
+  {
+    "id": "kinsta-affiliates",
+    "name": "Kinsta Affiliate Program",
+    "category": "Brand program",
+    "markets": "US CA GB AU DE FR NL",
+    "description": "Offers referral commissions to publishers comparing managed WordPress hosting.",
+    "pricing": "CPS / recurring commission (eligible plans)",
+    "url": "https://kinsta.com/affiliates/",
+    "account": "Apply through Kinsta's affiliate page with your promotional website or business details. After approval, sign in to the program dashboard and create links for the eligible product pages you intend to recommend.",
+    "rules": "Product and plan eligibility can vary. Review the rules for coupon sites, brand bidding, and self-referrals, and verify the applicable commission schedule and conditions before quoting it publicly.",
+    "steps": [
+      "Apply with relevant WordPress content or a business audience.",
+      "Check eligibility for the hosting plans discussed in your article.",
+      "Create a tagged link in the Kinsta affiliate dashboard.",
+      "Review confirmed referrals and any recurring earnings."
+    ]
+  },
+  {
+    "id": "wp-engine-affiliates",
+    "name": "WP Engine Affiliate Program",
+    "category": "Brand program",
+    "markets": "US CA GB AU DE",
+    "description": "Supports WordPress hosting referrals from developer and site management content.",
+    "pricing": "CPS",
+    "url": "https://wpengine.com/affiliates/",
+    "account": "Use WP Engine's official affiliate entry to apply with your site, audience details, and promotion plan. Once approved, retrieve links and brand materials in your affiliate account for the hosting plans you cover.",
+    "rules": "Review the product eligibility and validation criteria for hosting referrals. Commissions, promotion restrictions, and approved assets are governed by the current program terms. Cancellations can affect payment.",
+    "steps": [
+      "Apply with a live WordPress or hosting resource.",
+      "Confirm the commission conditions of the target plan.",
+      "Add approved links in a relevant hosting guide.",
+      "Check validated subscriptions after launch."
+    ]
+  },
+  {
+    "id": "cloudways-affiliates",
+    "name": "Cloudways Affiliate Program",
+    "category": "Brand program",
+    "markets": "US CA GB AU IN",
+    "description": "Offers managed cloud hosting referrals suited to technical reviews and tutorials.",
+    "pricing": "CPS / recurring commission (selected model)",
+    "url": "https://www.cloudways.com/en/web-hosting-affiliate-program.php",
+    "account": "Register via Cloudways' affiliate page. Provide your channel and audience, and review the commission models available to approved members before choosing one. Use the program dashboard to create your referral links.",
+    "rules": "Check the current eligible products, account requirements, and payment conditions for your chosen model. Read rules for trademark advertising and discounts. A signup on its own may not meet the payable criteria.",
+    "steps": [
+      "Register and verify available commission models.",
+      "Choose links for the products covered by the tutorial.",
+      "Test links in the hosting comparison before publishing.",
+      "Check payable referrals and retention conditions in reports."
+    ]
+  },
+  {
+    "id": "hostinger-affiliates",
+    "name": "Hostinger Affiliate Program",
+    "category": "Brand program",
+    "markets": "US GB DE FR ES BR IN ID",
+    "description": "Offers web hosting referrals for site-building tutorials and creator content.",
+    "pricing": "CPS",
+    "url": "https://www.hostinger.com/affiliates",
+    "account": "Apply to Hostinger's affiliate program with a live content channel, audience details, and your planned use of referral links. Follow the affiliate access route to obtain approved links and materials for the products you cover.",
+    "rules": "Verify plan and renewal eligibility for your market. Review restrictions on coupon traffic, trademark bidding, and self-referrals. Check how the program treats refunds before describing expected commission.",
+    "steps": [
+      "Apply with an example site-building guide or video.",
+      "Choose a product landing page in the reader's market.",
+      "Publish the assigned link with an affiliate disclosure.",
+      "Track approved sales and refund adjustments."
+    ]
+  },
+  {
+    "id": "namecheap-affiliates",
+    "name": "Namecheap Affiliate Program",
+    "category": "Brand program",
+    "markets": "US CA GB AU IN",
+    "description": "Offers eligible domain and hosting referrals for web publishing resources.",
+    "pricing": "CPS",
+    "url": "https://www.namecheap.com/affiliates/",
+    "account": "Use Namecheap's affiliate page to choose a listed enrollment route. Register your website or other eligible channel with that route, then request program approval and create links for the product you recommend.",
+    "rules": "Check the list of qualifying products and customer requirements. Registration, renewal, and transfer may be treated differently. Review the current terms for promotion codes, branded keywords, and placement restrictions.",
+    "steps": [
+      "Select an application route listed by Namecheap.",
+      "Check the commission rules for the specific product.",
+      "Use a tracked link in a domain or hosting setup guide.",
+      "Review approved orders in the affiliate account."
+    ]
+  },
+  {
+    "id": "booking-com-affiliates",
+    "name": "Booking.com Affiliate Partner Program",
+    "category": "Brand program",
+    "markets": "US GB DE FR ES IT AU",
+    "description": "Offers accommodation referrals for guides that help readers choose where to stay.",
+    "pricing": "CPS (eligible completed bookings)",
+    "url": "https://www.booking.com/affiliate-program/v2/index.html",
+    "account": "Start from Booking.com's affiliate information page and follow its current partner route for your country or business. Provide your live travel media property and planned channel, then follow the access instructions for approved partners.",
+    "rules": "Commission depends on eligible booking and settlement conditions. A reservation can change or cancel. Check the program's allowed use of property data, deal wording, trademarks, and any promotional tool before publication.",
+    "steps": [
+      "Apply with a destination or accommodation guide.",
+      "Create a tracked link for relevant properties or destinations.",
+      "Check the landing page, locale, and affiliate disclosure.",
+      "Monitor eligible completed bookings and adjustments."
+    ]
+  },
+  {
+    "id": "trip-com-affiliates",
+    "name": "Trip.com Affiliate Program",
+    "category": "Brand program",
+    "markets": "SG HK MY TH JP KR GB",
+    "description": "Offers travel booking referrals across eligible Trip.com products and markets.",
+    "pricing": "CPS",
+    "url": "https://affiliate.trip.com/",
+    "account": "Create a publisher account at the official affiliate portal and submit the countries and traffic channels you intend to use. After approval, obtain links for the active travel categories available to your account.",
+    "rules": "Commission eligibility varies by market, product, and booking status. Verify if the traveler must complete the trip or stay for commission and check the rules for voucher claims, branding, and campaign channels.",
+    "steps": [
+      "Register the travel publishing channel and its audience markets.",
+      "Select an available product and corresponding locale.",
+      "Create a tracking link for a guide or itinerary.",
+      "Check confirmed bookings and cancellation adjustments."
+    ]
+  },
+  {
+    "id": "viator-affiliates",
+    "name": "Viator Affiliate Program",
+    "category": "Brand program",
+    "markets": "US GB CA AU FR IT ES",
+    "description": "Lets travel publishers earn referrals from eligible tours and activities.",
+    "pricing": "CPS",
+    "url": "https://partnerresources.viator.com/affiliate/",
+    "account": "Apply through Viator's affiliate resources and list your travel site or content channel. Once you have partner access, choose a product link or another tool offered to your account for relevant tours and activities.",
+    "rules": "Check the country's booking options and requirements for a payable activity. A reservation can be refunded or cancelled. Follow Viator's terms for using images, ratings, pricing, and brand assets in your guides.",
+    "steps": [
+      "List the main destinations your content serves.",
+      "Find bookable activities to feature in an itinerary.",
+      "Generate a tracked activity link for the placement.",
+      "Check whether completed bookings enter the confirmed report."
+    ]
+  },
+  {
+    "id": "getyourguide-affiliates",
+    "name": "GetYourGuide Partner Program",
+    "category": "Brand program",
+    "markets": "US GB DE FR ES IT AU",
+    "description": "Offers bookable activity referrals for destination guides and creator content.",
+    "pricing": "CPS",
+    "url": "https://partner.getyourguide.com/",
+    "account": "Use the partner portal to join with your travel publishing business or creator channel. Describe the audience, markets, and placements you plan to use. After acceptance, choose an available link or integration for the activity.",
+    "rules": "Read the terms for booking completion, cancelled activities, and market eligibility. Review how to use program imagery, ratings, and prices, and avoid implying that a tour has guaranteed availability.",
+    "steps": [
+      "Apply with a live travel property or creator account.",
+      "Select a bookable experience in the destination guide.",
+      "Add a tracked activity or search link and disclosure.",
+      "Check completed bookings and associated earnings."
+    ]
+  },
+  {
+    "id": "adobe-affiliates",
+    "name": "Adobe Affiliate Program",
+    "category": "Brand program",
+    "markets": "US GB DE FR CA AU",
+    "description": "Offers eligible Adobe product referrals for creative and productivity tutorials.",
+    "pricing": "CPS",
+    "url": "https://www.adobe.com/affiliates.html",
+    "account": "Choose the affiliate enrollment path linked by Adobe and submit the content property and countries you serve. Apply to the appropriate Adobe brand program, then choose product links and approved marketing materials after acceptance.",
+    "rules": "Eligible Adobe products, plans, and countries can vary by program. Review rules for product claim wording, creative assets, use of trademarks, and qualifying subscriptions. Refunds can change recorded commissions.",
+    "steps": [
+      "Apply with examples of design or productivity content.",
+      "Confirm the plan and reader market qualify for referral.",
+      "Use the approved product link in an applicable tutorial.",
+      "Review confirmed subscriptions in affiliate reports."
+    ]
+  },
+  {
+    "id": "coursera-affiliates",
+    "name": "Coursera Affiliate Program",
+    "category": "Brand program",
+    "markets": "US GB CA AU IN",
+    "description": "Pays for eligible Coursera enrollment referrals from education and career content.",
+    "pricing": "CPS",
+    "url": "https://about.coursera.org/affiliates/",
+    "account": "Apply using the entry on Coursera's affiliate page and describe your education or career-oriented media. After approval, select content that fits your audience and use the program's tracking tools to link to it.",
+    "rules": "Check the current list of commission-eligible enrollments and subscriptions. Free access, degrees, and some other products can have different conditions. Confirm local availability before promoting an enrollment.",
+    "steps": [
+      "Apply with a live career, training, or education property.",
+      "Choose a commission-eligible course or program.",
+      "Create a tracked link for a relevant learning guide.",
+      "Confirm payable enrollments in affiliate reports."
+    ]
+  },
+  {
+    "id": "udemy-affiliates",
+    "name": "Udemy Affiliate Program",
+    "category": "Brand program",
+    "markets": "US GB CA AU IN DE",
+    "description": "Offers course referrals for publishers creating tutorials and training guides.",
+    "pricing": "CPS",
+    "url": "https://www.udemy.com/affiliate/",
+    "account": "Use Udemy's affiliate page to find the current application route and submit the website or media channel where you will promote courses. Provide audience information and examples of relevant training or learning content.",
+    "rules": "Review eligibility for specific course types, subscriptions, coupon codes, and orders. Course prices can vary over time or by buyer market. Refunds and ineligible enrollments may lead to commission reversals.",
+    "steps": [
+      "Apply with a live channel and relevant training material.",
+      "Select a course allowed under the program rules.",
+      "Use a tracked link and verify any coupon's conditions.",
+      "Compare tracked enrollment and final approved commission."
+    ]
+  },
+  {
+    "id": "fiverr-affiliates",
+    "name": "Fiverr Affiliates",
+    "category": "Brand program",
+    "markets": "US CA GB AU DE FR",
+    "description": "Offers eligible Fiverr buyer referrals from small-business and freelance guides.",
+    "pricing": "CPA / revenue share (per plan)",
+    "url": "https://affiliates.fiverr.com/",
+    "account": "Register in Fiverr's affiliate portal with details about your audience, site, and promotional methods. Use affiliate links for the marketplace or eligible Fiverr offerings that match the services covered by your content.",
+    "rules": "Verify which buyer or purchase activity qualifies under the chosen plan. Incentivized traffic, brand usage, and self-referrals can be restricted. Review current terms before describing any particular fee or earnings schedule.",
+    "steps": [
+      "Register the publishing channel and target countries.",
+      "Choose a Fiverr service category suited to the content.",
+      "Create a tagged link and add the required disclosure.",
+      "Review qualifying new buyer activity and commission."
+    ]
+  }
+]

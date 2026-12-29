@@ -1,0 +1,118 @@
+import React, { useEffect, useState } from 'react'
+import { catalog, byId, isPublisher } from './catalog'
+import { Header, Footer, channelHref } from './ui'
+import Directory from './Directory'
+import { Profile, Collection, Article, collections } from './Reading'
+import Planner from './Planner'
+
+const homes = {
+  '/': [
+    'Global Ad Directory',
+    'Find advertising channels and affiliate networks by country, category and pricing. Compare account rules and plan campaigns.',
+  ],
+  '/affiliates/': [
+    'Affiliate Networks',
+    'Compare affiliate networks and brand programs by market and payment model.',
+  ],
+  '/publishers/': [
+    'Publisher Networks',
+    'Explore website and app monetization partners, entry requirements and payout models.',
+  ],
+  '/saved/': ['Saved channels', 'Your saved advertising platforms and affiliate networks.'],
+}
+export const paths = [
+  ...Object.keys(homes),
+  ...catalog.map(channelHref),
+  ...Object.keys(collections).flatMap((section) => [
+    '/' + section + '/',
+    ...collections[section].entries.map((item) => '/' + section + '/' + item.id + '/'),
+  ]),
+]
+export function pageInfo(path) {
+  const [section, id] = path.split('/').filter(Boolean)
+  const collection = collections[section]
+  if (homes[path]) return { title: homes[path][0], description: homes[path][1] }
+  if (section === 'channels' && byId.has(id)) {
+    const item = byId.get(id)
+    return {
+      item,
+      title: item.name + ' – markets, pricing and account setup',
+      description: item.description,
+    }
+  }
+  if (collection) {
+    if (!id)
+      return {
+        section,
+        title: collection.heading + ' ' + collection.name,
+        description: collection.subtitle,
+      }
+    const entry = collection.entries.find((entry) => entry.id === id)
+    if (entry) return { section, entry, title: entry.title, description: entry.summary }
+  }
+  return { title: 'Page not found', description: 'Return to the directory.', missing: true }
+}
+
+const storageKey = 'gfh-bookmarks'
+export default function App({ path }) {
+  const [saved, setSaved] = useState([])
+  const [startingChannel, plan] = useState(null)
+  const [unavailable, setUnavailable] = useState(false)
+  const { item, section, entry, missing } = pageInfo(path)
+  useEffect(() => {
+    function read() {
+      try {
+        const stored = JSON.parse(localStorage.getItem(storageKey) || '[]')
+        if (Array.isArray(stored)) setSaved(stored.filter((id) => byId.has(id)))
+      } catch {
+        setUnavailable(true)
+      }
+    }
+    read()
+    window.addEventListener('storage', read)
+    return () => window.removeEventListener('storage', read)
+  }, [])
+  function toggle(id) {
+    const next = saved.includes(id) ? saved.filter((code) => code !== id) : [...saved, id]
+    setSaved(next)
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(next))
+    } catch {
+      setUnavailable(true)
+    }
+  }
+  return (
+    <>
+      <Header
+        path={path}
+        count={saved.length}
+        plan={() =>
+          plan(
+            item && !isPublisher(item)
+              ? item
+              : path === '/affiliates/'
+                ? byId.get('awin')
+                : catalog[0],
+          )
+        }
+      />
+      {unavailable && (
+        <p className="wrap" role="status">
+          Browser storage is unavailable. Bookmarks will only last until you leave this page.
+        </p>
+      )}
+      {missing && (
+        <main className="wrap empty">
+          <h1>Page not found</h1>
+          <a href="/">Explore channels</a>
+        </main>
+      )}
+      {homes[path] && <Directory path={path} saved={saved} toggle={toggle} />}
+      {section && !entry && <Collection section={section} />}
+      {entry && <Article entry={entry} section={section} />}
+      {item && <Profile item={item} saved={saved} toggle={toggle} plan={plan} />}
+      {startingChannel && <Planner initial={startingChannel} close={() => plan(null)} />}
+      <Footer />
+    </>
+  )
+}

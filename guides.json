@@ -1,0 +1,236 @@
+[
+  {
+    "id": "account-setup",
+    "title": "Open an ad account for a new market",
+    "summary": "Check where you can register, prepare verification records and set up billing and team access before launch.",
+    "sections": [
+      {
+        "heading": "Check three countries separately",
+        "body": "A store based in Canada wants to reach customers in Germany and pay from a Canadian bank. That creates three questions. Can a Canadian business open an account? Can that account buy German inventory for this product? Will the platform accept its billing method and currency?\n\nLook up each answer in the provider’s current help center, then check the options shown during registration. A country listed in a media kit describes potential reach. Account availability can be narrower."
+      },
+      {
+        "heading": "Choose the account owner",
+        "body": "Decide which legal entity will sign the terms, receive invoices and own conversion data. For an agency engagement, agree in writing who controls the ad account, audience lists, tracking tags and creative files after the contract ends. Where supported, let the client create the account and invite the agency through partner access.\n\nUse a company-controlled email address. Enable two-factor authentication and designate a second administrator with a tested recovery method."
+      },
+      {
+        "heading": "Prepare a consistent verification file",
+        "body": "Collect the registered business name, current address, company number, tax details and evidence that the applicant can act for the company. Check whether the platform requires a local license, translation or individual identity check. Upload documents through its secure verification flow.\n\nIf the storefront uses a trading name, explain the link to the legal entity on the website and keep supporting documentation available. Compare names and addresses line by line before submission."
+      },
+      {
+        "heading": "Set billing before creating campaigns",
+        "body": "Check the currency, reporting time zone and billing country carefully. Some platforms require a new account to change them. Confirm whether payment is prepaid, automatically charged or invoiced, and ask finance how taxes and card fees affect the spending limit. Set alerts and account-level limits where offered."
+      },
+      {
+        "heading": "Run a handover check",
+        "body": "Record the account ID, owner, verification status and support channel. Ask a colleague with campaign access to create a paused draft, then have finance confirm it can view billing. Resolve outstanding verification requests before scheduling a launch. For a sales-managed network, request written confirmation of eligible territories, minimum commitments and the earliest delivery date."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Ads · Create an account",
+        "url": "https://support.google.com/google-ads/answer/6366720?hl=en"
+      },
+      {
+        "title": "Google Ads · Advertiser verification",
+        "url": "https://support.google.com/adspolicy/answer/9703665?hl=en"
+      }
+    ]
+  },
+  {
+    "id": "policy-review",
+    "title": "Review ad policy and appeal a rejection",
+    "summary": "Trace the offer from creative to checkout, document regulated claims and prepare an appeal a reviewer can reproduce.",
+    "sections": [
+      {
+        "heading": "Identify the rule that applies",
+        "body": "Start with the product, target country, audience age and format. Look up the platform’s prohibited products, restricted categories and advertiser certification requirements. For example, a financial education article linked to a brokerage signup may be reviewed as a financial promotion. Check the final commercial action as well as the article headline.\n\nWrite down the policy title, market, applicable license and date reviewed. If the rule requires prior authorization, confirm approval before booking media."
+      },
+      {
+        "heading": "Build a record for each claim",
+        "body": "For every price, testimonial, comparison or performance claim, keep the evidence, dates and limitations together. If an ad promises a 20% saving, record the reference price, eligible items, offer period and excluded regions. Check that a customer can see those conditions before accepting the offer.\n\nReview translated copy independently. Words such as “guaranteed” can change the meaning of a qualified statement. Verify that your licenses cover music, customer photos and creator footage in each paid placement."
+      },
+      {
+        "heading": "Walk through the complete destination",
+        "body": "Open the exact tracked URL in a fresh mobile browser. Follow redirects, choose a product and proceed to the last step before payment. Check for broken pages, forced downloads, inaccessible disclosures, unexpected subscriptions and mismatched prices. Confirm that visitors can identify the seller, contact support and find cancellation terms.\n\nRepeat in each target language and test how the page behaves when optional tracking is declined. The offer should remain understandable and accessible."
+      },
+      {
+        "heading": "Separate an error from a policy dispute",
+        "body": "Save the rejection notice, account ID, ad ID and destination URL. Check whether the restriction affects one asset, a campaign or the whole account. When a real issue exists, correct it across all affected variants and use the platform’s review flow. Avoid submitting copies while review is pending."
+      },
+      {
+        "heading": "Write a reproducible appeal",
+        "body": "State the cited rule and explain where the reviewer can verify compliance. A useful appeal might say, “Ad 124 lists the introductory rate. We added the renewal amount beside the signup button on the German page and corrected the checkout total. Both are visible before payment.” Include dated screenshots or licenses through approved channels. Log the case number and outcome for the next review."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Ads · Advertising policies",
+        "url": "https://support.google.com/adspolicy/answer/6008942?hl=en"
+      },
+      {
+        "title": "Google Ads · Destination requirements",
+        "url": "https://support.google.com/adspolicy/answer/6368661?hl=en"
+      },
+      {
+        "title": "Meta · Advertising standards",
+        "url": "https://transparency.meta.com/policies/ad-standards/"
+      }
+    ]
+  },
+  {
+    "id": "first-campaign",
+    "title": "Launch a first campaign with a fixed budget",
+    "summary": "Turn gross margin into a spending ceiling, test conversion tracking and decide when a small pilot merits more budget.",
+    "sections": [
+      {
+        "heading": "Choose one business outcome",
+        "body": "Suppose a shop sells an item for $80 after discounts. Product, shipping, payment fees and expected returns cost $50 per order. That leaves $30 before acquisition costs and overhead. To retain $10 per order toward overhead and profit, set a target cost per acquisition of $20.\n\nUse a completed paid order as the primary conversion. Track product views and checkout starts as diagnostic signals so a broken checkout is visible even before sales arrive."
+      },
+      {
+        "heading": "Size a pilot you can afford",
+        "body": "At a $20 target, a $400 pilot would produce 20 orders if performance meets the target. Over ten days, that averages $40 per day. If 2% of paid clicks become orders, the implied affordable cost per click is $20 × 0.02 = $0.40. Treat those numbers as planning assumptions and record what would make you revise them.\n\nCheck whether the platform uses average daily budgets or hard limits. Use a total campaign cap where supported and allow for taxes and fees."
+      },
+      {
+        "heading": "Verify one order end to end",
+        "body": "Add stable campaign parameters to the landing URL, such as utm_source, utm_medium and utm_campaign. Keep personal details out of URLs. Follow a test link through checkout and confirm one purchase with the correct order ID, value and currency. Refresh the confirmation page to check for duplicates. Exclude the test order from reporting."
+      },
+      {
+        "heading": "Keep the first comparison readable",
+        "body": "Choose one market, one audience and one offer. Prepare two creatives that differ in a single meaningful feature, such as the opening product demonstration. Use the platform’s experiment tool if available. Preview the mobile page, confirm inventory and shipping eligibility, then check the schedule, time zone and billing limit before enabling delivery."
+      },
+      {
+        "heading": "Decide using mature results",
+        "body": "Check spend and event delivery on launch day. Pause promptly for broken tracking or the wrong geography. Otherwise, allow for the normal delay between click and payment. If $400 produces 16 valid orders, acquisition cost is $25. The pilot missed the $20 target. Review click cost, checkout completion and refunds before adding spend. With a small sample, use the result to design the next test."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Analytics · Campaign URL parameters",
+        "url": "https://support.google.com/analytics/answer/10917952?hl=en"
+      },
+      {
+        "title": "Google Ads · Average daily budgets",
+        "url": "https://support.google.com/google-ads/answer/2375423?hl=en"
+      }
+    ]
+  },
+  {
+    "id": "affiliate-publishing",
+    "title": "Publish an affiliate campaign responsibly",
+    "summary": "Choose a merchant, check traffic restrictions, disclose commissions and reconcile approved earnings against clicks.",
+    "sections": [
+      {
+        "heading": "Start with a reader decision",
+        "body": "Pick a question your audience already asks, such as which accounting tool works for a freelancer who invoices in two currencies. List the features you can test, the countries where each product works and the limitations readers need to know. Keep editorial criteria independent of commission rates.\n\nPrepare a public sample page and a short description of your audience, monthly traffic, primary countries and promotion methods. These details help merchants assess your application."
+      },
+      {
+        "heading": "Apply at both levels",
+        "body": "Register as a publisher with the network and complete its identity, payment and tax checks. Then apply to the individual merchant program if required. Describe where links will appear and disclose any paid acquisition, newsletters, browser extensions or coupon content. Wait for approval of the relevant site and traffic sources.\n\nSave the program terms covering attribution windows, qualifying transactions, excluded items, cancellations, payment thresholds and currency conversion."
+      },
+      {
+        "heading": "Check permissions before distribution",
+        "body": "A merchant may permit editorial reviews while restricting trademark bids, direct paid links, email promotion or unapproved discounts. Confirm permissions for each channel. If the planned activity is unclear, ask the program manager for written guidance. Verify any product images and pricing widgets against the merchant’s license."
+      },
+      {
+        "heading": "Make the commercial relationship visible",
+        "body": "Place a disclosure near the recommendation where readers will see it before acting. For example, “We earn a commission if you buy through these links.” Adapt the wording to the actual arrangement, local rules and any mandatory program language. In video, include a clear disclosure in the content itself.\n\nGenerate the tracking link in the approved tool. Assign a placement identifier such as guide_top and test the destination on mobile using the network’s permitted link checker. Avoid self-referrals."
+      },
+      {
+        "heading": "Reconcile approved revenue",
+        "body": "Compare outbound clicks, tracked transactions, reversals and approved commissions after the return window. If 500 clicks produce $150 in approved earnings, earnings per click are $0.30. Subtract production and any permitted media costs to judge profitability. Review links when terms change, pricing expires or products become unavailable, and revise recommendations when your findings change."
+      }
+    ],
+    "sources": [
+      {
+        "title": "FTC · Endorsements and affiliate disclosures",
+        "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking"
+      },
+      {
+        "title": "FTC · Disclosures 101 for social media influencers",
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers"
+      },
+      {
+        "title": "Amazon Associates · US operating agreement",
+        "url": "https://affiliate-program.amazon.com/help/operating/agreement"
+      }
+    ]
+  },
+  {
+    "id": "pricing",
+    "title": "Compare ad prices across buying models",
+    "summary": "Translate impression, click, action and sponsorship quotes into comparable costs using one worked example.",
+    "sections": [
+      {
+        "heading": "Find the billable event",
+        "body": "CPM quotes a price per thousand impressions. CPC prices a click. CPV prices a qualifying video view, whose definition varies by provider. CPI usually refers to an attributed install, and CPA refers to an agreed action such as an approved lead or purchase. Ask exactly what triggers an invoice, including any adjustments for invalid traffic.\n\nA target CPA can also guide automated bidding on impression or click inventory. Check the contract to see which event actually incurs cost."
+      },
+      {
+        "heading": "Use a single set of results",
+        "body": "Imagine a campaign spends $600, delivers 120,000 impressions, records 1,500 clicks and produces 30 approved orders. The effective CPM is spend divided by impressions, multiplied by 1,000, or $5. Average CPC is $600 ÷ 1,500 = $0.40. Cost per order is $600 ÷ 30 = $20.\n\nThe click-through rate is 1,500 ÷ 120,000 = 1.25%. The click-to-order conversion rate is 30 ÷ 1,500 = 2%. Keep the denominator visible when sharing rates."
+      },
+      {
+        "heading": "Translate a competing quote",
+        "body": "A publisher offers a $450 newsletter sponsorship. To equal the campaign’s $20 cost per order, it needs at least 23 approved orders. At the same 2% conversion rate, that implies 1,150 clicks for 23 expected orders. Request historical unique click ranges for comparable placements and test a less optimistic scenario before signing."
+      },
+      {
+        "heading": "Account for the cost of delivery",
+        "body": "Include platform fees, data charges, creative production and agency costs consistently. If $120 in additional fees apply to the original campaign, the full cost rises to $720, or $24 per order. Compare matching currencies, tax treatment, attribution windows and order approval periods."
+      },
+      {
+        "heading": "Check contribution before scaling",
+        "body": "At $60 in net sales per approved order, 30 orders yield $1,800. Dividing by $600 in media spend gives a 3× return on ad spend. If each order contributes only $22 after fulfillment and other variable costs, the campaign generates $660 before acquisition. After $720 in total campaign costs, it loses $60. Use contribution and cash requirements alongside the platform’s return metric."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Ads · Cost per click",
+        "url": "https://support.google.com/google-ads/answer/116495?hl=en"
+      },
+      {
+        "title": "Google Ads · Average cost per action",
+        "url": "https://support.google.com/google-ads/answer/6310?hl=en"
+      }
+    ]
+  },
+  {
+    "id": "measurement",
+    "title": "Measure conversions and incremental lift",
+    "summary": "Build a privacy-aware event plan, reconcile competing attribution reports and estimate the effect of advertising.",
+    "sections": [
+      {
+        "heading": "Define the event before installing tags",
+        "body": "Write a measurement specification for each outcome. For a purchase, identify the order system as the source of truth and record when payment clears, how refunds are handled and whether revenue includes shipping and tax. Agree on a reporting currency and time zone.\n\nUse a stable transaction identifier for deduplication. When a browser and server report the same event, follow the platform’s matching requirements and confirm the order appears only once."
+      },
+      {
+        "heading": "Limit data at collection",
+        "body": "Inventory the cookies, SDKs, pixels and server integrations used for advertising. Identify their purposes, recipients, retention periods and applicable legal requirements by market. Obtain consent where required and make withdrawal effective across browser and server collection. Keep personal details and sensitive attributes out of URLs and event names.\n\nTest acceptance, refusal and withdrawal in a fresh session. Inspect outgoing requests to verify the behavior users were promised."
+      },
+      {
+        "heading": "Reconcile attribution reports",
+        "body": "A customer clicks a search ad, views a video and later buys through an email link. Multiple platforms may claim credit for that single sale. Compare click and view windows, event dates, modeled outcomes and cross-device assumptions. Maintain a deduplicated order report and show each platform’s attributed sales separately."
+      },
+      {
+        "heading": "Design a controlled test",
+        "body": "To estimate incremental sales, randomly assign eligible people to a treatment group that can receive ads and a holdout group excluded from the campaign. Use a platform lift study where available. Define the purchase window, sample size and analysis method before launch. Check for overlap from other campaigns and compare groups by assignment, including people who never saw an impression."
+      },
+      {
+        "heading": "Calculate lift and report uncertainty",
+        "body": "Suppose 240 of 10,000 assigned to treatment buy, compared with 200 of 10,000 assigned to holdout. The rates are 2.4% and 2.0%. The absolute difference is 0.4 percentage points and the relative lift is 20%. That suggests 40 incremental purchases in treatment. With $800 of incremental spend, estimated cost per incremental purchase is $20.\n\nCalculate an uncertainty interval before making a budget decision. A wide interval that includes zero leaves the direction of the effect unresolved."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Analytics · Attribution and attribution models",
+        "url": "https://support.google.com/analytics/answer/10596866?hl=en"
+      },
+      {
+        "title": "Google · Set up consent mode",
+        "url": "https://developers.google.com/tag-platform/security/guides/consent"
+      },
+      {
+        "title": "UK ICO · Guide to privacy and electronic communications regulations",
+        "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/"
+      }
+    ]
+  }
+]

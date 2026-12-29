@@ -1,0 +1,467 @@
+[
+  {
+    "id": "google",
+    "name": "Google Ads",
+    "category": "Search",
+    "markets": "US GB CA AU DE FR IN JP BR MX IT ES AR AT BE BG CL CO CR CZ DK EC EG FI GR HK HU ID IE IL MY NL NZ NG NO PE PH PL PT RO SA SG ZA KR SE CH TW TH TR AE VN PK BD KE GH MA UA IS LK LU EE LT LV SK SI HR DO PA UY JO KW QA BH OM TZ UG RS MT CY NP KH PR JM BO GT HN PY SV TN DZ GE KZ AZ MN UZ ET ZM NA RW SN CM CI BW MU AL BA MK MD TT LB",
+    "description": "Reach high-intent customers across Google Search, Display, Shopping and YouTube.",
+    "pricing": "CPC / CPM / CPV",
+    "url": "https://ads.google.com/",
+    "account": "Use a Google account, enter the business website and create a billing profile. Check the time zone, country and currency before you confirm. Complete advertiser verification when requested.",
+    "rules": "Keep prices and claims consistent from ad to checkout. Review destination requirements and country-specific certification for restricted products. Set consent signals where required.",
+    "steps": [
+      "Connect conversion tracking and test a purchase or qualified lead before bidding.",
+      "Choose Search for explicit intent. Group closely related queries, select location presence and exclude irrelevant terms.",
+      "Add responsive headlines, descriptions and final URLs. Review assets, daily budget and bidding before publishing.",
+      "Inspect actual search terms and primary conversions before expanding match types."
+    ],
+    "policy": "https://support.google.com/adspolicy/",
+    "launch": "https://ads.google.com/aw/campaigns/new",
+    "keywords": "PPC SEM SEA paid search shopping display performance max pmax remarketing b2b lead generation ecommerce Discover Gmail Demand Gen"
+  },
+  {
+    "id": "meta",
+    "name": "Meta Ads",
+    "category": "Social",
+    "markets": "US GB CA AU DE FR IN JP BR MX IT ES AR AT BE BG CL CO CR CZ DK EC EG FI GR HK HU ID IE IL MY NL NZ NG NO PE PH PL PT RO SA SG ZA KR SE CH TW TH TR AE VN PK BD KE GH MA UA IS LK LU EE LT LV SK SI HR DO PA UY JO KW QA BH OM TZ UG RS MT CY NP KH PR JM BO GT HN PY SV TN DZ GE KZ AZ MN UZ ZM NA RW SN CM CI BW MU AL BA MK MD TT LB",
+    "description": "Run targeted campaigns across Facebook, Instagram, Messenger and Audience Network.",
+    "pricing": "CPM / CPC",
+    "url": "https://www.facebook.com/business/ads",
+    "account": "Create a business portfolio, add a Facebook Page and connect the relevant Instagram account. Assign ad account permissions, add a payment method and confirm the account spending limit.",
+    "rules": "Avoid copy that implies knowledge of sensitive personal attributes. Declare applicable special ad categories. Make the privacy notice visible when using lead forms or website events.",
+    "steps": [
+      "Select the objective and destination in Ads Manager. Choose one primary conversion event.",
+      "Install Meta Pixel and, if used, deduplicate browser and Conversions API events with the same event ID.",
+      "Set the country, audience and schedule. Preview feed, Stories and Reels crops separately.",
+      "Submit the ad for review and compare attributed sales with actual orders."
+    ],
+    "policy": "https://transparency.meta.com/policies/ad-standards/",
+    "launch": "https://adsmanager.facebook.com/",
+    "keywords": "Facebook Instagram Messenger Threads Reels ecommerce B2C remarketing lead generation social media"
+  },
+  {
+    "id": "tiktok",
+    "name": "TikTok Ads",
+    "category": "Social",
+    "markets": "US GB CA AU DE FR JP BR MX IT ES AR AT BE CL CO CZ DK EG FI GR HU ID IE IL MY NL NZ NG NO PE PH PL PT RO SA SG ZA KR SE CH TW TH TR AE VN PK KE MA KW QA",
+    "description": "Connect with new audiences through short-form video and creator-led campaigns.",
+    "pricing": "CPM / CPC / CPV",
+    "url": "https://ads.tiktok.com/business/",
+    "account": "Register in TikTok for Business. Choose your registered market and business type, then verify the entity if prompted. Confirm that the account can target your intended country.",
+    "rules": "Use music cleared for commercial use. Spark Ads need a creator authorization that covers the flight dates. Eligibility varies by account region, product category and audience age.",
+    "steps": [
+      "Set a web, app or reach objective. Confirm Pixel or app event delivery for performance campaigns.",
+      "Choose eligible locations and placements, then define a test budget and start date.",
+      "Upload vertical videos with legible captions or use an authorized Spark post. Check safe zones.",
+      "Review hold rate and qualified conversions by creative before rotating concepts."
+    ],
+    "policy": "https://ads.tiktok.com/help/",
+    "launch": "https://ads.tiktok.com/i18n/dashboard",
+    "keywords": "short video UGC creators spark ads mobile apps ecommerce"
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon Ads",
+    "category": "Retail media",
+    "markets": "US GB CA DE FR IN JP AU BR MX IT ES NL SE PL SA SG TR AE BE",
+    "description": "Promote products to shoppers with sponsored listings, display and streaming ads.",
+    "pricing": "CPC / CPM",
+    "url": "https://advertising.amazon.com/",
+    "account": "Start with an eligible Seller Central, Vendor Central or KDP account for sponsored ads. Select the marketplace. Some branded formats require Brand Registry. Other advertisers can request DSP access.",
+    "rules": "Check product eligibility, inventory and featured offer status in each store. Avoid unsubstantiated comparisons and misleading savings. Product restrictions and creative rules vary by placement.",
+    "steps": [
+      "Choose a marketplace and products with in-stock, complete detail pages.",
+      "Launch Sponsored Products with an automatic or manual targeting strategy and a daily limit.",
+      "Review search term reports. Move proven queries into tightly controlled targets and add negatives.",
+      "Compare ad spend with attributed sales, contribution margin and organic changes."
+    ],
+    "policy": "https://advertising.amazon.com/resources/ad-policy",
+    "launch": "https://advertising.amazon.com/cm",
+    "keywords": "retail ecommerce marketplace shopping sponsored products DSP"
+  },
+  {
+    "id": "linkedin",
+    "name": "LinkedIn Ads",
+    "category": "Social",
+    "markets": "US GB CA AU DE FR IN JP BR MX IT ES AR AT BE CL CO CZ DK EG FI GR HK HU ID IE IL MY NL NZ NG NO PE PH PL PT RO SA SG ZA KR SE CH TW TH TR AE VN KE",
+    "description": "Target professionals by job title, company, industry and seniority for B2B leads.",
+    "pricing": "CPC / CPM / CPV",
+    "url": "https://business.linkedin.com/marketing-solutions/ads",
+    "account": "Create a Campaign Manager account and link the company Page. Assign billing, creative and lead access separately. Arrange administrator approval to sponsor Page posts.",
+    "rules": "Use professional, accurate copy. Avoid discrimination in hiring or audience criteria. Lead Gen Forms require a privacy policy and appropriate consent for follow-up.",
+    "steps": [
+      "Define an ideal account or role and choose a website or Lead Gen Form destination.",
+      "Estimate reach before combining seniority, function, company and location filters.",
+      "Preview the ad and test lead capture through to your CRM. Add the Insight Tag when appropriate.",
+      "Optimize for sales-qualified leads by segment rather than raw form volume."
+    ],
+    "policy": "https://www.linkedin.com/legal/ads-policy",
+    "launch": "https://www.linkedin.com/campaignmanager/",
+    "keywords": "b2b professional lead generation recruiting saas"
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube Ads",
+    "category": "Video & audio",
+    "markets": "US GB CA AU DE FR IN JP BR MX IT ES AR AT BE CL CO CZ DK EG FI GR HK HU ID IE IL MY NL NZ NG NO PE PH PL PT RO SA SG ZA KR SE CH TW TH TR AE VN PK BD KE GH MA UA",
+    "description": "Tell your story with skippable, bumper, in-feed and Shorts video placements.",
+    "pricing": "CPV / CPM",
+    "url": "https://www.youtube.com/ads/",
+    "account": "Create a Google Ads account with billing. Upload the video to YouTube as public or unlisted. Link the channel to use channel engagement and audience features.",
+    "rules": "Secure music and footage rights. Apply YouTube content suitability and Google Ads creative rules. Child-directed content has additional advertising restrictions.",
+    "steps": [
+      "Choose reach, views or a conversion objective in Google Ads and select a compatible campaign type.",
+      "Pick inventory settings, languages, target markets and bid strategy. Review partner placements.",
+      "Add the video URL, call to action and destination. Check vertical and landscape previews.",
+      "Compare view rate, engaged visits and incremental conversions by placement."
+    ],
+    "policy": "https://support.google.com/adspolicy/",
+    "launch": "https://ads.google.com/aw/campaigns/new",
+    "keywords": "shorts video streaming pre-roll awareness"
+  },
+  {
+    "id": "microsoft",
+    "name": "Microsoft Ads",
+    "category": "Search",
+    "markets": "US GB CA AU DE FR IN JP BR MX IT ES AR AT BE CL CO CZ DK FI GR HK HU ID IE IL MY NL NZ NG NO PE PH PL PT RO SA SG ZA KR SE CH TW TH TR AE VN",
+    "description": "Capture search demand on Bing and partner sites with keyword and shopping ads.",
+    "pricing": "CPC / CPM",
+    "url": "https://about.ads.microsoft.com/",
+    "account": "Use a Microsoft account to create an advertising account. Confirm billing country, tax details and currency. Complete advertiser identity checks before deadlines shown in the portal.",
+    "rules": "Check editorial rules for punctuation, display URLs and restricted categories. Specify allowed networks when importing campaigns. Regional shopping feed requirements apply independently.",
+    "steps": [
+      "Install Universal Event Tracking and verify conversion goals in Microsoft Advertising.",
+      "Create a search campaign or import selected Google campaigns. Review every mapped bid and budget.",
+      "Set match types and negatives, preview ad extensions and inspect partner distribution.",
+      "Compare query quality and revenue across network and device reports."
+    ],
+    "policy": "https://about.ads.microsoft.com/en/resources/policies",
+    "launch": "https://ads.microsoft.com/",
+    "keywords": "bing yahoo search PPC SEM shopping B2B"
+  },
+  {
+    "id": "pinterest",
+    "name": "Pinterest Ads",
+    "category": "Social",
+    "markets": "US GB CA AU DE FR BR MX IT ES AR AT BE CL CO CZ DK FI GR HU IE NL NZ NO PL PT RO SE CH",
+    "description": "Reach people planning purchases through promoted Pins, video and shopping ads.",
+    "pricing": "CPC / CPM / CPV",
+    "url": "https://business.pinterest.com/advertise/",
+    "account": "Open a Pinterest business account, choose an eligible billing country and set permissions. Claim your website for stronger ownership signals and check catalog eligibility.",
+    "rules": "Keep product feed prices, stock and delivery terms consistent with the website. Follow merchant guidelines for shopping formats and use images you have permission to promote.",
+    "steps": [
+      "Install the Pinterest tag, define checkout or lead events and validate product IDs.",
+      "Build a board and select Pins that clearly show a use case, product or finished result.",
+      "Choose interest, shopping or keyword targeting. Set market, budget and attribution window.",
+      "Check saves and outbound clicks alongside value from purchases."
+    ],
+    "policy": "https://policy.pinterest.com/en/advertising-guidelines",
+    "launch": "https://ads.pinterest.com/",
+    "keywords": "discovery lifestyle fashion home visual ecommerce"
+  },
+  {
+    "id": "reddit",
+    "name": "Reddit Ads",
+    "category": "Social",
+    "markets": "US GB CA AU DE FR IN JP BR MX IT ES AT BE DK FI IE NL NZ NO PH PL PT SG ZA SE CH",
+    "description": "Join niche conversations with promoted posts in relevant Reddit communities.",
+    "pricing": "CPC / CPM / CPV",
+    "url": "https://www.business.reddit.com/advertise",
+    "account": "Create an ads account with a brand username, company details and billing. Decide who will respond to public feedback and how to handle support questions.",
+    "rules": "Use clear sponsor identity and avoid impersonating community members. Follow Reddit advertising policies for sensitive topics, targeting, landing pages and regulated products.",
+    "steps": [
+      "Find communities where customers discuss a relevant problem. Separate interest and community tests.",
+      "Choose feed or conversation inventory and prepare concise, specific copy with credible evidence.",
+      "Verify Reddit Pixel or server events. Preview the destination on mobile before launch.",
+      "Review conversion quality and comment themes together."
+    ],
+    "policy": "https://business.reddithelp.com/",
+    "launch": "https://ads.reddit.com/",
+    "keywords": "community forums SaaS gaming B2B"
+  },
+  {
+    "id": "snapchat",
+    "name": "Snapchat Ads",
+    "category": "Social",
+    "markets": "US GB CA AU DE FR IN NL SA AE KW QA NO SE DK FI IE BE CH PL ES IT BR MX PK EG",
+    "description": "Reach mobile audiences with full-screen video, Stories and augmented reality Lenses.",
+    "pricing": "CPM / CPC / CPV",
+    "url": "https://forbusiness.snapchat.com/",
+    "account": "Set up a business account in Ads Manager. Confirm permissions and payment, then associate a Public Profile for formats that require one.",
+    "rules": "Review local age restrictions and product rules, especially for audiences that include teens. AR assets must respect privacy, identity and creative specifications.",
+    "steps": [
+      "Choose the conversion event or reach objective and connect Snap Pixel or app measurement.",
+      "Produce vertical video or publish an eligible Lens with clear instructions.",
+      "Set placements, age limits, market and spend. Test the swipe destination on a phone."
+    ],
+    "policy": "https://values.snap.com/policy/advertising",
+    "launch": "https://ads.snapchat.com/",
+    "keywords": "AR lenses stories app installs"
+  },
+  {
+    "id": "apple",
+    "name": "Apple Ads",
+    "category": "Mobile apps",
+    "markets": "US GB CA AU DE FR IN JP BR MX IT ES AT BE CN HK TW KR NZ SG CH SE NL IE SA AE TH ID VN",
+    "description": "Put iOS apps in front of people searching and browsing in the App Store.",
+    "pricing": "CPT / CPI",
+    "url": "https://ads.apple.com/",
+    "account": "Use an Apple Account and link the App Store Connect team that owns or manages the app. Confirm app distribution in each storefront, invoicing terms and regional documentation.",
+    "rules": "The store listing and creative assets must comply with App Store and ad policies. Some placements or categories need local approvals. Never bid in a storefront where the app is unavailable.",
+    "steps": [
+      "Pick a published app, eligible storefronts and a placement such as search results.",
+      "Separate brand terms, generic terms and discovery in Advanced. Set tap bids and negatives.",
+      "Match relevant custom product pages to intent and compare new downloads with retained subscribers."
+    ],
+    "policy": "https://ads.apple.com/app-store/help/",
+    "launch": "https://app-ads.apple.com/",
+    "keywords": "iOS ASA apple search ads mobile installs gaming"
+  },
+  {
+    "id": "x",
+    "name": "X Ads",
+    "category": "Social",
+    "markets": "US GB CA AU DE FR IN JP BR MX IT ES AR BE CL CO IE NL SA SG ZA KR TH TR AE ID PH",
+    "description": "Promote posts and videos around real-time conversations, events and interests.",
+    "pricing": "CPE / CPM / CPC",
+    "url": "https://business.x.com/en/advertising",
+    "account": "Use an eligible public X account. Review current verification, account history and profile requirements in the ads portal before entering a payment method.",
+    "rules": "Profile and promoted content must meet advertising eligibility rules. Regulated topics can require certification and extra geographic limits. Check the destination and account together.",
+    "steps": [
+      "Choose a post engagement, reach or website objective. Set country, language and flight dates.",
+      "Select relevant interests, keywords or follower lookalikes and set brand safety controls.",
+      "Publish an eligible post or create ad copy, test tracked links and review replies during delivery."
+    ],
+    "policy": "https://business.x.com/en/help/ads-policies",
+    "launch": "https://ads.x.com/",
+    "keywords": "twitter conversations events B2B"
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify Ads",
+    "category": "Video & audio",
+    "markets": "US GB CA AU DE FR IN BR MX IT ES NL NZ SE IE",
+    "description": "Reach music and podcast listeners with audio, video and companion banners.",
+    "pricing": "CPM / CPV",
+    "url": "https://ads.spotify.com/",
+    "account": "Set up a Spotify advertising account for an eligible market. Check language, billing, minimum spend and inventory options before recording the script. Contact sales for bespoke sponsorship.",
+    "rules": "Obtain rights to music, voices and brand references. Match companion imagery and audio claims. Age-restricted products and host endorsements require extra review.",
+    "steps": [
+      "Choose listening contexts and target markets. Check projected reach at the proposed frequency.",
+      "Record a clear, short message with one memorable action. Add the companion banner and destination.",
+      "Preview the full sound mix and track completed listens and branded visits after launch."
+    ],
+    "policy": "https://ads.spotify.com/en-US/help-center/",
+    "launch": "https://ads.spotify.com/",
+    "keywords": "podcast music streaming audio brand awareness"
+  },
+  {
+    "id": "quora",
+    "name": "Quora Ads",
+    "category": "Social",
+    "markets": "US GB CA AU IN FR DE IT ES BR JP ID SG PH AE",
+    "description": "Reach readers researching specific questions, topics and product alternatives.",
+    "pricing": "CPC / CPM",
+    "url": "https://www.quora.com/business",
+    "account": "Create an ad account through your Quora account. Add your website, billing information and team roles. For promoted answers, identify content that represents your brand transparently.",
+    "rules": "Use accurate, helpful answers. Avoid unverifiable claims, deceptive redirects and misleading affiliation. Check the applicable ad and community rules when promoting existing answers.",
+    "steps": [
+      "Map the customer decision to questions and topics. Keep broad and high-intent audiences separate.",
+      "Set a conversion event in the Quora Pixel and preview ads in question context.",
+      "Compare assisted leads, conversion quality and cost per action by question."
+    ],
+    "policy": "https://quoraadsupport.zendesk.com/",
+    "launch": "https://www.quora.com/ads",
+    "keywords": "Q&A B2B SaaS lead generation"
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram Ads",
+    "category": "Social",
+    "markets": "UZ KZ IN BR UA TR ID MY AE DE IT ES",
+    "description": "Sponsor concise messages in eligible public Telegram channels.",
+    "pricing": "CPM",
+    "url": "https://ads.telegram.org/",
+    "account": "Sign in with a Telegram account, pick a personal account or organization and review funding methods and destination limits in the portal. Some inventory is sold through partners.",
+    "rules": "Check supported link destinations and language matching for the selected channels. Follow the format limits and avoid unsupported claims or unsolicited direct messages.",
+    "steps": [
+      "Identify relevant public channels and review their language and content.",
+      "Enter concise text and an eligible destination. Confirm the bidding unit and total spend.",
+      "Submit the campaign and compare channel views, joins or bot starts after approval."
+    ],
+    "policy": "https://ads.telegram.org/guidelines",
+    "launch": null,
+    "keywords": "messaging channels bots community"
+  },
+  {
+    "id": "discord",
+    "name": "Discord Quests",
+    "category": "Social",
+    "markets": "US GB CA AU DE FR JP BR",
+    "description": "Reward opted-in viewers and players for watching trailers or trying games.",
+    "pricing": "Negotiated",
+    "url": "https://discord.com/ads",
+    "account": "Contact the Discord advertising team with the game or entertainment release, audience, proposed reward, countries and launch window. Confirm creative support and minimum commitments.",
+    "rules": "Confirm regional eligibility, reward rights, fulfillment and age gates. Explain what users must complete, how rewards are redeemed and when they expire.",
+    "steps": [
+      "Select a video or game participation mechanic and agree on available inventory.",
+      "Test completion tracking and reward redemption across eligible devices.",
+      "Monitor starts, completions, claims and incremental play or watch time."
+    ],
+    "policy": "https://support.discord.com/",
+    "launch": null,
+    "keywords": "gaming entertainment rewards"
+  },
+  {
+    "id": "walmart",
+    "name": "Walmart Connect",
+    "category": "Retail media",
+    "markets": "US CA MX",
+    "description": "Reach Walmart shoppers on search results, item pages and in-store screens.",
+    "pricing": "CPC / CPM",
+    "url": "https://www.walmartconnect.com/",
+    "account": "Request advertising access for the appropriate Walmart market. Link supplier or seller details and authorize agency roles. Check whether the selected format requires managed service.",
+    "rules": "Keep items eligible, stocked and buyable. Sponsored inventory, creative approvals and access vary across retailers and national storefronts.",
+    "steps": [
+      "Confirm eligible SKUs, prices and stock. Group products with similar margins.",
+      "Create a sponsored search campaign, choose targets and set bids and limits.",
+      "Review attributed item sales, total sales and stockouts together."
+    ],
+    "policy": null,
+    "launch": null,
+    "keywords": "retail ecommerce marketplace"
+  },
+  {
+    "id": "ebay",
+    "name": "eBay Advertising",
+    "category": "Retail media",
+    "markets": "US GB CA AU DE FR IT ES",
+    "description": "Promote marketplace listings using sale-based or click-based campaign options.",
+    "pricing": "CPS / CPC",
+    "url": "https://www.ebayads.com/",
+    "account": "Use an eligible seller account in good standing. Open the advertising area in Seller Hub and check which campaigns are enabled for the marketplace.",
+    "rules": "Listing quality, policy compliance and seller status affect eligibility. Review the attribution and fee rules for each campaign strategy before combining promotions.",
+    "steps": [
+      "Select competitive listings and confirm item margin after fees and returns.",
+      "Choose a general or priority strategy where available and set the relevant rate or bid.",
+      "Track promoted sales against comparable organic listings and reconcile fees."
+    ],
+    "policy": "https://www.ebay.com/help/selling",
+    "launch": "https://www.ebay.com/sh/",
+    "keywords": "marketplace ecommerce shopping"
+  },
+  {
+    "id": "etsy",
+    "name": "Etsy Ads",
+    "category": "Retail media",
+    "markets": "US GB CA AU DE FR IT ES NL IN",
+    "description": "Promote handmade, vintage and creative goods within the Etsy marketplace.",
+    "pricing": "CPC",
+    "url": "https://www.etsy.com/sell",
+    "account": "Open an Etsy shop, complete seller and payment checks, and publish eligible listings. Visit Marketing in Shop Manager when the account becomes eligible for Etsy Ads.",
+    "rules": "Follow Etsy creativity standards, intellectual property and listing policies. Etsy Ads and Offsite Ads have different rules and fee structures. Shipping coverage affects reach.",
+    "steps": [
+      "Check photos, titles, shipping markets and listing margins.",
+      "Select Etsy Ads, set the daily budget and choose which listings to advertise.",
+      "Compare query relevance, orders and profit per listing after ad costs."
+    ],
+    "policy": "https://www.etsy.com/legal/advertising/",
+    "launch": "https://www.etsy.com/your/shops/me/advertising",
+    "keywords": "handmade retail marketplace ecommerce"
+  },
+  {
+    "id": "instacart",
+    "name": "Instacart Ads",
+    "category": "Retail media",
+    "markets": "US CA",
+    "description": "Show grocery and household brands to shoppers building their next basket.",
+    "pricing": "CPC / CPM",
+    "url": "https://www.instacart.com/company/ads/",
+    "account": "Request brand or agency access. Supply the product catalog and confirm retailer distribution and UPC mapping. Check eligibility for sponsored and managed formats.",
+    "rules": "Promote eligible items that are available at participating retailers. Follow alcohol, health-claim and age restrictions. Retailer assortment can vary greatly by location.",
+    "steps": [
+      "Match UPCs to active product pages and group products by purchase occasion.",
+      "Select sponsored products or display, then set the target and spending limits.",
+      "Measure basket additions, new-to-brand orders and out-of-stock impact."
+    ],
+    "policy": null,
+    "launch": null,
+    "keywords": "grocery food CPG ecommerce"
+  },
+  {
+    "id": "uber",
+    "name": "Uber Advertising",
+    "category": "Local services",
+    "markets": "US GB CA AU FR BR MX IN JP ES DE",
+    "description": "Reach riders and delivery customers during trips and meal ordering.",
+    "pricing": "CPC / CPM / Negotiated",
+    "url": "https://www.uber.com/advertising/",
+    "account": "Use Uber Eats Manager for eligible merchant promotions or contact Uber Advertising for Journey Ads and broader brand campaigns. Confirm city coverage.",
+    "rules": "Available surfaces vary by city, placement and merchant agreement. Follow location privacy requirements and disclose offer terms, availability and expiry.",
+    "steps": [
+      "Choose between store orders and brand reach. Agree on service areas or city inventory.",
+      "Prepare restaurant assets or ride creative and test the destination in the mobile flow.",
+      "Compare incremental completed orders or brand lift with comparable locations."
+    ],
+    "policy": null,
+    "launch": null,
+    "keywords": "rides travel delivery food"
+  },
+  {
+    "id": "doordash",
+    "name": "DoorDash Ads",
+    "category": "Local services",
+    "markets": "US CA AU",
+    "description": "Reach diners and grocery shoppers near participating stores during ordering.",
+    "pricing": "CPA / CPC / Negotiated",
+    "url": "https://advertising.doordash.com/",
+    "account": "Use the Merchant Portal for eligible store advertising. Consumer brands can request retail media access. Check which campaigns are available for the store location.",
+    "rules": "Keep menus, product availability and promotion conditions accurate. Confirm whether fees apply per order, click or reserved package for the selected product.",
+    "steps": [
+      "Pick a store and compare recent order volume across relevant hours.",
+      "Choose a sponsored listing or brand placement. Set budgets and timing within coverage hours.",
+      "Audit fulfilled orders, discounts and ad costs before rolling out to more stores."
+    ],
+    "policy": "https://merchants.doordash.com/",
+    "launch": null,
+    "keywords": "delivery restaurant grocery local"
+  },
+  {
+    "id": "bestbuy",
+    "name": "Best Buy Ads",
+    "category": "Retail media",
+    "markets": "US CA",
+    "description": "Connect with electronics shoppers during product discovery and comparison.",
+    "pricing": "CPC / CPM / Negotiated",
+    "url": "https://www.bestbuyads.com/",
+    "account": "Contact the retail media team with the target country, brand relationship and product list. Ask about sponsored access and managed off-site audiences.",
+    "rules": "Use approved retailer assets, current technical claims and accurate inventory. Confirm how co-op terms, price promotions and SKU exclusions affect placements.",
+    "steps": [
+      "Align promoted models with retailer inventory and a comparison or launch period.",
+      "Choose on-site placements or a managed audience flight and agree on reporting.",
+      "Inspect attributed units and sales by model, including product substitutions."
+    ],
+    "policy": null,
+    "launch": null,
+    "keywords": "electronics retail shopping"
+  },
+  {
+    "id": "target",
+    "name": "Roundel",
+    "category": "Retail media",
+    "markets": "US",
+    "description": "Connect Target product campaigns with retail audiences on and off site.",
+    "pricing": "CPC / CPM / Negotiated",
+    "url": "https://roundel.com/",
+    "account": "Contact Roundel with the brand, Target assortment, intended audiences and timeline. Ask which partner or managed buying path applies to the formats you need.",
+    "rules": "Obtain permission for retailer marks and ensure promotions match actual dates and stock. Confirm audience-use limits and sales reporting scope with the team.",
+    "steps": [
+      "Match product identifiers with eligible assortment. Choose search, display or off-site reach.",
+      "Set timing against the retail calendar and submit creative for retailer approval.",
+      "Check attributed sales and incremental outcomes against a baseline."
+    ],
+    "policy": null,
+    "launch": null,
+    "keywords": "Target retail ecommerce CPG"
+  }
+]

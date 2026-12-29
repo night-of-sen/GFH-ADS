@@ -1,0 +1,37 @@
+import { readFile, writeFile, mkdir, copyFile } from 'node:fs/promises'
+import { render, paths, site } from '../node_modules/.ssr/render.js'
+
+const escape = (value) =>
+  value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;')
+const template = await readFile('dist/index.html', 'utf8')
+for (const path of [...paths, '/404/']) {
+  const { markup, title, description, missing } = render(path)
+  const head = [
+    '<title>' + escape(title) + ' | GlobalFactHub Ads</title>',
+    '<meta name="description" content="' + escape(description) + '">',
+    '<meta property="og:title" content="' + escape(title) + '">',
+    '<meta property="og:description" content="' + escape(description) + '">',
+    '<meta property="og:image" content="' + site + '/flight.webp">',
+    path === '/saved/' || missing
+      ? '<meta name="robots" content="noindex">'
+      : '<link rel="canonical" href="' + site + path + '">',
+  ]
+  const page = template
+    .replace(/<title>.*?<\/title>/, () => head.join('\n    '))
+    .replace('<div id="root"></div>', () => '<div id="root">' + markup + '</div>')
+  await mkdir('dist' + path, { recursive: true })
+  await writeFile('dist' + path + 'index.html', page)
+}
+await copyFile('dist/404/index.html', 'dist/404.html')
+await copyFile('reports.json', 'dist/reports/index.json')
+const urls = paths
+  .filter((path) => path !== '/saved/')
+  .map((path) => '<url><loc>' + site + path + '</loc></url>')
+await writeFile(
+  'dist/sitemap.xml',
+  '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    urls.join('\n') +
+    '\n</urlset>',
+)
+await writeFile('dist/robots.txt', 'User-agent: *\nAllow: /\nSitemap: ' + site + '/sitemap.xml\n')
+console.log('Generated ' + paths.length + ' pages plus 404, reports feed and sitemap.')

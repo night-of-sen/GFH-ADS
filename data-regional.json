@@ -1,0 +1,949 @@
+[
+  {
+    "id": "baidu",
+    "name": "Baidu Marketing",
+    "category": "Search",
+    "markets": "CN",
+    "description": "Reach Chinese searchers looking for local services, suppliers or product quotes.",
+    "pricing": "CPC / oCPC",
+    "url": "https://e.baidu.com/",
+    "account": "Register on Baidu Marketing with the legal business name, contact and operating region. Prepare company records, domain details and sector licences. Confirm billing and deposits with Baidu or its authorized partner.",
+    "rules": "Keep keywords, ad claims and site content within the approved business scope. Healthcare and education may need sector clearance. Check rights before using third-party trademarks.",
+    "steps": [
+      "Separate service areas, business lines and operating hours.",
+      "Match each keyword group to a relevant page and add negative terms.",
+      "Test call and form tracking, then optimize for qualified enquiries."
+    ],
+    "policy": "https://yingxiao.baidu.com/"
+  },
+  {
+    "id": "so360",
+    "name": "360 Search Ads",
+    "category": "Search",
+    "markets": "CN",
+    "description": "Reach desktop searchers in China researching software and industrial products.",
+    "pricing": "CPC",
+    "url": "https://e.360.cn/",
+    "account": "Request a Dianjing account with your business registration, website information and any industry permits. Confirm the relationship between the website owner, advertiser and billing entity.",
+    "rules": "For software, identify the product and explain installation and permissions. Avoid imitation system alerts, misleading download buttons and substitutions after review.",
+    "steps": [
+      "Group keywords by product model, use case and purchase intent.",
+      "Map ads to product or quotation pages and test the desktop form.",
+      "Review actual queries against sales outcomes and exclude poor matches."
+    ]
+  },
+  {
+    "id": "tencent",
+    "name": "Tencent Ads",
+    "category": "Social",
+    "markets": "CN",
+    "description": "Promote a WeChat Mini Program or collect leads from Moments and other Tencent feeds.",
+    "pricing": "CPC / CPM / oCPM",
+    "url": "https://e.qq.com/",
+    "account": "Register a business and administrator with Tencent Ads. Provide product and sector documentation. Have the owner authorize any WeChat Official Account or Mini Program you intend to promote.",
+    "rules": "Check that the Mini Program category matches the offer. Avoid forced sharing and imitation controls. Explain how phone numbers will be used before requesting them.",
+    "steps": [
+      "Choose an authorized WeChat asset and a form or purchase objective.",
+      "Preview each placement and follow the ad into the Mini Program.",
+      "Test event reporting against deduplicated orders or qualified leads."
+    ]
+  },
+  {
+    "id": "oceanengine",
+    "name": "Ocean Engine",
+    "category": "Video & audio",
+    "markets": "CN",
+    "description": "Drive shopping and local enquiries through Douyin videos, livestreams and Toutiao.",
+    "pricing": "CPC / CPM / oCPM",
+    "url": "https://www.oceanengine.com/",
+    "account": "Select a business objective and register your company with Ocean Engine. Verify sector eligibility and obtain access to the relevant Douyin profile, livestream or merchant store.",
+    "rules": "Substantiate product results, prices and livestream offers. Obtain paid-media rights for the presenter, audio and footage before repurposing organic videos.",
+    "steps": [
+      "Choose the product for lead capture, store orders or livestream traffic.",
+      "Connect authorized assets and verify conversion events and subtitles.",
+      "Test opening hooks against qualified leads or net completed sales."
+    ],
+    "policy": "https://school.oceanengine.com/"
+  },
+  {
+    "id": "kuaishou",
+    "name": "Kuaishou Magnetic Engine",
+    "category": "Video & audio",
+    "markets": "CN",
+    "description": "Demonstrate products in short videos and livestreams for the Kuaishou community.",
+    "pricing": "CPC / CPM / oCPM",
+    "url": "https://e.kuaishou.com/",
+    "account": "Submit business and product details to Kuaishou. Confirm whether you need its marketing account or seller promotion tools. Obtain store access and paid usage rights for creator footage.",
+    "rules": "Check category eligibility, live inventory and discount thresholds. Avoid unsupported performance claims and artificial scarcity. Keep the livestream offer consistent with checkout.",
+    "steps": [
+      "Pick a livestream, item or lead objective and link the correct account.",
+      "Test a native demonstration video and check the product card or form.",
+      "Compare qualified views, store visits and paid orders after returns."
+    ]
+  },
+  {
+    "id": "xiaohongshu",
+    "name": "Xiaohongshu Ads",
+    "category": "Social",
+    "markets": "CN",
+    "description": "Reach shoppers researching beauty, travel and lifestyle choices in REDnote posts.",
+    "pricing": "CPC / CPM",
+    "url": "https://ad.xiaohongshu.com/",
+    "account": "Check industry eligibility with the Juguang platform, prepare business and brand records and connect the professional account if required. Obtain permission to amplify each creator post.",
+    "rules": "Disclose commercial relationships and substantiate product reviews. Avoid fabricated experiences and off-platform sales links that violate the rules for the selected placement.",
+    "steps": [
+      "Group search terms by purchase occasion and shortlist authorized posts.",
+      "Separate search from discovery campaigns and preview covers and titles.",
+      "Review saves, search queries and genuine enquiries for each post."
+    ]
+  },
+  {
+    "id": "bilibili",
+    "name": "Bilibili Ads",
+    "category": "Video & audio",
+    "markets": "CN",
+    "description": "Reach gaming, technology and learning communities through in-depth video content.",
+    "pricing": "CPC / CPM / Quote",
+    "url": "https://e.bilibili.com/",
+    "account": "Submit the advertiser and product details via Bilibili’s business portal. For commissioned videos, agree separately on creator deliverables, sponsorship disclosure and paid distribution rights.",
+    "rules": "Clear music, animation and gameplay rights. Check sponsorship labelling and age restrictions, particularly when the video or channel attracts a younger audience.",
+    "steps": [
+      "Match the product to a content vertical and select feed or creator media.",
+      "Check thumbnail, title and mobile destination with the rights holder.",
+      "Compare watch depth and conversions, including creator production costs."
+    ]
+  },
+  {
+    "id": "weibo",
+    "name": "Weibo Fan Connect",
+    "category": "Social",
+    "markets": "CN",
+    "description": "Build awareness around launches and events in Weibo’s real-time discussion feeds.",
+    "pricing": "CPM / CPE",
+    "url": "https://tui.weibo.com/",
+    "account": "Confirm available formats through Weibo’s promotion portal. Register the account, company and brand assets. For agency buying, document account permissions and who settles media charges.",
+    "rules": "Verify commercial rights for trending content and likenesses. State giveaway eligibility clearly. Do not imply celebrity endorsements or present unverified stories as news.",
+    "steps": [
+      "Select a post and preview images, video and links on mobile.",
+      "Schedule interest and location groups around the event calendar.",
+      "Separate organic reposts from paid interactions and track qualified visits."
+    ]
+  },
+  {
+    "id": "zhihu",
+    "name": "Zhihu Marketing",
+    "category": "Content & media",
+    "markets": "CN",
+    "description": "Reach Chinese readers comparing technical products and services in expert Q&A.",
+    "pricing": "CPC / CPM / Quote",
+    "url": "https://e.zhihu.com/",
+    "account": "Give Zhihu’s commercial team the brand, industry, destination and objective. For promoted answers, confirm author consent, credit, editing permissions and distribution rights.",
+    "rules": "Identify paid relationships, cite evidence and verify professional credentials. Avoid invented first-hand accounts, misleading comparisons or unsupported institutional endorsements.",
+    "steps": [
+      "Identify buying questions and shortlist relevant answer formats.",
+      "Pair a sponsored explanation with a matching product or technical page.",
+      "Use topic-specific links to measure trial starts and qualified leads."
+    ]
+  },
+  {
+    "id": "alimama",
+    "name": "Alimama",
+    "category": "Retail media",
+    "markets": "CN",
+    "description": "Promote Taobao and Tmall listings through marketplace search and recommendations.",
+    "pricing": "CPC / CPM",
+    "url": "https://www.alimama.com/",
+    "account": "Sign in to Alimama with an authorized Taobao or Tmall merchant account. Check store, category and item eligibility in Wanxiangtai and grant campaign permissions to the operator.",
+    "rules": "Keep trademarks, product images, coupon pricing and stock consistent with the listing. Check event-specific limits and include seller-funded discounts and refunds in margin estimates.",
+    "steps": [
+      "Choose a sales or acquisition goal and select eligible products.",
+      "Review search terms, recommendation assets and coupon conditions.",
+      "Match attributed sales to net receipts and compare new and mature items."
+    ]
+  },
+  {
+    "id": "jdads",
+    "name": "JD Jingzhuntong",
+    "category": "Retail media",
+    "markets": "CN",
+    "description": "Promote in-stock JD.com items to shoppers browsing or searching retail categories.",
+    "pricing": "CPC / CPM",
+    "url": "https://jzt.jd.com/",
+    "account": "Use a JD merchant or authorized brand login. Verify access to the relevant store and advertising products, assign team permissions and confirm the billing entity.",
+    "rules": "Check live stock, listing status, brand authorization and category restrictions. Ensure promotions describe actual purchase conditions, including delivery limitations and price thresholds.",
+    "steps": [
+      "Split eligible SKUs by category, margin and product maturity.",
+      "Preview cards and delivery availability in search or recommendation ads.",
+      "Check paid orders against cancellations and returns by SKU."
+    ]
+  },
+  {
+    "id": "meituan",
+    "name": "Meituan Merchant Promotion",
+    "category": "Local services",
+    "markets": "CN",
+    "description": "Attract nearby diners and service customers with location-based store promotions.",
+    "pricing": "CPC / Quote",
+    "url": "https://e.meituan.com/",
+    "account": "Claim the correct store with business registration, address and required operating permits. Ask the store administrator to check which paid tools are available in the city and category.",
+    "rules": "Dine-in vouchers, delivery orders and appointments have different fulfilment terms. Clarify expiry, participating locations, surcharges and capacity before running an offer.",
+    "steps": [
+      "Verify map pins, phone numbers, hours and promoted bundles for each store.",
+      "Set hours and spend around delivery range and available staff.",
+      "Separate clicks, orders and voucher redemptions in store-level reports."
+    ]
+  },
+  {
+    "id": "naver",
+    "name": "NAVER Ads",
+    "category": "Search",
+    "markets": "KR",
+    "description": "Capture Korean search intent for websites, shopping listings and local businesses.",
+    "pricing": "CPC",
+    "url": "https://searchad.naver.com/",
+    "account": "Create a NAVER search advertiser account, submit the relevant company and billing records and register the website or business asset. Overseas entities should confirm accepted documents and payment options.",
+    "rules": "Match Korean queries to the approved business and page. Shopping and location products rely on eligible product or store data. Check licensing evidence for regulated categories.",
+    "steps": [
+      "Group Korean terms by brand, category and local intent.",
+      "Register the destination, then submit keywords, copy and mobile links.",
+      "Check search terms against qualified enquiries and adjust keyword bids."
+    ]
+  },
+  {
+    "id": "kakao",
+    "name": "Kakao Moment",
+    "category": "Social",
+    "markets": "KR",
+    "description": "Grow a KakaoTalk channel or promote loyalty offers to South Korean audiences.",
+    "pricing": "CPC / CPM",
+    "url": "https://business.kakao.com/",
+    "account": "Register with Kakao Business, create or join an ad account and complete billing details. Ask the KakaoTalk Channel administrator to grant the advertising team the necessary asset permissions.",
+    "rules": "For promotional messages, check consent, advertising labels and opt-out duties in Korea. Display and channel messaging have different audience and creative requirements.",
+    "steps": [
+      "Choose a site, channel or conversion goal in Moment.",
+      "Connect the channel or pixel and test Korean copy and mobile actions.",
+      "Compare channel additions with later purchases and control message frequency."
+    ],
+    "policy": "https://kakaobusiness.gitbook.io/main/"
+  },
+  {
+    "id": "daangn",
+    "name": "Karrot Business",
+    "category": "Local services",
+    "markets": "KR",
+    "description": "Reach South Korean neighborhoods with local offers and merchant profiles.",
+    "pricing": "CPC / Quote",
+    "url": "https://business.daangn.com/",
+    "account": "Create a Daangn business profile with store location, hours and operator details. Verify the area is supported and request permission from the store owner to manage local promotions.",
+    "rules": "Use accurate store details and offer boundaries. Follow local trade and category restrictions, and clearly distinguish paid business posts from resident recommendations.",
+    "steps": [
+      "Complete the merchant profile with directions and offer terms.",
+      "Choose neighborhoods within the actual service radius and add local copy.",
+      "Compare chat requests and bookings with redeemed offers by area."
+    ]
+  },
+  {
+    "id": "lyads",
+    "name": "LINE Yahoo Ads",
+    "category": "Search",
+    "markets": "JP",
+    "description": "Pair Yahoo! JAPAN search intent with display inventory across LINE Yahoo services.",
+    "pricing": "CPC / CPM",
+    "url": "https://www.lycbiz.com/jp/",
+    "account": "Check the current search and display account options at LY Corporation’s Japanese business portal. Submit company, site and payment details. Link any LINE Official Account needed for the campaign.",
+    "rules": "Document price comparisons and performance claims under Japan’s consumer rules. Check the current review standards for health, beauty and financial products before producing ads.",
+    "steps": [
+      "Build Japanese query groups by meaning and location, plus separate display assets.",
+      "Confirm account access and test conversion tags and destination links.",
+      "Review search terms and display placements against confirmed sales."
+    ]
+  },
+  {
+    "id": "rakuten-rpp",
+    "name": "Rakuten Ichiba RPP",
+    "category": "Retail media",
+    "markets": "JP",
+    "description": "Promote listed products to Japanese shoppers searching the Rakuten marketplace.",
+    "pricing": "CPC",
+    "url": "https://www.rakuten.co.jp/ec/",
+    "account": "Apply for a Rakuten Ichiba store, pass merchant and product checks and use a permitted RMS account to check RPP eligibility and billing. Overseas sellers should verify the cross-border onboarding path.",
+    "rules": "Confirm shop eligibility and listing status. Product names, point rewards and discounts must match the live offer. Review restricted categories and temporarily unavailable stock.",
+    "steps": [
+      "Review RPP inventory in RMS and exclude low-stock or low-margin items.",
+      "Check campaign budget and available item or keyword bid controls.",
+      "Reconcile sales with points, coupons, cancellations and returns."
+    ]
+  },
+  {
+    "id": "smartnews",
+    "name": "SmartNews Ads",
+    "category": "Content & media",
+    "markets": "JP",
+    "description": "Place native sponsored stories in Japanese mobile news and discovery feeds.",
+    "pricing": "CPC / CPM",
+    "url": "https://ads.smartnews.com/",
+    "account": "Contact SmartNews Ads about Japanese inventory. Supply the advertiser, sector, landing page, buying partner and budget range to confirm account type, purchase terms and currency.",
+    "rules": "Identify native placements as ads and align headlines and imagery with the actual destination. Avoid imitation news reports and unsupported expert recommendations.",
+    "steps": [
+      "Prepare headline and image variants for the selected native formats.",
+      "Submit the Japanese mobile page and verify that tracking parameters persist.",
+      "Compare engaged reading and registrations to identify accidental clicks."
+    ]
+  },
+  {
+    "id": "dcard",
+    "name": "Dcard Ads",
+    "category": "Social",
+    "markets": "TW",
+    "description": "Reach Taiwan’s student and young professional communities around shared interests.",
+    "pricing": "CPC / CPM / Quote",
+    "url": "https://www.dcard.tw/",
+    "account": "Use Dcard’s advertising contact to describe the brand, audience and budget. Confirm whether self-service or a managed content project fits, then agree billing, content rights and dates.",
+    "rules": "Identify commercial relationships in community content. Avoid posing as an independent user. Check health and beauty claims against local rules and platform review guidance.",
+    "steps": [
+      "Shortlist relevant discussion topics and confirm placement availability.",
+      "Prepare Traditional Chinese posts with clear sponsorship labels and links.",
+      "Compare discussion quality, qualified visits and code redemptions."
+    ]
+  },
+  {
+    "id": "shopee",
+    "name": "Shopee Ads",
+    "category": "Retail media",
+    "markets": "SG MY TH VN PH ID TW BR",
+    "description": "Promote marketplace listings to Shopee shoppers using search and discovery tools.",
+    "pricing": "CPC / Product terms",
+    "url": "https://ads.shopee.sg/",
+    "account": "Open Seller Centre for the target market and check store eligibility, ad credits and billing currency. The linked portal is Singapore’s example. Other stores should use their local seller account.",
+    "rules": "Product rules, shipping terms and promotions vary by market. Confirm local language, permitted categories, returns and delivery estimates. Pause offers when stock cannot fulfil demand.",
+    "steps": [
+      "Split budgets by store and country and select available listings.",
+      "Check local search terms and the bidding modes offered in Seller Centre.",
+      "Evaluate order margin after seller discounts, subsidies and returns."
+    ]
+  },
+  {
+    "id": "lazada",
+    "name": "Lazada Sponsored Solutions",
+    "category": "Retail media",
+    "markets": "SG MY TH VN PH ID",
+    "description": "Promote products across Southeast Asian storefronts in Lazada shopping journeys.",
+    "pricing": "CPC / Product terms",
+    "url": "https://www.lazadasolutions.com/",
+    "account": "Use your seller or brand account to inspect Sponsored Solutions access in each country’s Seller Center. Confirm which staff can manage funds and campaigns for each storefront.",
+    "rules": "Meet the selected market’s listing and inventory standards. Show applicable voucher terms and check attribution windows separately for onsite media and external promotions.",
+    "steps": [
+      "Choose a local onsite product and group eligible items by category.",
+      "Review search and discovery inventory, bids and local sales dates.",
+      "Compare reported ad orders with overall sales and returns by market."
+    ]
+  },
+  {
+    "id": "grabads",
+    "name": "GrabAds",
+    "category": "Local services",
+    "markets": "SG MY ID TH VN PH",
+    "description": "Reach commuters and food delivery customers across Southeast Asian cities.",
+    "pricing": "CPC / CPM / Quote",
+    "url": "https://www.grab.com/sg/business/ads/",
+    "account": "Existing merchants can check marketing tools in GrabMerchant. For broader brand placements, contact GrabAds with countries, cities, budget and campaign dates. Confirm the local product lineup.",
+    "rules": "Merchant and brand formats differ by city. Verify eligible outlets, delivery times and who funds each offer. Use customer and order data only within authorized measurement tools.",
+    "steps": [
+      "Pick a delivery, store or awareness goal and confirm participating cities.",
+      "Match offers and assets to meal or commute occasions and check conditions.",
+      "Compare first orders, repeat purchases and discounts against store availability."
+    ]
+  },
+  {
+    "id": "gojek",
+    "name": "GoFood Merchant Ads",
+    "category": "Local services",
+    "markets": "ID",
+    "description": "Promote Indonesian restaurants and available menus to GoFood delivery customers.",
+    "pricing": "CPC / Product terms",
+    "url": "https://biztips.gojek.com/",
+    "account": "Register the outlet with GoFood, verify the operator and payout details and complete menu review. Have the store administrator check local Iklan tools and payment terms in the merchant app.",
+    "rules": "Keep hours, menu prices, photos and inventory accurate. Support certification claims such as halal status with valid evidence. Separate promotion subsidies from advertising charges.",
+    "steps": [
+      "Confirm delivery boundaries and active hours for each eligible outlet.",
+      "Choose an available ad product, budget and dates, then check featured dishes.",
+      "Review store visits, completed orders and cancellations by meal period."
+    ]
+  },
+  {
+    "id": "carousell",
+    "name": "Carousell",
+    "category": "Retail media",
+    "markets": "SG MY PH HK TW",
+    "description": "Find buyers comparing secondhand goods, vehicles and services on local listings.",
+    "pricing": "Listing fee / Quote",
+    "url": "https://www.carousell.sg/",
+    "account": "Verify the local seller account, publish an eligible listing and check paid visibility tools. For broader brand campaigns, request local media options from Carousell’s commercial team.",
+    "rules": "Review prohibited goods, commercial seller labels and listing categories in each market. Avoid duplicate posts, artificial prices or payment requests that violate transaction rules.",
+    "steps": [
+      "Publish accurate photos, condition, price and delivery options.",
+      "Check the local featured listing products, duration and cost.",
+      "Deduplicate chats and offers before comparing completed sales."
+    ]
+  },
+  {
+    "id": "zalo",
+    "name": "Zalo Ads",
+    "category": "Social",
+    "markets": "VN",
+    "description": "Promote Official Accounts, websites and lead forms on Vietnam’s messaging platform.",
+    "pricing": "CPC / CPM / Goal-based",
+    "url": "https://ads.zalo.me/",
+    "account": "Sign in to Zalo Ads and register the advertiser with supporting company and product records. For an Official Account, verify its status, administrator access and format eligibility.",
+    "rules": "Match Vietnamese copy and landing pages to the actual seller. Regulated categories such as healthcare may need more evidence. Explain why phone numbers are collected and how users will be contacted.",
+    "steps": [
+      "Select an available Official Account, traffic or form objective.",
+      "Set regional budgets and test Vietnamese copy and mobile form submission.",
+      "Check valid contacts, follow-up and sales by province and creative."
+    ]
+  },
+  {
+    "id": "coccoc",
+    "name": "Cốc Cốc Ads",
+    "category": "Search",
+    "markets": "VN",
+    "description": "Reach Vietnamese searchers and browser users with localized text and display ads.",
+    "pricing": "CPC / CPM",
+    "url": "https://qc.coccoc.com/",
+    "account": "Choose search or display on the Cốc Cốc portal and register your website. Overseas buyers should confirm business documents, invoicing currency and payment arrangements with local support.",
+    "rules": "Align copy with the search term and actual destination. Avoid imitation browser alerts in display inventory. Have applicable Vietnamese permits ready for regulated offers.",
+    "steps": [
+      "Review search variants with and without Vietnamese tone marks.",
+      "Budget search and browser placements separately and test localized pages.",
+      "Compare qualified enquiries by device and actual query."
+    ]
+  },
+  {
+    "id": "flipkart",
+    "name": "Flipkart Ads",
+    "category": "Retail media",
+    "markets": "IN",
+    "description": "Promote retail listings and major sales events to marketplace shoppers in India.",
+    "pricing": "CPC / CPM / Quote",
+    "url": "https://advertising.flipkart.com/",
+    "account": "Check product promotion eligibility in the seller dashboard or contact Flipkart Ads for brand media. Prepare the store, catalog, brand permissions and relevant Indian billing and tax details.",
+    "rules": "Check category rules, brand authorization and delivery availability by region. Use real promotional prices and account for refused cash-on-delivery orders, cancellations and returns.",
+    "steps": [
+      "Select in-stock items by category and serviceable delivery area.",
+      "Schedule media around sales dates and check price and checkout flow.",
+      "Compare attributed orders with confirmed deliveries and contribution margin."
+    ]
+  },
+  {
+    "id": "sharechat",
+    "name": "ShareChat Ads",
+    "category": "Social",
+    "markets": "IN",
+    "description": "Reach Indian audiences with regional-language social posts and short videos.",
+    "pricing": "CPM / CPC / Quote",
+    "url": "https://ads.sharechat.com/",
+    "account": "Register the business and product with ShareChat Ads and confirm available languages, inventory and buying terms. Check account eligibility separately for any Moj video placements.",
+    "rules": "Keep pricing, disclaimers and offer conditions equivalent across languages. Get commercial rights for creator voice and footage and preclear restricted categories locally.",
+    "steps": [
+      "Group assets by language and region and obtain a local language review.",
+      "Select available feed or video inventory and test forms on low bandwidth.",
+      "Compare engaged views, registrations and sales by language group."
+    ]
+  },
+  {
+    "id": "daraz",
+    "name": "Daraz Sponsored Solutions",
+    "category": "Retail media",
+    "markets": "PK BD LK NP",
+    "description": "Boost eligible marketplace products across local Daraz stores in South Asia.",
+    "pricing": "CPC / Product terms",
+    "url": "https://sellercenter.daraz.pk/",
+    "account": "Verify the store and payout details in the chosen market’s Daraz Seller Center, then check paid promotion access. The linked portal is for Pakistan. Use local accounts elsewhere.",
+    "rules": "Check sales eligibility and fulfilment rules in each market. Keep item cards, inventory and promotions in sync, and distinguish cash-on-delivery purchases from confirmed receipts.",
+    "steps": [
+      "Review availability, listing quality and eligible delivery areas.",
+      "Select local promotional tools and verify product imagery and currency.",
+      "Compare clicks, accepted deliveries and returns by market and item."
+    ]
+  },
+  {
+    "id": "mercado-ads",
+    "name": "Mercado Ads",
+    "category": "Retail media",
+    "markets": "AR BR MX CL CO UY PE",
+    "description": "Promote Mercado Libre listings to shoppers comparing products in Latin America.",
+    "pricing": "CPC / CPM / Quote",
+    "url": "https://ads.mercadolibre.com/",
+    "account": "Check Product Ads eligibility from your local Mercado Libre seller account. Agencies and brands can request managed media access and confirm the contracting entity, budget and invoicing market.",
+    "rules": "Access and formats vary by country and seller status. Keep stock, delivery and prices accurate and reconcile advertising results with cancellations, shipping charges and selling fees.",
+    "steps": [
+      "Select eligible products by margin and marketplace country.",
+      "Set a spending limit and review product images and delivery promises.",
+      "Compare attributed orders with net sales and organic demand by listing."
+    ]
+  },
+  {
+    "id": "ifood",
+    "name": "iFood Ads",
+    "category": "Local services",
+    "markets": "BR",
+    "description": "Promote local restaurants and food brands to customers ordering delivery in Brazil.",
+    "pricing": "CPC / Quote",
+    "url": "https://parceiros.ifood.com.br/",
+    "account": "Restaurant operators can sign into the iFood Partner Portal and inspect Anúncios availability by store. Consumer brands should ask the iFood commercial team about separate sponsorship inventory.",
+    "rules": "Verify menu availability, promotion terms and delivery areas. Check who covers discounts or free delivery, especially when an advertised deal combines several incentives.",
+    "steps": [
+      "Select the outlet and review current ad options and charging terms.",
+      "Check the menu and schedule spend around kitchen capacity.",
+      "Measure completed orders and repeat demand net of discounts and commissions."
+    ]
+  },
+  {
+    "id": "rappi",
+    "name": "Rappi Ads",
+    "category": "Local services",
+    "markets": "CO MX BR AR CL PE CR EC UY",
+    "description": "Reach grocery and meal shoppers during delivery orders across Latin America.",
+    "pricing": "CPC / CPM / Quote",
+    "url": "https://www.rappi.com/",
+    "account": "Check available promotion tools in your local Rappi merchant account. Brands should request a media plan with cities, stocked retailers, product codes, dates and invoicing details.",
+    "rules": "Availability depends on the city, partner store and product. Confirm locally restricted goods, age controls and the exact prices and conditions shown at checkout.",
+    "steps": [
+      "Match promoted products to participating outlets and delivery zones.",
+      "Verify stock and coupon terms in the local app before activation.",
+      "Compare completed baskets, substitutions and new customers across zones."
+    ]
+  },
+  {
+    "id": "globo",
+    "name": "Globo Ads",
+    "category": "Video & audio",
+    "markets": "BR",
+    "description": "Combine Brazilian television, streaming and publisher inventory around local events.",
+    "pricing": "CPM / Quote",
+    "url": "https://negocios.globo.com/",
+    "account": "Contact Globo’s business team with target states, dates, buyer details and a budget range. Confirm which inventory is available through Globo Ads and which requires a negotiated media order.",
+    "rules": "Clear music, talent and event rights for each medium. Regional broadcast and digital video have separate material specifications, deadlines and scheduling restrictions.",
+    "steps": [
+      "Request a mix of regions, programming contexts and digital reach.",
+      "Submit Portuguese assets to the applicable technical and editorial reviews.",
+      "Compare proof of airing with digital delivery and changes in local demand."
+    ]
+  },
+  {
+    "id": "uol",
+    "name": "UOL Ads",
+    "category": "Content & media",
+    "markets": "BR",
+    "description": "Reach Portuguese-speaking readers across Brazilian news, finance and sports coverage.",
+    "pricing": "CPM / Quote",
+    "url": "https://ads.uol.com.br/",
+    "account": "Contact the UOL advertising team with company information, intended audience, campaign dates and creative sizes. Request the applicable inventory, booking terms and reporting method.",
+    "rules": "Distinguish branded content from independent editorial work and clear image rights. Confirm sensitive news exclusions and compliant audience measurement arrangements under Brazil’s LGPD.",
+    "steps": [
+      "Choose editorial verticals and agree on contextual exclusions.",
+      "Submit localized banners or sponsored editorial material with tracking links.",
+      "Review delivered impressions and engaged visits by section and format."
+    ]
+  },
+  {
+    "id": "magalu",
+    "name": "Magalu Ads",
+    "category": "Retail media",
+    "markets": "BR",
+    "description": "Promote products to Brazilian shoppers comparing offers in Magazine Luiza stores online.",
+    "pricing": "CPC / Quote",
+    "url": "https://www.magaluads.com.br/",
+    "account": "Confirm access with the Magalu Ads team or through your marketplace seller portal. Prepare authorized store details, product identifiers and the Brazilian billing information applicable to your account.",
+    "rules": "Confirm that catalog identifiers, prices, instalment terms and inventory match the current merchant offer. Check category eligibility before including regulated items or partner brands.",
+    "steps": [
+      "List available and margin-positive SKUs in the relevant product categories.",
+      "Review the offered placement, spend cap and destination listing.",
+      "Reconcile orders with returns, seller fees and actual instalment terms."
+    ]
+  },
+  {
+    "id": "falabella",
+    "name": "Falabella Media",
+    "category": "Retail media",
+    "markets": "CL PE CO",
+    "description": "Reach retail shoppers across Falabella’s Andean markets with locally stocked offers.",
+    "pricing": "CPC / CPM / Quote",
+    "url": "https://www.falabella.com/",
+    "account": "Start with the local Falabella supplier or marketplace contact. Provide the country, catalog codes, retail partner and dates, and confirm whether the plan uses seller tools or managed brand media.",
+    "rules": "Store assortment and delivery coverage vary by market. Validate local prices, loyalty conditions and payment-card discounts with the participating retailer before publishing.",
+    "steps": [
+      "Identify participating countries, stores and available products.",
+      "Agree on product placements or a seasonal brand plan and supply local assets.",
+      "Match media delivery with sales from eligible items and locations."
+    ]
+  },
+  {
+    "id": "yandex",
+    "name": "Yandex Direct",
+    "category": "Search",
+    "markets": "KZ UZ AM",
+    "description": "Capture regional search demand with localized keywords in Central Asia and Armenia.",
+    "pricing": "CPC / CPA",
+    "url": "https://direct.yandex.com/",
+    "account": "Confirm that your business location, target market, banking arrangements and legal obligations permit the purchase. Register the advertiser in Direct and inspect the available billing and verification options.",
+    "rules": "Review applicable trade restrictions and local advertising rules before contracting. Submit sector documents where required and verify that each ad leads to the stated local offer.",
+    "steps": [
+      "Build distinct Russian and local-language query sets for eligible markets.",
+      "Check location settings, negative terms and conversion goals.",
+      "Reconcile leads with customer location, language and sales outcomes."
+    ]
+  },
+  {
+    "id": "seznam",
+    "name": "Sklik",
+    "category": "Search",
+    "markets": "CZ",
+    "description": "Buy Czech-language search and contextual display placements across Seznam services.",
+    "pricing": "CPC / CPM",
+    "url": "https://www.sklik.cz/",
+    "account": "Use a Seznam account to access Sklik, configure advertiser details and review the available payment and account funding methods. Agencies should request the client’s campaign access.",
+    "rules": "Check Czech copy, business identification, category restrictions and destination quality. Apply the consent requirements for conversion tracking and any remarketing audiences.",
+    "steps": [
+      "Group Czech search phrases by intent and add exclusion terms.",
+      "Run separate search and Seznam content campaigns with matching assets.",
+      "Verify conversion measurement and review queries against paid orders."
+    ]
+  },
+  {
+    "id": "allegro",
+    "name": "Allegro Ads",
+    "category": "Retail media",
+    "markets": "PL CZ SK",
+    "description": "Promote eligible offers to shoppers browsing Allegro’s Central European marketplaces.",
+    "pricing": "CPC / CPM",
+    "url": "https://ads.allegro.pl/",
+    "account": "Use an authorized Allegro seller account to inspect the local Ads dashboard. Choose the relevant marketplace and confirm promoted offer eligibility, available products and billing terms.",
+    "rules": "Availability can vary by marketplace and ad type. Confirm translated listing details, delivery coverage, product condition and local price disclosure obligations before enabling promotion.",
+    "steps": [
+      "Build groups of eligible offers by marketplace, margin and availability.",
+      "Inspect sponsored offer placements and set a budget for each market.",
+      "Use settled orders and returns to compare performance between offers."
+    ]
+  },
+  {
+    "id": "heureka",
+    "name": "Heureka",
+    "category": "Search",
+    "markets": "CZ SK",
+    "description": "Reach Czech and Slovak shoppers comparing prices and availability across retailers.",
+    "pricing": "CPC",
+    "url": "https://sluzby.heureka.cz/",
+    "account": "Register the online shop on the relevant local Heureka service. Supply store details, contact information and the product XML feed, then review shop approval and paid click arrangements.",
+    "rules": "Keep feed prices, identifiers, stock and shipping terms in sync with checkout. Review category matching and maintain valid product URLs for both Czech and Slovak versions.",
+    "steps": [
+      "Validate required feed fields and inspect product matching errors.",
+      "Enable eligible paid traffic and adjust bids for relevant categories.",
+      "Compare outbound clicks with confirmed purchases and feed availability."
+    ]
+  },
+  {
+    "id": "bol",
+    "name": "bol Retail Media",
+    "category": "Retail media",
+    "markets": "NL BE",
+    "description": "Promote Dutch and Belgian retail listings to shoppers on the bol marketplace.",
+    "pricing": "CPC / CPM / Quote",
+    "url": "https://partnerplatform.bol.com/",
+    "account": "Sign into the bol partner platform and review access to Sponsored Products. Brands seeking display or managed campaigns can contact Retail Media with product codes, market and flight dates.",
+    "rules": "Check listing and offer eligibility, stock and delivery commitments. Localize for the relevant Belgian or Dutch audience and check that promotions match the seller’s active offer.",
+    "steps": [
+      "Choose eligible listings with stable stock and competitive delivery.",
+      "Select the local store and inspect targeting and available bid controls.",
+      "Compare confirmed orders and seller contribution after returns and fees."
+    ]
+  },
+  {
+    "id": "leboncoin",
+    "name": "leboncoin Publicité",
+    "category": "Local services",
+    "markets": "FR",
+    "description": "Reach French buyers browsing local listings for housing, vehicles and household goods.",
+    "pricing": "Listing fee / CPM / Quote",
+    "url": "https://leboncoinpublicite.fr/",
+    "account": "Contact the advertising team for a media plan or use a professional seller account for listing upgrades. Confirm the sales region, professional status, business registration and billing contact.",
+    "rules": "Check mandatory French disclosures for vehicles, property and other regulated listings. Use real prices and locations, and avoid duplicate listings or misleading availability.",
+    "steps": [
+      "Choose a category, service area and professional or brand format.",
+      "Verify listing details and test the contact or appointment route.",
+      "Compare genuine local leads with duplicate messages and completed sales."
+    ]
+  },
+  {
+    "id": "dpg",
+    "name": "DPG Media Advertising",
+    "category": "Content & media",
+    "markets": "NL BE",
+    "description": "Reach Dutch and Belgian audiences through local newspapers, magazines and radio.",
+    "pricing": "CPM / Quote",
+    "url": "https://www.dpgmediagroup.com/",
+    "account": "Use the commercial contact for the Netherlands or Belgium. Supply the intended language, publication or station, markets and campaign period to confirm sales terms and available formats.",
+    "rules": "Agree on sponsor labelling and publisher review for branded articles. Check regional language, audio rights, tracking consent and placement exclusions in news environments.",
+    "steps": [
+      "Select national or regional titles and confirm relevant language editions.",
+      "Deliver copy, banners or audio to each title’s production deadline.",
+      "Compare readership, completed listens and visits by title and region."
+    ]
+  },
+  {
+    "id": "guardian",
+    "name": "Guardian Advertising",
+    "category": "Content & media",
+    "markets": "GB AU US",
+    "description": "Reach readers of English-language journalism through display and sponsored content.",
+    "pricing": "CPM / Quote",
+    "url": "https://advertising.theguardian.com/",
+    "account": "Send the Guardian’s advertising team a brief containing the market, audience, objective, format and timing. Confirm the appropriate edition, contracting office and scope of production support.",
+    "rules": "Review sponsor identification, editorial independence and category exclusions. Agree on geographic rights, usage periods and measurement methods for commissioned content.",
+    "steps": [
+      "Pick the relevant edition and contextual sections for the brief.",
+      "Confirm display specifications or develop a clearly labelled paid feature.",
+      "Assess qualified visits and reading engagement alongside booked delivery."
+    ]
+  },
+  {
+    "id": "trendyol",
+    "name": "Trendyol Ads",
+    "category": "Retail media",
+    "markets": "TR",
+    "description": "Promote products to Turkish fashion, home and lifestyle shoppers on Trendyol.",
+    "pricing": "CPC / Quote",
+    "url": "https://partner.trendyol.com/",
+    "account": "Sign into the Trendyol partner portal as an eligible seller and inspect advertising options. Prepare the store’s product information, brand permissions and the local invoice details requested.",
+    "rules": "Confirm stock by size and color, valid reference prices and discount conditions. Verify brand authorization and ensure campaign start dates match the actual promotional period.",
+    "steps": [
+      "Choose listings with sufficient stock in popular variants.",
+      "Check the advertising module for available bids, budgets and placements.",
+      "Reconcile promoted orders with cancellations and returns by variant."
+    ]
+  },
+  {
+    "id": "noon",
+    "name": "noon Ads",
+    "category": "Retail media",
+    "markets": "AE SA EG",
+    "description": "Promote local marketplace listings to Gulf and Egyptian shoppers using noon.",
+    "pricing": "CPC / CPM / Quote",
+    "url": "https://ads.noon.com/",
+    "account": "Use your authorized noon seller login or contact noon Ads for a brand plan. Confirm market access, item eligibility, billing currency and rights to promote the catalog in each country.",
+    "rules": "Review local category and language requirements. Keep variant pricing, discount conditions, delivery estimates and eligibility for special events consistent with the live storefront.",
+    "steps": [
+      "Identify available products by country and fulfilment network.",
+      "Review search or retail media formats and set local budgets.",
+      "Compare attributed units with delivered orders and returns by market."
+    ]
+  },
+  {
+    "id": "dubizzle",
+    "name": "dubizzle",
+    "category": "Local services",
+    "markets": "AE",
+    "description": "Find prospective buyers and renters through UAE vehicle, property and local listings.",
+    "pricing": "Listing fee / Quote",
+    "url": "https://www.dubizzle.com/",
+    "account": "Choose the relevant emirate and category and verify the seller or professional account. Request listing packages or brand inventory from the business team with company and applicable broker details.",
+    "rules": "Check licensing and advertising permit requirements for property in the relevant emirate. Keep vehicle history, asking prices, location and availability accurate.",
+    "steps": [
+      "Select the emirate and listing category, then prepare required permits.",
+      "Preview phone and enquiry actions and select a visibility package.",
+      "Track qualified conversations, viewings and completed deals by listing."
+    ]
+  },
+  {
+    "id": "opensooq",
+    "name": "OpenSooq",
+    "category": "Local services",
+    "markets": "JO IQ OM KW SA AE BH QA",
+    "description": "Reach Arabic-speaking shoppers comparing local vehicles, homes and services.",
+    "pricing": "Listing fee / Quote",
+    "url": "https://www.opensooq.com/",
+    "account": "Select the country portal and verify the seller account. Professional dealers should request local package options, listing allowances and billing details from the sales team.",
+    "rules": "Follow local category and commercial seller rules. Include the actual city, price and condition and obtain any required property or vehicle sales authorization. Avoid duplicate postings.",
+    "steps": [
+      "Choose a local category and publish an accurate Arabic listing.",
+      "Review available featured placements and their duration in the selected city.",
+      "Measure unique calls, messages and appointments against package cost."
+    ]
+  },
+  {
+    "id": "talabat",
+    "name": "talabat Ads",
+    "category": "Local services",
+    "markets": "AE KW QA BH OM JO EG IQ",
+    "description": "Promote restaurants and grocery brands to customers ordering through talabat.",
+    "pricing": "CPC / Quote",
+    "url": "https://www.talabat.com/",
+    "account": "Restaurant partners can check the promotion options in their local merchant portal. Retail brands should request media availability by city, partner store and product from the account team.",
+    "rules": "Confirm which outlets can fulfil the offer and specify minimum order and delivery terms. Review local food and restricted category rules and split vendor discounts from paid media costs.",
+    "steps": [
+      "Identify stores with active menus and sufficient delivery capacity.",
+      "Confirm available placements and align campaign hours with local meal times.",
+      "Check completed orders, average basket and margin by participating outlet."
+    ]
+  },
+  {
+    "id": "jumia",
+    "name": "Jumia Advertising",
+    "category": "Retail media",
+    "markets": "NG KE EG MA GH UG CI SN",
+    "description": "Reach online shoppers across African markets with product and brand placements.",
+    "pricing": "CPC / CPM / Quote",
+    "url": "https://www.jumia.com.ng/",
+    "account": "Open the relevant country’s Jumia Vendor Center or request a brand media contact. Prepare eligible product IDs, seller permissions, market, language and invoicing details. The link is for Nigeria.",
+    "rules": "Ad products and availability differ by country. Validate local-language descriptions, currency, stock and delivery reach. Track payment acceptance and cancellations separately from submitted orders.",
+    "steps": [
+      "Confirm vendor eligibility and identify available local inventory.",
+      "Select a product promotion or brand plan and inspect mobile checkout.",
+      "Compare paid traffic against delivered orders, returns and local margins."
+    ]
+  },
+  {
+    "id": "takealot",
+    "name": "Takealot Advertising",
+    "category": "Retail media",
+    "markets": "ZA",
+    "description": "Promote products to South African shoppers comparing categories on Takealot.",
+    "pricing": "CPC / Quote",
+    "url": "https://www.takealot.com/",
+    "account": "Use the Takealot seller or supplier contact to check sponsored product access. For brand placements, request inventory with product codes, dates, budget and the South African billing entity.",
+    "rules": "Verify category eligibility, live stock and who supplies the advertised offer. Product images, prices and promotional claims must match the item page and available delivery promise.",
+    "steps": [
+      "Select available catalog items with reliable fulfilment.",
+      "Confirm sponsored listings or managed media and check relevant keywords.",
+      "Compare item sales, returns and fulfilment costs with advertising charges."
+    ]
+  },
+  {
+    "id": "news24",
+    "name": "News24",
+    "category": "Content & media",
+    "markets": "ZA",
+    "description": "Place brand messages alongside South African news, business and lifestyle coverage.",
+    "pricing": "CPM / Quote",
+    "url": "https://www.news24.com/",
+    "account": "Use News24’s advertising contact to reach the publisher sales team. Request available sections, audience definitions, flight dates and production requirements for display or sponsored features.",
+    "rules": "Label commercial features clearly and clear rights for editorial-style assets. Agree on sensitive news exclusions and check POPIA obligations before collecting leads.",
+    "steps": [
+      "Choose relevant local sections and confirm placement availability.",
+      "Submit creative for review and test links on mobile article pages.",
+      "Compare impressions and engaged visits with qualified local enquiries."
+    ]
+  },
+  {
+    "id": "nation",
+    "name": "Nation Media Group",
+    "category": "Content & media",
+    "markets": "KE UG TZ",
+    "description": "Buy East African news placements across local publisher, broadcast and print titles.",
+    "pricing": "Quote",
+    "url": "https://www.nationmedia.com/",
+    "account": "Contact the relevant Nation Media Group country office with the preferred title, audience, market and publication dates. Ask for the media kit, production lead times and terms for local invoicing.",
+    "rules": "Confirm separate advertising standards for print, online and broadcast material. Check language, rights and sector restrictions in the market where each asset will appear.",
+    "steps": [
+      "Identify the title or station serving the desired city and language.",
+      "Confirm insertion dates and supply specifications for each medium.",
+      "Collect proofs of publication and compare tracked enquiries by title."
+    ]
+  },
+  {
+    "id": "pulse-africa",
+    "name": "Pulse Africa",
+    "category": "Content & media",
+    "markets": "NG GH KE UG",
+    "description": "Reach young urban audiences through African entertainment, news and lifestyle media.",
+    "pricing": "Quote",
+    "url": "https://www.pulse.africa/",
+    "account": "Submit a commercial brief to Pulse with the country, audience and preferred mix of branded stories, video or creator work. Confirm the specific local title, deliverables, fee and production rights.",
+    "rules": "Check sponsorship labels, creator permissions and music rights in each territory. Agree on asset reuse and avoid assuming editorial mentions or distribution beyond the contracted channels.",
+    "steps": [
+      "Select active country editions and agree on a locally relevant concept.",
+      "Review scripts and disclosure placement before publication.",
+      "Compare viewing depth and qualified actions using edition-specific links."
+    ]
+  },
+  {
+    "id": "trademe",
+    "name": "Trade Me",
+    "category": "Local services",
+    "markets": "NZ",
+    "description": "Reach New Zealand buyers browsing local goods, vehicles and property listings.",
+    "pricing": "Listing fee / Quote",
+    "url": "https://www.trademe.co.nz/",
+    "account": "Create or verify the local seller profile for listing upgrades. Brand buyers can use the advertising contact to request a plan, specifying relevant categories and regional targeting.",
+    "rules": "Declare professional seller status where required. Use complete pricing, delivery and condition details. Property and motor listings have separate category rules and fees.",
+    "steps": [
+      "Choose the correct category and location and complete listing details.",
+      "Compare optional listing upgrades and check the featured duration.",
+      "Track watchlists, buyer enquiries and completed transactions by listing."
+    ]
+  },
+  {
+    "id": "nine",
+    "name": "Nine Advertising",
+    "category": "Video & audio",
+    "markets": "AU",
+    "description": "Plan Australian campaigns across broadcast TV, on-demand video, audio and publishing.",
+    "pricing": "CPM / Quote",
+    "url": "https://www.nineforbrands.com.au/",
+    "account": "Contact Nine’s commercial team with a market list, audience definition, campaign period and budget. Confirm buying access, production deadlines and which channels the proposed package includes.",
+    "rules": "Check Australian broadcast clearance and scheduling restrictions for the selected category. Secure talent and music usage rights across linear, on-demand and digital placements separately.",
+    "steps": [
+      "Request reach estimates for the selected Australian metro or regional markets.",
+      "Supply cleared media files and test digital destination links.",
+      "Compare transmission records with digital delivery and regional response."
+    ]
+  },
+  {
+    "id": "kijiji",
+    "name": "Kijiji",
+    "category": "Local services",
+    "markets": "CA",
+    "description": "Promote Canadian local listings to buyers comparing services, rentals and vehicles.",
+    "pricing": "Listing fee / Quote",
+    "url": "https://www.kijiji.ca/",
+    "account": "Register a Canadian seller profile and select the correct city and category. Dealers and frequent commercial advertisers can request an appropriate business package and invoicing terms.",
+    "rules": "Check local licensing, rental advertising and disclosure rules. Keep pricing and condition accurate, avoid repeated posts and review French-language requirements for Quebec.",
+    "steps": [
+      "Publish local listing details with real photos and accurate costs.",
+      "Review visibility options and availability for the chosen city.",
+      "Compare verified calls and enquiries with showings or completed sales."
+    ]
+  },
+  {
+    "id": "nextdoor",
+    "name": "Nextdoor Ads",
+    "category": "Local services",
+    "markets": "US GB CA AU",
+    "description": "Promote neighborhood services and local offers to nearby households on Nextdoor.",
+    "pricing": "CPM / CPC / Quote",
+    "url": "https://business.nextdoor.com/",
+    "account": "Claim the Business Page and verify your connection to the business. Check which Ads Manager options are available in the country or ask the sales team about an eligible regional campaign.",
+    "rules": "Keep offers within the areas the business serves. Follow the platform’s business identity and recommendation rules. Review targeting limits for housing, employment and credit.",
+    "steps": [
+      "Confirm service boundaries and build a local offer with clear terms.",
+      "Preview the neighborhood placement and test call or booking actions.",
+      "Compare qualified leads and completed jobs by service area."
+    ]
+  },
+  {
+    "id": "yelp",
+    "name": "Yelp Ads",
+    "category": "Local services",
+    "markets": "US CA",
+    "description": "Capture local demand from people researching restaurants and service businesses.",
+    "pricing": "CPC",
+    "url": "https://business.yelp.com/",
+    "account": "Claim and verify your Yelp business page. Update hours, address, categories and photos, then inspect advertising eligibility, billing setup and budget controls for the location.",
+    "rules": "Follow Yelp’s review policies. Avoid asking for reviews or offering rewards in exchange for them. Confirm current availability and any applicable professional licence details.",
+    "steps": [
+      "Choose the location and verify service categories and contact actions.",
+      "Review the advertising area, budget and ad preview before activation.",
+      "Measure calls, quote requests and reservations against completed business."
+    ]
+  }
+]

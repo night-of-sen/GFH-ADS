@@ -1,0 +1,252 @@
+import React from 'react'
+import {
+  ArrowLeft,
+  ArrowRight,
+  BadgeCheck,
+  BookOpen,
+  ChartNoAxesCombined,
+  CircleDollarSign,
+  ClipboardCheck,
+  Handshake,
+  Plus,
+  Rocket,
+} from 'lucide-react'
+import { Mark, Flag, Save, External, channelHref } from './ui'
+import { byId, isAffiliate, isPublisher, billing, country } from './catalog'
+import reports from '../reports.json'
+import guides from '../guides.json'
+
+const guideIcons = {
+  'account-setup': BadgeCheck,
+  'policy-review': ClipboardCheck,
+  'first-campaign': Rocket,
+  'affiliate-publishing': Handshake,
+  pricing: CircleDollarSign,
+  measurement: ChartNoAxesCombined,
+}
+export const collections = {
+  guides: {
+    name: 'Guides',
+    entries: guides,
+    heading: 'Advertising',
+    subtitle: 'Practical steps for opening accounts, launching campaigns and measuring results.',
+  },
+  reports: {
+    name: 'Reports',
+    entries: reports,
+    heading: 'Platform',
+    subtitle: 'Compare major ad platforms by buying model, audience fit and test strategy.',
+  },
+}
+function Back({ href, children }) {
+  return (
+    <a className="back" href={href}>
+      <ArrowLeft size={17} />
+      {children}
+    </a>
+  )
+}
+function ReportLink({ entry }) {
+  return (
+    <a className="row-link" href={'/reports/' + entry.id + '/'}>
+      {entry.title}
+      <ArrowRight size={17} />
+    </a>
+  )
+}
+function ArticleArt({ entry }) {
+  const Icon = guideIcons[entry.id] || BookOpen
+  return (
+    <div className="artwork">
+      {entry.channels ? (
+        entry.channels.map((id) => <Mark key={id} item={byId.get(id)} />)
+      ) : (
+        <Icon size={34} />
+      )}
+    </div>
+  )
+}
+export function Collection({ section }) {
+  const { entries, heading, name, subtitle } = collections[section]
+  return (
+    <>
+      <section className="hero compact">
+        <div className="wrap">
+          <h1>
+            {heading} <em>{name}</em>
+          </h1>
+          <p>{subtitle}</p>
+        </div>
+      </section>
+      <main className="wrap stories">
+        {entries.map((entry) => (
+          <a className="story" href={'/' + section + '/' + entry.id + '/'} key={entry.id}>
+            <ArticleArt entry={entry} />
+            <h2>{entry.title}</h2>
+            <p>{entry.summary}</p>
+            <span className="external">
+              Read {section === 'reports' ? 'report' : 'guide'}
+              <ArrowRight size={17} />
+            </span>
+          </a>
+        ))}
+      </main>
+    </>
+  )
+}
+export function Article({ section, entry }) {
+  return (
+    <main className="wrap reading">
+      <Back href={'/' + section + '/'}>All {section}</Back>
+      <ArticleArt entry={entry} />
+      <h1>{entry.title}</h1>
+      <p className="intro">{entry.summary}</p>
+      {entry.sections.map(({ heading, body }) => (
+        <section key={heading}>
+          <h2>{heading}</h2>
+          {body.split('\n\n').map((p, i) => (
+            <p key={i}>{p}</p>
+          ))}
+        </section>
+      ))}
+      {!!entry.channels?.length && (
+        <section>
+          <h2>Channel profiles</h2>
+          {entry.channels.map((id) => (
+            <a key={id} className="row-link" href={channelHref(byId.get(id))}>
+              {byId.get(id).name}
+              <ArrowRight size={17} />
+            </a>
+          ))}
+        </section>
+      )}
+      <section>
+        <h2>Official resources</h2>
+        {entry.sources.map((source) => (
+          <External key={source.url} href={source.url}>
+            {source.title}
+          </External>
+        ))}
+      </section>
+    </main>
+  )
+}
+export function Profile({ item, toggle, saved, plan }) {
+  const matches = reports.filter((entry) => entry.channels.includes(item.id))
+  const affiliate = isAffiliate(item)
+  const publisher = isPublisher(item)
+  return (
+    <main className="wrap profile">
+      <Back href={publisher ? '/publishers/' : affiliate ? '/affiliates/' : '/'}>
+        {publisher ? 'Publishers' : affiliate ? 'Affiliates' : 'Directory'}
+      </Back>
+      <div className="profile-heading">
+        <div className="identity">
+          <Mark item={item} />
+          <h1>{item.name}</h1>
+        </div>
+        <div className="actions">
+          <Save item={item} saved={saved.includes(item.id)} toggle={toggle} full />
+          {publisher ? (
+            <External className="primary" href={item.url}>
+              Publisher portal
+            </External>
+          ) : (
+            <button className="primary" onClick={() => plan(item)}>
+              <Plus size={18} />
+              Plan campaign
+            </button>
+          )}
+        </div>
+      </div>
+      <p className="intro">{item.description}</p>
+      <div className="profile-content">
+        <div>
+          <section>
+            <h2>Account setup</h2>
+            <p>{item.account}</p>
+            <div className="actions">
+              <External href={item.url}>Official website</External>
+              {item.policy && <External href={item.policy}>Policies & help</External>}
+            </div>
+          </section>
+          <section>
+            <h2>Rules & eligibility</h2>
+            <p>{item.rules}</p>
+          </section>
+          <section>
+            <h2>How to get started</h2>
+            <ol>
+              {item.steps.map((step) => (
+                <li key={step}>{step}</li>
+              ))}
+            </ol>
+          </section>
+          <section>
+            <h2>Example markets</h2>
+            <p>
+              These are potential audience locations. Confirm targeting and account eligibility in
+              your own region.
+            </p>
+            <div className="market-links">
+              {item.codes.map((code) => (
+                <a key={code} href={'/?market=' + code}>
+                  <Flag code={code} />
+                  {country(code)}
+                </a>
+              ))}
+            </div>
+          </section>
+        </div>
+        <aside>
+          <div className="panel">
+            <h3>{item.category}</h3>
+            <p className="muted">
+              {item.codes.length} example {item.codes.length > 1 ? 'markets' : 'market'}
+            </p>
+            <h4>
+              {publisher ? 'Revenue model' : affiliate ? 'Commission model' : 'Pricing model'}
+            </h4>
+            <p>{item.pricing}</p>
+            {item.prices
+              .filter((price) => billing[price])
+              .map((price) => (
+                <p className="muted" key={price}>
+                  {price} · {billing[price]}
+                </p>
+              ))}
+            <External className="primary wide" href={item.launch || item.url}>
+              {item.launch ? 'Open ad platform' : affiliate ? 'Visit program' : 'Visit provider'}
+            </External>
+          </div>
+          {matches.length > 0 && (
+            <div className="panel">
+              <h3>Platform reports</h3>
+              {matches.map((entry) => (
+                <ReportLink key={entry.id} entry={entry} />
+              ))}
+            </div>
+          )}
+          <div className="panel">
+            <h3>Related guides</h3>
+            {guides
+              .filter((g) =>
+                (publisher
+                  ? ['pricing', 'measurement']
+                  : affiliate
+                    ? ['affiliate-publishing', 'measurement']
+                    : ['account-setup', 'policy-review', 'first-campaign']
+                ).includes(g.id),
+              )
+              .map((g) => (
+                <a key={g.id} className="row-link" href={'/guides/' + g.id + '/'}>
+                  {g.title}
+                  <ArrowRight size={17} />
+                </a>
+              ))}
+          </div>
+        </aside>
+      </div>
+    </main>
+  )
+}

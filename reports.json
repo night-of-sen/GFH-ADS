@@ -1,0 +1,256 @@
+[
+  {
+    "id": "google-vs-microsoft",
+    "title": "Google vs. Microsoft for paid search",
+    "summary": "Compare keyword demand and qualified sales across both engines using a shared acquisition ceiling and search term audit.",
+    "channels": [
+      "google",
+      "microsoft"
+    ],
+    "sections": [
+      {
+        "heading": "Build an equivalent search test",
+        "body": "Start with a product with reliable inventory, a stable offer, and a landing page that serves the same market on both engines. Select a small cluster of purchase-intent keywords. Give brand terms a separate budget so their efficiency cannot mask the cost of finding new customers. Use the same landing pages, ad promises, hours, and geographic eligibility where feasible. Review the effective settings on each platform after importing a campaign. A copied keyword list can still produce different searches or access different distribution."
+      },
+      {
+        "heading": "Follow the queries and order records",
+        "body": "Tag ads with their engine and campaign. Review search terms daily to identify irrelevant intent, geographic mismatches, and keywords crossing campaign groups. Use equivalent negative keywords where each platform supports them. Count a completed order or a sales-qualified lead from the same store or CRM definition. For leads, pass through an identifier that lets you compare eventual acceptance with the originally reported form submission. Leave records open for the usual conversion lag. Report missing click identifiers and unmatched orders separately."
+      },
+      {
+        "heading": "Set a ceiling from the margin",
+        "body": "Suppose each first sale leaves $120 in contribution before acquisition, and 4% of paid clicks become valid first sales. The break-even cost per click is $4.80. A 20% contribution buffer lowers the working bid ceiling to $3.84 at that conversion rate. Use the rate as an assumption until sales arrive. If Google spends $1,120 for 14 accepted sales and Microsoft spends $630 for seven, observed acquisition costs are $80 and $90. Both are below the $96 acquisition target. Check how much the gap changes when one or two late sales reverse."
+      },
+      {
+        "heading": "Confirm additional demand",
+        "body": "For a brand campaign, use matched market holdouts where feasible and compare total site orders across the test and control. Include organic and direct purchases in the outcome, since buyers can navigate to the same business through several routes. For generic search, document the available query volume and the change in cost and lead quality after a budget increase. Report how much traffic came from partner placements if that setting can be observed separately."
+      },
+      {
+        "heading": "Decide what to fund next",
+        "body": "Review cost and volume by intent group before increasing either budget. If one engine has a lower estimated cost but limited eligible demand, retain its proven terms and test expansion as a separate group. Check whether additional spending raises click cost or pulls the campaign into weaker terms. If the difference rests on a handful of sales, continue the test with a defined budget and review date. Record tested reach, observed cost, sample size, and the next spending limit."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Ads keyword matching options",
+        "url": "https://support.google.com/google-ads/answer/7478529"
+      },
+      {
+        "title": "Microsoft Advertising Help",
+        "url": "https://help.ads.microsoft.com/"
+      }
+    ]
+  },
+  {
+    "id": "meta-vs-tiktok",
+    "title": "Meta vs. TikTok for ecommerce acquisition",
+    "summary": "Design a creative and conversion test that compares first-order economics after returns, attribution lag, and production costs.",
+    "channels": [
+      "meta",
+      "tiktok"
+    ],
+    "sections": [
+      {
+        "heading": "Keep the commercial proposition fixed",
+        "body": "Choose one offer with enough stock to fulfill the test. Standardize the price, shipping terms, checkout, and definition of a new customer. Brief creators on the same benefits and evidence, then let them adapt the opening and visual pacing to their placement. Give each channel a small set of creative concepts with comparable production effort. Record which variation used a demonstration, customer story, or problem statement. This gives you a basis for retesting a strong concept on another channel."
+      },
+      {
+        "heading": "Treat platform signals as diagnostics",
+        "body": "Set up the purchase event in each platform and validate it with a test order. If browser and server events are configured together, check deduplication using the platform's documented identifiers. Tag outgoing links and match channel records against order IDs, refund status, and first-purchase status in the store. Keep reported attribution windows and view-through definitions with the results. Use impressions, video milestones, and click activity to diagnose creative. Compare retained first orders with the same observation window and count unassigned purchases separately."
+      },
+      {
+        "heading": "Price the creative workload",
+        "body": "Suppose Meta spends $3,600 in media and $600 on creative for 105 retained first orders attributed under the measurement rule. Its media cost per first order is about $34 and combined cost is $40. TikTok spends $3,000 on media and $1,200 on creative for 100 comparable orders, giving $30 for media and $42 including production. If contribution available for acquisition is $45 per order, both fit this hypothetical target. Run a second scenario with more frequent creative refreshes to see how recurring production costs affect the decision."
+      },
+      {
+        "heading": "Use a common test calendar",
+        "body": "Choose a spending limit, run dates, and decision thresholds before launch. Check inventory and price during the run. Read results after identical refund observation periods, including any sales attributed near the end of the campaign. If you have enough comparable geographic groups, randomize exposure at market level and maintain a holdout. Measure total paid orders in each region. If this design is infeasible, label the comparison as attribution-based and check sensitivity to orders credited by both channels."
+      },
+      {
+        "heading": "Increase spend in measured steps",
+        "body": "Start the next round with the most promising concept from each test. Review the share of impressions it earned and the share of retained first orders it generated. If one creator or placement drove most of the result, set aside a portion of expansion budget to check whether the approach transfers to a second version. Track creative cohorts separately, and recheck contribution if the new budget changes reach or frequency."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meta Conversions API documentation",
+        "url": "https://developers.facebook.com/docs/marketing-api/conversions-api/"
+      },
+      {
+        "title": "TikTok Ads Help Center",
+        "url": "https://ads.tiktok.com/help/"
+      }
+    ]
+  },
+  {
+    "id": "amazon-vs-google-shopping",
+    "title": "Amazon vs. Google Shopping for retailers",
+    "summary": "Evaluate marketplace and direct-store acquisition by matching products and comparing contribution after fees, returns, and media.",
+    "channels": [
+      "amazon",
+      "google"
+    ],
+    "sections": [
+      {
+        "heading": "Start with the checkout and catalog",
+        "body": "Amazon Sponsored Products generally send shoppers to an Amazon product detail page. Google Shopping placements can send shoppers to your store using listings from Merchant Center. Choose products available in both places with equivalent specifications and comparable delivery promises. Include a few products from each major margin band and record regional price, promotional dates, and listing approval status. If a product loses availability or has a storefront-specific price change, flag the affected period when you compare results."
+      },
+      {
+        "heading": "Compare product economics before media",
+        "body": "Build a per-order contribution worksheet for each storefront. Subtract discounts, landed product cost, fees, shipping and fulfillment, payment charges, and the average loss from returns, using cost lines applicable to each checkout. Allocate comparable per-order overhead consistently. Keep lifetime value in a separate scenario unless repeat purchase data support it. The same gross order value can leave different acquisition budgets. Base expansion decisions on contribution from retained orders and use reported return on ad spend to diagnose campaign performance."
+      },
+      {
+        "heading": "Work through the acquisition limit",
+        "body": "Imagine that an Amazon order leaves $13 before media and a direct-store order leaves $18. If you want to retain $4 per acquired order, the acceptable media cost is $9 on Amazon and $14 on the direct store. Suppose Amazon spends $720 for 90 attributed orders, or $8 per order. Google Shopping spends $864 for 72 attributed orders, or $12 per order. The implied post-media contributions are $5 and $6, respectively. Recompute with storefront-specific cancellation and return rates once orders mature."
+      },
+      {
+        "heading": "Check category and channel movement",
+        "body": "Set the spending and comparison period in advance, and allow enough time for refunds across both stores. Segment brand searches and generic discovery where controls allow. Monitor orders and contribution from all traffic at both storefronts in case exposure on one channel shifts where customers buy. Where feasible, withhold ads from comparable product groups with healthy baseline traffic and track store-wide performance. Record the attribution window applied by each platform and qualify comparisons affected by different conversion definitions."
+      },
+      {
+        "heading": "Tie the next budget to product supply",
+        "body": "Compare retained contribution and spend by approved item group, particularly for products with different fees or return rates. If one assortment performs well, check the inventory and merchant approval status before allocating more ads to it. Estimate how much contribution the additional units could generate after the next round of media. For products with unstable costs, rerun the worksheet at the expected replenishment price and record how that changes the acceptable media spend."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Sponsored Products",
+        "url": "https://advertising.amazon.com/solutions/products/sponsored-products"
+      },
+      {
+        "title": "Google Merchant Center Help",
+        "url": "https://support.google.com/merchants/"
+      },
+      {
+        "title": "Google Ads Shopping campaigns documentation",
+        "url": "https://support.google.com/google-ads/answer/2454022"
+      }
+    ]
+  },
+  {
+    "id": "linkedin-vs-reddit",
+    "title": "LinkedIn vs. Reddit for B2B pipeline",
+    "summary": "Compare qualified company-level pipeline from role-based and topic-based targeting through a shared CRM acceptance standard.",
+    "channels": [
+      "linkedin",
+      "reddit"
+    ],
+    "sections": [
+      {
+        "heading": "Use one buyer and offer definition",
+        "body": "Pick a problem your sales team regularly encounters, such as manual reporting at multi-location businesses. Define the organization size, relevant roles, and qualifying use case before buying ads. Build LinkedIn audiences with professional attributes available to your account. Choose Reddit communities or topics where users discuss the business problem. Adapt messaging to each environment while preserving the offer, required form fields, and follow-up. Exclude existing opportunities or employees where eligible targeting and privacy controls allow."
+      },
+      {
+        "heading": "Track leads through acceptance",
+        "body": "Route both channels into the same CRM with campaign tags and deduplicate by company and contact. Define an accepted lead as someone at an eligible company who matches the role or has a credible referral path and shows relevant intent. Ask the same sales team to evaluate both queues with equivalent response times. Record rejection reasons and track meetings held, opportunities created, and deals closed by original cohort. If a channel uses native forms, check whether form friction affects acceptance rates."
+      },
+      {
+        "heading": "Set an allowable cost by stage",
+        "body": "Suppose a won customer produces $5,000 in gross contribution and the probability of closing from an accepted lead is 10%. That implies $500 in expected contribution per accepted lead before acquisition and sales costs. Reserving $300 for sales effort and contribution leaves a $200 media target per accepted lead. For example, $2,400 producing 16 accepted LinkedIn leads costs $150 each. Spending $1,600 for eight accepted Reddit leads costs $200. Revisit both results after the same sales lag, since a few pending decisions can alter the ordering."
+      },
+      {
+        "heading": "Protect the comparison from sales timing",
+        "body": "Record follow-up delays by channel, with the date and status of each review. A launch near a holiday, customer event, or sales team handoff can distort how many leads reach the next milestone within the first week. Compare cohorts after the same number of days. At the account level, examine previously active opportunities and repeated signups separately. Include the number of qualified accounts and the lead-to-acceptance rate, since many contacts at one company may represent one sale."
+      },
+      {
+        "heading": "Select the next test at the bottleneck",
+        "body": "When both channels generate viable buyers, compare reachable audiences, sales workload, and the number of opportunities that progress. If form submissions are plentiful and acceptance is low, review the offer and screening fields. When quality is high and volume is thin, test a related job function or community with a separate budget. Compare opportunity value after a common follow-up period, report how many accounts reached that stage, and update the expected win rate as closed outcomes arrive."
+      }
+    ],
+    "sources": [
+      {
+        "title": "LinkedIn Ads targeting",
+        "url": "https://business.linkedin.com/marketing-solutions/ad-targeting"
+      },
+      {
+        "title": "Reddit Ads Help",
+        "url": "https://business.reddithelp.com/"
+      }
+    ]
+  },
+  {
+    "id": "youtube-vs-spotify",
+    "title": "YouTube vs. Spotify for awareness",
+    "summary": "Compare video and audio awareness campaigns using fit for the message, measurable lift, and media cost per incremental action.",
+    "channels": [
+      "youtube",
+      "spotify"
+    ],
+    "sections": [
+      {
+        "heading": "Match the medium to the memory task",
+        "body": "Define the idea the audience should remember, such as a brand name associated with a particular problem. A visual demonstration or identifiable interface makes YouTube a useful candidate. A message understandable through voice and a short call to action can work in Spotify audio inventory. Prepare both versions from one brief, keep the offer and brand cues consistent, and document the formats and placements available for the planned market. Test recall with people unfamiliar with the concept before buying inventory."
+      },
+      {
+        "heading": "Normalize test conditions",
+        "body": "Use a shared geography, reach target, and test period, with comparable frequency goals where platform settings permit. Review excluded inventory and overlapping brand activity. Distinguish impressions, unique reach estimates, frequency, and each platform's completion definition. Keep format results separate to interpret completion in relation to ad length and placement. Confirm eligibility for platform lift studies in advance. If either platform is ineligible, consider a geographic holdout with well-matched baseline behavior and a shared first-party outcome."
+      },
+      {
+        "heading": "Calculate lift on one outcome",
+        "body": "Select a measurable outcome such as first-party signups, branded query volume, or visits to a campaign landing page. For a hypothetical example, suppose matched-market analysis estimates 120 incremental signups for $6,000 of YouTube spend and 100 for $4,000 of Spotify spend. Estimated cost per incremental signup is $50 and $40. Pair each estimate with an uncertainty range. If an estimated range covers zero lift, keep the result inconclusive and review the test duration, market balance, and achievable sample size."
+      },
+      {
+        "heading": "Check the market comparisons",
+        "body": "Examine trends across test and holdout markets before launch. Pick areas with similar recent demand and account for local events, different distribution, and other paid media. Analyze changes in outcomes for both groups over the same period. Review the result with any large outlier market removed and disclose when that changes the conclusion. A signup metric can miss brand effects that emerge after the campaign, so agree on a follow-up window before interpreting the test."
+      },
+      {
+        "heading": "Interpret evidence for the next buy",
+        "body": "Inspect reach and frequency with the shared outcome. High completion with weak recall can motivate a stronger brand cue. Little incremental reach can justify adjusting targeting, placement, or spend. Track production cost separately and include it when planning repeated creative refreshes. If both channels have available scale and good observed efficiency, test the combined plan against a single-channel control to estimate overlapping reach. Keep the destination, message, and measurement window fixed for that test."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Ads video campaigns documentation",
+        "url": "https://support.google.com/google-ads/answer/6340491"
+      },
+      {
+        "title": "Spotify Ads Help Center",
+        "url": "https://ads.spotify.com/en-US/help-center/"
+      }
+    ]
+  },
+  {
+    "id": "apple-vs-google-app",
+    "title": "Apple Ads vs. Google App campaigns",
+    "summary": "Compare app acquisition by operating system, first-week activation cost, and the strength of attribution to a new user cohort.",
+    "channels": [
+      "apple",
+      "google"
+    ],
+    "sections": [
+      {
+        "heading": "Separate platform fit and traffic intent",
+        "body": "Apple Ads reaches users in the App Store. Eligible search results campaigns can be structured around brand, category, and competitor terms subject to program policy. Google App campaigns can reach users across eligible Google inventory and optimize toward installs or configured in-app actions. Start with a country and operating system that both campaigns can serve and use the same app version and onboarding experience. Analyze Android separately if it enters the Google test. Distinguish brand traffic and discovery where reporting controls support a meaningful split."
+      },
+      {
+        "heading": "Define a new user and a useful action",
+        "body": "Agree on a first-week activation event such as completing onboarding and saving a project. Run a test install from a clean device and verify the app counts the event once per user. Use cohort start dates and the same time window for both campaigns. Compare first-party activation with the available attribution reports. Document privacy-related aggregation, delayed events, and redownload treatment. Report unassigned users and use comparable records for direct comparisons. Log changes in billing, onboarding promotions, or store listings."
+      },
+      {
+        "heading": "Calculate cost per activated user",
+        "body": "Suppose Apple Ads spends $4,800 on 1,200 eligible installs and 96 first-week activations. It costs $4 per install and $50 per activation. Suppose Google spends $4,200 on 1,400 installs and 60 first-week activations, or $3 per install and $70 per activation. At a hypothetical $55 activation ceiling, the first cohort passes on observed cost. Recalculate after delayed activations arrive and check retention for both cohorts. If one platform receives less complete attribution, estimate the effect of unmatched activations on the comparison."
+      },
+      {
+        "heading": "Follow activation into retention",
+        "body": "Review how many users from each cohort return after the activation window and whether they make a meaningful repeat action. Compare cohorts at equal ages and flag any app release that altered how events are logged or how frequently users can activate. Keep cost per install visible as a diagnostic for store conversion, and report cost per retained user when cohort sizes support it. This can establish whether inexpensive activations continue to justify spending over time."
+      },
+      {
+        "heading": "Release budget in comparable increments",
+        "body": "Agree on a minimum cohort size and the point when retention and activation are mature. If installs grow and activation falls, inspect what the ad promised and where new users leave onboarding. Test updated creative or store assets on a distinct cohort. When activation cost stays in range, raise the budget in steps and check if additional users retain at the same rate. Use a geographic holdout if the available scale supports an estimate of incremental installs."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple Ads Help",
+        "url": "https://ads.apple.com/app-store/help/"
+      },
+      {
+        "title": "Apple AdServices documentation",
+        "url": "https://developer.apple.com/documentation/adservices"
+      },
+      {
+        "title": "Google Ads App campaigns documentation",
+        "url": "https://support.google.com/google-ads/answer/6247380"
+      }
+    ]
+  }
+]

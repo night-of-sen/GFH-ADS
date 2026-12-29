@@ -1,0 +1,419 @@
+[
+  {
+    "id": "google-adsense",
+    "name": "Google AdSense",
+    "category": "Publisher network",
+    "markets": "US CA GB IE AU NZ DE FR IT ES PL NL BR MX AR IN ID PH TH JP KR SG ZA NG KE EG",
+    "description": "Earn from automatic or manually placed ad units on original editorial websites.",
+    "pricing": "Revenue share",
+    "url": "https://adsense.google.com/start/",
+    "account": "Sign in with a Google account and use the payee's actual country and legal details. Add the site you control and follow the ownership check before requesting review.",
+    "rules": "Publish original, accessible content with clear navigation. Never click your own ads or encourage clicks. Check consent requirements for visitors in each market and resolve any issues in the Policy Center.",
+    "steps": [
+      "Complete the site connection and publish the seller entry supplied for ads.txt.",
+      "Preview Auto ads or create manual units and exclude sensitive page templates.",
+      "After approval, compare page RPM and layout stability across devices."
+    ],
+    "policy": "https://support.google.com/adsense/answer/48182?hl=en"
+  },
+  {
+    "id": "google-admob",
+    "name": "Google AdMob",
+    "category": "Publisher network",
+    "markets": "US CA GB AU DE FR ES BR MX IN ID PH JP KR TH VN TR ZA",
+    "description": "Monetize mobile apps with Google demand, rewarded formats and network mediation.",
+    "pricing": "Revenue share / CPM",
+    "url": "https://admob.google.com/home/",
+    "account": "Register the payee, add the Android or iOS app and link its supported store listing. Complete any ownership and app readiness checks shown in AdMob before relying on live demand.",
+    "rules": "Use test ads during development. Keep ads away from navigation controls and disclose the reward before an opt-in video. Configure audience age, consent and app-ads.txt as applicable.",
+    "steps": [
+      "Create an ad unit for each placement and integrate the Google Mobile Ads SDK.",
+      "Check the developer website and app-ads.txt status, then test with Ad Inspector.",
+      "Compare match rate, show rate and earnings by format after review."
+    ],
+    "policy": "https://support.google.com/admob/answer/6128543?hl=en"
+  },
+  {
+    "id": "mediavine",
+    "name": "Mediavine",
+    "category": "Publisher network",
+    "markets": "US CA GB AU NZ",
+    "description": "Hand off display and video ad operations for an established content publication.",
+    "pricing": "Revenue share",
+    "url": "https://www.mediavine.com/",
+    "account": "Apply with the primary domain, recent analytics, audience geography and current advertising performance. Check which Mediavine program fits the publication under its current entry criteria.",
+    "rules": "Traffic quality, editorial originality and advertiser suitability affect acceptance. Confirm which inventory is exclusive and when existing ad management contracts can end before changing scripts.",
+    "steps": [
+      "Share requested read-only analytics and verify the domain under review.",
+      "Agree on a migration date, seller records, consent setup and page exclusions.",
+      "Monitor session earnings and page experience across major article templates."
+    ],
+    "policy": "https://help.mediavine.com/"
+  },
+  {
+    "id": "raptive",
+    "name": "Raptive",
+    "category": "Publisher network",
+    "markets": "US CA GB AU NZ",
+    "description": "Outsource ad sales and placement optimization for independent creator websites.",
+    "pricing": "Revenue share",
+    "url": "https://raptive.com/",
+    "account": "Submit your domain, audience mix, original content samples and analytics through the creator application. Ask the team to confirm current traffic and site history requirements.",
+    "rules": "Review content ownership, traffic acquisition, exclusivity and existing video arrangements. Confirm which ads can remain and how the agreement handles additional domains.",
+    "steps": [
+      "Connect analytics for review and list current ad scripts and placements.",
+      "Approve a migration plan and preview ad density on key devices.",
+      "Check net earnings per session alongside engagement and returning visitors."
+    ],
+    "policy": "https://help.raptive.com/hc/en-us"
+  },
+  {
+    "id": "monumetric",
+    "name": "Monumetric",
+    "category": "Publisher network",
+    "markets": "US CA GB AU NZ",
+    "description": "Match a content site's traffic and layout to a managed display advertising plan.",
+    "pricing": "Revenue share",
+    "url": "https://www.monumetric.com/",
+    "account": "Provide the URL, publishing platform, pageview history and leading reader markets. Ask which program applies and obtain written details of any onboarding fees and ad placement commitments.",
+    "rules": "Check compatibility with the site theme, traffic requirements and proposed ad density. Review contract length, notice periods and responsibility for changes after a redesign.",
+    "steps": [
+      "Share site analytics and confirm the proposed ad map and costs.",
+      "Have the team test desktop and mobile layouts on representative articles.",
+      "Verify fill and net publisher revenue after management and onboarding charges."
+    ]
+  },
+  {
+    "id": "amazon-publisher-services",
+    "name": "Amazon Publisher Services",
+    "category": "Publisher network",
+    "markets": "US CA GB DE FR IT ES JP AU",
+    "description": "Connect eligible web and app inventory to Amazon demand via server-side bidding.",
+    "pricing": "CPM / Custom",
+    "url": "https://aps.amazon.com/aps/",
+    "account": "Contact APS with your domains or app IDs, monthly inventory, ad server and current bidding partners. Ask which marketplace and integration path are available for your account and territories.",
+    "rules": "Some marketplace arrangements require direct relationships with individual buyers. Confirm settlement responsibility, seller declarations and permitted inventory under the relevant agreement.",
+    "steps": [
+      "Choose an eligible marketplace and map sizes and placements to the ad server.",
+      "Test bid requests, timeouts and auction priorities before routing regular traffic.",
+      "Reconcile revenue and invoices with each party responsible for payment."
+    ]
+  },
+  {
+    "id": "ezoic",
+    "name": "Ezoic",
+    "category": "Publisher network",
+    "markets": "US CA GB AU DE FR ES IN BR ZA",
+    "description": "Test ad layouts and demand sources against revenue and reader experience.",
+    "pricing": "Revenue share",
+    "url": "https://www.ezoic.com/",
+    "account": "Submit the site and audience details through Ezoic's publisher application. Confirm entry requirements, compatible integration options and any separate ad partner approval steps.",
+    "rules": "Review where the integration can change page delivery or ad placement. Check consent handling, cache compatibility and other ad contracts before enabling layout experiments.",
+    "steps": [
+      "Record baseline revenue, load times and engagement by page type.",
+      "Connect the approved integration, define exclusions and verify ads.txt.",
+      "Compare earnings per thousand visits and site performance on equivalent traffic."
+    ],
+    "policy": "https://support.ezoic.com/"
+  },
+  {
+    "id": "applovin-max",
+    "name": "AppLovin MAX",
+    "category": "Publisher network",
+    "markets": "US CA GB DE FR JP KR BR IN ID AU MX",
+    "description": "Run mobile auctions across multiple ad networks with app-level mediation tools.",
+    "pricing": "CPM / Mediation",
+    "url": "https://www.applovin.com/max/",
+    "account": "Create a publisher account, add your app and set up MAX ad units. Register with each selected demand partner and gather the required reporting keys and placement identifiers.",
+    "rules": "Each network may apply its own app approval, privacy and payment rules. Protect reporting credentials and use test mode until the mediation debugger shows compatible SDKs and adapters.",
+    "steps": [
+      "Install the MAX SDK and adapters for approved networks.",
+      "Map each placement, validate consent signals and test reward delivery.",
+      "Compare realized revenue, load failures and latency by mediated partner."
+    ],
+    "policy": "https://developers.applovin.com/en/max/"
+  },
+  {
+    "id": "unity-levelplay",
+    "name": "Unity LevelPlay (ironSource)",
+    "category": "Publisher network",
+    "markets": "US CA GB DE FR BR IN JP KR AU ID TR",
+    "description": "Manage in-app bidding and waterfall demand across multiple mobile ad networks.",
+    "pricing": "CPM / Mediation",
+    "url": "https://unity.com/products/levelplay",
+    "account": "Add your game or app to Unity LevelPlay and obtain its app key. Set up publisher relationships with participating networks and map their credentials to the correct operating system.",
+    "rules": "Confirm network payout terms and audience restrictions separately. Keep test devices out of live auctions and grant rewarded benefits only after the documented completion event.",
+    "steps": [
+      "Add LevelPlay and supported network adapters to a test build.",
+      "Use the integration test suite to verify each ad unit and callback.",
+      "Track impressions per user, retention and earnings by placement and network."
+    ],
+    "policy": "https://developers.is.com/"
+  },
+  {
+    "id": "media-net",
+    "name": "Media.net",
+    "category": "Publisher network",
+    "markets": "US CA GB AU",
+    "description": "Match contextual display and native ad demand to the topic of a website.",
+    "pricing": "Revenue share",
+    "url": "https://www.media.net/",
+    "account": "Send the publisher team your domain, language, content categories and audience geography. Ask which contextual products match your traffic and how each approved format is settled.",
+    "rules": "Clearly distinguish sponsored placements from site navigation and related editorial content. Check partner restrictions on traffic sources, automated pages and placement near interactive controls.",
+    "steps": [
+      "Verify the approved domain and obtain tags for the proposed ad slots.",
+      "Check that units render in context and are labeled on mobile and desktop.",
+      "Compare net page RPM by topic and watch for low-quality traffic alerts."
+    ],
+    "policy": "https://www.media.net/legal/programguidelines/"
+  },
+  {
+    "id": "baidu-union",
+    "name": "Baidu Union",
+    "category": "Publisher network",
+    "markets": "CN",
+    "description": "Offer Chinese-language site inventory to Baidu's publisher advertising network.",
+    "pricing": "Revenue share",
+    "url": "https://union.baidu.com/",
+    "account": "Choose the media owner route and provide the publishing entity, property details and settlement documents. Confirm the applicable domain filing, local account verification and supported ad products.",
+    "rules": "Check that registration details match the party operating the property. Avoid artificially generated visits, misleading download buttons and ad layouts that invite accidental clicks.",
+    "steps": [
+      "Submit the property and required operating records for review.",
+      "Create approved ad slots and verify the supplied code on representative pages.",
+      "Review valid impressions and reconciled earnings by placement."
+    ]
+  },
+  {
+    "id": "tencent-ylh",
+    "name": "Tencent Youlianghui",
+    "category": "Publisher network",
+    "markets": "CN",
+    "description": "Serve Tencent advertising demand inside eligible mobile apps in mainland China.",
+    "pricing": "CPM / Revenue share",
+    "url": "https://e.qq.com/dev/index.html",
+    "account": "Apply as an app developer or media owner with the operating entity, package details and distribution information. Confirm the current verification and settlement requirements for your business type.",
+    "rules": "Disclose third-party SDK behavior and permissions in line with local app privacy rules. Match the reviewed app identity and avoid forced interactions on splash and interstitial ads.",
+    "steps": [
+      "Register the app and select supported ad placements in the publisher console.",
+      "Integrate the approved SDK version and test consent handling and close controls.",
+      "Check valid impressions, delivery errors and finalized revenue by app version."
+    ]
+  },
+  {
+    "id": "pangle",
+    "name": "Pangle",
+    "category": "Publisher network",
+    "markets": "JP KR TH ID VN PH MY BR MX",
+    "description": "Monetize mobile game and utility apps with video, native and full-screen formats.",
+    "pricing": "CPM / Revenue share",
+    "url": "https://www.pangleglobal.com/",
+    "account": "Request publisher access with the app store URLs, user locations, company details and supported platforms. Check whether target audience markets and your payee location qualify for the same product.",
+    "rules": "Use the appropriate SDK and privacy configuration for the selected market. Verify app category restrictions, valid reward flows and creative close behavior before enabling each format.",
+    "steps": [
+      "Create app and placement IDs for the approved operating systems.",
+      "Choose a direct SDK or supported mediation adapter and run the integration checks.",
+      "Compare fill, earnings and user retention by market and ad format."
+    ],
+    "policy": "https://www.pangleglobal.com/integration"
+  },
+  {
+    "id": "yandex-ad-network",
+    "name": "Yandex Advertising Network",
+    "category": "Publisher network",
+    "markets": "KZ UZ AM",
+    "description": "Earn from contextual web placements or in-app ads with Yandex publisher tools.",
+    "pricing": "Revenue share",
+    "url": "https://yandex.com/adv/partners/",
+    "account": "Apply as a partner with your site or app, legal status and country of residence. Verify current contracting eligibility and supported payout options for your location before integrating.",
+    "rules": "Audience reach and payment eligibility differ. Review moderation rules for original content, placement labeling and traffic quality, plus any applicable local reporting obligations.",
+    "steps": [
+      "Submit the property for moderation and select web or app inventory.",
+      "Place the approved code or SDK and verify the correct block identifiers.",
+      "Compare fill and earnings in reports against finalized settlement statements."
+    ],
+    "policy": "https://yandex.com/support2/partner/en/"
+  },
+  {
+    "id": "naver-adpost",
+    "name": "NAVER AdPost",
+    "category": "Publisher network",
+    "markets": "KR",
+    "description": "Earn advertising revenue from eligible Korean-language NAVER publishing properties.",
+    "pricing": "Revenue share",
+    "url": "https://adpost.naver.com/",
+    "account": "Use a verified NAVER account to apply for AdPost and register an eligible media property such as a NAVER Blog. Check the current identity, activity and payout requirements for your account type.",
+    "rules": "Property approval depends on content and activity review. Avoid artificial visits, coordinated clicks and copied material. Paid endorsements still require appropriate disclosure.",
+    "steps": [
+      "Register the supported blog or channel and request media review.",
+      "Choose the ad options available to that property after approval.",
+      "Check eligible views, earnings and settlement status in the AdPost dashboard."
+    ],
+    "policy": "https://help.naver.com/"
+  },
+  {
+    "id": "kakao-adfit",
+    "name": "Kakao AdFit",
+    "category": "Publisher network",
+    "markets": "KR",
+    "description": "Place Kakao demand on eligible websites and mobile apps for Korean audiences.",
+    "pricing": "Revenue share",
+    "url": "https://adfit.kakao.com/",
+    "account": "Sign in with a Kakao account and enter the publisher's identity and payment information. Register the website or app and confirm current documentation for personal or business settlement.",
+    "rules": "Follow the review sequence for registering media and installing ad units. Keep ad placements separate from navigation and avoid repeat reloads or incentives to interact with ads.",
+    "steps": [
+      "Register the media type and create a unit in the matching size.",
+      "Install the supplied script or SDK, then complete the placement review.",
+      "Compare estimated earnings with finalized payable balances by property."
+    ],
+    "policy": "https://cs.kakao.com/"
+  },
+  {
+    "id": "geniee-ssp",
+    "name": "GENIEE SSP",
+    "category": "Publisher network",
+    "markets": "JP VN ID TH",
+    "description": "Connect web and app placements to regional demand through a Japanese supply platform.",
+    "pricing": "CPM / Custom",
+    "url": "https://geniee.co.jp/",
+    "account": "Contact the media monetization team with country, language, domain or app ID and impression volume. Confirm which local team, inventory types and demand integrations support the property.",
+    "rules": "Eligibility varies by office and inventory format. Agree on seller declarations, auction priority, allowable refresh behavior and settlement responsibilities before moving live volume.",
+    "steps": [
+      "Map the approved placements to the ad server or mobile integration.",
+      "Validate bid responses, consent signals and display behavior on local devices.",
+      "Compare revenue after fees, fill and page or app performance by market."
+    ]
+  },
+  {
+    "id": "adpushup",
+    "name": "AdPushup",
+    "category": "Publisher network",
+    "markets": "US CA GB AU IN",
+    "description": "Optimize website ad placement, auction demand and layout through managed testing.",
+    "pricing": "Revenue share",
+    "url": "https://www.adpushup.com/",
+    "account": "Request a publisher assessment with your domain, traffic sources, current monetization stack and revenue history. Ask which optimization services and commercial terms fit the property.",
+    "rules": "Confirm who controls ad serving, refresh settings and partner approvals. Set exclusions for checkout or subscription screens and agree on how any optimization uplift will be measured.",
+    "steps": [
+      "Benchmark current page revenue and reader experience by template.",
+      "Pilot approved placements on a traffic split and validate the seller file.",
+      "Compare net lift with the baseline while checking latency and layout shifts."
+    ]
+  },
+  {
+    "id": "pubmatic",
+    "name": "PubMatic",
+    "category": "Publisher network",
+    "markets": "US CA GB DE FR IT ES AU IN JP SG BR",
+    "description": "Sell digital display and video inventory through open auctions and private deals.",
+    "pricing": "CPM / Custom",
+    "url": "https://pubmatic.com/",
+    "account": "Request a publisher partnership and submit property ownership, inventory volumes, audience regions and the current auction setup. Ask which integration options and formats the account can support.",
+    "rules": "Declare authorized sellers correctly and ensure inventory labels match the actual page, app or player. Review supply-chain disclosures, traffic quality and buyer restrictions by property.",
+    "steps": [
+      "Choose the agreed auction integration and map inventory codes and sizes.",
+      "Validate publisher IDs, consent transmission and the full bid path.",
+      "Compare net yield, bid density and match rates by format and partner."
+    ],
+    "policy": "https://help.pubmatic.com/"
+  },
+  {
+    "id": "magnite",
+    "name": "Magnite",
+    "category": "Publisher network",
+    "markets": "US CA GB DE FR AU JP BR",
+    "description": "Offer streaming TV, online video and display inventory to programmatic buyers.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.magnite.com/",
+    "account": "Approach the publisher team with viewing territories, inventory ownership, video player or ad server details and volume by format. Confirm sales rights and the appropriate platform for your media.",
+    "rules": "Inventory must accurately represent stream type, placement and distribution rights. Check ad break length, competitive separation and how invalid or duplicated requests affect settlement.",
+    "steps": [
+      "Map eligible streams and ad opportunities to platform placements.",
+      "Test auction responses, video playback and fallback handling during breaks.",
+      "Compare filled duration and net revenue with player or server playback logs."
+    ],
+    "policy": "https://www.magnite.com/legal/"
+  },
+  {
+    "id": "index-exchange",
+    "name": "Index Exchange",
+    "category": "Publisher network",
+    "markets": "US CA GB DE FR IT ES AU JP",
+    "description": "Connect publisher inventory to exchange buyers and monitor auction performance.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.indexexchange.com/",
+    "account": "Contact the supply team with approved properties, expected request volume and a description of the existing header bidding or server integration. Ask for onboarding and reporting requirements.",
+    "rules": "Keep seller records consistent across inventory declarations. Represent ad position, video context and refresh behavior accurately. Check the exchange's current privacy signal requirements.",
+    "steps": [
+      "Map approved sites and placements to the selected auction integration.",
+      "Check requests and bid responses for each supported size and environment.",
+      "Compare clearing prices and revenue after timeouts and platform fees."
+    ],
+    "policy": "https://kb.indexexchange.com/"
+  },
+  {
+    "id": "openx",
+    "name": "OpenX",
+    "category": "Publisher network",
+    "markets": "US CA GB DE FR AU JP",
+    "description": "Make display, app and video inventory available to buyers through an independent exchange.",
+    "pricing": "CPM / Custom",
+    "url": "https://www.openx.com/",
+    "account": "Send the publisher team an inventory overview, domain and app list, ownership details and integration preferences. Confirm what is eligible for direct access and the payment schedule.",
+    "rules": "Disclose reselling relationships and ensure seller identifiers match the authorized inventory. Check ad quality controls, placement descriptions and supply path requirements before scaling.",
+    "steps": [
+      "Create placements for the eligible properties and publish seller declarations.",
+      "Test the exchange connection and inspect accepted and rejected requests.",
+      "Reconcile paid impressions and fees against your ad server records."
+    ],
+    "policy": "https://docs.openx.com/"
+  },
+  {
+    "id": "freestar",
+    "name": "Freestar",
+    "category": "Publisher network",
+    "markets": "US CA GB AU NZ",
+    "description": "Delegate header bidding, inventory management and ad operations for content sites.",
+    "pricing": "Revenue share",
+    "url": "https://freestar.com/",
+    "account": "Submit your domain, traffic by market, recent revenue and existing ad stack for a publisher assessment. Ask about tech support, contract terms and which placements the team will manage.",
+    "rules": "Clarify control of direct deals and third-party video tags. Check exclusivity, consent responsibilities and the notice period for replacing or removing the integration.",
+    "steps": [
+      "Audit current tags and identify the page templates to monetize.",
+      "Test the managed implementation on representative devices before rollout.",
+      "Assess session revenue, support issues and page speed against the prior setup."
+    ],
+    "policy": "https://help.freestar.com/"
+  },
+  {
+    "id": "snigel",
+    "name": "Snigel",
+    "category": "Publisher network",
+    "markets": "US CA GB IE AU DE NL",
+    "description": "Manage header bidding and ad layouts for websites with international readership.",
+    "pricing": "Revenue share",
+    "url": "https://snigel.com/",
+    "account": "Share the site URL, reader markets, current ad earnings and main technical constraints with publisher sales. Confirm suitability, implementation support and the fee basis in writing.",
+    "rules": "Review permitted demand partners, ad density and consent management before installing the wrapper. Establish who maintains seller records and addresses demand partner policy notices.",
+    "steps": [
+      "Agree on a baseline and define page types and test placements.",
+      "Check auction timing, consent behavior and layout movement in staging.",
+      "Review net revenue per thousand sessions and returning-reader performance."
+    ]
+  },
+  {
+    "id": "setupad",
+    "name": "Setupad",
+    "category": "Publisher network",
+    "markets": "LV LT EE PL DE FR ES GB US",
+    "description": "Run header bidding for European and international publisher display inventory.",
+    "pricing": "Revenue share / Platform fee",
+    "url": "https://setupad.com/",
+    "account": "Contact Setupad with domain ownership, monthly traffic, audience geography and the existing ad server. Ask which managed or self-service integration and commercial model applies.",
+    "rules": "Check who holds each demand contract, which costs are deducted from reported revenue and how consent is shared. Verify that ad refresh settings comply with each buyer's requirements.",
+    "steps": [
+      "Select the integration model and review the publisher seller entries.",
+      "Map ad slots, set auction timeouts and verify fallback behavior.",
+      "Compare net earnings and viewability by placement before expanding coverage."
+    ]
+  }
+]
