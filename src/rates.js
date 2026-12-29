@@ -116,18 +116,23 @@ export const datasets = sources.flatMap(([groups, category, feed]) =>
   })),
 )
 export const updates = checks
+// A link identifies the offer, not its position or the current price.
+export function rateKey(row) {
+  const scope = [row.market, row.industry, row.metric, row.format, row.currency]
+  return row.id + '-' + normalize(scope.join(' ')).replaceAll(' ', '-')
+}
 const records = datasets.flatMap(({ rows, ...group }) =>
-  rows.map((r, index) => {
-    const value = { ...group, ...r, key: group.id + '-' + index, region: regionOf(r.market) }
+  rows.map((r) => {
+    const value = { ...group, ...r, region: regionOf(r.market) }
     if (r.metric === 'Commission') delete value.currency
-    const aliases = { GB: 'UK Britain', US: 'USA America', AE: 'UAE', KR: 'Korea', TR: 'Turkey' }
     return {
       ...value,
+      key: rateKey(value),
       keywords: normalize(
         [
           r.market,
           marketName(r.market),
-          aliases[r.market],
+          value.category,
           value.channel,
           value.industry,
           value.format,
@@ -142,7 +147,23 @@ const records = datasets.flatMap(({ rows, ...group }) =>
 // Start the unfiltered list with one example of each kind of price.
 const first = types.map((kind) => records.find((r) => r.category === kind)).filter(Boolean)
 export const rates = [...first, ...records.filter((r) => !first.includes(r))]
-export const marketCount = new Set(rates.map((r) => r.market).filter(singleMarket)).size
+const markets = new Set(rates.map((r) => r.market).filter(singleMarket))
+export const marketCount = markets.size
+const marketTerms = new Map([
+  ...Array.from(markets, (market) => [market.toLowerCase(), market]),
+  ...Array.from(markets, (market) => [normalize(marketName(market)), market]),
+  ['uk', 'GB'],
+  ['britain', 'GB'],
+  ['usa', 'US'],
+  ['america', 'US'],
+  ['uae', 'AE'],
+  ['korea', 'KR'],
+  ['turkey', 'TR'],
+])
+const marketNames = new RegExp(
+  '\\b(' + [...marketTerms.keys()].filter((word) => word.includes(' ')).join('|') + ')\\b',
+  'g',
+)
 export const channelCount = new Set(rates.map((r) => r.channel)).size
 export const fields = [
   'category',
@@ -158,19 +179,40 @@ export const blank = Object.fromEntries(fields.map((k) => [k, '']))
 export function rateFilters(query) {
   return Object.fromEntries(fields.map((k) => [k, (query.get(k) || '').slice(0, 180)]))
 }
-export function ratePath(filters) {
+export function ratePath(filters, key) {
   const query = new URLSearchParams()
   for (const k of fields) if (filters[k]) query.set(k, filters[k])
+  if (key) query.set('rate', key)
   return '/tools/rates/' + (query.size ? '?' + query : '')
 }
 export function filterRates(list, filters, skip) {
   const active = Object.entries(filters).filter(([k, v]) => v && k !== 'q' && k !== skip)
-  const words = normalize(filters.q || '')
+  const search = (filters.q || '')
+    .replace(/\s+in\s+/g, ' ')
+    .replace(/\b([a-z])\.([a-z])\b/gi, '$1$2')
+  const words = normalize(search)
+    .replace(marketNames, (term) => marketTerms.get(term).toLowerCase())
     .split(' ')
     .filter(Boolean)
-  return list.filter(
-    (r) => active.every(([k, v]) => r[k] === v) && words.every((word) => r.keywords.includes(word)),
-  )
+  const tests = words.map((word) => {
+    const market = marketTerms.get(word)
+    if (market) return (r) => r.market === market
+    if (word.length === 2) return (r) => (' ' + r.keywords + ' ').includes(' ' + word + ' ')
+    return (r) => r.keywords.includes(word)
+  })
+  return list.filter((r) => active.every(([k, v]) => r[k] === v) && tests.every((test) => test(r)))
+}
+export function marketPeers(row) {
+  if (!singleMarket(row.market) || row.category === 'Affiliates') return []
+  const dimensions = ['id', 'channel', 'industry', 'format', 'metric', 'currency', 'period', 'stat']
+  return rates
+    .filter(
+      (r) =>
+        singleMarket(r.market) &&
+        r.market !== row.market &&
+        dimensions.every((key) => r[key] === row[key]),
+    )
+    .sort((a, b) => marketName(a.market).localeCompare(marketName(b.market), 'en'))
 }
 export function facetOptions(filters, key) {
   const selected = filters[key]
@@ -236,6 +278,7 @@ export function rateRows(list = rates) {
     evidence: r.table || '',
     additional_table: r.extra || '',
     dataset: r.id,
+    rate_id: r.key,
     refresh: r.feed ? 'Feed' : 'Editorial',
     feed_checked: r.checked || '',
     credit: r.credit || '',

@@ -1,5 +1,6 @@
 import { parseSpots } from './ad-spots.mjs'
-import { readFile, writeFile, rename, rm } from 'node:fs/promises'
+import { mkdtemp, readFile, writeFile, rename, rm } from 'node:fs/promises'
+import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import assert from 'node:assert/strict'
 import { buildAdapty } from './adapty.mjs'
@@ -23,7 +24,7 @@ export const feeds = [
   {
     file: 'adapty',
     repo: 'adaptyteam/apple-ads-benchmarks',
-    path: 'data/2026',
+    // Resolve the branch tip because the license is outside the data directory.
     load: async (read, sha) => {
       const [csv, taxonomy, manifest, license] = await Promise.all(
         [
@@ -39,6 +40,7 @@ export const feeds = [
   {
     file: 'affiliate-feed',
     repo: source.repo,
+    branch: source.branch,
     path: source.path,
     load: async (read, sha) => parseAffiliates(await read(source.path), sha),
   },
@@ -47,6 +49,7 @@ export const feeds = [
 async function fetchPublic(url) {
   const response = await fetch(url, { redirect: 'error', signal: AbortSignal.timeout(30000) })
   if (!response.ok) throw new Error('Source HTTP ' + response.status + ' for ' + url)
+  if (!response.body) throw new Error('Empty source response for ' + url)
   const chunks = []
   let bytes = 0
   for await (const chunk of response.body) {
@@ -54,60 +57,123 @@ async function fetchPublic(url) {
     if (bytes > 8 * 1024 * 1024) throw new Error('Source too large')
     chunks.push(chunk)
   }
-  return Buffer.concat(chunks).toString('utf8')
+  if (!bytes) throw new Error('Empty source response for ' + url)
+  return new TextDecoder('utf-8', { fatal: true }).decode(Buffer.concat(chunks))
 }
-async function readJson(file, fallback) {
+
+const countRows = (groups) => groups.reduce((count, group) => count + group.rows.length, 0)
+async function readSnapshot(file, fallback) {
   try {
-    return JSON.parse(await readFile(file, 'utf8'))
+    const text = await readFile(file, 'utf8')
+    return { text, value: JSON.parse(text) }
   } catch (err) {
-    if (err.code === 'ENOENT') return fallback
+    if (err.code === 'ENOENT') return { text: null, value: fallback }
     throw err
   }
 }
+
+async function saveBatch(dir, updates) {
+  const stage = await mkdtemp(join(dir, '.refresh-'))
+  const files = []
+  const published = []
+  let keepBackups = false
+  try {
+    for (const { name, value, previous } of updates) {
+      const file = join(dir, name + '.json')
+      const temp = join(stage, name + '.new')
+      const backup = previous === null ? null : join(stage, name + '.previous')
+      await writeFile(temp, JSON.stringify(value, null, 2) + '\n')
+      if (backup) await writeFile(backup, previous)
+      files.push({ file, temp, backup })
+    }
+    for (const entry of files) {
+      await rename(entry.temp, entry.file)
+      published.push(entry)
+    }
+  } catch (error) {
+    const rollbackErrors = []
+    for (const { file, backup } of published.reverse()) {
+      try {
+        if (backup) await rename(backup, file)
+        else await rm(file, { force: true })
+      } catch (rollbackError) {
+        rollbackErrors.push(rollbackError)
+      }
+    }
+    if (rollbackErrors.length) {
+      keepBackups = true
+      throw new AggregateError(
+        [error, ...rollbackErrors],
+        'Refresh rollback failed. Backups: ' + stage,
+      )
+    }
+    throw error
+  } finally {
+    if (!keepBackups) await rm(stage, { recursive: true, force: true })
+  }
+}
+
 export async function refresh({
   dir = 'rates',
   get = fetchPublic,
   day = new Date().toISOString().slice(0, 10),
   inputs = feeds,
 } = {}) {
-  const status = await readJson(dir + '/checks.json', {})
-  const result = {}
+  assert.ok(Array.isArray(inputs) && inputs.length, 'No rate feeds configured')
+  assert.match(day, /^\d{4}-\d{2}-\d{2}$/)
+  assert.ok(
+    !Number.isNaN(Date.parse(day)) && new Date(day).toISOString().slice(0, 10) === day,
+    'Invalid check date',
+  )
+  const names = inputs.map(({ file }) => file)
+  assert.equal(names.length, new Set(names).size, 'Repeated rate feed')
+  for (const name of names) {
+    assert.match(name, /^[a-z0-9]+(?:-[a-z0-9]+)*$/)
+    assert.notEqual(name, 'checks', 'Reserved rate feed name')
+  }
+  const checks = await readSnapshot(join(dir, 'checks.json'), {})
+  const status = checks.value
+  assert.ok(status && typeof status === 'object' && !Array.isArray(status), 'Invalid source checks')
+  const updates = []
   // Resolve every download to one immutable source revision before validating.
   // Nothing is staged for publication when an upstream cannot be verified.
   for (const input of inputs) {
+    const previous = await readSnapshot(join(dir, input.file + '.json'), [])
+    if (Object.hasOwn(status, input.file)) {
+      const checkpoint = status[input.file]
+      assert.ok(
+        Number.isSafeInteger(checkpoint?.rows) && checkpoint.rows > 0,
+        'Invalid source check for ' + input.file,
+      )
+      validateRates(previous.value)
+      assert.equal(
+        countRows(previous.value),
+        checkpoint.rows,
+        'Previous row count differs from source check for ' + input.file,
+      )
+    }
+    const query = new URLSearchParams({ per_page: '1' })
+    if (input.branch) query.set('sha', input.branch)
+    if (input.path) query.set('path', input.path)
     const latest = JSON.parse(
-      await get(
-        'https://api.github.com/repos/' +
-          input.repo +
-          '/commits?per_page=1&path=' +
-          encodeURIComponent(input.path),
-      ),
+      await get('https://api.github.com/repos/' + input.repo + '/commits?' + query),
     )
-    const sha = latest[0]?.sha
-    assert.match(sha, /^[a-f0-9]{40}$/)
+    const sha = Array.isArray(latest) ? latest[0]?.sha : undefined
+    assert.ok(
+      typeof sha === 'string' && /^[a-f0-9]{40}$/.test(sha),
+      'Missing source revision for ' + input.repo,
+    )
     const raw = (path) =>
       get('https://raw.githubusercontent.com/' + input.repo + '/' + sha + '/' + path)
     const groups = await input.load(raw, sha, day)
-    const previous = await readJson(dir + '/' + input.file + '.json', [])
-    checkRefresh(previous, groups)
-    const count = groups.reduce((n, g) => n + g.rows.length, 0)
+    checkRefresh(previous.value, groups)
+    const count = countRows(groups)
     status[input.file] = { checked: day, revision: sha, repo: input.repo, rows: count }
-    result[input.file] = groups
-    console.log(input.file, count, sha)
+    updates.push({ name: input.file, value: groups, previous: previous.text })
   }
-  validateRates(Object.values(result).flat())
-  const prepared = []
-  try {
-    for (const [name, value] of Object.entries({ ...result, checks: status })) {
-      const file = dir + '/' + name + '.json'
-      const temp = file + '.' + process.pid + '.tmp'
-      prepared.push([temp, file])
-      await writeFile(temp, JSON.stringify(value, null, 2) + '\n')
-    }
-    for (const [temp, file] of prepared) await rename(temp, file)
-  } finally {
-    await Promise.all(prepared.map(([temp]) => rm(temp, { force: true })))
-  }
+  validateRates(updates.flatMap(({ value }) => value))
+  await saveBatch(dir, [...updates, { name: 'checks', value: status, previous: checks.text }])
+  for (const { name } of updates) console.log(name, status[name].rows, status[name].revision)
   return status
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await refresh()

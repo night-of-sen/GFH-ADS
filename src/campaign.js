@@ -1,5 +1,5 @@
 import { country, isAffiliate } from './catalog.js'
-import { currencies, decimals } from './metrics.js'
+import { currencies, decimals, plannedSpend } from './metrics.js'
 import { validateUrl } from './links.js'
 
 export function createPlan(item, form) {
@@ -8,6 +8,9 @@ export function createPlan(item, form) {
   if (!currencies.includes(currency)) throw new Error('Invalid currency.')
   const digits = decimals(currency)
   const affiliate = isAffiliate(item)
+  const spend = affiliate ? null : plannedSpend({ ...form, currency })
+  if (!affiliate && spend == null)
+    throw new RangeError('Check the daily budget, currency precision and number of days.')
   const medium =
     {
       Search: 'paid_search',
@@ -35,9 +38,7 @@ export function createPlan(item, form) {
       : {
           ['Daily budget (' + currency + ')']: Number(form.budget).toFixed(digits),
           Days: Number(form.days),
-          ['Planned spend (' + currency + ')']: (Number(form.budget) * Number(form.days)).toFixed(
-            digits,
-          ),
+          ['Planned spend (' + currency + ')']: spend.toFixed(digits),
         }),
     'Landing page': affiliate ? form.destination.trim() : url.href,
     'Creative notes': form.notes.trim(),

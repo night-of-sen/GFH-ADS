@@ -223,21 +223,24 @@
         "industry": "Productivity software",
         "metric": "Payout",
         "value": 8,
-        "detail": "Per eligible new Business Starter user. Direct online purchase and the first 90 days of paid service required. Up to 100 users per referred account and 200 per year."
+        "detail": "Per eligible new Business Starter user. Direct online purchase and the first 90 days of paid service required. Up to 100 users per referred account and 200 per year.",
+        "format": "Business Starter"
       },
       {
         "market": "US",
         "industry": "Productivity software",
         "metric": "Payout",
         "value": 15,
-        "detail": "Per eligible new Business Standard user. Direct online purchase and the first 90 days of paid service required. Up to 100 users per referred account and 200 per year."
+        "detail": "Per eligible new Business Standard user. Direct online purchase and the first 90 days of paid service required. Up to 100 users per referred account and 200 per year.",
+        "format": "Business Standard"
       },
       {
         "market": "US",
         "industry": "Productivity software",
         "metric": "Payout",
         "value": 23,
-        "detail": "Per eligible new Business Plus user. Direct online purchase and the first 90 days of paid service required. Up to 100 users per referred account and 200 per year."
+        "detail": "Per eligible new Business Plus user. Direct online purchase and the first 90 days of paid service required. Up to 100 users per referred account and 200 per year.",
+        "format": "Business Plus"
       }
     ],
     "currency": "USD"
@@ -995,7 +998,8 @@
         "metric": "Payout",
         "value": 20,
         "detail": "Core VPS. New customer’s first paid eligible product only. Orders cancelled in the first 30 days do not qualify.",
-        "high": 115
+        "high": 115,
+        "format": "Core VPS"
       },
       {
         "market": "Unspecified",
@@ -1003,7 +1007,8 @@
         "metric": "Payout",
         "value": 40,
         "detail": "Performance VPS. New customer’s first paid eligible product only. Orders cancelled in the first 30 days do not qualify.",
-        "high": 170
+        "high": 170,
+        "format": "Performance VPS"
       },
       {
         "market": "Unspecified",
@@ -1011,7 +1016,8 @@
         "metric": "Payout",
         "value": 40,
         "detail": "VDS. New customer’s first paid eligible product only. Orders cancelled in the first 30 days do not qualify.",
-        "high": 120
+        "high": 120,
+        "format": "VDS"
       },
       {
         "market": "Unspecified",
@@ -1019,7 +1025,8 @@
         "metric": "Payout",
         "value": 20,
         "detail": "Storage VPS. New customer’s first paid eligible product only. Orders cancelled in the first 30 days do not qualify.",
-        "high": 95
+        "high": 95,
+        "format": "Storage VPS"
       },
       {
         "market": "Unspecified",
@@ -1027,7 +1034,8 @@
         "metric": "Payout",
         "value": 95,
         "detail": "Dedicated Servers. New customer’s first paid eligible product only. Orders cancelled in the first 30 days do not qualify.",
-        "high": 250
+        "high": 250,
+        "format": "Dedicated Servers"
       }
     ],
     "currency": "EUR"
@@ -1315,28 +1323,32 @@
         "industry": "Web hosting",
         "metric": "Payout",
         "value": 14,
-        "detail": "One-time Gold or Platinum payout on an annual Webhosting Large v2 contract."
+        "detail": "One-time Gold or Platinum payout on an annual Webhosting Large v2 contract.",
+        "format": "Webhosting Large v2 · new contract"
       },
       {
         "market": "Unspecified",
         "industry": "Web hosting",
         "metric": "Payout",
         "value": 7,
-        "detail": "Platinum payout per annual renewal of Webhosting Large v2. Platinum qualification and maintenance rules apply."
+        "detail": "Platinum payout per annual renewal of Webhosting Large v2. Platinum qualification and maintenance rules apply.",
+        "format": "Webhosting Large v2 · renewal"
       },
       {
         "market": "Unspecified",
         "industry": "Domain registration",
         "metric": "Commission",
         "value": 40,
-        "detail": "One-time eligible domain contract commission."
+        "detail": "One-time eligible domain contract commission.",
+        "format": "Domain · new contract"
       },
       {
         "market": "Unspecified",
         "industry": "Domain registration",
         "metric": "Commission",
         "value": 15,
-        "detail": "Annual renewal commission on eligible referred domains for Platinum partners."
+        "detail": "Annual renewal commission on eligible referred domains for Platinum partners.",
+        "format": "Domain · renewal"
       }
     ],
     "currency": "EUR"
@@ -1544,14 +1556,16 @@
         "industry": "Freelance marketplace",
         "metric": "Commission",
         "value": 25,
-        "detail": "Marketplace rate for a new buyer’s first eligible order."
+        "detail": "Marketplace rate for a new buyer’s first eligible order.",
+        "format": "Marketplace · first order"
       },
       {
         "market": "Unspecified",
         "industry": "Freelance marketplace",
         "metric": "Commission",
         "value": 10,
-        "detail": "Marketplace rate for subsequent orders from the referred buyer over the next 12 months."
+        "detail": "Marketplace rate for subsequent orders from the referred buyer over the next 12 months.",
+        "format": "Marketplace · subsequent orders"
       },
       {
         "market": "Unspecified",
@@ -1559,14 +1573,16 @@
         "metric": "Payout",
         "value": 30,
         "detail": "One-time eligible first order through Logo Maker.",
-        "currency": "USD"
+        "currency": "USD",
+        "format": "Logo Maker · first order"
       },
       {
         "market": "Unspecified",
         "industry": "Logo design marketplace",
         "metric": "Commission",
         "value": 10,
-        "detail": "Logo Maker rate for the referred buyer’s subsequent purchases over the next 12 months."
+        "detail": "Logo Maker rate for the referred buyer’s subsequent purchases over the next 12 months.",
+        "format": "Logo Maker · subsequent orders"
       }
     ],
     "platform": "fiverr-affiliates"
@@ -2295,21 +2311,24 @@
         "industry": "Web hosting",
         "metric": "Payout",
         "value": 30,
-        "detail": "Per qualifying sale in a calendar month with 1 to 5 referrals. Referrals must stay beyond the 60-day guarantee. A custom rate applies from the 21st sale."
+        "detail": "Per qualifying sale in a calendar month with 1 to 5 referrals. Referrals must stay beyond the 60-day guarantee. A custom rate applies from the 21st sale.",
+        "format": "1–5 referrals per month"
       },
       {
         "market": "Unspecified",
         "industry": "Web hosting",
         "metric": "Payout",
         "value": 50,
-        "detail": "Per qualifying sale in a calendar month with 6 to 10 referrals. Referrals must stay beyond the 60-day guarantee. A custom rate applies from the 21st sale."
+        "detail": "Per qualifying sale in a calendar month with 6 to 10 referrals. Referrals must stay beyond the 60-day guarantee. A custom rate applies from the 21st sale.",
+        "format": "6–10 referrals per month"
       },
       {
         "market": "Unspecified",
         "industry": "Web hosting",
         "metric": "Payout",
         "value": 65,
-        "detail": "Per qualifying sale in a calendar month with 11 to 20 referrals. Referrals must stay beyond the 60-day guarantee. A custom rate applies from the 21st sale."
+        "detail": "Per qualifying sale in a calendar month with 11 to 20 referrals. Referrals must stay beyond the 60-day guarantee. A custom rate applies from the 21st sale.",
+        "format": "11–20 referrals per month"
       }
     ],
     "currency": "GBP"
@@ -4810,14 +4829,17 @@
         "industry": "Managed WordPress hosting",
         "metric": "Payout",
         "value": 100,
-        "detail": "One-time payment for a qualifying Lite hosting purchase."
+        "detail": "One-time payment for a qualifying Lite hosting purchase.",
+        "format": "Lite hosting"
       },
       {
         "market": "Unspecified",
         "industry": "Managed WordPress hosting",
         "metric": "Payout",
         "value": 200,
-        "detail": "Minimum payment for other qualifying new hosting purchases. The amount is the higher of $200 or the first month’s payment. A qualifying referral must remain in good standing for 62 days."
+        "detail": "Minimum payment for other qualifying new hosting purchases. The amount is the higher of $200 or the first month’s payment. A qualifying referral must remain in good standing for 62 days.",
+        "format": "Other qualifying hosting",
+        "stat": "Published minimum payout"
       }
     ],
     "platform": "wp-engine-affiliates",

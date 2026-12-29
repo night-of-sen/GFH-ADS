@@ -120,7 +120,8 @@ export function checksFor(item, goal) {
 }
 
 function CheckForm({ draft, channel, campaigns, plan }) {
-  const [item, setItem] = useState(channel)
+  const [selected, setItem] = useState(channel)
+  const item = draft ? channel : selected
   const [manual, setManual] = useState({})
   const [goal, setGoal] = useState('Sales')
   const affiliate = isAffiliate(item)

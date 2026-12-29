@@ -1,0 +1,71 @@
+import assert from 'node:assert/strict'
+import { readFileSync, statSync } from 'node:fs'
+import Papa from 'papaparse'
+import { paths, site } from '../node_modules/.ssr/render.js'
+import { rates, rateRows } from '../src/rates.js'
+
+const read = (path) => readFileSync('dist' + path, 'utf8')
+const routes = new Set(paths)
+assert.equal(routes.size, paths.length, 'Duplicate site path')
+const sitemap = [...read('/sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])
+assert.deepEqual(
+  sitemap,
+  paths.filter((path) => path !== '/saved/').map((path) => site + path),
+)
+
+const linked = new Set()
+for (const path of [...paths, '/404/']) {
+  const html = read(path + 'index.html')
+  assert.ok(html.includes('data-route="' + path + '"'), 'Missing route for ' + path)
+  assert.ok(/<main\b[^>]*>[\s\S]+?<\/main>/.test(html), 'Missing content at ' + path)
+  assert.ok(/<h1\b[^>]*>.+?<\/h1>/.test(html), 'Missing title at ' + path)
+  if (path === '/saved/' || path === '/404/') {
+    assert.ok(html.includes('name="robots" content="noindex"'), path)
+  } else {
+    assert.ok(html.includes('rel="canonical" href="' + site + path + '"'), path)
+  }
+  for (const [, href] of html.matchAll(/\b(?:href|src)="(\/[^"]*)"/g)) {
+    const target = href.split(/[?#]/)[0]
+    if (linked.has(target)) continue
+    if (target.endsWith('/'))
+      assert.ok(routes.has(target), 'Broken link on ' + path + ' to ' + target)
+    else assert.ok(statSync('dist' + target).isFile(), 'Missing asset ' + target)
+    linked.add(target)
+  }
+}
+assert.equal(read('/404.html'), read('/404/index.html'))
+const entry = [...read('/index.html').matchAll(/(?:href|src)="(\/assets\/[^"]+\.js)"/g)].map(
+  (m) => m[1],
+)
+assert.ok(entry.length > 0)
+assert.ok(
+  !entry.some((path) => /\/(?:rates|benchmarks|RateExplorer|BenchmarkExplorer)-/.test(path)),
+  'The directory should not eagerly fetch price data',
+)
+const bytes = entry.reduce((sum, path) => sum + statSync('dist' + path).size, 0)
+
+const { data, errors } = Papa.parse(read('/tools/rates/rates.csv'), { header: true })
+assert.deepEqual(errors, [])
+assert.equal(data.length, rates.length)
+assert.equal(new Set(data.map((r) => r.rate_id)).size, rates.length, 'Ambiguous rate links')
+for (const [index, row] of rateRows().entries()) {
+  for (const key of ['rate_id', 'value', 'unit', 'period', 'source', 'publisher', 'license']) {
+    assert.equal(data[index][key], String(row[key]), 'Export mismatch for ' + row.rate_id)
+  }
+}
+const { datasets } = JSON.parse(read('/tools/rates/index.json'))
+assert.equal(
+  datasets.reduce((n, g) => n + g.rows.length, 0),
+  rates.length,
+)
+console.log(
+  'Verified ' +
+    paths.length +
+    ' routes plus 404, ' +
+    linked.size +
+    ' internal targets and ' +
+    data.length +
+    ' exported rates. Initial directory JS is ' +
+    bytes +
+    ' bytes.',
+)

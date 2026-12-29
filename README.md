@@ -14,6 +14,10 @@ npm run dev
 
 For a production build, run `npm run build` and verify it with `npm run preview`. The build generates icons, license notices, page HTML, a sitemap, a 404 document and the reports feed. To host at the designated subdomain, serve the contents of `dist/` from its web root. All asset and directory URLs start at the root.
 
+Each tool has a loader in `src/Tools.jsx`. The HTML generator and the browser use the same loader for each path. During development and builds, `scripts/assets.mjs` generates a small link index for channel profiles. Restart the dev server to regenerate that index after changing source data. Keep the full price tables out of directory imports.
+
+The build checks rendered routes, internal targets, the sitemap, indexing tags and price exports. After a build, run `npx playwright install --only-shell chromium` once and `npm run test:browser` to check all tool routes, country comparisons, deep links and recovery from failed script downloads. Set `CHROMIUM_PATH` to an existing Chromium executable to skip the browser download. The checks run in GitHub Actions on pull requests, pushes to main and scheduled rate refreshes.
+
 ## Campaign workflow
 
 1. Use `/tools/match/` to compare up to three profiles for one target country and objective. The criteria in `src/match.js` are editorial heuristics. Market examples do not establish account eligibility.
@@ -27,6 +31,8 @@ For a production build, run `npm run build` and verify it with `npm run preview`
 ## Data and maintenance
 
 The campaign and order CSV tools process data in memory. Do not include customer details or credentials. Saved briefs use `gfh-campaigns-v1` and bookmarks use `gfh-bookmarks`. Local storage is specific to the browser and origin. Clearing site data removes these records. Imported reports are not saved.
+
+If a different tab has already saved edits to a brief, review the latest version or save your changes as a new brief. The check detects stale drafts but browser storage cannot guarantee atomic simultaneous writes. Review the selected click metric when importing platform exports. Where Meta provides both link clicks and all clicks, the audit uses link clicks.
 
 The five `data-*.json` files contain channel profiles. Update `guides.json` and `reports.json` for editorial pages. Rebuild to refresh `/reports/index.json`. The feed has no automatic connection to a private chat. Keep unique slugs, valid country codes and working official links. Tests check schema and internal references. Reconfirm provider terms and market eligibility separately.
 
@@ -45,6 +51,8 @@ Selected data from [Ivitskiy Ads Lab, Google Ads Benchmarks 2026](https://ivitsk
 ## Global ad costs and commissions
 
 Open `/tools/rates/` to filter by category, region, market, industry, channel, pricing unit and placement. The page exports the current selection. The production build creates the full `/tools/rates/rates.csv` and `/tools/rates/index.json` with source records and feed metadata. The older industry explorer remains at `/tools/benchmarks/`. Its monetary observations are also included in the global table. Count each price once across both views.
+
+Selecting a row adds its `rate_id` to the address as `?rate=...`. The link follows the offer across price corrections and row reordering. A retired offer triggers a warning. Keep dataset IDs stable for corrections and use a new ID for a new edition. Distinguish tiers in each row's `format`. Local ad prices can be compared across countries only within the same dataset, channel, industry, format, unit, currency, period and statistic. Quantities entered in the calculator stay out of the URL.
 
 - Prices retain their original currency. Commission percentages apply to eligible sales for a single commission period. Payouts use qualifying events. Confirm order approval, refunds, tiers, caps and settlement windows with the operator.
 - Country filtering includes only that exact market. Geographic bundles, global totals and unknown markets stay separate. The region selector uses editorial country groupings. For a published bundle, choose **Regions & pooled markets** and its exact market name.
@@ -73,6 +81,6 @@ The refresh command checks four public feeds. It needs network access to api.git
 
 The editorial program data also includes selected, reformatted observations from [OpenAffiliate by Affitor](https://github.com/Affitor/open-affiliate), which declares MIT in its README. Keep each program’s public evidence, verification dates, credits and terms when redistributing data.
 
-`rates/checks.json` records successful checks. Source errors, incompatible schemas, a drop of more than 10% in a feed’s row count or a change beyond fourfold in a matched rate stop the refresh before the batch is written. Investigate the failed input, then rerun the checks. Tests and the production build must pass before CI commits updated snapshots.
+`rates/checks.json` records successful checks. The refresh stops for invalid snapshots, missing datasets, currency changes, loss of more than 10% of prior observations or a change beyond fourfold in either bound of a matched rate. A caught file replacement failure triggers rollback from staged backups. After an abrupt interruption, check the working tree against the last verified commit before retrying. Tests and the production build must pass before CI commits updated snapshots.
 
 `.github/workflows/refresh-rates.yml` runs Mondays at 04:27 UTC and supports a manual run from the default branch. Scheduling begins when this workflow is on the repository’s default branch with GitHub Actions enabled. The workflow needs permission to commit the generated JSON files. Branch protection may require a review-based release process. Each successful build saves the complete web root as the **GlobalFactHub-Ads** artifact. The published site changes when the new build is deployed. A standalone HTML download or manually uploaded ZIP remains a snapshot.

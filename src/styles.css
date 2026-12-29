@@ -87,7 +87,8 @@ h1 {
   line-height: 1.09;
   color: var(--ink);
 }
-h2 {
+h2,
+.toolbar h1 {
   font-size: 25px;
   letter-spacing: -0.035em;
   font-weight: 650;
@@ -431,7 +432,7 @@ h1 em {
 .card-bottom,
 .pagination,
 .active-filters,
-.toolbar h2 {
+.toolbar :is(h1, h2) {
   display: flex;
   align-items: center;
 }
@@ -440,7 +441,7 @@ h1 em {
   gap: 18px;
   margin-bottom: 23px;
 }
-.toolbar h2 {
+.toolbar :is(h1, h2) {
   gap: 11px;
 }
 .count {
@@ -1441,7 +1442,8 @@ dialog::backdrop {
   .directory {
     padding-top: 24px;
   }
-  h2 {
+  h2,
+  .toolbar h1 {
     font-size: 23px;
   }
   .controls {

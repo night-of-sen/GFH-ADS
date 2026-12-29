@@ -13,8 +13,10 @@ export default function Planner({ initial, defaults = {}, draftId, save, close }
   const [message, setMessage] = useState('')
   const [error, setError] = useState('')
   const [currency, setCurrency] = useState(defaults.currency || 'USD')
+  const [market, setMarket] = useState(defaults.country || initial.codes[0])
   const [fields, setFields] = useState(null)
   const [savedId, setSavedId] = useState(draftId)
+  const original = useRef(draftId ? { channel: initial.id, fields: defaults } : null)
   const [justSaved, setJustSaved] = useState(false)
   const step = 10 ** -decimals(currency)
   const affiliate = isAffiliate(item)
@@ -36,8 +38,12 @@ export default function Planner({ initial, defaults = {}, draftId, save, close }
       setJustSaved(false)
       setError('')
       dialog.current.scrollTop = 0
-    } catch {
-      setError('Enter a valid HTTP or HTTPS landing page URL without login details.')
+    } catch (error) {
+      setError(
+        error instanceof RangeError
+          ? error.message
+          : 'Enter a valid HTTP or HTTPS landing page URL without login details.',
+      )
     }
   }
   async function copy(linkOnly = false) {
@@ -101,7 +107,15 @@ export default function Planner({ initial, defaults = {}, draftId, save, close }
           <div className="pair">
             <label>
               Market
-              <select name="country" key={item.id} defaultValue={defaults.country}>
+              <select
+                name="country"
+                required
+                value={item.codes.includes(market) ? market : ''}
+                onChange={(e) => setMarket(e.target.value)}
+              >
+                {!item.codes.includes(market) && (
+                  <option value="">Choose a supported market</option>
+                )}
                 {item.codes.map((code) => (
                   <option key={code} value={code}>
                     {country(code)}
@@ -239,11 +253,18 @@ export default function Planner({ initial, defaults = {}, draftId, save, close }
               <button
                 className="outline wide"
                 onClick={() => {
-                  const key = save(savedId, item.id, fields)
+                  const key = save(savedId, item.id, fields, original.current)
                   if (key) {
+                    original.current = { channel: item.id, fields }
                     setSavedId(key)
                     setJustSaved(true)
                     setMessage('Saved on this device.')
+                  } else if (key === false) {
+                    original.current = null
+                    setSavedId(null)
+                    setMessage(
+                      'This brief changed or was deleted in another tab. Your edits are still here. Save again to create a separate brief.',
+                    )
                   } else setMessage('Unable to save on this device. Download a CSV instead.')
                 }}
               >

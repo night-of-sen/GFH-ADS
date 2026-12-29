@@ -281,8 +281,9 @@ function Model({ initial, plan, reference }) {
           <section className="panel wk-pane">
             <h2>Review assumptions</h2>
             <p role="alert">
-              Complete all fields. Use 1–365 whole days, a positive daily budget up to 100,000,000
-              and positive costs, value and margin. Keep percentages between 0 and 100.
+              Complete all fields. Use 1–365 whole days and a positive daily budget up to
+              100,000,000 {currency} with at most {digits} decimal places. Use positive costs, value
+              and margin. Keep percentages between 0 and 100.
             </p>
           </section>
         )}
@@ -296,7 +297,7 @@ function Model({ initial, plan, reference }) {
           </p>
           <button
             className="primary"
-            disabled={!result || Number(budget) !== Number((+budget).toFixed(digits))}
+            disabled={!result}
             onClick={() =>
               plan(item, {
                 currency,
@@ -316,9 +317,6 @@ function Model({ initial, plan, reference }) {
           >
             Create campaign brief
           </button>
-          {result && Number(budget) !== Number((+budget).toFixed(digits)) && (
-            <p role="alert">Use at most {digits} decimal places for the daily budget.</p>
-          )}
         </section>
       </div>
     </div>

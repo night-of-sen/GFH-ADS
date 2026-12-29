@@ -31,7 +31,10 @@ export const paths = [
     ...collections[section].entries.map((item) => '/' + section + '/' + item.id + '/'),
   ]),
 ]
+const validPaths = new Set(paths)
 export function pageInfo(path) {
+  if (!validPaths.has(path))
+    return { title: 'Page not found', description: 'Return to the directory.', missing: true }
   const [section, id] = path.split('/').filter(Boolean)
   const collection = collections[section]
   if (toolPages[path]) return { ...toolPages[path], tool: true }
@@ -58,7 +61,7 @@ export function pageInfo(path) {
 }
 
 const storageKey = 'gfh-bookmarks'
-export default function App({ path }) {
+export default function App({ path, Page }) {
   const [saved, setSaved] = useState([])
   const [planning, setPlanning] = useState(null)
   const campaigns = useCampaigns()
@@ -119,7 +122,7 @@ export default function App({ path }) {
       {section && !entry && <Collection section={section} />}
       {entry && <Article entry={entry} section={section} />}
       {item && <Profile item={item} saved={saved} toggle={toggle} plan={plan} />}
-      {tool && <Tools {...{ path, saved, toggle, plan, campaigns }} />}
+      {tool && <Tools {...{ Page, path, saved, toggle, plan, campaigns }} />}
       {planning && (
         <Planner
           initial={planning.channel}

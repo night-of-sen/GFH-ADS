@@ -84,13 +84,18 @@ export function parseReconciliationCsv(text, source, currency) {
     throw new Error('Use a CSV up to 1 MiB.')
   }
 
-  const { data, errors } = Papa.parse(text, {
+  // Papa's preview limit counts blank lines before removing them. Count complete
+  // CSV records instead so a valid file cannot silently lose its last orders.
+  const data = []
+  Papa.parse(text, {
     delimiter: ',',
-    skipEmptyLines: 'greedy',
-    preview: MAX_CSV_ROWS + 2,
+    step({ data: record, errors }) {
+      if (errors.length) throw new Error('Check the CSV for unclosed quotes or invalid formatting.')
+      if (record.every((field) => !field.trim())) return
+      if (data.length > MAX_CSV_ROWS) throw new Error('Use up to 10,000 data rows per CSV.')
+      data.push(record)
+    },
   })
-  if (errors.length) throw new Error('Check the CSV for unclosed quotes or invalid formatting.')
-  if (data.length > MAX_CSV_ROWS + 1) throw new Error('Use up to 10,000 data rows per CSV.')
 
   const [header = [], ...records] = data
   const columns = header.map((value) => value.trim().toLowerCase())

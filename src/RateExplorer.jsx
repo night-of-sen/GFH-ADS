@@ -17,6 +17,7 @@ import {
   facetOptions,
   filterRates,
   marketName,
+  marketPeers,
   marketCount,
   channelCount,
   quote,
@@ -121,6 +122,9 @@ function PriceCalculator({ row }) {
         : '100',
   )
   const estimate = quote(row, qty)
+  const [comparison, compare] = useState('')
+  const peers = marketPeers(row)
+  const other = peers.find((r) => r.market === comparison)
   const caption = share
     ? 'Eligible sales value'
     : row.metric === 'Payout'
@@ -159,6 +163,32 @@ function PriceCalculator({ row }) {
                 ? 'Illustration at the bid floor. Actual clearing prices and delivery vary.'
                 : 'Estimate at the selected rate before taxes, discounts and campaign minimums.'}
       </p>
+      {peers.length > 0 && (
+        <>
+          <label>
+            Compare with another market
+            <select value={comparison} onChange={(event) => compare(event.target.value)}>
+              <option value="">Choose a market</option>
+              {peers.map((r) => (
+                <option key={r.key} value={r.market}>
+                  {marketName(r.market)}
+                </option>
+              ))}
+            </select>
+          </label>
+          {other && (
+            <div role="status">
+              <p>
+                {marketName(other.market)} · {rateLabel(other)} {other.metric}
+              </p>
+              {estimate && <div className="rate-answer">{rateLabel(quote(other, qty))}</div>}
+              <p className="wk-note">
+                Same quantity, study, period and pricing basis as {marketName(row.market)}.
+              </p>
+            </div>
+          )}
+        </>
+      )}
     </div>
   )
 }
@@ -304,29 +334,28 @@ function Method() {
 
 function Explorer({ query }) {
   const [filters, set] = useState(() => rateFilters(query))
-  const [page, setPage] = useState(0)
-  const [selected, select] = useState(null)
+  const [selected, select] = useState(() => query.get('rate'))
   const top = useRef(null)
   const card = useRef(null)
   const matches = filterRates(rates, filters)
+  const index = selected ? matches.findIndex((r) => r.key === selected) : 0
+  const page = Math.floor(Math.max(0, index) / pageSize)
   const rows = matches.slice(page * pageSize, (page + 1) * pageSize)
   const countries = localCount(matches)
-  const row = rows.find((r) => r.key === selected) || rows[0]
-  function change(next) {
+  const row = matches[index] || rows[0]
+  function change(next, key = null) {
     set(next)
-    select(null)
-    setPage(0)
-    const path = ratePath(next)
+    select(key)
+    const path = ratePath(next, key)
     if (location.pathname.startsWith('/tools/rates/')) history.replaceState(null, '', path)
     else if (location.hash.startsWith('#/')) history.replaceState(null, '', '#' + path)
   }
   function move(n) {
-    select(null)
-    setPage(n)
+    change(filters, matches[n * pageSize].key)
     top.current.scrollIntoView({ block: 'start' })
   }
   function show(r) {
-    select(r.key)
+    change(filters, r.key)
     if (matchMedia('(max-width: 900px)').matches)
       requestAnimationFrame(() => {
         card.current.focus({ preventScroll: true })
@@ -336,6 +365,12 @@ function Explorer({ query }) {
   return (
     <div className="rate-page">
       <Filters filters={filters} change={change} />
+      {index === -1 && (
+        <p className="wk-warning" role="alert">
+          The linked rate is unavailable with these filters.
+          {row && ' Showing the first match instead.'}
+        </p>
+      )}
       <div ref={top} className="rate-list-top wk-row">
         <h2 aria-live="polite">
           {number(matches.length)} {matches.length === 1 ? 'rate' : 'rates'}{' '}

@@ -29,13 +29,8 @@ jobs:
       - run: npm run rates:refresh
       - run: npm test
       - run: npm run build
-      - name: Save the verified web root
-        uses: actions/upload-artifact@v4
-        with:
-          name: GlobalFactHub-Ads
-          path: dist/
-          if-no-files-found: error
-          retention-days: 21
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: npm run test:browser
       - name: Commit only checked public data
         env:
           GH_TOKEN: ${{ github.token }}
@@ -47,3 +42,10 @@ jobs:
           git commit -m "Refresh verified ad rates and source check dates"
           gh auth setup-git
           git push origin HEAD:"$GITHUB_REF_NAME"
+      - name: Save the verified web root
+        uses: actions/upload-artifact@v4
+        with:
+          name: GlobalFactHub-Ads
+          path: dist/
+          if-no-files-found: error
+          retention-days: 21

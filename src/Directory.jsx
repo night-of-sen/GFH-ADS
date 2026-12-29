@@ -109,6 +109,7 @@ function pageLinks(current, total) {
 export default function Directory({ path, saved, toggle }) {
   const { heading, accent, summary, title, shortcuts, include } = directories[path]
   const favorites = path === '/saved/'
+  const DirectoryTitle = favorites ? 'h1' : 'h2'
   const items = favorites
     ? catalog.filter((i) => saved.includes(i.id))
     : include
@@ -241,12 +242,12 @@ export default function Directory({ path, saved, toggle }) {
         aria-label={pages ? `${title}, page ${page} of ${pages}` : title}
       >
         <div className="toolbar">
-          <h2>
+          <DirectoryTitle>
             {active ? 'Results' : title}{' '}
             <span className="count" aria-live="polite">
               {results.length}
             </span>
-          </h2>
+          </DirectoryTitle>
           {!!items.length && (
             <div className="controls">
               <Filter

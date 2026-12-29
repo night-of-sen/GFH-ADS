@@ -3,6 +3,23 @@ import * as simple from 'simple-icons'
 import { mkdirSync, copyFileSync, writeFileSync, readFileSync } from 'node:fs'
 import { catalog, marketsOf } from '../src/catalog.js'
 
+import { studies } from '../src/benchmarks.js'
+import { marketCount, rates, ratePath } from '../src/rates.js'
+
+// Channel pages need only links and totals, not the full historical data tables.
+const rateLinks = {}
+const benchmarks = {}
+for (const r of rates) {
+  if (r.platform && !r.benchmark) rateLinks[r.platform] ??= ratePath({ channel: r.channel })
+}
+for (const { id, network, platforms } of studies) {
+  for (const platform of platforms) benchmarks[platform] ??= { id, network }
+}
+writeFileSync(
+  'src/referenceIndex.json',
+  JSON.stringify({ rateLinks, benchmarks, marketCount, studyCount: studies.length }),
+)
+
 const dir = 'public/art'
 mkdirSync(dir, { recursive: true })
 for (const code of marketsOf(catalog)) {

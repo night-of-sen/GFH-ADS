@@ -425,12 +425,14 @@ function AuditForm({ draft, benchmark }) {
             <p>
               Import replaces all rows. Use UTF-8 or UTF-16LE CSV or TSV up to 2 MB and {maxRows}{' '}
               rows. English Google Ads and Meta headings such as Campaign name, Cost, Amount spent
-              (USD), Impr., Link clicks, Results and Conv. value are recognized. Use decimal points
-              and quote numbers containing commas.
+              (USD), Impr., Link clicks, Results and Conv. value are recognized. When a Meta report
+              includes both Link clicks and Clicks (all), the audit uses Link clicks. Use decimal
+              points and quote numbers containing commas.
             </p>
             <code>Campaign,Channel,Spend,Impressions,Clicks,Conversions,Revenue</code>
             <p>
-              Exclude overlapping totals and use one conversion definition. Currency labels do not
+              Exclude overlapping totals and use one conversion definition. Use a three-letter
+              currency code for ambiguous symbols such as $ or ¥ in headings. Currency labels do not
               convert amounts. Files stay in this browser.
             </p>
           </details>

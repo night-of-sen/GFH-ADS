@@ -6,3 +6,4 @@ dist/
 *.zip
 public/art/
 src/logos.json
+src/referenceIndex.json

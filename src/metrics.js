@@ -9,25 +9,33 @@ export function decimals(code) {
     .maximumFractionDigits
 }
 
+// Daily budgets must be payable in whole minor units. CPC is an average and can
+// legitimately be more precise than the billing currency.
+export function plannedSpend({ currency, budget, days }) {
+  if (!currencies.includes(currency) || !Number.isInteger(+days) || +days < 1 || +days > 365)
+    return null
+  const scale = 10 ** decimals(currency)
+  const units = Math.round(+budget * scale)
+  if (units < 1 || +budget > 100000000 || units / scale !== +budget) return null
+  return (units * +days) / scale
+}
+
 export function forecast(f) {
   const affiliate = f.mode === 'affiliate'
   const leads = f.mode === 'leads'
+  const spend = plannedSpend(f)
   const valid = (v, low, high) =>
     String(v ?? '').trim() !== '' && Number.isFinite(Number(v)) && +v >= low && +v <= high
   if (
     !['sales', 'leads', 'affiliate'].includes(f.mode) ||
-    !currencies.includes(f.currency) ||
-    !valid(f.budget, 10 ** -decimals(f.currency), 100000000) ||
-    !valid(f.days, 1, 365) ||
-    !Number.isInteger(+f.days) ||
+    spend == null ||
     !valid(f.cpc, 0.0001, 1000000) ||
     !valid(f.rate, 0, 100) ||
-    !valid(f.value, 0.01, 1e9) ||
+    !valid(f.value, Math.min(0.01, 10 ** -decimals(f.currency)), 1e9) ||
     (!affiliate && !valid(f.margin, 0.01, 100)) ||
     ((leads || affiliate) && !valid(f.success, 0, 100))
   )
     return null
-  const spend = +f.budget * +f.days
   const clicks = spend / +f.cpc
   const actionValue = +f.value * (affiliate || leads ? +f.success / 100 : 1)
   const contribution = actionValue * (affiliate ? 1 : +f.margin / 100)

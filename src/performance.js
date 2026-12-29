@@ -1,5 +1,5 @@
 import Papa from 'papaparse'
-import { currencies } from './metrics.js'
+import { currencies, decimals } from './metrics.js'
 
 export const maxRows = 2000
 export const fields = {
@@ -30,6 +30,14 @@ const headers = {
   currency: ['currency', 'currency code', 'account currency'],
 }
 
+const symbols = {
+  '€': ['EUR'],
+  '£': ['GBP'],
+  '₹': ['INR'],
+  '¥': ['JPY', 'CNY'],
+  $: ['USD', 'AUD', 'CAD', 'NZD', 'MXN', 'SGD', 'HKD', 'TWD', 'ARS', 'CLP', 'COP'],
+}
+const currencySuffix = /\(([a-z]{3})\)\s*$/i
 const normalize = (value) =>
   value
     .toLowerCase()
@@ -53,7 +61,11 @@ export function importCampaigns(text) {
   const parsed = Papa.parse(lines.slice(start).join('\n'), { delimiter, skipEmptyLines: 'greedy' })
   if (parsed.errors.length) throw new Error('Check CSV quotes and delimiters, then import again.')
   const [labels, ...records] = parsed.data
-  const names = labels.map((label) => normalize(label.replace(/\([a-z]{3}\)\s*$/i, '')))
+  const names = labels.map((label) => {
+    // Meta's "Clicks (all)" and "Link clicks" have different denominators.
+    const base = normalize(label.replace(currencySuffix, ''))
+    return headers.spend.includes(base) || headers.revenue.includes(base) ? base : normalize(label)
+  })
   const index = {}
   for (const [key, aliases] of Object.entries(headers)) {
     index[key] = aliases.map((alias) => names.indexOf(alias)).find((position) => position >= 0)
@@ -62,14 +74,28 @@ export function importCampaigns(text) {
   if (names.filter((name) => headers.spend.includes(name)).length > 1) {
     throw new Error('Use a single spend column per row.')
   }
+  for (const key of ['impressions', 'clicks', 'conversions', 'revenue']) {
+    const position = index[key]
+    if (position != null && names.lastIndexOf(names[position]) !== position) {
+      throw new Error(`Use a single ${fields[key]} column. Check for duplicate headings.`)
+    }
+  }
 
   const detectedCurrencies = new Set()
+  const currencyColumns = names.flatMap((name, i) => (headers.currency.includes(name) ? [i] : []))
+  const headingSymbols = []
   const notes = []
   const rows = []
   let excluded = 0
   for (const key of ['spend', 'revenue']) {
-    const code = labels[index[key]]?.match(/\(([a-z]{3})\)\s*$/i)?.[1]
+    const heading = labels[index[key]]
+    if (!heading) continue
+    const code = heading.match(currencySuffix)?.[1]
     if (code) detectedCurrencies.add(code.toUpperCase())
+    for (const symbol of heading.match(/\p{Sc}/gu) || []) {
+      headingSymbols.push(symbol)
+      if (symbols[symbol]?.length === 1) detectedCurrencies.add(symbols[symbol][0])
+    }
   }
   for (const [i, record] of records.entries()) {
     const values = record.map((value) => value.trim())
@@ -83,8 +109,9 @@ export function importCampaigns(text) {
         `CSV row ${i + start + 2} has a different number of columns. Quote fields containing commas.`,
       )
     }
-    const currency = values[index.currency]
-    if (currency) detectedCurrencies.add(currency.toUpperCase())
+    for (const column of currencyColumns) {
+      if (values[column]) detectedCurrencies.add(values[column].toUpperCase())
+    }
     const row = {}
     for (const key of Object.keys(fields)) {
       const value = values[index[key]] || ''
@@ -99,6 +126,8 @@ export function importCampaigns(text) {
   const [currency] = detectedCurrencies
   if (currency && !currencies.includes(currency))
     throw new Error('Convert values to a supported report currency first.')
+  if (headingSymbols.some((symbol) => !symbols[symbol]?.includes(currency)))
+    throw new Error('Use a matching three-letter currency code in the spend and revenue headings.')
   if (excluded) notes.push(`Skipped ${excluded} total row(s).`)
   if (names[index.conversions] === 'results')
     notes.push('Results count as conversions. Check they all measure the same action.')
@@ -112,11 +141,17 @@ export function importCampaigns(text) {
 function readNumber(
   raw,
   label,
-  { required = false, integer = false, positive = false, signed = false } = {},
+  { required = false, integer = false, positive = false, signed = false, currency } = {},
 ) {
   let value = String(raw ?? '').trim()
   if (!value && !required) return null
-  value = value.replace(/^([$£€¥₹])\s*/, '')
+  const symbol = value[0]
+  if (symbols[symbol]) {
+    if (!currency) throw new Error(`${label} cannot include a currency symbol.`)
+    if (!symbols[symbol].includes(currency))
+      throw new Error(`${label} uses ${symbol}. Convert monetary values to ${currency} first.`)
+    value = value.slice(1).trim()
+  }
   if (!/^-?(?:(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d*)?|\.\d+)$/.test(value)) {
     throw new Error(`${label} needs a number. Use a decimal point and commas only for thousands.`)
   }
@@ -133,19 +168,9 @@ function readRow(row, i, currency) {
     campaign: row.campaign?.trim() || 'Row ' + (i + 1),
     channel: row.channel?.trim() || 'Unspecified',
   }
-  const symbols = {
-    '€': ['EUR'],
-    '£': ['GBP'],
-    '₹': ['INR'],
-    '¥': ['JPY', 'CNY'],
-    $: ['USD', 'AUD', 'CAD', 'NZD', 'MXN', 'SGD', 'HKD', 'TWD', 'ARS', 'CLP', 'COP'],
-  }
   for (const key of ['spend', 'impressions', 'clicks', 'conversions', 'revenue']) {
-    const symbol = String(row[key] ?? '').trim()[0]
-    if (symbols[symbol] && !symbols[symbol].includes(currency)) {
-      throw new Error(`Row ${i + 1} uses ${symbol}. Convert monetary values to ${currency} first.`)
-    }
     clean[key] = readNumber(row[key], `Row ${i + 1} · ${fields[key]}`, {
+      currency: key === 'spend' || key === 'revenue' ? currency : undefined,
       required: key === 'spend',
       integer: key === 'impressions' || key === 'clicks',
       signed: key === 'revenue',
@@ -169,7 +194,7 @@ function ratio(value, base, factor = 1) {
   return value != null && base > 0 ? (value / base) * factor : null
 }
 
-function measure(row, targets) {
+function measure(row, targets, halfUnit) {
   const { spend, impressions, clicks, conversions, revenue } = row
   const cpa = ratio(spend, conversions)
   const roas = ratio(revenue, spend)
@@ -192,7 +217,7 @@ function measure(row, targets) {
     checks.push(
       `ROAS is ${displayGap(roas, targets.roas)} below target. Check order values and refunds before scaling.`,
     )
-  if (contribution < -0.005)
+  if (contribution != null && contribution <= -halfUnit)
     checks.push('Margin fails to cover spend. Recheck unit costs and the bid limit.')
   if (!checks.length && conversions == null && revenue == null)
     checks.push('Add outcomes to judge efficiency.')
@@ -217,18 +242,22 @@ function displayGap(value, target) {
 export function auditCampaigns(input, settings = {}) {
   if (!input.length) throw new Error('Enter at least one campaign.')
   const currency = settings.currency || 'USD'
+  if (!currencies.includes(currency)) throw new Error('Select a supported report currency.')
   const targets = {
     currency,
-    cpa: readNumber(settings.cpa, 'Target CPA', { positive: true }),
+    cpa: readNumber(settings.cpa, 'Target CPA', { positive: true, currency }),
     roas: readNumber(settings.roas, 'Target ROAS', { positive: true }),
     margin: readNumber(settings.margin, 'Contribution margin', { positive: true }),
   }
   if (targets.margin > 100) throw new Error('Contribution margin cannot exceed 100%.')
-  const budget = readNumber(settings.budget, 'Total budget', { positive: true })
+  const budget = readNumber(settings.budget, 'Total budget', { positive: true, currency })
   const days = readNumber(settings.days, 'Flight days', { positive: true, integer: true })
   const elapsed = readNumber(settings.elapsed, 'Days elapsed', { positive: true, integer: true })
   const rows = input.map((row, i) => readRow(row, i, currency))
-  const total = measure(sum(rows), targets)
+  // Only flag losses large enough to appear at the report currency's precision.
+  const halfUnit = 0.5 / 10 ** decimals(currency)
+  const measureRow = (row) => measure(row, targets, halfUnit)
+  const total = measureRow(sum(rows))
   const groups = new Map()
   for (const row of rows) {
     const name = row.channel.toLowerCase()
@@ -236,7 +265,7 @@ export function auditCampaigns(input, settings = {}) {
     groups.get(name).push(row)
   }
   const channels = Array.from(groups.values(), (group) =>
-    measure({ channel: group[0].channel, ...sum(group) }, targets),
+    measureRow({ channel: group[0].channel, ...sum(group) }),
   )
   let pace = null
   if (budget != null || days != null || elapsed != null) {
@@ -254,7 +283,7 @@ export function auditCampaigns(input, settings = {}) {
       daily: ratio(Math.max(0, remaining), days - elapsed),
     }
   }
-  return { targets, pace, total, channels, rows: rows.map((row) => measure(row, targets)) }
+  return { targets, pace, total, channels, rows: rows.map(measureRow) }
 }
 
 export function auditExportRows({ rows, total, pace, targets }) {

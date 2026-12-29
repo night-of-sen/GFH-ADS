@@ -8,7 +8,7 @@ const escape = (value) =>
   value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;')
 const template = await readFile('dist/index.html', 'utf8')
 for (const path of [...paths, '/404/']) {
-  const { markup, title, description, missing } = render(path)
+  const { markup, title, description, missing } = await render(path)
   const head = [
     '<title>' + escape(title) + ' | GlobalFactHub Ads</title>',
     '<meta name="description" content="' + escape(description) + '">',
@@ -21,7 +21,10 @@ for (const path of [...paths, '/404/']) {
   ]
   const page = template
     .replace(/<title>.*?<\/title>/, () => head.join('\n    '))
-    .replace('<div id="root"></div>', () => '<div id="root">' + markup + '</div>')
+    .replace(
+      '<div id="root"></div>',
+      () => '<div id="root" data-route="' + escape(path) + '">' + markup + '</div>',
+    )
   await mkdir('dist' + path, { recursive: true })
   await writeFile('dist' + path + 'index.html', page)
 }

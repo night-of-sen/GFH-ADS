@@ -16,8 +16,7 @@ import Globe from './Globe'
 import { byId, isAffiliate, isPublisher, billing, country } from './catalog'
 import reports from '../reports.json'
 import guides from '../guides.json'
-import { rates, ratePath } from './rates.js'
-import { studies } from './benchmarks.js'
+import references from './referenceIndex.json'
 
 const guideIcons = {
   'account-setup': BadgeCheck,
@@ -101,7 +100,7 @@ export function Collection({ section }) {
 function CostLinks({ channels }) {
   const shown = new Set()
   return channels.map((channel) => {
-    const study = studies.find((s) => s.platforms.includes(channel))
+    const study = references.benchmarks[channel]
     if (!study || shown.has(study.network)) return null
     shown.add(study.network)
     return (
@@ -160,7 +159,7 @@ export function Article({ section, entry }) {
 }
 export function Profile({ item, toggle, saved, plan }) {
   const matches = reports.filter((entry) => entry.channels.includes(item.id))
-  const rate = rates.find((r) => r.platform === item.id && !r.benchmark)
+  const rate = references.rateLinks[item.id]
   const affiliate = isAffiliate(item)
   const publisher = isPublisher(item)
   return (
@@ -260,7 +259,7 @@ export function Profile({ item, toggle, saved, plan }) {
               <h3>Campaign tools</h3>
               <CostLinks channels={[item.id]} />
               {rate && (
-                <a className="row-link" href={ratePath({ channel: rate.channel })}>
+                <a className="row-link" href={rate}>
                   {affiliate ? 'Review commission rates' : 'Find rates by market'}{' '}
                   <ArrowRight size={17} />
                 </a>
