@@ -1,0 +1,170 @@
+.match .panel {
+  margin: 0;
+  padding: clamp(16px, 2vw, 26px);
+  min-width: 0;
+}
+
+.match p {
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.match-fields,
+.match-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.match-fields {
+  margin-block: 20px;
+}
+
+.match-fields label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.match select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  padding: 0 10px;
+  border: 1px solid #c8d1e4;
+  border-radius: 8px;
+  background-color: white;
+  font-size: 15px;
+  font-weight: 450;
+  cursor: pointer;
+}
+
+.match-fields select {
+  margin-top: 7px;
+}
+
+.match select:disabled {
+  background-color: #f4f6fb;
+  cursor: default;
+}
+
+.match-summary {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  font-size: 14px;
+}
+
+.match-summary strong {
+  color: var(--ink);
+}
+
+.match-summary summary {
+  cursor: pointer;
+  width: fit-content;
+  color: var(--accent);
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.match-summary details p {
+  margin-top: 6px;
+  max-width: 85ch;
+}
+
+.match-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 26px 0 12px;
+}
+
+.match-heading .text-button {
+  padding-inline: 0;
+}
+
+.match-option {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  overflow-wrap: anywhere;
+}
+
+.match-title {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+}
+
+.match-title a:hover {
+  color: var(--accent);
+}
+
+.match-title .bookmark {
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.match-option select {
+  font-size: 14px;
+  color: var(--accent);
+  font-weight: 600;
+  height: 39px;
+}
+
+.match-description p {
+  margin-top: 11px;
+}
+
+.match-option h4 {
+  font-size: 14px;
+  margin: 0 0 5px;
+}
+
+.match-option .actions {
+  align-self: end;
+  gap: 8px;
+}
+
+.match-option .actions > * {
+  padding-inline: 12px;
+}
+
+.match .match-empty,
+.match-forecast {
+  margin-top: 24px;
+}
+
+.match-empty p {
+  margin-block: 8px 18px;
+}
+
+@media (min-width: 930px) {
+  .match-grid {
+    grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+  }
+
+  .match-option {
+    grid-template-rows: subgrid;
+    grid-row: span var(--match-rows);
+  }
+}
+
+@media (max-width: 929px) {
+  .match-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .match-fields {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+  }
+
+  .match select {
+    font-size: 16px;
+  }
+}

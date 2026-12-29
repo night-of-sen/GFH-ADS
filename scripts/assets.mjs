@@ -82,6 +82,7 @@ for (const { id } of catalog) {
 writeFileSync('src/logos.json', JSON.stringify(available))
 const licenses = [
   'cobe/LICENSE',
+  'papaparse/LICENSE',
   'flag-icons/LICENSE',
   '@fontsource-variable/dm-sans/LICENSE',
   'simple-icons/LICENSE.md',

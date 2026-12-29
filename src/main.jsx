@@ -2,6 +2,10 @@ import React from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import App, { pageInfo } from './App'
 import './styles.css'
+import './tools.css'
+import './match.css'
+import './performance.css'
+import './reconcile.css'
 
 const root = document.getElementById('root')
 const path = location.pathname.replace(/(index\.html)?\/?$/, '').replace(/\/$/, '') + '/'

@@ -1,0 +1,19 @@
+import { defineConfig } from 'vite'
+
+// Cache the directory data separately so changing a tool does not invalidate the catalog.
+export default defineConfig(({ isSsrBuild }) =>
+  isSsrBuild
+    ? {}
+    : {
+        build: {
+          rollupOptions: {
+            output: {
+              manualChunks(id) {
+                if (id.includes('/node_modules/')) return 'vendor'
+                if (/\/(?:data-[-a-z]+|reports|guides)\.json$/.test(id)) return 'catalog'
+              },
+            },
+          },
+        },
+      },
+)

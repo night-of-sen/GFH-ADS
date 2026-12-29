@@ -2,14 +2,21 @@ import React, { useRef, useEffect, useState } from 'react'
 import { ArrowUpRight, Check, Copy, Download, X } from 'lucide-react'
 import { catalog, country, byId, isAffiliate, isPublisher } from './catalog'
 import { createPlan, exportCSV } from './campaign'
+import { currencies, decimals } from './metrics'
+import { inspectLink } from './links'
 import { Mark } from './ui'
 
-export default function Planner({ initial, close }) {
+export default function Planner({ initial, defaults = {}, draftId, save, close }) {
   const dialog = useRef(null)
   const [item, setItem] = useState(initial)
   const [brief, setBrief] = useState(null)
   const [message, setMessage] = useState('')
   const [error, setError] = useState('')
+  const [currency, setCurrency] = useState(defaults.currency || 'USD')
+  const [fields, setFields] = useState(null)
+  const [savedId, setSavedId] = useState(draftId)
+  const [justSaved, setJustSaved] = useState(false)
+  const step = 10 ** -decimals(currency)
   const affiliate = isAffiliate(item)
   const goals = affiliate
     ? ['Affiliate sales', 'Qualified referrals', 'Content partnership']
@@ -25,6 +32,8 @@ export default function Planner({ initial, close }) {
     if (!fields.name.trim()) return setError('Enter a campaign name.')
     try {
       setBrief(createPlan(item, fields))
+      setFields(fields)
+      setJustSaved(false)
       setError('')
       dialog.current.scrollTop = 0
     } catch {
@@ -81,12 +90,18 @@ export default function Planner({ initial, close }) {
           </label>
           <label>
             Campaign name
-            <input required name="name" placeholder="Summer launch" maxLength="100" />
+            <input
+              required
+              name="name"
+              defaultValue={defaults.name}
+              placeholder="Summer launch"
+              maxLength="100"
+            />
           </label>
           <div className="pair">
             <label>
               Market
-              <select name="country" key={item.id}>
+              <select name="country" key={item.id} defaultValue={defaults.country}>
                 {item.codes.map((code) => (
                   <option key={code} value={code}>
                     {country(code)}
@@ -96,7 +111,7 @@ export default function Planner({ initial, close }) {
             </label>
             <label>
               Objective
-              <select name="goal" key={String(affiliate)}>
+              <select name="goal" key={String(affiliate)} defaultValue={defaults.goal}>
                 {goals.map((goal) => (
                   <option key={goal}>{goal}</option>
                 ))}
@@ -104,22 +119,44 @@ export default function Planner({ initial, close }) {
             </label>
           </div>
           {!affiliate && (
+            <label>
+              Account currency
+              <select
+                name="currency"
+                value={currency}
+                onChange={(e) => setCurrency(e.target.value)}
+              >
+                {currencies.map((code) => (
+                  <option key={code}>{code}</option>
+                ))}
+              </select>
+            </label>
+          )}
+          {!affiliate && (
             <div className="pair">
               <label>
-                Daily budget (USD)
+                Daily budget ({currency})
                 <input
                   name="budget"
+                  defaultValue={defaults.budget}
                   type="number"
-                  min="0.01"
+                  min={step}
                   max="100000000"
-                  step="0.01"
+                  step={step}
                   required
                   placeholder="50"
                 />
               </label>
               <label>
                 Duration (days)
-                <input name="days" type="number" min="1" max="365" required defaultValue="7" />
+                <input
+                  name="days"
+                  type="number"
+                  min="1"
+                  max="365"
+                  required
+                  defaultValue={defaults.days || 7}
+                />
               </label>
             </div>
           )}
@@ -127,6 +164,7 @@ export default function Planner({ initial, close }) {
             Landing page
             <input
               name="destination"
+              defaultValue={defaults.destination}
               type="url"
               required
               placeholder="https://example.com/product"
@@ -136,12 +174,13 @@ export default function Planner({ initial, close }) {
           <small>
             {affiliate
               ? 'Use an approved tracking link from your program. Existing parameters are preserved.'
-              : 'The brief sets UTM source, medium and campaign tags on your link.'}
+              : 'The brief replaces UTM source, medium and campaign tags. Keep signed URLs and private tokens out of this form.'}
           </small>
           <label>
             Creative notes (optional)
             <textarea
               name="notes"
+              defaultValue={defaults.notes}
               rows="2"
               maxLength="2000"
               placeholder="Offer, audience, copy or call to action"
@@ -183,6 +222,34 @@ export default function Planner({ initial, close }) {
                 Download CSV
               </a>
             </div>
+            {!affiliate && inspectLink(brief['Landing page']).map((w) => <p key={w}>{w}</p>)}
+            <p>
+              Save this link, budget and notes on this device to reopen the brief and track launch
+              checks. Leave out personal data. Editing saved details resets the checks.
+            </p>
+            {justSaved ? (
+              <a
+                className="outline wide"
+                href={'/tools/checklist/?draft=' + savedId}
+                onClick={close}
+              >
+                Open launch checklist
+              </a>
+            ) : (
+              <button
+                className="outline wide"
+                onClick={() => {
+                  const key = save(savedId, item.id, fields)
+                  if (key) {
+                    setSavedId(key)
+                    setJustSaved(true)
+                    setMessage('Saved on this device.')
+                  } else setMessage('Unable to save on this device. Download a CSV instead.')
+                }}
+              >
+                {savedId ? 'Update saved brief' : 'Save brief on this device'}
+              </button>
+            )}
             {message && message !== 'Copied' && <p role="alert">{message}</p>}
             <p>
               Transfer these settings manually and confirm tracking, billing and availability before

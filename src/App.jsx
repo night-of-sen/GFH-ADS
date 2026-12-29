@@ -4,6 +4,8 @@ import { Header, Footer, channelHref } from './ui'
 import Directory from './Directory'
 import { Profile, Collection, Article, collections } from './Reading'
 import Planner from './Planner'
+import Tools, { toolPages } from './Tools'
+import { useCampaigns } from './useCampaigns'
 
 const homes = {
   '/': [
@@ -22,6 +24,7 @@ const homes = {
 }
 export const paths = [
   ...Object.keys(homes),
+  ...Object.keys(toolPages),
   ...catalog.map(channelHref),
   ...Object.keys(collections).flatMap((section) => [
     '/' + section + '/',
@@ -31,6 +34,7 @@ export const paths = [
 export function pageInfo(path) {
   const [section, id] = path.split('/').filter(Boolean)
   const collection = collections[section]
+  if (toolPages[path]) return { ...toolPages[path], tool: true }
   if (homes[path]) return { title: homes[path][0], description: homes[path][1] }
   if (section === 'channels' && byId.has(id)) {
     const item = byId.get(id)
@@ -56,9 +60,13 @@ export function pageInfo(path) {
 const storageKey = 'gfh-bookmarks'
 export default function App({ path }) {
   const [saved, setSaved] = useState([])
-  const [startingChannel, plan] = useState(null)
+  const [planning, setPlanning] = useState(null)
+  const campaigns = useCampaigns()
+  function plan(channel = catalog[0], defaults = {}, id = null) {
+    setPlanning({ channel, defaults, id })
+  }
   const [unavailable, setUnavailable] = useState(false)
-  const { item, section, entry, missing } = pageInfo(path)
+  const { item, section, entry, tool, missing } = pageInfo(path)
   useEffect(() => {
     function read() {
       try {
@@ -111,7 +119,16 @@ export default function App({ path }) {
       {section && !entry && <Collection section={section} />}
       {entry && <Article entry={entry} section={section} />}
       {item && <Profile item={item} saved={saved} toggle={toggle} plan={plan} />}
-      {startingChannel && <Planner initial={startingChannel} close={() => plan(null)} />}
+      {tool && <Tools {...{ path, saved, toggle, plan, campaigns }} />}
+      {planning && (
+        <Planner
+          initial={planning.channel}
+          defaults={planning.defaults}
+          draftId={planning.id}
+          save={campaigns.save}
+          close={() => setPlanning(null)}
+        />
+      )}
       <Footer />
     </>
   )

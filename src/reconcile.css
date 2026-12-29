@@ -1,0 +1,297 @@
+.reconcile-tool {
+  display: grid;
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.reconcile-tool .panel {
+  min-width: 0;
+  margin: 0;
+}
+
+.reconcile-tool h2,
+.reconcile-tool h3 {
+  margin: 0;
+}
+
+.reconcile-muted {
+  color: var(--muted);
+}
+
+.reconcile-setup > p {
+  max-width: 76ch;
+  margin: 9px 0 20px;
+}
+
+.reconcile-input-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.reconcile-input {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  min-width: 0;
+  padding: 17px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.reconcile-input p {
+  margin: 0;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.reconcile-label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.reconcile-textarea,
+.reconcile-label input,
+.reconcile-label select {
+  width: 100%;
+  margin: 0;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 450;
+}
+
+.reconcile-label input,
+.reconcile-label select {
+  min-height: 42px;
+}
+
+.reconcile-textarea {
+  min-height: 132px;
+  resize: vertical;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.reconcile-textarea::placeholder {
+  color: var(--muted);
+}
+
+.reconcile-textarea[aria-invalid='true'] {
+  border-color: #b53a25;
+}
+
+.reconcile-file-row,
+.reconcile-form-footer,
+.reconcile-result-heading,
+.reconcile-pages {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.reconcile-file-row {
+  justify-content: flex-start;
+}
+
+.reconcile-file {
+  position: relative;
+  cursor: pointer;
+}
+
+.reconcile-file input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  cursor: pointer;
+  opacity: 0;
+}
+
+.reconcile-file:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.reconcile-input .reconcile-error {
+  color: #942c1e;
+  font-size: 14px;
+}
+
+.reconcile-form-footer {
+  align-items: end;
+  margin: 16px 0;
+}
+
+.reconcile-form-footer select {
+  min-width: 104px;
+}
+
+.reconcile-format {
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+
+.reconcile-format summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.reconcile-format p {
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+.reconcile-totals {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  margin: 16px 0 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--line);
+}
+
+.reconcile-totals div {
+  padding: 12px 14px;
+  background: #f5f7fd;
+}
+
+.reconcile-totals dt {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.reconcile-totals dd {
+  margin: 3px 0 0;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+  font-size: clamp(17px, 2.4vw, 24px);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.reconcile-method,
+.reconcile-conflicts {
+  margin: 9px 0;
+  font-size: 14px;
+}
+
+.reconcile-conflicts {
+  color: #805113;
+  font-weight: 650;
+}
+
+.reconcile-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 16px 0 12px;
+}
+
+.reconcile-table-wrap {
+  max-width: 100%;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.reconcile-table {
+  width: 100%;
+  min-width: 660px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 14px;
+  text-align: left;
+}
+
+.reconcile-table th,
+.reconcile-table td {
+  padding: 10px 13px;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--line);
+}
+
+.reconcile-table th:first-child {
+  width: 16%;
+}
+
+.reconcile-table th:nth-child(2) {
+  width: 20%;
+}
+
+.reconcile-table th:nth-child(3) {
+  width: 25%;
+}
+
+.reconcile-table thead {
+  background: #f5f7fd;
+}
+
+.reconcile-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.reconcile-table small {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.reconcile-claims,
+.reconcile-findings {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reconcile-findings strong {
+  color: #805113;
+}
+
+.reconcile-matched {
+  color: #25654b;
+  font-weight: 650;
+}
+
+.reconcile-pages,
+.reconcile-empty {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.reconcile-tool button:disabled {
+  cursor: default;
+  opacity: 0.52;
+}
+
+@media (max-width: 720px) {
+  .reconcile-input-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reconcile-totals {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reconcile-tool .panel {
+    padding: 16px;
+  }
+}

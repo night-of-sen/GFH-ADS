@@ -130,6 +130,11 @@ export function Article({ section, entry }) {
           </External>
         ))}
       </section>
+      <section>
+        <a className="outline" href="/tools/">
+          Explore ad tools <ArrowRight size={17} />
+        </a>
+      </section>
     </main>
   )
 }
@@ -227,6 +232,23 @@ export function Profile({ item, toggle, saved, plan }) {
               {matches.map((entry) => (
                 <ReportLink key={entry.id} entry={entry} />
               ))}
+            </div>
+          )}
+          {!publisher && (
+            <div className="panel">
+              <h3>Campaign tools</h3>
+              <a className="row-link" href={'/tools/forecast/?channel=' + item.id}>
+                Estimate break-even costs <ArrowRight size={17} />
+              </a>
+              <a className="row-link" href={'/tools/checklist/?channel=' + item.id}>
+                Check launch requirements <ArrowRight size={17} />
+              </a>
+              <a
+                className="row-link"
+                href={affiliate ? '/tools/reconcile/' : '/tools/performance/'}
+              >
+                {affiliate ? 'Reconcile orders' : 'Audit performance'} <ArrowRight size={17} />
+              </a>
             </div>
           )}
           <div className="panel">

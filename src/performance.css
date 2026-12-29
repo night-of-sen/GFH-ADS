@@ -1,0 +1,217 @@
+.perf {
+  min-width: 0;
+  font-variant-numeric: tabular-nums;
+}
+.perf .panel {
+  margin: 18px 0;
+}
+.perf fieldset {
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+.perf-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.perf p,
+.perf details,
+.perf li {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  margin: 8px 0;
+}
+.perf summary {
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+.perf code {
+  overflow-wrap: anywhere;
+}
+.perf h3 {
+  margin-top: 18px;
+  margin-bottom: 6px;
+}
+.perf .perf-line h3 {
+  margin: 0;
+}
+.perf .perf-note {
+  color: var(--dark);
+  background: var(--soft);
+  padding: 10px 13px;
+  border-radius: 8px;
+  margin: 14px 0;
+}
+.perf [role='alert'] {
+  color: #a32118;
+}
+.perf label {
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 13px;
+  min-width: 0;
+}
+.perf input:not([hidden]),
+.perf select {
+  background: white;
+  border: 1px solid #c8d1e4;
+  padding: 9px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.45;
+  font-weight: 450;
+}
+.perf input:not([hidden]),
+.perf-goals select {
+  width: 100%;
+  display: block;
+  margin-top: 5px;
+}
+.perf-editor {
+  margin-top: 21px;
+}
+.perf-row,
+.perf-goals {
+  display: grid;
+  grid-template-columns: 1.55fr 1.3fr repeat(5, 1fr) 32px;
+  gap: 10px;
+  align-items: end;
+  margin-bottom: 8px;
+}
+.perf-row .icon {
+  margin-bottom: 4px;
+}
+.perf-goals {
+  grid-template-columns: 0.7fr 1fr 1fr 1.35fr 1fr 1fr 1fr;
+  margin: 16px 0 22px;
+}
+.perf-kpis {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+  padding: 18px 0;
+}
+.perf-kpis dt {
+  color: var(--muted);
+  font-size: 13px;
+}
+.perf-kpis dd {
+  margin-top: 5px;
+  font-size: clamp(18px, 1.8vw, 24px);
+  color: var(--ink);
+  font-weight: 670;
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+.perf-pace {
+  margin-bottom: 20px;
+}
+.perf progress {
+  width: 100%;
+  accent-color: var(--accent);
+  height: 14px;
+}
+.perf-checks {
+  border-left: 3px solid #eda841;
+  padding: 3px 16px 3px 34px;
+  background: #fffaef;
+  margin: 15px 0;
+}
+.perf-checks li {
+  color: #7a4710;
+}
+.perf-scroll {
+  overflow-x: auto;
+  margin: 14px 0;
+}
+.perf table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: right;
+  white-space: nowrap;
+}
+.perf th,
+.perf td {
+  padding: 12px 9px;
+  border-bottom: 1px solid var(--line);
+}
+.perf tr > :first-child,
+.perf tr > :last-child {
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  min-width: 115px;
+}
+.perf tr > :last-child {
+  min-width: 190px;
+}
+.perf td:last-child {
+  color: var(--muted);
+  line-height: 1.4;
+  font-size: 12px;
+}
+.perf thead tr,
+.perf tbody tr:last-child {
+  background: #f4f6fb;
+  font-weight: 650;
+}
+.perf th small {
+  display: block;
+  color: var(--muted);
+  font-weight: 450;
+}
+@media (min-width: 1021px) {
+  .perf-row + .perf-row label span {
+    display: none;
+  }
+  .perf-row + .perf-row input:not([hidden]) {
+    margin-top: 0;
+  }
+}
+@media (max-width: 1020px) {
+  .perf-row,
+  .perf-goals {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .perf-row {
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  .perf-row + .perf-row {
+    margin-top: 14px;
+  }
+}
+@media (max-width: 720px) {
+  .perf .panel {
+    padding: 16px;
+  }
+  .perf .actions {
+    gap: 6px;
+  }
+  .perf .text-button {
+    padding-inline: 8px;
+  }
+  .perf .outline {
+    padding-inline: 10px;
+  }
+  .perf input:not([hidden]),
+  .perf select {
+    font-size: 16px;
+  }
+  .perf-kpis,
+  .perf-row,
+  .perf-goals {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .perf-row .icon {
+    justify-self: end;
+  }
+}

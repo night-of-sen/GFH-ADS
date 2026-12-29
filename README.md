@@ -1,0 +1,33 @@
+# GlobalFactHub Ads
+
+The English directory and campaign tools are built as static pages for ads.globalfacthub.com. A browser handles filtering, planning, calculations and CSV files. No API keys, account connections or ad spend are required.
+
+## Development
+
+Use Node.js 22.12 or later.
+
+```sh
+npm ci
+npm test
+npm run dev
+```
+
+For a production build, run `npm run build` and verify it with `npm run preview`. The build generates icons, license notices, page HTML, a sitemap, a 404 document and the reports feed. To host at the designated subdomain, serve the contents of `dist/` from its web root. All asset and directory URLs start at the root.
+
+## Campaign workflow
+
+1. Use `/tools/match/` to compare up to three profiles for one target country and objective. The criteria in `src/match.js` are editorial heuristics. Market examples do not establish account eligibility.
+2. On `/tools/forecast/`, select the revenue model and replace the sample assumptions. Use the same currency for every cost and value. The calculator does not convert currencies or fetch live bids.
+3. Generate a brief from the shortlist, forecast or channel profile. The planner replaces the source, medium and campaign tags for ads and preserves approved affiliate links. Check links in `/tools/tracking/` and use the original URL for signed destinations.
+4. Save a brief explicitly to keep its notes, destination and checklist in browser storage. Reopen it from `/tools/`. Changes to the brief reset its checks. Review all settings and approve delivery in the provider portal.
+5. Choose **Audit spend** on a saved paid campaign to load the planned currency, spend and duration. Enter elapsed days and actual results in `/tools/performance/`. Upload only one reporting period and one currency. Leave missing outcomes blank.
+6. Use `/tools/reconcile/` to compare the store ledger with platform and affiliate claims. Use pseudonymous order IDs, with one order total per ID and one claim per channel per order. This checks overlap and discrepancies. It cannot estimate incremental lift.
+7. Review a randomized fixed-horizon test at `/tools/experiment/`. Enter unique visitors and converters. The approximation is unavailable for sparse outcomes.
+
+## Data and maintenance
+
+The campaign and order CSV tools process data in memory. Do not include customer details or credentials. Saved briefs use `gfh-campaigns-v1` and bookmarks use `gfh-bookmarks`. Local storage is specific to the browser and origin. Clearing site data removes these records. Imported reports are not saved.
+
+The five `data-*.json` files contain channel profiles. Update `guides.json` and `reports.json` for editorial pages. Rebuild to refresh `/reports/index.json`. The feed has no automatic connection to a private chat. Keep unique slugs, valid country codes and working official links. Tests check schema and internal references. Reconfirm provider terms and market eligibility separately.
+
+See `/tools/research/` for primary sources and [the Chinese research memo](docs/advertiser-research.zh-CN.md) for the product rationale.
