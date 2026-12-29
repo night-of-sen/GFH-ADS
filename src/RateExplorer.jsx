@@ -12,7 +12,7 @@ import { External, channelHref } from './ui'
 import { byId } from './catalog.js'
 import { benchmarkPath } from './auditBenchmark.js'
 import { trendFor, trendPath } from './trends.js'
-import { feedNames, sourcePath } from './rateStatus.js'
+import { feedNames, sourcePath, verificationLabel } from './rateStatus.js'
 import ReviewNotes from './ReviewNotes.jsx'
 import { useQuery } from './useCampaigns'
 import {
@@ -117,9 +117,10 @@ function Filters({ filters, change }) {
 function PriceCalculator({ row }) {
   const share = row.metric === 'Commission'
   const earning = row.category === 'Affiliates'
+  const publisher = row.category === 'Publisher earnings'
   const historical = row.stat === 'Historical rate'
   const [qty, edit] = useState(
-    share || row.metric === 'CPM'
+    share || publisher || row.metric === 'CPM'
       ? '1000'
       : earning || ['Post', 'Week', 'Month', 'Package'].includes(row.metric)
         ? '1'
@@ -138,7 +139,7 @@ function PriceCalculator({ row }) {
     <div className="rate-math wk-inputs">
       <h3>
         <Calculator size={17} />{' '}
-        {earning ? 'Commission estimate' : historical ? 'Historical cost example' : 'Cost estimate'}
+        {publisher ? 'Publisher revenue estimate' : earning ? 'Commission estimate' : historical ? 'Historical cost example' : 'Cost estimate'}
       </h3>
       <label>
         {caption}
@@ -159,6 +160,8 @@ function PriceCalculator({ row }) {
       <p className="wk-note">
         {share
           ? 'For one period in the currency of eligible sales, before caps and tier adjustments. Compare earnings to check event limits.'
+          : publisher
+            ? 'Only confirmed views count toward this publisher payout.'
           : earning
             ? 'One payout per approved event, subject to program rules.'
             : historical
@@ -254,7 +257,10 @@ function Detail({ row }) {
           {row.table && <External href={row.table}>Data reference</External>}
           {row.extra && <External href={row.extra}>Additional table</External>}
         </div>
-        <p className="wk-note">{row.feed ? 'Feed checked ' + row.checked : 'Editorial snapshot'}</p>
+        <p className="wk-note">{verificationLabel(row)}</p>
+        <p className="wk-note">Feed checked {row.checked} · {row.revision?.length === 64 ? 'SHA-256' : 'Git'}{' '}
+          <code title={row.revision}>{row.revision?.slice(0, 12)}</code>
+        </p>
         {row.credit && (
           <p className="wk-note">
             {row.creditUrl ? <External href={row.creditUrl}>{row.credit}</External> : row.credit}{' '}
@@ -305,7 +311,8 @@ function Method() {
               <th>Category</th>
               <th>Prices</th>
               <th>Countries &amp; territories</th>
-              <th>Feed records</th>
+              <th>Extracted prices</th>
+              <th>Evidence checks only</th>
             </tr>
           </thead>
           <tbody>
@@ -316,7 +323,8 @@ function Method() {
                   <th scope="row">{tag(kind)}</th>
                   <td>{list.length}</td>
                   <td>{localCount(list)}</td>
-                  <td>{list.filter((r) => r.feed).length}</td>
+                  <td>{list.filter((r) => r.verification !== 'evidence').length}</td>
+                  <td>{list.filter((r) => r.verification === 'evidence').length}</td>
                 </tr>
               )
             })}
@@ -326,12 +334,14 @@ function Method() {
       <p>
         Each record retains its original currency and period. A feed check date tells you when we
         retrieved the source. Campaign dates may be much earlier. Industry and country data come
-        from separate samples unless the source provides both together.
+        from separate samples unless the source provides both together. For complex commissions,
+        an evidence check compares the source file with a reviewed copy. Changes require review.
+        Publisher earnings measure what a site owner may receive per 1,000 confirmed views.
       </p>
       <div className="rate-checks">
         {Object.entries(updates).map(([id, check]) => (
           <article key={id}>
-            <External href={'https://github.com/' + check.repo + '/tree/' + check.revision}>
+            <External href={check.url || 'https://github.com/' + check.repo + '/tree/' + check.revision}>
               {feedNames[id]}
             </External>
             <p>
@@ -343,7 +353,7 @@ function Method() {
       </div>
       <p>
         A reminder appears after 14 days without a feed check or 90 days since an explicitly dated
-        affiliate terms check. Other sources are dated editorial snapshots. CPI measures attributed
+        affiliate terms check. Historical reports keep their original reporting periods. CPI measures attributed
         installs, CPD measures downloads, and CPT measures ad taps. Minimum bids and fixed
         sponsorships have different cost structures. Commission ceilings depend on the program’s
         approval and payout rules.

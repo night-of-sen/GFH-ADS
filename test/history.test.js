@@ -84,7 +84,10 @@ test('shipped history contains only checked feed observations keyed to the publi
     assert.ok(last.checked <= checks[row.feed].checked)
     assert.equal(last.value, row.value)
     assert.equal(last.high, row.high)
-    assert.ok(last.source.includes(last.revision), row.key)
+    if (checks[row.feed].url) {
+      assert.equal(last.source.split('#')[0], checks[row.feed].url)
+      assert.match(last.revision, /^[a-f0-9]{64}$/)
+    } else assert.ok(last.source.includes(last.revision), row.key)
   }
 })
 

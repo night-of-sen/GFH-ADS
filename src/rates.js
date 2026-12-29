@@ -1,30 +1,28 @@
-import paid from '../rates/paid.json' with { type: 'json' }
-import installs from '../rates/installs.json' with { type: 'json' }
 import adapty from '../rates/adapty.json' with { type: 'json' }
-import commissions from '../rates/commissions.json' with { type: 'json' }
 import affiliate from '../rates/affiliate-feed.json' with { type: 'json' }
-import traffic from '../rates/traffic.json' with { type: 'json' }
 import ethicalads from '../rates/ethicalads.json' with { type: 'json' }
 import spots from '../rates/spots.json' with { type: 'json' }
 import checks from '../rates/checks.json' with { type: 'json' }
 import { rateKey } from './rateKey.js'
 import { marketName, singleMarket, trackingTerm, units } from './rateDisplay.js'
 import { normalize, sortedUnique } from './catalog.js'
-import { studies, costs, license as cc } from './benchmarks.js'
+import collected from '../rates/collected.json' with { type: 'json' }
+import { license as cc } from './benchmarks.js'
 
 export { rateKey }
 export * from './rateDisplay.js'
 
-export const types = ['Paid ads', 'App acquisition', 'Affiliates', 'Native', 'Niche']
+export const types = ['Paid ads', 'App acquisition', 'Affiliates', 'Native', 'Niche', 'Publisher earnings']
 const areas = {
-  'North America': 'US CA',
-  'Latin America & Caribbean': 'MX BR EC CO PE PY AR DO CL PA GT BO CR HN SV',
+  'North America': 'US CA BM GL PM',
+  'Latin America & Caribbean': 'MX BR EC CO PE PY AR DO CL PA GT BO CR HN SV KY AW BS PR TC VI BB AG UY JM TT BZ DM GD GP MQ KN LC VC NI VE CU HT AI BQ CW FK GF GY MS SR SX VG BL MF',
   Europe:
-    'AL HR PT FR UA PL GR IT ES GB LV DE DK BE CZ HU SK BG NL AT IE SI FI SE CH EE NO LU IS CY RO',
-  'Middle East & North Africa': 'JO OM AE SA KW MA LB BH IQ EG QA IL DZ TR',
-  'Sub-Saharan Africa': 'KE ZA GH',
+    'AL HR PT FR UA PL GR IT ES GB LV DE DK BE CZ HU SK BG NL AT IE SI FI SE CH EE NO LU IS CY RO AD FO GI GG IM JE LI MC SM VA MT LT RU BA RS XK ME MK MD BY AX SJ',
+  'Middle East & North Africa': 'JO OM AE SA KW MA LB BH IQ EG QA IL DZ TR TN LY IR PS SY EH YE',
+  'Sub-Saharan Africa': 'KE ZA GH SC BW MU NA RE NG CV AO CM CI GQ SZ GA LS SN TZ UG BJ BF BI CF TD KM CG DJ CD ET GN GW LR MG MW ML MR YT MZ NE RW ST SL SO SS SD TG ZM ZW ER GM SH',
   'Asia Pacific & Central Asia':
-    'AZ MY VN PH MN AU NZ IN TH AM KZ ID KR UZ KH TW NP KG SG CN JP PK MO HK LK',
+    'AZ MY VN PH MN AU NZ IN TH AM KZ ID KR UZ KH TW NP KG SG CN JP PK MO HK LK BN GU AS PF NC MP GE BD CK FJ MH PG FM PW WS TJ TO TM VU AF BT IO CX CC KI NR NU NF KP TK TV UM WF LA MM MV SB TL',
+  'Antarctica & remote territories': 'AQ BV TF HM GS PN',
 }
 const regions = new Map(
   Object.entries(areas).flatMap(([region, list]) => list.split(' ').map((code) => [code, region])),
@@ -35,57 +33,12 @@ export function regionOf(market) {
   return 'Regions & pooled markets'
 }
 
-// Carry over monetary observations from the original industry reports. Keep the pooled search panel intact.
-const historical = studies.map((s) => ({
-  id: s.id,
-  benchmark: true,
-  series: s.series,
-  channel:
-    s.series === 'search'
-      ? 'Google + Microsoft Ads'
-      : s.series === 'panel'
-        ? 'Google Ads'
-        : s.network,
-  platform: s.platforms.length === 1 ? s.platforms[0] : undefined,
-  format:
-    s.series === 'panel'
-      ? 'Agency search panel'
-      : s.label.split(' · ')[0] + (s.network === 'Amazon Ads' ? ' · ' + s.publisher : ''),
-  period: s.period,
-  publisher: s.publisher,
-  url: s.url,
-  table: s.snapshot || s.table,
-  extra: s.snapshot ? s.table : undefined,
-  stat: s.stat,
-  notes: s.sample + '. ' + s.notes,
-  currency: 'USD',
-  credit: s.credit?.[0],
-  creditUrl: s.credit?.[1],
-  license: s.credit ? cc : undefined,
-  rows: s.rows.flatMap((r) =>
-    costs(r).map((key) => ({
-      market:
-        s.market === 'United States'
-          ? 'US'
-          : s.market === 'Geography unspecified'
-            ? 'Unspecified'
-            : 'Mixed markets, mostly Eastern Europe',
-      industry: r.industry,
-      metric: key.toUpperCase(),
-      value: r[key],
-    })),
-  ),
-}))
 const sources = [
-  [paid, 'Paid ads'],
-  [installs, 'App acquisition'],
-  [commissions, 'Affiliates'],
+  ...Object.entries(collected).map(([feed, groups]) => [groups, null, feed]),
   [spots, null, 'spots'],
-  [traffic],
   [ethicalads, null, 'ethicalads'],
   [adapty, 'App acquisition', 'adapty'],
   [affiliate, 'Affiliates', 'affiliate-feed'],
-  [historical, 'Paid ads'],
 ]
 export const datasets = sources.flatMap(([groups, category, feed]) =>
   groups.map((s) => ({
@@ -93,6 +46,9 @@ export const datasets = sources.flatMap(([groups, category, feed]) =>
     category: s.category || category,
     feed,
     checked: checks[feed]?.checked,
+    lastFailure: checks[feed]?.lastFailure,
+    revision: checks[feed]?.revision,
+    verification: s.verification || (checks[feed]?.url ? 'publisher' : 'extracted'),
     creditUrl: feed === 'affiliate-feed' ? 'https://adtoolbench.com/' : s.creditUrl,
     license: s.license === 'CC BY 4.0' ? cc : s.license,
   })),
@@ -186,7 +142,7 @@ export function facetOptions(filters, key) {
 export function quote(r, input) {
   const n = Number(input)
   if (!(n > 0 && n <= 1e12) || (r.metric !== 'Commission' && !Number.isInteger(n))) return null
-  const factor = r.metric === 'Commission' ? 100 : r.metric === 'CPM' ? 1000 : 1
+  const factor = r.metric === 'Commission' ? 100 : ['CPM', 'eCPM'].includes(r.metric) ? 1000 : 1
   return {
     ...r,
     metric: 'Amount',
@@ -223,6 +179,11 @@ export function rateRows(list = rates) {
     rate_id: r.key,
     refresh: r.feed ? 'Feed' : 'Editorial',
     feed_checked: r.checked || '',
+    failed_check: r.lastFailure || '',
+    feed: r.feed || '',
+    feed_revision: r.revision || '',
+    verification: r.verification,
+    review_required: r.reviewRequired || '',
     credit: r.credit || '',
     credit_url: r.creditUrl || '',
     license: r.license || '',

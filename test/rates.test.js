@@ -42,18 +42,21 @@ test('all rate rows have sources, explicit market scope, recognized units and va
     const check = updates[feed.file]
     const rows = rates.filter((r) => r.feed === feed.file)
     assert.equal(rows.length, check.rows)
-    assert.ok(rows.every((r) => r.table.includes(check.revision) && r.checked === check.checked))
+    assert.ok(rows.every((r) => r.checked === check.checked && r.revision === check.revision))
+    if (check.url) {
+      assert.match(check.revision, /^[a-f0-9]{64}$/)
+      assert.ok(rows.every(r => r.table.split('#')[0] === check.url))
+    } else {
+      assert.ok(rows.every(r => r.reviewRequired ? /\/blob\/[a-f0-9]{40}\//.test(r.table) : r.table.includes(check.revision)), feed.file)
+    }
   }
 })
 
 test('country, industry, format, channel and unit are intersected without inventing cross-sections', () => {
   const usa = { market: 'US', metric: 'CPI', channel: 'Mobile app ads', industry: 'Puzzle' }
   assert.deepEqual(
-    find(usa).map((r) => [r.format, r.value]),
-    [
-      ['Gaming · iOS', 9.48],
-      ['Gaming · Android', 4.81],
-    ],
+    find(usa).map((r) => r.format),
+    ['Gaming · iOS', 'Gaming · Android'],
   )
   assert.equal(find({ ...usa, format: 'Gaming · iOS' }).length, 1)
   assert.equal(find({ ...usa, category: 'Native' }).length, 0)
@@ -67,6 +70,7 @@ test('country, industry, format, channel and unit are intersected without invent
   assert.ok(find({ region: 'Europe' }).some((r) => r.market === 'DE'))
   assert.ok(find({ region: 'Europe' }).every((r) => r.market !== 'Global'))
   assert.equal(marketName('MO'), 'Macao')
+  assert.equal(marketName('PS'), 'Palestinian Territories')
 })
 
 test('query round trip, searching and facet values preserve distinct market labels', () => {
@@ -76,7 +80,8 @@ test('query round trip, searching and facet values preserve distinct market labe
   ).searchParams
   const selected = rateFilters(query)
   assert.equal(selected.region, 'Latin America & Caribbean')
-  assert.equal(find(selected)[0].value, 10)
+  assert.equal(find(selected)[0].industry, 'Books')
+  assert.equal(find(selected)[0].feed, 'amazon-brazil')
   assert.ok(
     facetOptions(
       { category: 'App acquisition', market: 'US', industry: 'Puzzle' },
@@ -88,18 +93,19 @@ test('query round trip, searching and facet values preserve distinct market labe
 
 test('budgets use the original units and preserve the direction of floors, ceilings and ranges', () => {
   const [base] = find({ market: 'US', industry: 'Ecommerce', channel: 'Meta Ads', metric: 'CPM' })
-  assert.equal(rateLabel(quote(base, 2000)), 'USD 32.16')
+  assert.equal(rateLabel(quote({...base,value:16.08}, 2000)), 'USD 32.16')
+  assert.ok(Math.abs(quote(base,2000).value - base.value * 2) < 1e-8)
   assert.equal(
-    rateLabel(quote(find({ market: 'US', metric: 'CPI', industry: 'Puzzle' })[0], 100)),
+    rateLabel(quote({...find({ market: 'US', metric: 'CPI', industry: 'Puzzle' })[0], value:9.48}, 100)),
     'USD 948.00',
   )
   assert.equal(quote(base, '0'), null)
   assert.equal(quote(base, 1.2), null)
   assert.equal(quote(base, '-5'), null)
-  const fee = find({ channel: 'CapCut', market: 'US' })[0]
+  const fee = {metric:'Commission', stat:'Maximum', value:35}
   assert.equal(rateLabel(quote(fee, 200)), 'Up to 70.00')
   assert.equal(quote(fee, '50.5').value, 17.675)
-  const floor = find({ channel: 'Kakao Moment', metric: 'CPC' })[0]
+  const floor = {...find({ channel: 'Kakao Moment', metric: 'CPC' })[0], value:10}
   assert.equal(rateLabel(quote(floor, 30)), 'From KRW 300')
   assert.equal(
     rateLabel(quote({ value: 2, high: 4, currency: 'EUR', metric: 'Payout', stat: 'Tiered' }, 5)),

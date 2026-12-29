@@ -2,8 +2,9 @@ import assert from 'node:assert/strict'
 import { rateKey } from '../src/rateKey.js'
 
 const dimensions = ['id', 'market', 'industry', 'channel', 'metric', 'format', 'currency']
-const sourceFields = ['publisher', 'url', 'credit', 'creditUrl', 'license', 'licenseText']
+const sourceFields = ['publisher', 'url', 'credit', 'creditUrl', 'license', 'licenseText', 'verification', 'reviewRequired', 'category']
 const shaPattern = /^[a-f0-9]{40}$/
+const revisionPattern = (check) => check.url ? /^[a-f0-9]{64}$/ : shaPattern
 const isRecord = (value) => value && typeof value === 'object' && !Array.isArray(value)
 const isoDate = (value) =>
   typeof value === 'string' &&
@@ -33,12 +34,18 @@ function verifyCheck(check) {
   assert.ok(
     isRecord(check) &&
       isoDate(check.checked) &&
-      shaPattern.test(check.revision) &&
+      revisionPattern(check).test(check.revision) &&
       nonempty(check.repo) &&
       Number.isSafeInteger(check.rows) &&
       check.rows > 0,
     'Invalid history checkpoint',
   )
+  if (check.url) {
+    verifySource(check.url)
+    assert.equal(check.repo, check.url)
+    assert.ok(check.parent === '' || revisionPattern(check).test(check.parent), 'Invalid parent digest')
+  }
+  if (check.lastFailure) assert.ok(isoDate(check.lastFailure) && check.lastFailure >= check.checked)
 }
 
 export function validateRateHistory(history) {
@@ -58,7 +65,7 @@ export function validateRateHistory(history) {
     assert.ok(
       Array.isArray(list) &&
         list.length > 0 &&
-        list.every((sha) => shaPattern.test(sha)) &&
+        list.every((sha) => revisionPattern(checkpoint).test(sha)) &&
         new Set(list).size === list.length &&
         list.at(-1) === checkpoint.revision,
       'Invalid revision history for ' + feed,
@@ -218,7 +225,7 @@ export function recordFeedChanges(history, feed, previous, next) {
         kind: 'removed',
         checked,
         revision,
-        source: `https://github.com/${repo}/tree/${revision}`,
+        source: next.check.url || `https://github.com/${repo}/tree/${revision}`,
       })
     }
   }
@@ -243,17 +250,14 @@ export function recordFeedChanges(history, feed, previous, next) {
           : null
     if (kind) {
       assert.ok(revision !== current?.revision, 'Rates changed without a new revision for ' + feed)
-      entry.points.push({ kind, checked, revision, source: offer.source, ...offer.price })
+      entry.points.push({ kind, checked, revision, source: offer.source, period: offer.period, ...offer.price })
     }
     entry.period = offer.period
     history.series[key] = entry
   }
   for (const group of next.groups) history.datasets[group.id] = select(group, sourceFields)
   history.feeds[feed] = {
-    checked,
-    revision,
-    repo,
-    rows,
+    ...next.check,
     revisions:
       revision === current?.revision
         ? current.revisions

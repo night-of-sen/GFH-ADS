@@ -1,26 +1,182 @@
 {
   "ethicalads": {
     "checked": "2026-12-29",
-    "revision": "a1db4c7c9cc1ab650a56fd570ebd54ecc5afc427",
     "repo": "readthedocs/ethicalads.io",
+    "revision": "a1db4c7c9cc1ab650a56fd570ebd54ecc5afc427",
     "rows": 42
   },
   "adapty": {
     "checked": "2026-12-29",
-    "revision": "929baebff0f70c30b818ec5a9c47ed94c32b3b4c",
     "repo": "adaptyteam/apple-ads-benchmarks",
+    "revision": "929baebff0f70c30b818ec5a9c47ed94c32b3b4c",
     "rows": 342
   },
   "affiliate-feed": {
     "checked": "2026-12-29",
-    "revision": "b75301314d00e33ae457d2c0de5ef31cf143b603",
     "repo": "adtoolbench/ai-ad-tools-dataset",
+    "revision": "b75301314d00e33ae457d2c0de5ef31cf143b603",
     "rows": 70
   },
   "spots": {
     "checked": "2026-12-29",
-    "revision": "75d1b8c1183f6944d05475bb2999ca2f972cbe39",
     "repo": "atharvtathe/awesome-ad-spots",
+    "revision": "75d1b8c1183f6944d05475bb2999ca2f972cbe39",
     "rows": 18
+  },
+  "lebesgue": {
+    "checked": "2026-12-29",
+    "repo": "https://lebesgue.io/facebook-ads/facebook-cpm-by-country",
+    "url": "https://lebesgue.io/facebook-ads/facebook-cpm-by-country",
+    "parent": "",
+    "revision": "4d9fb83d3cb76c83b83b07079ccf3b2e0e7fe11b52857543972f91ac4a1abbd5",
+    "rows": 52
+  },
+  "remoby": {
+    "checked": "2026-12-29",
+    "repo": "https://remoby.com/traffic-chart/",
+    "url": "https://remoby.com/traffic-chart/",
+    "parent": "",
+    "revision": "0e9f08c617428a87c761aaa0c399e56a2db7e7903781aa67959e1f6e3053ba1b",
+    "rows": 30
+  },
+  "adflex": {
+    "checked": "2026-12-29",
+    "repo": "https://adflex.network/pricing",
+    "url": "https://adflex.network/pricing",
+    "parent": "",
+    "revision": "7ce6983c6b6d2bf2d0448200dbc3d2fe2087248443858a8c05d30e55500a968e",
+    "rows": 225
+  },
+  "yandex-direct": {
+    "checked": "2026-12-29",
+    "repo": "https://yandex.com/support/direct/en/products-cpm-campaign-frontpage/min-bid",
+    "url": "https://yandex.com/support/direct/en/products-cpm-campaign-frontpage/min-bid",
+    "parent": "",
+    "revision": "a26205934772c79e65229f183af223dbe829c37e4c438d567c034db7b55d7d99",
+    "rows": 30
+  },
+  "ezmob": {
+    "checked": "2026-12-29",
+    "repo": "https://helpdesk.ezmob.com/en/article/how-high-or-low-should-i-bid-1llkllw/",
+    "url": "https://helpdesk.ezmob.com/en/article/how-high-or-low-should-i-bid-1llkllw/",
+    "parent": "",
+    "revision": "4f144bfd2790bf0948185488416c813a991e1c73dd8a49c306071dc249588a98",
+    "rows": 21
+  },
+  "appsflyer-gaming": {
+    "checked": "2026-12-29",
+    "repo": "best-trading-indicator-tools/mobile-apps-chat",
+    "revision": "d3b7d0683770ac21bab32a9467c15db5158bd794",
+    "rows": 176
+  },
+  "adapty-meta": {
+    "checked": "2026-12-29",
+    "repo": "best-trading-indicator-tools/mobile-apps-chat",
+    "revision": "695831aabc9c940fe5f91aaa48e8822bd3120fc6",
+    "rows": 54
+  },
+  "bench-us": {
+    "checked": "2026-12-29",
+    "repo": "CatoXP/torre-del-caribe-unrc-2026",
+    "revision": "aa371fffe707ab556c78d56db31862cba5f85596",
+    "rows": 203
+  },
+  "bench-ivitskiy": {
+    "checked": "2026-12-29",
+    "repo": "ivitskiy/google-ads-benchmark-2026",
+    "revision": "8f964a5b2695c891f939d7d3d172f27f27706571",
+    "rows": 115
+  },
+  "bench-sales": {
+    "checked": "2026-12-29",
+    "repo": "sminju98/sales-copilot",
+    "revision": "e4a488de6773e5fdc297be30fd2404207dc0f40e",
+    "rows": 46
+  },
+  "bench-amazon": {
+    "checked": "2026-12-29",
+    "repo": "LuckeeAI/amazon-ppc-benchmarks",
+    "revision": "8a5fff4708d6df3f3ccd76682aaf64e91b311f21",
+    "rows": 30
+  },
+  "mandeta": {
+    "checked": "2026-12-29",
+    "repo": "Mandeta-Media/mandeta-advertiser-kit",
+    "revision": "20242945c313350224dec3aca9a46468dc31b923",
+    "rows": 2
+  },
+  "carbon-ads": {
+    "checked": "2026-12-29",
+    "repo": "mrpmohiburrahman/rnui.dev",
+    "revision": "d4726f24a31c524b23be04503ade491fc06c5ee7",
+    "rows": 2
+  },
+  "kakao-ads": {
+    "checked": "2026-12-29",
+    "repo": "svy04/rutter",
+    "revision": "d7923c8fce633423ca45e25034e600b9136011fb",
+    "rows": 3
+  },
+  "naver-ads": {
+    "checked": "2026-12-29",
+    "repo": "svy04/rutter",
+    "revision": "5cd7d55d0e8416826807fdcb65bf24ba2cc3c18b",
+    "rows": 1
+  },
+  "crypto-ads": {
+    "checked": "2026-12-29",
+    "repo": "mbuy3447/bitmedia-alternatives-deposit-thresholds",
+    "revision": "c98075dfc73b3e1f2fb18b2e418457b9f2381dd6",
+    "rows": 6
+  },
+  "cointraffic": {
+    "checked": "2026-12-29",
+    "repo": "csdo20/mintfunnel-cointraffic-cpm-refunds",
+    "revision": "6face33253a4d9a0e8869c41a0e8c3e27fc05358",
+    "rows": 3
+  },
+  "wechat-archive": {
+    "checked": "2026-12-29",
+    "repo": "tianrking/dont_ban_me",
+    "revision": "fc1563b9dc9f784ece4ed51419bcc1529ae294aa",
+    "rows": 27
+  },
+  "quote-market-mirror": {
+    "checked": "2026-12-29",
+    "repo": "DarkWorldCoder/market-mirror",
+    "revision": "f2424f97c6213217cce61c578724c14e83bf16ea",
+    "rows": 4
+  },
+  "quote-studio-kit": {
+    "checked": "2026-12-29",
+    "repo": "10210STUDIO/studio-kit",
+    "revision": "1707d529fcf664ca359da37a52135399dd7d5739",
+    "rows": 10
+  },
+  "quote-japan": {
+    "checked": "2026-12-29",
+    "repo": "suuchigakari/suuchigakari.github.io",
+    "revision": "227cfa2197c10335db410d7ead45e50ee94d27e4",
+    "rows": 14
+  },
+  "quote-brazil": {
+    "checked": "2026-12-29",
+    "repo": "brenoverdi/achadoradar",
+    "revision": "d1f83840e604d0752d6a48f061eb37a8a47e4142",
+    "rows": 1
+  },
+  "amazon-brazil": {
+    "checked": "2026-12-29",
+    "repo": "https://associados.amazon.com.br/help/node/topic/GRXPHT8U84RAYDXZ",
+    "url": "https://associados.amazon.com.br/help/node/topic/GRXPHT8U84RAYDXZ",
+    "parent": "",
+    "revision": "1714851c57f2913b3484e0e8277ed698dd4438ceda2f3e54e03a21d34f98ee3b",
+    "rows": 42
+  },
+  "openaffiliate": {
+    "checked": "2026-12-29",
+    "repo": "Affitor/open-affiliate",
+    "revision": "0f1aa3e8526658dd31bdbacc5a049383efd261c6",
+    "rows": 586
   }
 }

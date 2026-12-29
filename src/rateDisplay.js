@@ -3,6 +3,7 @@ import { country } from './catalog.js'
 export const units = {
   CPC: ['Cost per click', 'clicks'],
   CPM: ['Cost per 1,000 impressions', 'impressions'],
+  eCPM: ['Publisher earnings per 1,000 confirmed views', 'confirmed views'],
   CPL: ['Cost per lead', 'leads'],
   CPA: ['Cost per purchase', 'purchases'],
   CPI: ['Cost per install', 'installs'],
@@ -16,14 +17,10 @@ export const units = {
   Package: ['Price per package', 'packages'],
 }
 export const singleMarket = (m) => /^[A-Z]{2}$/.test(m)
+// ICU versions used by the server and browser disagree on these labels.
+const fixedNames = new Map([['MO', 'Macao'], ['PS', 'Palestinian Territories']])
 export const marketName = (m) =>
-  m === 'MO'
-    ? 'Macao'
-    : singleMarket(m)
-      ? country(m)
-      : m === 'Unspecified'
-        ? 'Market unspecified'
-        : m
+  singleMarket(m) ? fixedNames.get(m) ?? country(m) : m === 'Unspecified' ? 'Market unspecified' : m
 
 export const fields = [
   'category',

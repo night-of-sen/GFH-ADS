@@ -70,6 +70,8 @@ function rowsByScope(group) {
       row.industry,
       row.channel ?? group.channel,
       row.format ?? group.format,
+      // Employment Hero lists parallel local payouts under the same scope.
+      group.id === 'openaffiliate-employment-hero' ? row.currency ?? group.currency : null,
     ])
     assert.ok(!rows.has(key), 'Ambiguous rate rows in ' + group.id)
     rows.set(key, row)
@@ -98,7 +100,10 @@ export function checkRefresh(previous, next) {
     oldCount += priorRows.size
     for (const [key, same] of priorRows) {
       const row = rows.get(key)
-      if (!row) continue
+      if (!row) {
+        assert.notEqual(prior.id, 'openaffiliate-employment-hero', 'Missing local payout or currency changed')
+        continue
+      }
       retainedCount += 1
       assert.equal(
         row.currency ?? group.currency,

@@ -22,7 +22,7 @@
       "Ivitskiy Ads Lab, Google Ads Benchmarks 2026",
       "https://ivitskiy.com/blog/en/google-ads-benchmarks-2026/"
     ],
-    "check": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/5f583afc97ea2a231e2669d29f660d6ff01144b6/datos/bronze/benchmarks/2026-09-28/benchmarks_tablas.csv",
+    "check": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/aa371fffe707ab556c78d56db31862cba5f85596/datos/bronze/benchmarks/2026-09-28/benchmarks_tablas.csv",
     "rows": [
       {
         "industry": "All industries",
@@ -193,7 +193,7 @@
         "cpl": 44.7
       }
     ],
-    "snapshot": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/5f583afc97ea2a231e2669d29f660d6ff01144b6/datos/bronze/benchmarks/2026-09-28/localiq_busqueda_2026.html",
+    "snapshot": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/aa371fffe707ab556c78d56db31862cba5f85596/datos/bronze/benchmarks/2026-09-28/localiq_busqueda_2026.html",
     "method": "https://github.com/thalesholleben/skill-google-ads/blob/f85800b42803a8d143414c19378ca43e7d253064/references/06-optimization-playbook.md#L118-L130"
   },
   {
@@ -219,7 +219,7 @@
       "Ivitskiy Ads Lab, Google Ads Benchmarks 2026",
       "https://ivitskiy.com/blog/en/google-ads-benchmarks-2026/"
     ],
-    "check": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/5f583afc97ea2a231e2669d29f660d6ff01144b6/datos/bronze/benchmarks/2026-09-28/benchmarks_tablas.csv",
+    "check": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/aa371fffe707ab556c78d56db31862cba5f85596/datos/bronze/benchmarks/2026-09-28/benchmarks_tablas.csv",
     "rows": [
       {
         "industry": "All industries",
@@ -390,7 +390,7 @@
         "cpl": 73.7
       }
     ],
-    "snapshot": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/5f583afc97ea2a231e2669d29f660d6ff01144b6/datos/bronze/benchmarks/2026-09-28/wordstream_google_2025.html"
+    "snapshot": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/aa371fffe707ab556c78d56db31862cba5f85596/datos/bronze/benchmarks/2026-09-28/wordstream_google_2025.html"
   },
   {
     "id": "search-2024",
@@ -409,7 +409,7 @@
     "stat": "Median",
     "publisher": "WordStream by LocaliQ",
     "url": "https://www.wordstream.com/blog/2024-google-ads-benchmarks",
-    "table": "https://github.com/ivitskiy/google-ads-benchmark-2026/blob/ad1b756891dfa4463eed7e862ffadc06ec47ea6b/data/industry_meta_benchmark.csv",
+    "table": "https://github.com/ivitskiy/google-ads-benchmark-2026/blob/8f964a5b2695c891f939d7d3d172f27f27706571/data/industry_meta_benchmark.csv",
     "notes": "Google Ads and Microsoft Ads combined. A conversion can be a call, form or another tracked action. The published CPL is a separate statistic. The compilation lacks CTR for Physicians & Surgeons.",
     "credit": [
       "Ivitskiy Ads Lab, Google Ads Benchmarks 2026",
@@ -601,7 +601,7 @@
     "stat": "Median",
     "publisher": "LocaliQ",
     "url": "https://localiq.com/blog/facebook-advertising-benchmarks/",
-    "table": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/5f583afc97ea2a231e2669d29f660d6ff01144b6/datos/bronze/benchmarks/2026-09-28/benchmarks_tablas.csv",
+    "table": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/aa371fffe707ab556c78d56db31862cba5f85596/datos/bronze/benchmarks/2026-09-28/benchmarks_tablas.csv",
     "notes": "Facebook and Instagram placements are not reported separately. Leads vary in quality and may never become customers. Small industry samples can produce volatile results. Consecutive editions overlap by three months. The report does not specify link clicks versus all clicks.",
     "check": "https://github.com/MWoronoff/mworonoff.github.io/blob/a2134712e28011a729c80921987c1fd1cc41d967/shared/benchmarks.json",
     "method": "https://github.com/xzars-git/portfolio/blob/f94efc36e4bdaff1d8611ec10d6eae90133d7418/docs/ads-report/RESEARCH.md#L94-L101",
@@ -712,7 +712,7 @@
         "cpl": 15.49
       }
     ],
-    "snapshot": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/5f583afc97ea2a231e2669d29f660d6ff01144b6/datos/bronze/benchmarks/2026-09-28/localiq_facebook_2026.html"
+    "snapshot": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/aa371fffe707ab556c78d56db31862cba5f85596/datos/bronze/benchmarks/2026-09-28/localiq_facebook_2026.html"
   },
   {
     "id": "meta-leads-2025",
@@ -730,7 +730,7 @@
     "stat": "Median",
     "publisher": "WordStream by LocaliQ",
     "url": "https://www.wordstream.com/blog/facebook-ads-benchmarks-2025",
-    "table": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/5f583afc97ea2a231e2669d29f660d6ff01144b6/datos/bronze/benchmarks/2026-09-28/benchmarks_tablas.csv",
+    "table": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/aa371fffe707ab556c78d56db31862cba5f85596/datos/bronze/benchmarks/2026-09-28/benchmarks_tablas.csv",
     "notes": "Facebook and Instagram placements are not reported separately. Leads vary in quality and may never become customers. Small industry samples can produce volatile results. Consecutive editions overlap by three months.",
     "check": "https://github.com/sminju98/sales-copilot/blob/55c2fe57eb76fc0b5045a9f9ea14d0a568d608b7/data/benchmarks/ad_benchmarks_overseas.csv",
     "method": "https://github.com/bigbrownjeff/gcu-media-planning/blob/4a22676a5e60d9c320c70773b0e4a6abc59efd96/planner/benchmarks.json",
@@ -848,7 +848,7 @@
         "cpl": 19.3
       }
     ],
-    "snapshot": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/5f583afc97ea2a231e2669d29f660d6ff01144b6/datos/bronze/benchmarks/2026-09-28/wordstream_facebook_2025.html"
+    "snapshot": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/aa371fffe707ab556c78d56db31862cba5f85596/datos/bronze/benchmarks/2026-09-28/wordstream_facebook_2025.html"
   },
   {
     "id": "meta-traffic-2026",
@@ -866,7 +866,7 @@
     "stat": "Median",
     "publisher": "LocaliQ",
     "url": "https://localiq.com/blog/facebook-advertising-benchmarks/",
-    "table": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/5f583afc97ea2a231e2669d29f660d6ff01144b6/datos/bronze/benchmarks/2026-09-28/benchmarks_tablas.csv",
+    "table": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/aa371fffe707ab556c78d56db31862cba5f85596/datos/bronze/benchmarks/2026-09-28/benchmarks_tablas.csv",
     "notes": "Facebook and Instagram placements are not reported separately. Traffic campaigns optimize for visits. Do not treat their click cost as the cost of a lead. Consecutive editions overlap by three months. The report does not specify link clicks versus all clicks.",
     "check": "https://github.com/MWoronoff/mworonoff.github.io/blob/a2134712e28011a729c80921987c1fd1cc41d967/shared/benchmarks.json",
     "method": "https://github.com/xzars-git/portfolio/blob/f94efc36e4bdaff1d8611ec10d6eae90133d7418/docs/ads-report/RESEARCH.md#L94-L101",
@@ -987,7 +987,7 @@
         "cpc": 0.42
       }
     ],
-    "snapshot": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/5f583afc97ea2a231e2669d29f660d6ff01144b6/datos/bronze/benchmarks/2026-09-28/localiq_facebook_2026.html"
+    "snapshot": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/aa371fffe707ab556c78d56db31862cba5f85596/datos/bronze/benchmarks/2026-09-28/localiq_facebook_2026.html"
   },
   {
     "id": "meta-traffic-2025",
@@ -1005,7 +1005,7 @@
     "stat": "Median",
     "publisher": "WordStream by LocaliQ",
     "url": "https://www.wordstream.com/blog/facebook-ads-benchmarks-2025",
-    "table": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/5f583afc97ea2a231e2669d29f660d6ff01144b6/datos/bronze/benchmarks/2026-09-28/benchmarks_tablas.csv",
+    "table": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/aa371fffe707ab556c78d56db31862cba5f85596/datos/bronze/benchmarks/2026-09-28/benchmarks_tablas.csv",
     "notes": "Facebook and Instagram placements are not reported separately. Traffic campaigns optimize for visits. Do not treat their click cost as the cost of a lead. Consecutive editions overlap by three months.",
     "check": "https://github.com/sminju98/sales-copilot/blob/55c2fe57eb76fc0b5045a9f9ea14d0a568d608b7/data/benchmarks/ad_benchmarks_overseas.csv",
     "method": "https://github.com/bigbrownjeff/gcu-media-planning/blob/4a22676a5e60d9c320c70773b0e4a6abc59efd96/planner/benchmarks.json",
@@ -1121,7 +1121,7 @@
         "cpc": 0.51
       }
     ],
-    "snapshot": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/5f583afc97ea2a231e2669d29f660d6ff01144b6/datos/bronze/benchmarks/2026-09-28/wordstream_facebook_2025.html"
+    "snapshot": "https://github.com/CatoXP/torre-del-caribe-unrc-2026/blob/aa371fffe707ab556c78d56db31862cba5f85596/datos/bronze/benchmarks/2026-09-28/wordstream_facebook_2025.html"
   },
   {
     "id": "meta-sales-2025",
@@ -1139,7 +1139,7 @@
     "stat": "Median",
     "publisher": "Triple Whale",
     "url": "https://www.triplewhale.com/blog/facebook-ads-benchmarks",
-    "table": "https://github.com/sminju98/sales-copilot/blob/55c2fe57eb76fc0b5045a9f9ea14d0a568d608b7/data/benchmarks/ad_benchmarks_overseas.csv",
+    "table": "https://github.com/sminju98/sales-copilot/blob/e4a488de6773e5fdc297be30fd2404207dc0f40e/data/benchmarks/ad_benchmarks_overseas.csv",
     "notes": "Triple Whale platform users. Selection and attribution can differ by store. CVR is a site purchase rate and can use a different denominator from ad clicks.",
     "rows": [
       {
@@ -1275,7 +1275,7 @@
     "stat": "Median",
     "publisher": "Triple Whale",
     "url": "https://www.triplewhale.com/blog/tiktok-benchmarks",
-    "table": "https://github.com/sminju98/sales-copilot/blob/55c2fe57eb76fc0b5045a9f9ea14d0a568d608b7/data/benchmarks/ad_benchmarks_overseas.csv",
+    "table": "https://github.com/sminju98/sales-copilot/blob/e4a488de6773e5fdc297be30fd2404207dc0f40e/data/benchmarks/ad_benchmarks_overseas.csv",
     "notes": "Triple Whale users. Overall CPM, CPA and CTR exceed every listed industry value. The source does not explain how the groups relate. The purchase CVR denominator is unspecified. Pet ROAS is omitted pending verification.",
     "rows": [
       {
@@ -1383,7 +1383,7 @@
     "stat": "Average",
     "publisher": "Ryze AI",
     "url": "https://www.get-ryze.ai/blog/amazon-ads-benchmarks-acos-roas-and-cpc-by-category-2026",
-    "table": "https://github.com/LuckeeAI/amazon-ppc-benchmarks/blob/e575d893e9236521de8b5b7e43a4e04b2fc0583b/data/category_benchmarks.csv",
+    "table": "https://github.com/LuckeeAI/amazon-ppc-benchmarks/blob/8a5fff4708d6df3f3ccd76682aaf64e91b311f21/data/category_benchmarks.csv",
     "notes": "Sponsored Products only. Sellers had at least $25,000 monthly revenue. Dates within the sample and weighting are unspecified.",
     "credit": [
       "Luckee, amazon-ppc-benchmarks",
@@ -1479,7 +1479,7 @@
     "stat": "Median",
     "publisher": "Autron",
     "url": "https://autron.ai/benchmark/amazon-ppc-benchmarks-by-category-2026",
-    "table": "https://github.com/LuckeeAI/amazon-ppc-benchmarks/blob/e575d893e9236521de8b5b7e43a4e04b2fc0583b/data/category_benchmarks.csv",
+    "table": "https://github.com/LuckeeAI/amazon-ppc-benchmarks/blob/8a5fff4708d6df3f3ccd76682aaf64e91b311f21/data/category_benchmarks.csv",
     "notes": "Sponsored Products only. The publisher checked industry data against managed accounts. Exact dates and sample size are undisclosed.",
     "credit": [
       "Luckee, amazon-ppc-benchmarks",
@@ -1575,7 +1575,7 @@
     "stat": "Average",
     "publisher": "Ad Badger",
     "url": "https://www.adbadger.com/blog/amazon-advertising-stats/",
-    "table": "https://github.com/LuckeeAI/amazon-ppc-benchmarks/blob/e575d893e9236521de8b5b7e43a4e04b2fc0583b/data/category_benchmarks.csv",
+    "table": "https://github.com/LuckeeAI/amazon-ppc-benchmarks/blob/8a5fff4708d6df3f3ccd76682aaf64e91b311f21/data/category_benchmarks.csv",
     "notes": "Ad Badger app users. Formats are not reported separately. These figures follow the report tables where the introduction and table periods differ. Weighting is unspecified.",
     "credit": [
       "Luckee, amazon-ppc-benchmarks",
@@ -1671,7 +1671,7 @@
     "stat": "Median",
     "publisher": "Ivitskiy Ads Lab",
     "url": "https://ivitskiy.com/blog/en/google-ads-benchmarks-2026/",
-    "table": "https://github.com/ivitskiy/google-ads-benchmark-2026/blob/ad1b756891dfa4463eed7e862ffadc06ec47ea6b/data/panel_ctr_cpc_by_vertical_year.csv",
+    "table": "https://github.com/ivitskiy/google-ads-benchmark-2026/blob/8f964a5b2695c891f939d7d3d172f27f27706571/data/panel_ctr_cpc_by_vertical_year.csv",
     "notes": "Managed accounts, USD at fixed July 2026 exchange rates. This narrow panel cannot represent a country or all Google Ads advertisers. Category mix varies by year.",
     "credit": [
       "Ivitskiy Ads Lab, Google Ads Benchmarks 2026",
@@ -1716,7 +1716,7 @@
     "stat": "Median",
     "publisher": "Ivitskiy Ads Lab",
     "url": "https://ivitskiy.com/blog/en/google-ads-benchmarks-2026/",
-    "table": "https://github.com/ivitskiy/google-ads-benchmark-2026/blob/ad1b756891dfa4463eed7e862ffadc06ec47ea6b/data/panel_ctr_cpc_by_vertical_year.csv",
+    "table": "https://github.com/ivitskiy/google-ads-benchmark-2026/blob/8f964a5b2695c891f939d7d3d172f27f27706571/data/panel_ctr_cpc_by_vertical_year.csv",
     "notes": "Managed accounts, USD at fixed July 2026 exchange rates. This narrow panel cannot represent a country or all Google Ads advertisers. Category mix varies by year.",
     "credit": [
       "Ivitskiy Ads Lab, Google Ads Benchmarks 2026",

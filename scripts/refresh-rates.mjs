@@ -1,5 +1,5 @@
 import { parseSpots } from './ad-spots.mjs'
-import { mkdtemp, readFile, writeFile, rename, rm } from 'node:fs/promises'
+import { appendFile, mkdtemp, readFile, writeFile, rename, rm } from 'node:fs/promises'
 import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import assert from 'node:assert/strict'
@@ -9,6 +9,19 @@ import { parseEthicalAds } from './ethicalads.mjs'
 import { emptyHistory, recordFeedChanges, validateRateHistory } from './rate-history.mjs'
 import { checkRefresh, validateRates } from './rate-validation.mjs'
 
+import { createHash } from 'node:crypto'
+import { originalGroups } from './original-rates.mjs'
+import { marketFeeds } from './market-feeds.mjs'
+import { appMarketFeeds } from './app-market-feeds.mjs'
+import { benchmarkFeeds } from './benchmark-feeds.mjs'
+import { trafficFeeds } from './traffic-feeds.mjs'
+import { quoteFeeds } from './quote-feeds.mjs'
+import { openAffiliateFeed } from './openaffiliate.mjs'
+import { amazonBrazilFeed } from './amazon-brazil.mjs'
+import { yandexFeed } from './yandex-direct.mjs'
+import { ezmobFeed } from './ezmob.mjs'
+
+const additional = [...marketFeeds, yandexFeed, ezmobFeed, ...appMarketFeeds, ...benchmarkFeeds, ...trafficFeeds, ...quoteFeeds, amazonBrazilFeed, openAffiliateFeed]
 export const feeds = [
   {
     file: 'spots',
@@ -45,20 +58,36 @@ export const feeds = [
     path: source.path,
     load: async (read, sha) => parseAffiliates(await read(source.path), sha),
   },
+  ...additional.map(feed => ({ ...feed, collected: true })),
 ]
 
-async function fetchPublic(url) {
-  const response = await fetch(url, { redirect: 'error', signal: AbortSignal.timeout(30000) })
+async function fetchPublic(url, binary = false) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await download(url, binary)
+    } catch (err) {
+      if (attempt >= 2 || /Source HTTP 4(?!29)|too large/.test(err.message)) throw err
+      await new Promise(resolve => setTimeout(resolve, 1200 * (attempt + 1)))
+    }
+  }
+}
+
+async function download(url, binary) {
+  const headers = {}
+  if (new URL(url).origin === 'https://api.github.com' && process.env.RATES_GITHUB_TOKEN)
+    headers.Authorization = 'Bearer ' + process.env.RATES_GITHUB_TOKEN
+  const response = await fetch(url, { headers, redirect: 'error', signal: AbortSignal.timeout(binary ? 90000 : 30000) })
   if (!response.ok) throw new Error('Source HTTP ' + response.status + ' for ' + url)
   if (!response.body) throw new Error('Empty source response for ' + url)
   const chunks = []
   let bytes = 0
   for await (const chunk of response.body) {
     bytes += chunk.length
-    if (bytes > 8 * 1024 * 1024) throw new Error('Source too large')
+    if (bytes > (binary ? 48 : 8) * 1024 * 1024) throw new Error('Source too large')
     chunks.push(chunk)
   }
   if (!bytes) throw new Error('Empty source response for ' + url)
+  if (binary) return Buffer.concat(chunks)
   return new TextDecoder('utf-8', { fatal: true }).decode(Buffer.concat(chunks))
 }
 
@@ -79,8 +108,8 @@ async function saveBatch(dir, updates) {
   const published = []
   let keepBackups = false
   try {
-    for (const { name, value, previous } of updates) {
-      const file = join(dir, name + '.json')
+    for (const { name, value, previous, studyFile } of updates) {
+      const file = studyFile ? join(dir, '..', 'benchmarks.json') : join(dir, name + '.json')
       const temp = join(stage, name + '.new')
       const backup = previous === null ? null : join(stage, name + '.previous')
       await writeFile(temp, JSON.stringify(value, null, 2) + '\n')
@@ -114,11 +143,60 @@ async function saveBatch(dir, updates) {
   }
 }
 
+async function collect(input, get, day, previous, other, checkpoint) {
+  if (input.url) {
+    const html = await get(input.url)
+    const groups = await input.load(async () => html, null, day, previous)
+    for (const g of groups) {
+      g.table ??= input.url
+      assert.equal(g.table.split('#')[0], input.url, 'Unexpected publisher table')
+    }
+    // Hash the parsed, publishable evidence, without tracking markup or other volatile HTML.
+    // Chain a new observation to the last digest so a return to an old price is distinguishable.
+    const unchanged = checkpoint && JSON.stringify(groups) === JSON.stringify(previous)
+    const parent = unchanged ? checkpoint.parent : checkpoint?.revision ?? ''
+    const revision = createHash('sha256').update(JSON.stringify([parent, groups])).digest('hex')
+    return { groups, identity: { repo:input.url, url:input.url, parent, revision } }
+  }
+  const query = new URLSearchParams({ per_page: '1' })
+  if (input.branch) query.set('sha', input.branch)
+  if (input.path) query.set('path', input.path)
+  const latest = JSON.parse(await get('https://api.github.com/repos/' + input.repo + '/commits?' + query))
+  const sha = Array.isArray(latest) ? latest[0]?.sha : undefined
+  assert.ok(typeof sha === 'string' && /^[a-f0-9]{40}$/.test(sha), 'Missing source revision for ' + input.repo)
+  const raw = path => get('https://raw.githubusercontent.com/' + input.repo + '/' + sha + '/' + path)
+  raw.archive = () => get('https://codeload.github.com/' + input.repo + '/zip/' + sha, true)
+  const groups = await input.load(raw, sha, day, previous, other)
+  if (input.file === 'openaffiliate') for (const group of groups) group.category = 'Affiliates'
+  return { groups, identity: { repo: input.repo, revision: sha } }
+}
+
+export function syncStudies(studies, groups) {
+  for (const group of groups.filter(g => g.benchmark)) {
+    const study = studies.find(s => s.id === group.id)
+    assert.ok(study, 'Missing study ' + group.id)
+    for (const {industry, metric, value} of group.rows) {
+      const row = study.rows.find(r => r.industry === industry)
+      const key = metric.toLowerCase()
+      assert.ok(row && row[key] > 0 && ['cpc', 'cpm', 'cpa', 'cpl'].includes(key), 'Missing metric in ' + group.id)
+      row[key] = value
+    }
+    if (study.snapshot) {
+      study.snapshot = group.table
+      if (group.extra) {
+        if (study.series === 'search') study.check = group.extra
+        else study.table = group.extra
+      }
+    } else study.table = group.table
+  }
+}
+
 export async function refresh({
   dir = 'rates',
   get = fetchPublic,
   day = new Date().toISOString().slice(0, 10),
   inputs = feeds,
+  keepLastGood = false,
 } = {}) {
   assert.ok(Array.isArray(inputs) && inputs.length, 'No rate feeds configured')
   assert.match(day, /^\d{4}-\d{2}-\d{2}$/)
@@ -131,6 +209,7 @@ export async function refresh({
   for (const name of names) {
     assert.match(name, /^[a-z0-9]+(?:-[a-z0-9]+)*$/)
     assert.notEqual(name, 'checks', 'Reserved rate feed name')
+    assert.ok(!['collected','benchmarks'].includes(name), 'Reserved rate feed name')
     assert.notEqual(name, 'history', 'Reserved rate feed name')
   }
   const checks = await readSnapshot(join(dir, 'checks.json'), {})
@@ -138,7 +217,7 @@ export async function refresh({
   assert.ok(status && typeof status === 'object' && !Array.isArray(status), 'Invalid source checks')
   const tracked = new Set(
     inputs
-      .filter((input) => feeds.some((feed) => feed.file === input.file && feed.repo === input.repo))
+      .filter((input) => feeds.some((feed) => feed.file === input.file && feed.repo === input.repo && feed.url === input.url))
       .map((input) => input.file),
   )
   const history = tracked.size
@@ -146,12 +225,20 @@ export async function refresh({
     : null
   if (history) validateRateHistory(history.value)
   const updates = []
-  // Resolve every download to one immutable source revision before validating.
-  // Nothing is staged for publication when an upstream cannot be verified.
+  const collected = inputs.some(f => f.collected) ? await readSnapshot(join(dir, 'collected.json'), {}) : null
+  const combined = []
+  let successes = 0
   for (const input of inputs) {
-    const previous = await readSnapshot(join(dir, input.file + '.json'), [])
     const checkpoint = Object.hasOwn(status, input.file) ? status[input.file] : undefined
+    const previous = input.collected
+      ? {value: checkpoint ? collected.value[input.file] : originalGroups.filter(g =>
+        input.ids?.includes(g.id) || (input.file === 'openaffiliate' && g.id.startsWith('openaffiliate-')))}
+      : await readSnapshot(join(dir, input.file + '.json'), [])
     if (checkpoint !== undefined) {
+      if (input.url) {
+        const digest = createHash('sha256').update(JSON.stringify([checkpoint.parent, previous.value])).digest('hex')
+        assert.equal(digest, checkpoint.revision, 'Edited publisher snapshot for ' + input.file)
+      }
       assert.ok(
         Number.isSafeInteger(checkpoint?.rows) && checkpoint.rows > 0,
         'Invalid source check for ' + input.file,
@@ -170,23 +257,28 @@ export async function refresh({
         'History checkpoint missing or unexpected for ' + input.file,
       )
     }
-    const query = new URLSearchParams({ per_page: '1' })
-    if (input.branch) query.set('sha', input.branch)
-    if (input.path) query.set('path', input.path)
-    const latest = JSON.parse(
-      await get('https://api.github.com/repos/' + input.repo + '/commits?' + query),
-    )
-    const sha = Array.isArray(latest) ? latest[0]?.sha : undefined
-    assert.ok(
-      typeof sha === 'string' && /^[a-f0-9]{40}$/.test(sha),
-      'Missing source revision for ' + input.repo,
-    )
-    const raw = (path) =>
-      get('https://raw.githubusercontent.com/' + input.repo + '/' + sha + '/' + path)
-    const groups = await input.load(raw, sha, day)
-    checkRefresh(previous.value, groups)
-    const count = countRows(groups)
-    const next = { checked: day, revision: sha, repo: input.repo, rows: count }
+    let groups, identity
+    try {
+      const other = updates.find(u => u.name === 'affiliate-feed')?.value
+      const result = await collect(input, get, day, previous.value, other, checkpoint)
+      groups = result.groups
+      identity = result.identity
+      checkRefresh(previous.value, groups)
+    } catch (error) {
+      if (!keepLastGood || !checkpoint) throw error
+      checkpoint.lastFailure = day
+      if (tracked.has(input.file)) history.value.feeds[input.file].lastFailure = day
+      console.warn('::warning::' + input.file + ' retained data from ' + checkpoint.checked + '. ' +
+        String(error.message).split(/[\n\r]/)[0].slice(0, 180).replaceAll('%', '%25'))
+      combined.push(...previous.value)
+      if (!input.collected) updates.push({ name: input.file, value: previous.value, previous: previous.text })
+      continue
+    }
+    successes++
+    combined.push(...groups)
+    const next = { checked: day, ...identity, rows: countRows(groups) }
+    const pending = groups.filter(g => g.reviewRequired)
+    if (pending.length) console.warn('::warning::' + input.file + ' requires review for ' + countRows(pending) + ' rows')
     if (tracked.has(input.file)) {
       recordFeedChanges(
         history.value,
@@ -196,9 +288,18 @@ export async function refresh({
       )
     }
     status[input.file] = next
-    updates.push({ name: input.file, value: groups, previous: previous.text })
+    if (input.collected) collected.value[input.file] = groups
+    else updates.push({ name: input.file, value: groups, previous: previous.text })
   }
-  validateRates(updates.flatMap(({ value }) => value))
+  assert.ok(successes, 'All public feeds failed')
+  validateRates(combined)
+  if (collected) updates.push({name:'collected', value:collected.value, previous:collected.text})
+  if (combined.some(g => g.benchmark) && inputs.some(f => benchmarkFeeds.some(b => b.file === f.file))) {
+    const studies = await readSnapshot(join(dir, '..', 'benchmarks.json'))
+    syncStudies(studies.value, combined)
+    if (JSON.stringify(studies.value) !== JSON.stringify(JSON.parse(studies.text)))
+      updates.push({name:'benchmarks', studyFile:true, value:studies.value, previous:studies.text})
+  }
   if (history) {
     validateRateHistory(history.value)
     updates.push({ name: 'history', value: history.value, previous: history.text })
@@ -207,4 +308,23 @@ export async function refresh({
   for (const name of names) console.log(name, status[name].rows, status[name].revision)
   return status
 }
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await refresh()
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const status = await refresh({keepLastGood: process.argv.includes('--keep-last-good')})
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    const data = JSON.parse(await readFile('rates/collected.json', 'utf8'))
+    const summary = [
+      '## Source checks',
+      '',
+      '| Feed | Prices | Evidence only | Needs review | Last success | Failed attempt | Revision |',
+      '| --- | ---: | ---: | ---: | --- | --- | --- |',
+    ]
+    for (const {file} of feeds) {
+      const {rows, checked, lastFailure, revision} = status[file]
+      const groups = data[file] ?? []
+      const evidence = countRows(groups.filter(g => g.verification === 'evidence'))
+      const review = countRows(groups.filter(g => g.reviewRequired))
+      summary.push('| ' + [file, rows, evidence, review, checked, lastFailure || '—', revision.slice(0,12)].join(' | ') + ' |')
+    }
+    await appendFile(process.env.GITHUB_STEP_SUMMARY, summary.join('\n') + '\n')
+  }
+}

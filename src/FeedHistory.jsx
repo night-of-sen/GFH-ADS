@@ -3,7 +3,7 @@ import { ArrowRight } from 'lucide-react'
 import archive from '../rates/history.json'
 import { normalize } from './catalog.js'
 import { marketName, rateLabel, ratePath, units } from './rateDisplay.js'
-import { feedNames, sourcePath } from './rateStatus.js'
+import { feedNames, sourcePath, verificationLabel } from './rateStatus.js'
 import { license } from './benchmarks.js'
 import { External } from './ui'
 import { Csv } from './ToolFields'
@@ -40,7 +40,7 @@ function EventLog({ item }) {
     (feed === 'affiliate-feed' ? 'https://adtoolbench.com/' : null)
   const terms =
     archive.datasets[id].license === 'CC BY 4.0' ? license : archive.datasets[id].license
-  const { checked } = archive.feeds[feed]
+  const { checked, lastFailure } = archive.feeds[feed]
   const rows = points.map((p) => ({
     rate_id: item.key,
     channel: item.channel,
@@ -50,6 +50,7 @@ function EventLog({ item }) {
     metric: item.metric,
     unit: item.currency || 'percent',
     checked: p.checked,
+    period: p.period || '',
     event: p.kind,
     value: p.value ?? '',
     high: p.high ?? '',
@@ -84,9 +85,8 @@ function EventLog({ item }) {
         <p className="wk-note">
           Last feed check {checked} · First recorded {points[0].checked}
         </p>
-        <ReviewNotes
-          row={{ ...item, checked, category: feed === 'affiliate-feed' ? 'Affiliates' : '' }}
-        />
+        <p className="wk-note">{verificationLabel({ verification: archive.feeds[feed].url ? 'publisher' : 'extracted', ...archive.datasets[id] })}</p>
+        <ReviewNotes row={{ ...item, checked, lastFailure, ...archive.datasets[id], ...(feed === 'affiliate-feed' && { category: 'Affiliates' }) }} />
       </div>
       {points.length === 1 && (
         <p>
@@ -113,7 +113,8 @@ function EventLog({ item }) {
                 <td>{p.kind === 'removed' ? '—' : rateLabel({ ...item, ...p })}</td>
                 <td>{p.stat || '—'}</td>
                 <td>
-                  <External href={p.source}>Source file</External>
+                  <External href={p.source}>Source</External>{' '}
+                  <code title={p.revision}>{p.revision.slice(0, 10)}</code>
                 </td>
               </tr>
             ))}
