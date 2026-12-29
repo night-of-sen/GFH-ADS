@@ -24,6 +24,7 @@ for (const path of [...paths, '/404/']) {
 }
 await copyFile('dist/404/index.html', 'dist/404.html')
 await copyFile('reports.json', 'dist/reports/index.json')
+await copyFile('benchmarks.json', 'dist/tools/benchmarks/index.json')
 const urls = paths
   .filter((path) => path !== '/saved/')
   .map((path) => '<url><loc>' + site + path + '</loc></url>')

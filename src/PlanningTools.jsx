@@ -4,6 +4,8 @@ import { useQuery } from './useCampaigns'
 import { forecast, compareRates, currencies, decimals } from './metrics'
 import { buildLinks } from './links'
 import { Csv, ChannelSelect } from './ToolFields'
+import { forecastReference, usd } from './benchmarks.js'
+import { benchmarkPath } from './auditBenchmark.js'
 
 const number = new Intl.NumberFormat('en-US', { maximumFractionDigits: 2 })
 const n = (v) => (v == null ? '—' : number.format(v))
@@ -72,12 +74,27 @@ export function Forecast({ plan }) {
   const query = useQuery()
   const item = byId.get(query.get('channel'))
   const current = item && !isPublisher(item) ? item : catalog[0]
-  return <Model plan={plan} initial={current} key={current.id} />
+  const reference = forecastReference(query, item?.id)
+  return (
+    <Model
+      plan={plan}
+      initial={current}
+      key={current.id + query.toString()}
+      reference={reference}
+    />
+  )
 }
 
-function Model({ initial, plan }) {
+function Model({ initial, plan, reference }) {
   const [item, choose] = useState(initial)
-  const [fields, set] = useState(() => example(isAffiliate(initial) ? 'affiliate' : 'sales'))
+  const [fields, set] = useState(() => {
+    if (reference)
+      return {
+        ...example(reference.study.goal === 'leads' ? 'leads' : 'sales'),
+        cpc: String(reference.row.cpc),
+      }
+    return example(isAffiliate(initial) ? 'affiliate' : 'sales')
+  })
   const { currency, mode, budget, days } = fields
   const earned = mode === 'affiliate'
   const current = settings[mode]
@@ -110,10 +127,29 @@ function Model({ initial, plan }) {
     <div className="wk-twin">
       <section className="panel wk-pane wk-inputs">
         <h2>Budget assumptions</h2>
-        <p className="wk-note">
-          Start with the example numbers and replace them with your estimates. No live bid or
-          exchange rates are used.
-        </p>
+        {reference ? (
+          <p className="wk-note">
+            Starting CPC from{' '}
+            <a
+              className="external"
+              href={
+                benchmarkPath(reference.study.id, reference.row.industry) + '&channel=' + initial.id
+              }
+            >
+              {reference.study.label} · {reference.row.industry}
+            </a>{' '}
+            was {usd.format(reference.row.cpc)} USD. All other numbers started as examples. Replace
+            them with your own estimates. Currency changes clear CPC.
+          </p>
+        ) : (
+          <p className="wk-note">
+            Start with the example numbers and replace them with your estimates. No live bid or
+            exchange rates are used.{' '}
+            <a className="external" href="/tools/benchmarks/">
+              Find costs by industry
+            </a>
+          </p>
+        )}
         <label>
           Business model
           <select value={mode} onChange={(e) => switchMode(e.target.value)}>
@@ -126,7 +162,12 @@ function Model({ initial, plan }) {
         </label>
         <label>
           Currency
-          <select value={currency} onChange={(e) => set({ ...fields, currency: e.target.value })}>
+          <select
+            value={currency}
+            onChange={(e) =>
+              set({ ...fields, currency: e.target.value, cpc: reference ? '' : fields.cpc })
+            }
+          >
             {currencies.map((code) => (
               <option key={code}>{code}</option>
             ))}

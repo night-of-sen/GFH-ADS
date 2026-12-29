@@ -219,6 +219,11 @@ export default function Directory({ path, saved, toggle }) {
                   {label}
                 </button>
               ))}
+              {path === '/' && (
+                <a href="/tools/benchmarks/">
+                  Ad costs by industry <ArrowRight size={14} />
+                </a>
+              )}
             </div>
           </div>
         </section>

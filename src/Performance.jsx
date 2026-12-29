@@ -5,6 +5,8 @@ import { Csv } from './ToolFields'
 import { currencies, decimals } from './metrics'
 import { useQuery } from './useCampaigns'
 import { byId } from './catalog'
+import AuditBenchmark from './AuditBenchmark.jsx'
+import { selection } from './benchmarks.js'
 
 const example = [
   {
@@ -276,12 +278,12 @@ export default function Performance({ campaigns }) {
           The saved budget was not found on this device. Enter your budget manually.
         </p>
       )}
-      <AuditForm key={draft?.id || 'manual'} draft={draft} />
+      <AuditForm key={draft?.id || 'manual'} draft={draft} benchmark={selection(query)} />
     </>
   )
 }
 
-function AuditForm({ draft }) {
+function AuditForm({ draft, benchmark }) {
   const fieldsFromPlan = draft?.fields
   const [rows, setRows] = useState(() =>
     draft ? [{ campaign: fieldsFromPlan.name, channel: byId.get(draft.channel).name }] : [{}],
@@ -405,6 +407,15 @@ function AuditForm({ draft }) {
               />
             </div>
           </div>
+          {benchmark.row && (
+            <p>
+              After the audit, compare your USD results with{' '}
+              <strong>
+                {benchmark.study.label} · {benchmark.row.industry}
+              </strong>
+              .
+            </p>
+          )}
           <p>
             Use one currency and reporting period. Spend is required. Leave unknown metrics blank
             and enter 0 for a measured zero.
@@ -576,6 +587,7 @@ function AuditForm({ draft }) {
       {audit && (
         <section className="panel" ref={results} aria-label="Audit results" tabIndex={-1}>
           <Results audit={audit} sample={sample} />
+          <AuditBenchmark audit={audit} sample={sample} benchmark={benchmark} />
         </section>
       )}
     </div>

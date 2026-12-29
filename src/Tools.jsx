@@ -5,6 +5,7 @@ import {
   Link2,
   Scale,
   Calculator,
+  ChartColumn,
   MapPin,
   ChartNoAxesCombined,
   FlaskConical,
@@ -19,9 +20,20 @@ import Reconcile from './Reconcile.jsx'
 import { Forecast, Experiment, Tracking } from './PlanningTools'
 import Checklist, { checksFor } from './Checklist'
 import Research from './Research'
+import BenchmarkExplorer from './BenchmarkExplorer'
+import { studies } from './benchmarks.js'
 
 const groups = ['Before launch', 'Running campaigns']
 const features = [
+  [
+    'benchmarks',
+    'Ad cost benchmarks',
+    'Compare historical ad costs by industry and estimate what your budget could buy. All prices are in USD.',
+    ChartColumn,
+    BenchmarkExplorer,
+    2,
+    'Benchmarks',
+  ],
   [
     'match',
     'Channel finder',
@@ -212,6 +224,17 @@ export default function Tools(props) {
         <Page {...props} />
       ) : (
         <>
+          <a href="/tools/benchmarks/" className="panel bench-entry">
+            <ChartColumn size={30} />
+            <div>
+              <h2>Ad cost benchmarks</h2>
+              <p className="wk-note">
+                Explore {studies.length} datasets across paid search, Meta, TikTok and Amazon.
+                Estimate click, lead and purchase costs by industry.
+              </p>
+            </div>
+            <ArrowRight size={20} />
+          </a>
           {groups.map((label, i) => (
             <section key={label} className="wk-group">
               <h2>{label}</h2>

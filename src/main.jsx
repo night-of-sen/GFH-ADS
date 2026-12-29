@@ -6,6 +6,8 @@ import './tools.css'
 import './match.css'
 import './performance.css'
 import './reconcile.css'
+import './benchmarks.css'
+import './auditBenchmark.css'
 
 const root = document.getElementById('root')
 const path = location.pathname.replace(/(index\.html)?\/?$/, '').replace(/\/$/, '') + '/'

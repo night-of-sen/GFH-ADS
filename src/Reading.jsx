@@ -16,6 +16,7 @@ import Globe from './Globe'
 import { byId, isAffiliate, isPublisher, billing, country } from './catalog'
 import reports from '../reports.json'
 import guides from '../guides.json'
+import { studies } from './benchmarks.js'
 
 const guideIcons = {
   'account-setup': BadgeCheck,
@@ -96,6 +97,23 @@ export function Collection({ section }) {
     </>
   )
 }
+function CostLinks({ channels }) {
+  const shown = new Set()
+  return channels.map((channel) => {
+    const study = studies.find((s) => s.platforms.includes(channel))
+    if (!study || shown.has(study.network)) return null
+    shown.add(study.network)
+    return (
+      <a
+        key={channel}
+        className="row-link"
+        href={'/tools/benchmarks/?study=' + study.id + '&channel=' + channel}
+      >
+        {study.network} costs by industry <ArrowRight size={17} />
+      </a>
+    )
+  })
+}
 export function Article({ section, entry }) {
   return (
     <main className="wrap reading">
@@ -114,6 +132,7 @@ export function Article({ section, entry }) {
       {!!entry.channels?.length && (
         <section>
           <h2>Channel profiles</h2>
+          {section === 'reports' && <CostLinks channels={entry.channels} />}
           {entry.channels.map((id) => (
             <a key={id} className="row-link" href={channelHref(byId.get(id))}>
               {byId.get(id).name}
@@ -237,6 +256,7 @@ export function Profile({ item, toggle, saved, plan }) {
           {!publisher && (
             <div className="panel">
               <h3>Campaign tools</h3>
+              <CostLinks channels={[item.id]} />
               <a className="row-link" href={'/tools/forecast/?channel=' + item.id}>
                 Estimate break-even costs <ArrowRight size={17} />
               </a>
