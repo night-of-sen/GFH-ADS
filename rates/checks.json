@@ -29,7 +29,43 @@
     "url": "https://lebesgue.io/facebook-ads/facebook-cpm-by-country",
     "parent": "",
     "revision": "4d9fb83d3cb76c83b83b07079ccf3b2e0e7fe11b52857543972f91ac4a1abbd5",
-    "rows": 52
+    "rows": 52,
+    "lastFailure": "2026-12-29",
+    "references": {
+      "matched": {
+        "US": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "SA": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "GB": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "AU": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "CA": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "AE": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "DE": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "NL": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "CH": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "SE": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "NO": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "SG": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "FR": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "JP": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "ES": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "IT": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "KR": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "PL": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "MY": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "RO": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "MX": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "PH": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "ZA": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "BR": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "CL": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "IN": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
+        "QA": "https://github.com/growthack88/growth-marketing-os/blob/81b1c85b7603d3cec6cca97a7bc4e47899c94cd7/benchmarks/paid-ads-benchmarks.md",
+        "KW": "https://github.com/growthack88/growth-marketing-os/blob/81b1c85b7603d3cec6cca97a7bc4e47899c94cd7/benchmarks/paid-ads-benchmarks.md",
+        "EG": "https://github.com/growthack88/growth-marketing-os/blob/81b1c85b7603d3cec6cca97a7bc4e47899c94cd7/benchmarks/paid-ads-benchmarks.md",
+        "CO": "https://github.com/DarkWorldCoder/market-mirror/blob/f2424f97c6213217cce61c578724c14e83bf16ea/benchmarks/launch_patterns.json"
+      },
+      "conflicts": []
+    }
   },
   "remoby": {
     "checked": "2026-12-29",
@@ -176,7 +212,7 @@
   "openaffiliate": {
     "checked": "2026-12-29",
     "repo": "Affitor/open-affiliate",
-    "revision": "44301d613039430007459d082829b2ae5ca1cbd7",
+    "revision": "3b8d8c3918f20530b45463f61ee2846f913518c2",
     "rows": 586
   }
 }
