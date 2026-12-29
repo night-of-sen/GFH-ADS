@@ -57,6 +57,10 @@ export const updates = checks
 const records = datasets.flatMap(({ rows, ...group }) =>
   rows.map((r) => {
     const value = { ...group, ...r, region: regionOf(r.market) }
+    const refs = checks[group.feed]?.references
+    if (refs?.matched[r.market]) value.corroboration = refs.matched[r.market]
+    if (refs?.conflicts.includes(r.market))
+      value.reviewRequired = 'A secondary source disagrees with this price. The prior publisher value is shown.'
     if (r.metric === 'Commission') delete value.currency
     return {
       ...value,
@@ -180,6 +184,8 @@ export function rateRows(list = rates) {
     refresh: r.feed ? 'Feed' : 'Editorial',
     feed_checked: r.checked || '',
     failed_check: r.lastFailure || '',
+    corroborated_on: r.corroboration ? r.lastFailure : '',
+    corroborating_source: r.corroboration || '',
     feed: r.feed || '',
     feed_revision: r.revision || '',
     verification: r.verification,

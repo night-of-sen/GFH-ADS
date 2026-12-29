@@ -7,6 +7,7 @@ import { createHash } from 'node:crypto'
 import { parseRemoby, parseLebesgue, parseAdflex } from '../scripts/market-feeds.mjs'
 import { feeds, refresh, syncStudies } from '../scripts/refresh-rates.mjs'
 import { originalGroups } from '../scripts/original-rates.mjs'
+import { corroborate } from '../scripts/lebesgue-references.mjs'
 import { datasets, quote, rates, updates, rateRows, rateKey } from '../src/rates.js'
 import { feedNames, reviewNotes } from '../src/rateStatus.js'
 import collected from '../rates/collected.json' with { type: 'json' }
@@ -20,7 +21,7 @@ test('every shipped observation has a named feed, archived evidence and matching
     assert.equal(rows[i].feed_revision, updates[r.feed].revision)
     assert.equal(rows[i].verification, r.verification)
     assert.equal(rows[i].evidence, r.table)
-    if (r.reviewRequired) assert.equal(r.verification, 'evidence')
+    if (r.reviewRequired) assert.ok(r.verification === 'evidence' || updates[r.feed].references?.conflicts.includes(r.market))
   }
   for (const [file, {url, parent, revision}] of Object.entries(updates)) {
     if (!url) continue
@@ -67,7 +68,32 @@ test('Lebesgue keeps legacy markets, ignores summary cards and rejects missing c
   assert.throws(() => parseLebesgue(table.replace(rows[1],rows[0]), source))
 })
 
+test('secondary transcriptions only corroborate exact matches and flag conflicts', async t => {
+  const unavailable = t.mock.method(console, 'warn', () => {})
+  const groups = [{rows:[{market:'CO',value:2},{market:'KW',value:8},{market:'QA',value:12}]}]
+  const before = structuredClone(groups)
+  const ref = 'https://lebesgue.io/facebook-ads/facebook-cpm-by-country'
+  const result = await corroborate(groups, async ({repo}) => ({
+    sha:'a'.repeat(40),
+    raw: async () => {
+      if (repo.startsWith('growthack88/')) return '| Meta CPM by market (e-com) | US $16 · Qatar $12 · KSA $10 · UAE $9 · Kuwait $7 · **Egypt $1** | [Lebesgue country CPM data, 2026](' + ref + ')'
+      if (repo.startsWith('DarkWorldCoder/')) return JSON.stringify({
+        benchmarks:[{source_url:ref,region:'brazil',year:2026,metric:'cpm',channel:'facebook',unit:'usd',industry:'ecommerce',note:'Mexico $3, Colombia $2.00, Chile $2.'}],
+        benchmarks_extended:[],
+      })
+      throw new Error('Reference not available')
+    },
+  }))
+  assert.deepEqual(groups, before)
+  assert.equal(unavailable.mock.callCount(), 1)
+  assert.deepEqual(Object.keys(result.matched).sort(), ['CO','QA'])
+  assert.deepEqual(result.conflicts, ['KW'])
+  assert.match(result.matched.CO,/\/blob\/a{40}\//)
+})
+
 test('isolated outage retains the last check and price. Recovery clears the alert and records reversions', async t => {
+  // Capture simulated failures locally so they cannot create real GitHub Actions alerts.
+  const warnings = t.mock.method(console, 'warn', () => {})
   const dir = await mkdtemp(join(tmpdir(),'gfh-publisher-'))
   t.after(() => rm(dir,{recursive:true,force:true}))
   const inputs = ['adflex','remoby'].map((name) => ({
@@ -88,6 +114,8 @@ test('isolated outage retains the last check and price. Recovery clears the aler
   const read = async name => JSON.parse(await readFile(join(dir,name+'.json'),'utf8'))
   const first = await run(1,1,2)
   const second = await run(2,0,3)
+  assert.equal(warnings.mock.callCount(), 1)
+  assert.match(warnings.mock.calls[0].arguments[0], /adflex retained data from 2026-12-01/)
   assert.equal(second.adflex.checked, first.adflex.checked)
   assert.equal(second.adflex.revision, first.adflex.revision)
   assert.match(reviewNotes(second.adflex, '2026-12-02')[0], /failed/)

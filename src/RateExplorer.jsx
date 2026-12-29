@@ -255,6 +255,7 @@ function Detail({ row }) {
         <div className="actions">
           <External href={row.url}>Source</External>
           {row.table && <External href={row.table}>Data reference</External>}
+            {row.corroboration && <External href={row.corroboration}>Matching transcription · {row.lastFailure}</External>}
           {row.extra && <External href={row.extra}>Additional table</External>}
         </div>
         <p className="wk-note">{verificationLabel(row)}</p>
@@ -346,6 +347,7 @@ function Method() {
             </External>
             <p>
               {check.rows} rates · checked {check.checked}
+              {check.references && <> · {Object.keys(check.references.matched).length} also matched secondary tables on {check.lastFailure}</>}
             </p>
             <ReviewNotes row={check} />
           </article>

@@ -17,6 +17,8 @@ The [rates explorer](https://ads.globalfacthub.com/tools/rates/) separates the o
 | US benchmarks, Ivitskiy, Triple Whale and Amazon Ads datasets | Historical prices and industry panels | Archived publisher tables and attributed CSV compilations. Corrections also update corresponding monetary cells in the original industry explorer. |
 | Other versioned sources | Japan and Brazil affiliate references, media kits, bids and regional industry research | Sources include third-party transcriptions. Follow the data reference to the actual file and the publisher link to check context. The WeChat card is a February 2022 archive. |
 
+If the Lebesgue page cannot be checked, three versioned public transcriptions provide secondary checks for 30 markets. The CSV records matching evidence and its date separately. A discrepancy requires review. These checks never replace a publisher amount or advance its check date.
+
 ## Reproduce a price
 
 1. In [the CSV](https://ads.globalfacthub.com/tools/rates/rates.csv), retain the rate ID, reporting period, statistic, unit, evidence link and feed revision. Percentage ceilings and ranges differ from guaranteed payouts. An unspecified market remains unspecified.

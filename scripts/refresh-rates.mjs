@@ -12,6 +12,7 @@ import { checkRefresh, validateRates } from './rate-validation.mjs'
 import { createHash } from 'node:crypto'
 import { originalGroups } from './original-rates.mjs'
 import { marketFeeds } from './market-feeds.mjs'
+import { corroborate } from './lebesgue-references.mjs'
 import { appMarketFeeds } from './app-market-feeds.mjs'
 import { benchmarkFeeds } from './benchmark-feeds.mjs'
 import { trafficFeeds } from './traffic-feeds.mjs'
@@ -73,7 +74,7 @@ async function fetchPublic(url, binary = false) {
 }
 
 async function download(url, binary) {
-  const headers = {}
+  const headers = { 'User-Agent': 'GlobalFactHubAds/1.0 (+https://ads.globalfacthub.com/tools/rates/)' }
   if (new URL(url).origin === 'https://api.github.com' && process.env.RATES_GITHUB_TOKEN)
     headers.Authorization = 'Bearer ' + process.env.RATES_GITHUB_TOKEN
   const response = await fetch(url, { headers, redirect: 'error', signal: AbortSignal.timeout(binary ? 90000 : 30000) })
@@ -158,6 +159,13 @@ async function collect(input, get, day, previous, other, checkpoint) {
     const revision = createHash('sha256').update(JSON.stringify([parent, groups])).digest('hex')
     return { groups, identity: { repo:input.url, url:input.url, parent, revision } }
   }
+  const {raw, sha} = await resolveGit(input, get)
+  const groups = await input.load(raw, sha, day, previous, other)
+  if (input.file === 'openaffiliate') for (const group of groups) group.category = 'Affiliates'
+  return { groups, identity: { repo: input.repo, revision: sha } }
+}
+
+async function resolveGit(input, get) {
   const query = new URLSearchParams({ per_page: '1' })
   if (input.branch) query.set('sha', input.branch)
   if (input.path) query.set('path', input.path)
@@ -166,9 +174,7 @@ async function collect(input, get, day, previous, other, checkpoint) {
   assert.ok(typeof sha === 'string' && /^[a-f0-9]{40}$/.test(sha), 'Missing source revision for ' + input.repo)
   const raw = path => get('https://raw.githubusercontent.com/' + input.repo + '/' + sha + '/' + path)
   raw.archive = () => get('https://codeload.github.com/' + input.repo + '/zip/' + sha, true)
-  const groups = await input.load(raw, sha, day, previous, other)
-  if (input.file === 'openaffiliate') for (const group of groups) group.category = 'Affiliates'
-  return { groups, identity: { repo: input.repo, revision: sha } }
+  return { raw, sha }
 }
 
 export function syncStudies(studies, groups) {
@@ -267,7 +273,13 @@ export async function refresh({
     } catch (error) {
       if (!keepLastGood || !checkpoint) throw error
       checkpoint.lastFailure = day
-      if (tracked.has(input.file)) history.value.feeds[input.file].lastFailure = day
+      if (input.file === 'lebesgue') {
+        checkpoint.references = await corroborate(previous.value, f => resolveGit(f, get))
+        const { matched, conflicts } = checkpoint.references
+        console.log('Lebesgue secondary references confirmed ' + Object.keys(matched).length + ' of ' + checkpoint.rows + ' saved rates.')
+        if (conflicts.length) console.warn('::warning::Review discrepancies in ' + conflicts.join(', '))
+      }
+      if (tracked.has(input.file)) Object.assign(history.value.feeds[input.file], checkpoint)
       console.warn('::warning::' + input.file + ' retained data from ' + checkpoint.checked + '. ' +
         String(error.message).split(/[\n\r]/)[0].slice(0, 180).replaceAll('%', '%25'))
       combined.push(...previous.value)

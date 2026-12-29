@@ -46,6 +46,15 @@ function verifyCheck(check) {
     assert.ok(check.parent === '' || revisionPattern(check).test(check.parent), 'Invalid parent digest')
   }
   if (check.lastFailure) assert.ok(isoDate(check.lastFailure) && check.lastFailure >= check.checked)
+  if (check.references) {
+    const {matched, conflicts} = check.references
+    assert.ok(check.lastFailure && isRecord(matched) && Array.isArray(conflicts))
+    for (const [code, link] of Object.entries(matched)) {
+      assert.match(code, /^[A-Z]{2}$/)
+      assert.match(link, /^https:\/\/github\.com\/[^/]+\/[^/]+\/blob\/[a-f0-9]{40}\//)
+      assert.ok(!conflicts.includes(code))
+    }
+  }
 }
 
 export function validateRateHistory(history) {
