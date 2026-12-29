@@ -10,6 +10,8 @@ import './reconcile.css'
 import './benchmarks.css'
 import './auditBenchmark.css'
 import './rates.css'
+import './trends.css'
+import './affiliateCompare.css'
 
 const root = document.getElementById('root')
 const path = location.pathname.replace(/\/index\.html$/, '/').replace(/\/$/, '') + '/'

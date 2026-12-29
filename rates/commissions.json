@@ -174,6 +174,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 10",
+    "payoutSchedule": "Monthly via bank transfer or PayPal",
     "rows": [
       {
         "market": "US",
@@ -217,6 +219,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "After the referred account pays for its first 90 days. The administrator agreement sets payment dates and currency.",
     "rows": [
       {
         "market": "US",
@@ -257,6 +260,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms. The registry records a different ceiling in the network listing. This entry uses the brand-page figure.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days · last-click",
+    "payoutSchedule": "Available the following month after more than 30 days of active service and verification.",
     "rows": [
       {
         "market": "US",
@@ -287,6 +292,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 30",
+    "payoutSchedule": "Monthly via PayPal for the prior month. Balances below the threshold do not roll over.",
     "rows": [
       {
         "market": "US",
@@ -316,6 +323,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "45 days · last-click",
     "rows": [
       {
         "market": "US",
@@ -371,6 +379,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Withdraw by bank transfer or Amazon voucher. No payment schedule given.",
     "rows": [
       {
         "market": "Unspecified",
@@ -393,6 +402,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days · last-click",
+    "payoutSchedule": "PartnerStack pays monthly. The first payout requires 60 days of validation from the customer’s first invoice.",
     "rows": [
       {
         "market": "Unspecified",
@@ -416,6 +427,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
     "rows": [
       {
         "market": "Unspecified",
@@ -438,6 +450,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 10",
+    "payoutSchedule": "Monthly. Claim USDT from the console after a 30-day hold. The balance is shown in USD.",
     "rows": [
       {
         "market": "Unspecified",
@@ -461,6 +475,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Within 30 days after each quarter ends.",
     "rows": [
       {
         "market": "Unspecified",
@@ -483,6 +500,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutSchedule": "On request via bank transfer",
     "rows": [
       {
         "market": "Unspecified",
@@ -505,6 +524,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutMinimum": "Over USD 50",
+    "payoutSchedule": "Around the 15th for earlier months via Stripe Connect. Smaller balances roll forward.",
     "rows": [
       {
         "market": "Unspecified",
@@ -527,6 +549,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly after tax documentation. Available transfer methods depend on country.",
     "rows": [
       {
         "market": "Unspecified",
@@ -549,6 +574,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "15-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -571,6 +599,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutSchedule": "The month after the new customer pays the invoice.",
     "rows": [
       {
         "market": "Unspecified",
@@ -593,6 +623,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "After a 30-day hold, monthly or on request. Smaller balances roll over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -615,6 +647,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly after 30 days of validation. Paid in the purchase currency, EUR or USD.",
     "rows": [
       {
         "market": "Unspecified",
@@ -660,6 +695,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
     "rows": [
       {
         "market": "Unspecified",
@@ -682,6 +718,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "30-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -704,6 +743,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · first-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "Monthly on Net-15 terms via Stripe, Wise or Base USDC.",
     "rows": [
       {
         "market": "Unspecified",
@@ -748,6 +790,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly through Tolt via PayPal or Wise after a 30-day hold.",
     "rows": [
       {
         "market": "Unspecified",
@@ -770,6 +815,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Whop sets the payment schedule.",
     "rows": [
       {
         "market": "Unspecified",
@@ -792,6 +838,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "30-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -814,6 +863,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Generated on the 15th after month-end, plus 1–2 days for processing.",
     "rows": [
       {
         "market": "Unspecified",
@@ -836,6 +886,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly",
     "rows": [
       {
         "market": "Unspecified",
@@ -881,6 +932,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 100",
+    "payoutSchedule": "Request a PayPal withdrawal from the client area.",
     "rows": [
       {
         "market": "Unspecified",
@@ -903,6 +956,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutSchedule": "Monthly via PayPal.",
     "rows": [
       {
         "market": "Unspecified",
@@ -925,6 +980,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "120 days · last-click",
+    "payoutMinimum": "USD 100",
+    "payoutSchedule": "Monthly via PayPal on the 30th. An invoice or reverse invoice is required.",
     "rows": [
       {
         "market": "Unspecified",
@@ -947,6 +1005,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "15-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -991,6 +1052,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "45 days",
+    "payoutSchedule": "Monthly order review. CJ credits the commission after a 60-day wait and then applies its payment terms.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1052,6 +1115,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "30-day refund hold. Payment schedule unspecified.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1097,6 +1163,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "30-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1119,6 +1188,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutMinimum": "USD 150",
+    "payoutSchedule": "Monthly via PayPal",
     "rows": [
       {
         "market": "Unspecified",
@@ -1141,6 +1213,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "No cookie · referral code",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "45-day hold, then payment by the 15th of the following month. Smaller balances carry over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1163,6 +1238,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutSchedule": "At the beginning of each month via PayPal.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1185,6 +1262,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "Lifetime referral attribution",
+    "payoutMinimum": "USD 5",
+    "payoutSchedule": "Monthly on request, at least 30 days after the customer’s first purchase.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1207,6 +1287,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Requested withdrawals are processed on the 15th each month via PayPal.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1229,6 +1312,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "15-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1251,6 +1337,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "After a 30-day refund and dispute hold.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1273,6 +1360,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "180 days",
+    "payoutMinimum": "CAD 5 first withdrawal, then CAD 25",
+    "payoutSchedule": "Request a withdrawal after the 30-day validation period.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1295,6 +1385,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "30-day refund hold. The withdrawal threshold combines all Affitor programs.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1365,6 +1458,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "31 days",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Generated 30 days after the earning month ends.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1418,6 +1514,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly",
     "rows": [
       {
         "market": "Unspecified",
@@ -1440,6 +1537,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "30-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1462,6 +1562,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly after a 30-day hold. Smaller balances carry over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1484,6 +1587,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Usually after a 30-day hold and Stripe Connect setup.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1506,6 +1610,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 100",
+    "payoutSchedule": "Wire transfer once the balance reaches USD 100.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1528,6 +1634,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · first-click",
+    "payoutSchedule": "30-day hold. Refunds void the commission.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1550,6 +1658,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 100",
+    "payoutSchedule": "30 days after the earning month ends via bank transfer",
     "rows": [
       {
         "market": "Unspecified",
@@ -1599,6 +1709,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "Awin default of GBP 50, USD 50 or EUR 50, adjustable in the account",
+    "payoutSchedule": "Awin checks balances twice a month and pays above the account threshold.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1621,6 +1734,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 50 or EGP 1,500",
+    "payoutSchedule": "Withdrawals can be requested 30 days after payment. Approval required.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1643,6 +1758,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Within 30 days after the subscription start month ends, subject to confirmed payment.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1665,6 +1781,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · first-click",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "30 days after the earning month ends",
     "rows": [
       {
         "market": "Unspecified",
@@ -1687,6 +1806,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
     "rows": [
       {
         "market": "Unspecified",
@@ -1709,6 +1829,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "15-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1754,6 +1877,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "No cookie · last-click link code",
+    "payoutMinimum": "USD 100 or ILS 350",
+    "payoutSchedule": "After approval and a 30-day hold. Smaller balances carry over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1777,6 +1903,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "No minimum",
+    "payoutSchedule": "At the end of each month via PayPal.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1799,6 +1928,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly after a 30-day hold and tax documentation. Smaller balances carry over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1821,6 +1953,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Every other Friday by PayPal from December 4, 2026.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1843,6 +1978,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days · last-click",
+    "payoutMinimum": "EUR 30",
+    "payoutSchedule": "Bank transfer by the 15th each month after a 30-day hold. Smaller balances carry over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1865,6 +2003,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "No minimum",
+    "payoutSchedule": "Monthly invoice, payable 30 days from the invoice date.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1888,6 +2028,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 40",
+    "payoutSchedule": "Within 48 hours of a withdrawal request, generally via PayPal.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1910,6 +2052,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutSchedule": "Monthly in arrears from the month after the first successful payment, subject to review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -1932,6 +2076,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutMinimum": "USD 100",
+    "payoutSchedule": "Monthly via bank transfer or PayPal",
     "rows": [
       {
         "market": "Unspecified",
@@ -1962,6 +2109,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "180 days · last-click",
+    "payoutMinimum": "USD 10",
     "rows": [
       {
         "market": "Unspecified",
@@ -1985,6 +2134,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "Withdrawals can be requested 30 days after each sale.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2007,6 +2159,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
     "rows": [
       {
         "market": "Unspecified",
@@ -2029,6 +2182,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "CHF 50",
+    "payoutSchedule": "Monthly via PayPal",
     "rows": [
       {
         "market": "Unspecified",
@@ -2053,6 +2208,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutSchedule": "Monthly in USD via PayPal.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2075,6 +2232,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days · last-click",
+    "payoutMinimum": "USD 25",
+    "payoutSchedule": "Monthly after a 30-day hold.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2119,6 +2279,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Normally a 30-day approval hold followed by Net-15 payment.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2141,6 +2304,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "30-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2163,6 +2329,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · first-click",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly via Stripe after a 30-day hold. Smaller balances carry over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2185,6 +2354,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "Up to 180 days with cookie consent",
+    "payoutSchedule": "30-day hold. Payment schedule unspecified.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2207,6 +2378,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
     "rows": [
       {
         "market": "Unspecified",
@@ -2229,6 +2401,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "15-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2251,6 +2426,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly via PayPal",
     "rows": [
       {
         "market": "Unspecified",
@@ -2283,6 +2461,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "15-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2305,6 +2486,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutSchedule": "Approval after the 60-day guarantee can take up to 90 days. Awin pays on the 1st or 15th of the following month via Payoneer.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2345,6 +2528,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutMinimum": "USD 25",
+    "payoutSchedule": "Monthly for the prior month’s cleared revenue after a 14-day hold. Tax documentation required.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2367,6 +2553,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "GBP 50",
+    "payoutSchedule": "Bank transfer within 14 days of the payout invoice.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2389,6 +2577,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutSchedule": "15-day hold. Payment schedule unspecified.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2411,6 +2601,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "USD 10",
+    "payoutSchedule": "Commissions lock 27 days after month-end. Impact pays around the 20th of the following month.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2433,6 +2626,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly after a 45-day payout period.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2455,6 +2649,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutSchedule": "Monthly via PayPal.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2477,6 +2673,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "365 days",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly via PayPal after 70 days of validation.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2521,6 +2720,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Within 30 days of the invoice via ACH or wire.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2543,6 +2743,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "31-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2565,6 +2768,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "After a 45-day hold, immediate account credit or weekly PayPal or USDC settlement plus 1–3 business days.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2587,6 +2793,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "30-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2609,6 +2818,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "365 days",
+    "payoutMinimum": "USD 60 listed, confirm in PromoteKit",
+    "payoutSchedule": "Wise transfers via PromoteKit. Verify the threshold in the dashboard.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2631,6 +2843,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "Over BRL 50",
+    "payoutSchedule": "Monthly via Pix.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2654,6 +2869,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly around the 1st after a 30-day hold. The referred account must stay active at least 37 days.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2676,6 +2892,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "EUR 50",
+    "payoutSchedule": "Monthly bank transfer against an invoice from an eligible business or freelancer.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2699,6 +2918,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "120 days",
     "rows": [
       {
         "market": "Unspecified",
@@ -2721,6 +2941,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "30-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2743,6 +2966,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · first-click",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Via Wise after a 30-day hold.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2765,6 +2991,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "15-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2787,6 +3016,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutSchedule": "Monthly via PayPal",
     "rows": [
       {
         "market": "Unspecified",
@@ -2809,6 +3040,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly via PayPal. Smaller balances roll over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2831,6 +3065,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "31 days · last-click",
+    "payoutSchedule": "Claim through the portal 90 days after Odoo receives payment.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2853,6 +3089,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "Over EUR 150",
+    "payoutSchedule": "Invoice required. PayPal or SEPA for larger amounts.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2875,6 +3114,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "15-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2897,6 +3139,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "USD 100",
+    "payoutSchedule": "Around the 14th each month via PayPal after a 30-day hold. Smaller balances roll over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2919,6 +3164,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 250",
+    "payoutSchedule": "Weekly via PayPal",
     "rows": [
       {
         "market": "Unspecified",
@@ -2941,6 +3188,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "15-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -2963,6 +3213,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutMinimum": "No minimum",
+    "payoutSchedule": "Monthly via PayPal",
     "rows": [
       {
         "market": "Unspecified",
@@ -3007,6 +3260,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "365 days",
+    "payoutMinimum": "No minimum",
+    "payoutSchedule": "On request via the account form or support, generally through PayPal.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3030,6 +3286,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
     "rows": [
       {
         "market": "Unspecified",
@@ -3074,6 +3331,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly after company verification, available the following month.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3096,6 +3354,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly via PayPal or bank transfer",
     "rows": [
       {
         "market": "Unspecified",
@@ -3118,6 +3379,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "180 days",
+    "payoutMinimum": "USD 50 or EUR 50",
+    "payoutSchedule": "After a 7–12 day hold and identity verification, on the 1st and 15th via bank transfer or USDC.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3140,6 +3404,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "15-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3184,6 +3451,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "14-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3206,6 +3476,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "30-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3228,6 +3501,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly via ACH in the US or by wire.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3250,6 +3524,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutSchedule": "Monthly",
     "rows": [
       {
         "market": "Unspecified",
@@ -3272,6 +3548,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "14-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3316,6 +3595,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "30-day hold, sometimes up to 60 days. At least two customers required before payout.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3338,6 +3619,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutSchedule": "After a 14-day hold via Stripe or an alternative transfer method.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3383,6 +3666,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
     "rows": [
       {
         "market": "Unspecified",
@@ -3405,6 +3689,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutMinimum": "No minimum",
+    "payoutSchedule": "Monthly via PayPal or Bitcoin after a 60-day hold.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3427,6 +3714,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Within 45 days after the collection month ends, subject to payment and tax documentation.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3449,6 +3737,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "USD 10",
+    "payoutSchedule": "Monthly via bank transfer or PayPal",
     "rows": [
       {
         "market": "Unspecified",
@@ -3473,6 +3764,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 100",
+    "payoutSchedule": "Within ten business days of a PayPal request. A public promotional URL and multiple paid clients are required.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3495,6 +3788,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutSchedule": "Monthly via PayPal after 37 days of active service.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3517,6 +3812,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "30-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3539,6 +3837,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
     "rows": [
       {
         "market": "Unspecified",
@@ -3605,6 +3904,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · first-click",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly via PayPal after a 30-day hold and review. Smaller balances carry over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3627,6 +3929,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutSchedule": "The month after 30 days of active service, subject to verification.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3649,6 +3953,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "45 days",
+    "payoutSchedule": "On the 30th of the following month via PayPal.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3671,6 +3977,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days · last-click",
+    "payoutSchedule": "Monthly PayPal or Stripe withdrawals, available the following month after verification.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3693,6 +4001,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · first-click",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Net 30 from month-end, subject to manual review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3715,6 +4026,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · first-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "Request a withdrawal after a 15-day hold, approval and the brand’s payment to Affitor.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3737,6 +4051,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutSchedule": "Awin pays on its schedule after a sale review of up to 45 days.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3759,6 +4075,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "120 days",
+    "payoutMinimum": "Over USD 100 and at least five paying referrals",
+    "payoutSchedule": "Monthly once at least five paying customers have been referred.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3781,6 +4100,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "No cookie · invite link or code",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "30 days after month-end. Add payout details within 12 months. Smaller balances carry over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3803,6 +4125,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutSchedule": "Typically available for withdrawal by the 13th of the following month after approval.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3826,6 +4150,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "30-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3848,6 +4175,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly on the 15th for the previous month. Confirm the threshold because the source gives conflicting amounts.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3870,6 +4198,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "USD 10",
+    "payoutSchedule": "Immediate wallet credit. USDT withdrawals usually take one or two days.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3892,6 +4223,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "KRW 30,000",
+    "payoutSchedule": "On the 10th of each month. Smaller balances carry over. Korean residents receive bank transfers and others receive USDT.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3915,6 +4248,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly via PayPal within 15 days of the end of the calendar month following a successful referral.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3937,6 +4271,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly after company verification, available the following month.",
     "rows": [
       {
         "market": "Unspecified",
@@ -3959,6 +4294,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly",
     "rows": [
       {
         "market": "Unspecified",
@@ -4003,6 +4339,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutMinimum": "EUR 25",
+    "payoutSchedule": "Via PayPal 14 days after month-end. Smaller balances carry over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4025,6 +4364,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly after a 30-day review. Smaller balances carry over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4048,6 +4389,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days · last-click",
+    "payoutSchedule": "Verified and paid the following month via PartnerStack. Account setup starts after referral revenue exceeds USD 5.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4070,6 +4413,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "180 days",
+    "payoutMinimum": "USD 50",
     "rows": [
       {
         "market": "Unspecified",
@@ -4092,6 +4437,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "Over USD 50",
+    "payoutSchedule": "Automatic payout through Reditus once the threshold is met.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4136,6 +4484,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutMinimum": "USD 100",
+    "payoutSchedule": "Manual processing by bank transfer or PayPal after identity and account checks.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4158,6 +4509,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutSchedule": "On the 16th for the prior month’s commissions older than 15 days.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4181,6 +4534,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Strategic partners invoice quarterly. Network partners receive monthly PayPal payments.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4204,6 +4558,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly",
     "rows": [
       {
         "market": "Unspecified",
@@ -4226,6 +4581,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "15-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4248,6 +4606,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly for payments older than 30 days. Smaller balances carry over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4270,6 +4630,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "USD 10",
+    "payoutSchedule": "Monthly reconciliation and manual payout for approved partners.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4293,6 +4656,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days · last-click",
+    "payoutSchedule": "Withdrawals follow Impact’s payment terms.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4315,6 +4680,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "14 days",
+    "payoutMinimum": "USD 200",
+    "payoutSchedule": "Bank transfer 45 days after the month of sale.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4337,6 +4705,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutSchedule": "One-month lock after the tracking period, then payment within 15 days subject to approval.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4359,6 +4729,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "USD 100",
+    "payoutSchedule": "Monthly via PayPal",
     "rows": [
       {
         "market": "Unspecified",
@@ -4381,6 +4754,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "20-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4403,6 +4779,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "14-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4425,6 +4804,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "30-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4447,6 +4829,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "15-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4469,6 +4854,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Rolling 30-day cycle from each successful customer payment, subject to refunds.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4491,6 +4877,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
     "rows": [
       {
         "market": "Unspecified",
@@ -4535,6 +4922,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days · last-click",
+    "payoutMinimum": "USD 20",
+    "payoutSchedule": "30-day hold. Withdrawal requires brand payment and review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4557,6 +4947,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 50",
     "rows": [
       {
         "market": "Unspecified",
@@ -4579,6 +4970,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "EUR 50",
+    "payoutSchedule": "Monthly account credit on the 1st. Withdrawals on request or use credit toward services.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4602,6 +4995,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutSchedule": "Withdraw on request after a 30-day hold. Minimums differ for account credit and Payoneer.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4624,6 +5019,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "60 days · last-click",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly after 30 days of validation. Paid in the purchase currency, EUR or USD.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4646,6 +5044,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
     "rows": [
       {
         "market": "Unspecified",
@@ -4668,6 +5067,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "No cookie · referral ID at signup",
     "rows": [
       {
         "market": "Unspecified",
@@ -4690,6 +5090,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "45 days",
+    "payoutSchedule": "On the 1st of each month. First commissions follow a 30-day wait.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4712,6 +5114,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "90 days",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "Monthly about 15 days after month-end once the 30-day hold and identity checks clear.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4734,6 +5139,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 250",
+    "payoutSchedule": "Via PayPal within 45 days after month-end. Smaller balances carry over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4756,6 +5163,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutMinimum": "USD 10",
+    "payoutSchedule": "Monthly review and PayPal payment. Smaller balances carry over.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4778,6 +5187,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutMinimum": "Over USD 100",
+    "payoutSchedule": "Request within 12 months. Direct PayPal payments by the 20th of the next month. External processors set their own schedules.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4800,6 +5212,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days · last-click",
+    "payoutMinimum": "USD 25",
+    "payoutSchedule": "On request after a 30-day hold and approval.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4823,6 +5238,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "180 days",
+    "payoutSchedule": "Around the 20th of the month after the referral reaches 62 days in good standing.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4857,6 +5274,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly after at least 37 days of active service on completed transactions.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4879,6 +5297,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly after at least 37 days of active service on completed transactions.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4901,6 +5320,7 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "payoutSchedule": "Monthly via PayPal, 40–60 days after month-end.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4923,6 +5343,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutSchedule": "Eligible after seven days with a confirmed Gumroad account.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4945,6 +5367,8 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days on the same device for direct links",
+    "payoutSchedule": "Monthly via PayPal for Payhip links. Direct referrals are paid manually after a 30-day review.",
     "rows": [
       {
         "market": "Unspecified",
@@ -4967,6 +5391,9 @@
     "notes": "OpenAffiliate recorded these program terms on the date shown. Check the operator’s current agreement for eligibility and any account-specific terms.",
     "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
     "license": "MIT (as declared in the source repository README)",
+    "trackingWindow": "30 days",
+    "payoutMinimum": "USD 50",
+    "payoutSchedule": "At the start of each month via PayPal, 90 days after the sale.",
     "rows": [
       {
         "market": "Unspecified",

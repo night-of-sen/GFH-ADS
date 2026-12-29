@@ -226,6 +226,11 @@ export default function Directory({ path, saved, toggle }) {
                 </a>
               )}
               {path === '/affiliates/' && (
+                <a href="/tools/commissions/">
+                  Compare earnings <ArrowRight size={14} />
+                </a>
+              )}
+              {path === '/affiliates/' && (
                 <a href="/tools/rates/?category=Affiliates">
                   Commission rates <ArrowRight size={14} />
                 </a>

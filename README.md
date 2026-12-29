@@ -20,7 +20,7 @@ The build checks rendered routes, internal targets, the sitemap, indexing tags a
 
 ## Campaign workflow
 
-1. Use `/tools/match/` to compare up to three profiles for one target country and objective. The criteria in `src/match.js` are editorial heuristics. Market examples do not establish account eligibility.
+1. Use `/tools/match/` to compare up to three profiles for one target country and objective. Product and audience preferences rank matching profiles using editorial rules in `src/match.js`. The tool shows which criteria apply. Market examples do not establish account eligibility. An optional total test budget funds one pick by default. Enter a minimum per test to divide the budget across up to three matching channels. Flat-fee, sponsorship or custom-only profiles need quotes and receive no daily allocation. Daily amounts round down to the currency's minor unit. The unallocated remainder stays visible. No bids or charges are submitted.
 2. On `/tools/forecast/`, select the revenue model and replace the sample assumptions. Use the same currency for every cost and value. The calculator does not convert currencies or fetch live bids.
 3. Generate a brief from the shortlist, forecast or channel profile. The planner replaces the source, medium and campaign tags for ads and preserves approved affiliate links. Check links in `/tools/tracking/` and use the original URL for signed destinations.
 4. Save a brief explicitly to keep its notes, destination and checklist in browser storage. Reopen it from `/tools/`. Changes to the brief reset its checks. Review all settings and approve delivery in the provider portal.
@@ -37,6 +37,14 @@ If a different tab has already saved edits to a brief, review the latest version
 The five `data-*.json` files contain channel profiles. Update `guides.json` and `reports.json` for editorial pages. Rebuild to refresh `/reports/index.json`. The feed has no automatic connection to a private chat. Keep unique slugs, valid country codes and working official links. Tests check schema and internal references. Reconfirm provider terms and market eligibility separately.
 
 See `/tools/research/` for primary sources and [the Chinese research memo](docs/advertiser-research.zh-CN.md) for the product rationale.
+
+## Ad cost trends and affiliate earnings
+
+- `/tools/trends/` compares US search, Meta lead and Meta traffic campaigns using complete, consecutive editions from `benchmarks.json`. Matching requires the same industry, objective, network, market, statistic and monetary measure. Years indicate the published edition. The chart shows each sample period and flags overlapping Meta dates. CSV exports retain source references and license details.
+- `/tools/trends/?view=updates` displays the change log in `rates/history.json`, also published under `/tools/trends/history.json`. The source history bundle loads on demand. Each successful refresh updates the check date. Only an initial observation, changes in amount, bounds or statistic, removal, or relisting create an event. Effective dates may be earlier. Historical corrections can update a published rate without reflecting new market activity. A price needs more than one observation to show movement. Keep all previous revisions and commit history with the feed snapshots and checks. The build verifies all current feed observations against the log.
+- Feed reminders appear after 14 days without a check. Affiliate program terms carrying an exact check date receive a reminder after 90 days. Both thresholds are display rules and do not establish a contractual expiration.
+- `/tools/commissions/` compares two published offers. Both use the same approved event and click counts. One period of gross earnings is modeled. Percentage commissions use the entered eligible sale and currency. Fixed payouts use the program currency. No exchange rate is assumed. The tool applies the caps, tiers and assumptions shown beside each example. A single explicit minimum in the same currency can trigger a shortfall note. Actual withdrawals depend on account balance, validation, reversals and program rules.
+- Public offer IDs can be shared in the `rate` and `other` parameters. Scenario inputs stay out of the address bar. Where verified, `trackingWindow`, `payoutMinimum` and `payoutSchedule` are editorial fields extracted from the pinned OpenAffiliate program records referenced in `rates/commissions.json`. The AdToolBench feed can also supply explicit cookie or tracking durations in its terms. Unknown or conflicting conditions remain unspecified.
 
 ## Ad cost benchmarks
 

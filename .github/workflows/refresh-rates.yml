@@ -35,7 +35,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -- rates/adapty.json rates/affiliate-feed.json rates/ethicalads.json rates/spots.json rates/checks.json
+          git add -- rates/adapty.json rates/affiliate-feed.json rates/ethicalads.json rates/spots.json rates/checks.json rates/history.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

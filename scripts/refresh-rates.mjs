@@ -6,6 +6,7 @@ import assert from 'node:assert/strict'
 import { buildAdapty } from './adapty.mjs'
 import { parseAffiliates, source } from './affiliate-feed.mjs'
 import { parseEthicalAds } from './ethicalads.mjs'
+import { emptyHistory, recordFeedChanges, validateRateHistory } from './rate-history.mjs'
 import { checkRefresh, validateRates } from './rate-validation.mjs'
 
 export const feeds = [
@@ -130,17 +131,27 @@ export async function refresh({
   for (const name of names) {
     assert.match(name, /^[a-z0-9]+(?:-[a-z0-9]+)*$/)
     assert.notEqual(name, 'checks', 'Reserved rate feed name')
+    assert.notEqual(name, 'history', 'Reserved rate feed name')
   }
   const checks = await readSnapshot(join(dir, 'checks.json'), {})
   const status = checks.value
   assert.ok(status && typeof status === 'object' && !Array.isArray(status), 'Invalid source checks')
+  const tracked = new Set(
+    inputs
+      .filter((input) => feeds.some((feed) => feed.file === input.file && feed.repo === input.repo))
+      .map((input) => input.file),
+  )
+  const history = tracked.size
+    ? await readSnapshot(join(dir, 'history.json'), emptyHistory())
+    : null
+  if (history) validateRateHistory(history.value)
   const updates = []
   // Resolve every download to one immutable source revision before validating.
   // Nothing is staged for publication when an upstream cannot be verified.
   for (const input of inputs) {
     const previous = await readSnapshot(join(dir, input.file + '.json'), [])
-    if (Object.hasOwn(status, input.file)) {
-      const checkpoint = status[input.file]
+    const checkpoint = Object.hasOwn(status, input.file) ? status[input.file] : undefined
+    if (checkpoint !== undefined) {
       assert.ok(
         Number.isSafeInteger(checkpoint?.rows) && checkpoint.rows > 0,
         'Invalid source check for ' + input.file,
@@ -150,6 +161,13 @@ export async function refresh({
         countRows(previous.value),
         checkpoint.rows,
         'Previous row count differs from source check for ' + input.file,
+      )
+    }
+    if (tracked.has(input.file)) {
+      assert.equal(
+        Object.hasOwn(history.value.feeds, input.file),
+        checkpoint !== undefined,
+        'History checkpoint missing or unexpected for ' + input.file,
       )
     }
     const query = new URLSearchParams({ per_page: '1' })
@@ -168,12 +186,25 @@ export async function refresh({
     const groups = await input.load(raw, sha, day)
     checkRefresh(previous.value, groups)
     const count = countRows(groups)
-    status[input.file] = { checked: day, revision: sha, repo: input.repo, rows: count }
+    const next = { checked: day, revision: sha, repo: input.repo, rows: count }
+    if (tracked.has(input.file)) {
+      recordFeedChanges(
+        history.value,
+        input.file,
+        { check: checkpoint, groups: previous.value },
+        { check: next, groups },
+      )
+    }
+    status[input.file] = next
     updates.push({ name: input.file, value: groups, previous: previous.text })
   }
   validateRates(updates.flatMap(({ value }) => value))
+  if (history) {
+    validateRateHistory(history.value)
+    updates.push({ name: 'history', value: history.value, previous: history.text })
+  }
   await saveBatch(dir, [...updates, { name: 'checks', value: status, previous: checks.text }])
-  for (const { name } of updates) console.log(name, status[name].rows, status[name].revision)
+  for (const name of names) console.log(name, status[name].rows, status[name].revision)
   return status
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await refresh()

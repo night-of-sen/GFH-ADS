@@ -10,6 +10,8 @@ import {
   ChartNoAxesCombined,
   FlaskConical,
   BookOpen,
+  TrendingUp,
+  HandCoins,
 } from 'lucide-react'
 
 const features = [
@@ -32,9 +34,27 @@ const features = [
     'Benchmarks',
   ],
   [
+    'trends',
+    'Ad cost trends',
+    'Compare published advertising costs across report editions and estimate the impact on your budget. Track price changes from public sources.',
+    TrendingUp,
+    async () => (await import('./PriceTrends.jsx')).default,
+    2,
+    'Trends',
+  ],
+  [
+    'commissions',
+    'Affiliate earnings comparison',
+    'Compare two offers using your approved referrals, sales and clicks. Check the payout rules before choosing a program.',
+    HandCoins,
+    async () => (await import('./AffiliateCompare.jsx')).default,
+    2,
+    'Commissions',
+  ],
+  [
     'match',
     'Channel finder',
-    'Shortlist channels for your market and objective. Compare pricing models, account requirements and restrictions.',
+    'Find channels for your market, product and objective. Plan a test budget and compare account requirements.',
     MapPin,
     async () => (await import('./Match.jsx')).default,
     0,

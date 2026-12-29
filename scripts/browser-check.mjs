@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { readFile } from 'node:fs/promises'
 import { chromium } from 'playwright'
 import { preview } from 'vite'
 import { paths } from '../node_modules/.ssr/render.js'
@@ -24,17 +25,105 @@ try {
       if (msg.type() === 'error') errors.push([path, msg.text()])
     })
     page.on('request', (req) => requests.push(req.url()))
+    page.setDefaultTimeout(10000)
     await page.goto(path, settle)
     assert.equal(await page.locator('h1').count(), 1, path)
     assert.equal(
       requests.some((url) => /\/assets\/rates-[^/]+\.js$/.test(url)),
-      path === '/tools/rates/',
+      ['/tools/rates/', '/tools/commissions/'].includes(path),
       path,
     )
     assert.ok(
       requests.every((url) => !/^https?:/.test(url) || new URL(url).origin === baseURL),
       path,
     )
+    assert.ok(!requests.some((url) => /\/assets\/history-[^/]+\.js$/.test(url)), path)
+    const select = (name, value) =>
+      page.getByRole('combobox', { name, exact: true }).selectOption(value)
+    if (path === '/tools/trends/') {
+      const quantity = page.getByLabel('Target clicks')
+      assert.notEqual(
+        await quantity.evaluate((el) => getComputedStyle(el).color),
+        'rgb(255, 255, 255)',
+      )
+      const impact = page.locator('.trend-difference')
+      await select('Compare against', '2024')
+      await quantity.fill('100')
+      assert.equal(await impact.innerText(), '$76.00 more')
+      await select('Pricing unit', 'cpl')
+      await select('Compare against', '2025')
+      assert.equal(await impact.innerText(), '$342.00 less')
+      const pending = page.waitForEvent('download')
+      await page.getByRole('button', { name: 'Export trend' }).click()
+      const download = await pending
+      assert.match(await readFile(await download.path(), 'utf8'), /2024,All industries,CPL,66.69/)
+      await page.reload(settle)
+      assert.equal(
+        await page.getByRole('combobox', { name: 'Pricing unit', exact: true }).inputValue(),
+        'cpl',
+      )
+      await select('Channel and objective', 'meta-traffic')
+      assert.match(await page.locator('.trend-chart').innerText(), /overlap/)
+      await page.locator('.trend-list tbody button').nth(1).click()
+      assert.equal(
+        await page.locator('.trend-chart h2').innerText(),
+        await page.getByRole('combobox', { name: 'Industry', exact: true }).inputValue(),
+      )
+      await page.getByRole('button', { name: 'Source updates' }).click()
+      await page.getByLabel('Search tracked prices').fill('Apple Ads Canada CPD')
+      const row = rates.find((r) => r.feed === 'adapty' && r.market === 'CA' && r.metric === 'CPD')
+      await page.getByLabel(/Tracked price \(/).selectOption(row.key)
+      await page.reload(settle)
+      assert.equal(await page.getByLabel(/Tracked price \(/).inputValue(), row.key)
+      assert.equal(
+        await page.locator('.feed-record .trend-value strong').innerText(),
+        rateLabel(row),
+      )
+      await page.getByRole('link', { name: 'View rate and terms' }).click()
+      await page.waitForLoadState('networkidle')
+      assert.equal(await page.locator('.rate-big strong').innerText(), rateLabel(row))
+    }
+    if (path === '/tools/commissions/') {
+      await page.setViewportSize({ width: 360, height: 820 })
+      await page.getByLabel('Approved events').fill('1')
+      assert.match(await page.locator('.aff-terms .aff-warning').innerText(), /would not meet/)
+      await page.getByLabel('Approved events').fill('5')
+      await page.getByLabel('Eligible sale per event').fill('150')
+      const offer = page.getByRole('region', { name: 'Offer A' })
+      assert.equal(await offer.locator('dd').first().innerText(), 'USD 75.00')
+      await page.getByRole('button', { name: 'Change offer A' }).click()
+      await select('Published terms for offer A', 'tracking')
+      await page.getByLabel('Search offer A').fill('HubSpot')
+      await offer
+        .getByRole('button', { name: /HubSpot/ })
+        .first()
+        .click()
+      assert.equal(await offer.locator('dd').first().innerText(), 'USD 225.00')
+      await select('Sales currency', 'EUR')
+      assert.match(await page.locator('.aff-warning').innerText(), /Different currencies/)
+      const params = new URL(page.url()).searchParams
+      assert.deepEqual([...params.keys()], ['rate', 'other'])
+      await page.reload(settle)
+      assert.equal(await offer.locator('h2').innerText(), 'HubSpot')
+      assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth))
+    }
+    if (path === '/tools/match/') {
+      await select('Target market', 'US')
+      await select('Objective', 'Lead generation')
+      await select('Product or service', 'software')
+      await select('Audience', 'business')
+      await page.getByLabel('Total test budget (optional)').fill('100')
+      await page.getByLabel('Your minimum per test (optional)').fill('35')
+      const guidance = await page.locator('.match-guidance').innerText()
+      assert.match(guidance, /2 channels.*7\.14.*0\.04/)
+      assert.match(
+        await page.locator('article').filter({ hasText: 'TLDR' }).innerText(),
+        /Request a placement quote/,
+      )
+      await page.getByRole('button', { name: 'Plan a campaign with LinkedIn Ads' }).click()
+      assert.equal(await page.locator('dialog [name=budget]').inputValue(), '7.14')
+      assert.equal(await page.locator('dialog [name=days]').inputValue(), '7')
+    }
     if (path === '/tools/rates/') {
       await page.setViewportSize({ width: 360, height: 800 })
       const card = page.locator('.rate-detail')
@@ -82,7 +171,7 @@ try {
   console.log(
     'Passed ' +
       tools.length +
-      ' tool routes, lazy loading, mobile comparison, deep links, 404 and network recovery.',
+      ' tool routes, lazy loading, annual trends, price history, affiliate comparisons, budget allocation, deep links and network recovery.',
   )
 } finally {
   await browser?.close()

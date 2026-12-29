@@ -11,6 +11,9 @@ import { Csv } from './ToolFields'
 import { External, channelHref } from './ui'
 import { byId } from './catalog.js'
 import { benchmarkPath } from './auditBenchmark.js'
+import { trendFor, trendPath } from './trends.js'
+import { feedNames, sourcePath } from './rateStatus.js'
+import ReviewNotes from './ReviewNotes.jsx'
 import { useQuery } from './useCampaigns'
 import {
   blank,
@@ -28,6 +31,7 @@ import {
   rates,
   singleMarket,
   types,
+  trackingTerm,
   units,
   updates,
 } from './rates.js'
@@ -154,7 +158,7 @@ function PriceCalculator({ row }) {
       </div>
       <p className="wk-note">
         {share
-          ? 'In the same currency as eligible sales, for one commission period. Check tiers and exclusions.'
+          ? 'For one period in the currency of eligible sales, before caps and tier adjustments. Compare earnings to check event limits.'
           : earning
             ? 'One payout per approved event, subject to program rules.'
             : historical
@@ -195,6 +199,7 @@ function PriceCalculator({ row }) {
 
 function Detail({ row }) {
   const profile = byId.get(row.platform)
+  const trend = row.benchmark && trendFor(row)
   return (
     <>
       <div className="wk-row">
@@ -214,12 +219,33 @@ function Detail({ row }) {
         </div>
       </div>
       {row.detail && <p>{row.detail}</p>}
+      {row.category === 'Affiliates' && trackingTerm(row) && (
+        <p className="wk-note">Tracking window · {trackingTerm(row)}</p>
+      )}
+      {row.payoutMinimum && <p className="wk-note">Minimum payout · {row.payoutMinimum}</p>}
+      {row.payoutSchedule && <p className="wk-note">Payment terms · {row.payoutSchedule}</p>}
       {!singleMarket(row.market) && row.market === 'Unspecified' && (
         <p className="wk-note">
           The source gives no country breakdown. Confirm eligibility in your market.
         </p>
       )}
+      <ReviewNotes row={row} />
       <PriceCalculator key={row.key} row={row} />
+      {row.category === 'Affiliates' && (
+        <a className="outline" href={'/tools/commissions/?rate=' + encodeURIComponent(row.key)}>
+          Compare earnings <ArrowRight size={15} />
+        </a>
+      )}
+      {row.feed && (
+        <a className="outline" href={sourcePath(row.key)}>
+          View price history <ArrowRight size={15} />
+        </a>
+      )}
+      {trend && (
+        <a className="outline" href={trendPath(trend)}>
+          See cost trend <ArrowRight size={15} />
+        </a>
+      )}
       <div className="rate-source">
         <h3>{row.publisher}</h3>
         <p className="wk-note">{row.notes}</p>
@@ -261,12 +287,6 @@ function Detail({ row }) {
 }
 
 function Method() {
-  const names = {
-    'affiliate-feed': 'AdToolBench commissions',
-    adapty: 'Adapty Apple Ads',
-    ethicalads: 'EthicalAds base rates',
-    spots: 'Awesome Ad Spots',
-  }
   return (
     <details className="panel rate-info">
       <summary>
@@ -312,18 +332,21 @@ function Method() {
         {Object.entries(updates).map(([id, check]) => (
           <article key={id}>
             <External href={'https://github.com/' + check.repo + '/tree/' + check.revision}>
-              {names[id]}
+              {feedNames[id]}
             </External>
             <p>
               {check.rows} rates · checked {check.checked}
             </p>
+            <ReviewNotes row={check} />
           </article>
         ))}
       </div>
       <p>
-        Other sources are dated editorial snapshots. CPI measures attributed installs, CPD measures
-        downloads, and CPT measures ad taps. Minimum bids and fixed sponsorships have different cost
-        structures. Commission ceilings depend on the program’s approval and payout rules.
+        A reminder appears after 14 days without a feed check or 90 days since an explicitly dated
+        affiliate terms check. Other sources are dated editorial snapshots. CPI measures attributed
+        installs, CPD measures downloads, and CPT measures ad taps. Minimum bids and fixed
+        sponsorships have different cost structures. Commission ceilings depend on the program’s
+        approval and payout rules.
       </p>
       <a className="external" href="/tools/benchmarks/">
         See industry trends and compare your campaign <ArrowRight size={15} />

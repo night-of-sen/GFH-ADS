@@ -7,34 +7,15 @@ import traffic from '../rates/traffic.json' with { type: 'json' }
 import ethicalads from '../rates/ethicalads.json' with { type: 'json' }
 import spots from '../rates/spots.json' with { type: 'json' }
 import checks from '../rates/checks.json' with { type: 'json' }
-import { country, normalize, sortedUnique } from './catalog.js'
+import { rateKey } from './rateKey.js'
+import { marketName, singleMarket, trackingTerm, units } from './rateDisplay.js'
+import { normalize, sortedUnique } from './catalog.js'
 import { studies, costs, license as cc } from './benchmarks.js'
 
+export { rateKey }
+export * from './rateDisplay.js'
+
 export const types = ['Paid ads', 'App acquisition', 'Affiliates', 'Native', 'Niche']
-export const units = {
-  CPC: ['Cost per click', 'clicks'],
-  CPM: ['Cost per 1,000 impressions', 'impressions'],
-  CPL: ['Cost per lead', 'leads'],
-  CPA: ['Cost per purchase', 'purchases'],
-  CPI: ['Cost per install', 'installs'],
-  CPT: ['Cost per tap', 'taps'],
-  CPD: ['Cost per download', 'downloads'],
-  Commission: ['Share of qualifying sales', 'eligible sales'],
-  Payout: ['Payout per qualifying event', 'qualifying events'],
-  Post: ['Price per sponsored post', 'posts'],
-  Week: ['Price per week', 'weeks'],
-  Month: ['Price per month', 'months'],
-  Package: ['Price per package', 'packages'],
-}
-export const singleMarket = (m) => /^[A-Z]{2}$/.test(m)
-export const marketName = (m) =>
-  m === 'MO'
-    ? 'Macao'
-    : singleMarket(m)
-      ? country(m)
-      : m === 'Unspecified'
-        ? 'Market unspecified'
-        : m
 const areas = {
   'North America': 'US CA',
   'Latin America & Caribbean': 'MX BR EC CO PE PY AR DO CL PA GT BO CR HN SV',
@@ -58,6 +39,7 @@ export function regionOf(market) {
 const historical = studies.map((s) => ({
   id: s.id,
   benchmark: true,
+  series: s.series,
   channel:
     s.series === 'search'
       ? 'Google + Microsoft Ads'
@@ -116,11 +98,6 @@ export const datasets = sources.flatMap(([groups, category, feed]) =>
   })),
 )
 export const updates = checks
-// A link identifies the offer, not its position or the current price.
-export function rateKey(row) {
-  const scope = [row.market, row.industry, row.metric, row.format, row.currency]
-  return row.id + '-' + normalize(scope.join(' ')).replaceAll(' ', '-')
-}
 const records = datasets.flatMap(({ rows, ...group }) =>
   rows.map((r) => {
     const value = { ...group, ...r, region: regionOf(r.market) }
@@ -165,26 +142,6 @@ const marketNames = new RegExp(
   'g',
 )
 export const channelCount = new Set(rates.map((r) => r.channel)).size
-export const fields = [
-  'category',
-  'region',
-  'market',
-  'industry',
-  'channel',
-  'metric',
-  'format',
-  'q',
-]
-export const blank = Object.fromEntries(fields.map((k) => [k, '']))
-export function rateFilters(query) {
-  return Object.fromEntries(fields.map((k) => [k, (query.get(k) || '').slice(0, 180)]))
-}
-export function ratePath(filters, key) {
-  const query = new URLSearchParams()
-  for (const k of fields) if (filters[k]) query.set(k, filters[k])
-  if (key) query.set('rate', key)
-  return '/tools/rates/' + (query.size ? '?' + query : '')
-}
 export function filterRates(list, filters, skip) {
   const active = Object.entries(filters).filter(([k, v]) => v && k !== 'q' && k !== skip)
   const search = (filters.q || '')
@@ -226,24 +183,6 @@ export function facetOptions(filters, key) {
     )
   return values
 }
-export function rateQualifier(rate) {
-  if (/maximum|up to|ceiling/i.test(rate.stat)) return 'Up to '
-  if (/minimum|starting/i.test(rate.stat)) return 'From '
-  return ''
-}
-const number = (v, dp = 2) =>
-  new Intl.NumberFormat('en-US', { maximumFractionDigits: 5, minimumFractionDigits: dp }).format(v)
-export function rateLabel(r) {
-  const pct = r.metric === 'Commission'
-  const fmt = (v) =>
-    pct ? number(v, 0) + '%' : number(v, ['KRW', 'JPY'].includes(r.currency) ? 0 : 2)
-  return (
-    rateQualifier(r) +
-    (pct || !r.currency ? '' : r.currency + ' ') +
-    fmt(r.value) +
-    (r.high != null ? '–' + fmt(r.high) : '')
-  )
-}
 export function quote(r, input) {
   const n = Number(input)
   if (!(n > 0 && n <= 1e12) || (r.metric !== 'Commission' && !Number.isInteger(n))) return null
@@ -272,6 +211,9 @@ export function rateRows(list = rates) {
     unit: r.metric === 'Commission' ? 'percent' : r.currency,
     period: r.period,
     terms: r.detail || '',
+    tracking_window: r.category === 'Affiliates' ? trackingTerm(r) || '' : '',
+    payout_minimum: r.payoutMinimum || '',
+    payout_schedule: r.payoutSchedule || '',
     notes: r.notes,
     publisher: r.publisher,
     source: r.url,

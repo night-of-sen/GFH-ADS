@@ -2,7 +2,8 @@ import assert from 'node:assert/strict'
 import { readFileSync, statSync } from 'node:fs'
 import Papa from 'papaparse'
 import { paths, site } from '../node_modules/.ssr/render.js'
-import { rates, rateRows } from '../src/rates.js'
+import { validateRateHistory } from './rate-history.mjs'
+import { rates, rateRows, updates } from '../src/rates.js'
 
 const read = (path) => readFileSync('dist' + path, 'utf8')
 const routes = new Set(paths)
@@ -39,7 +40,11 @@ const entry = [...read('/index.html').matchAll(/(?:href|src)="(\/assets\/[^"]+\.
 )
 assert.ok(entry.length > 0)
 assert.ok(
-  !entry.some((path) => /\/(?:rates|benchmarks|RateExplorer|BenchmarkExplorer)-/.test(path)),
+  !entry.some((path) =>
+    /\/(?:rates|history|benchmarks|RateExplorer|PriceTrends|AffiliateCompare|BenchmarkExplorer)-/.test(
+      path,
+    ),
+  ),
   'The directory should not eagerly fetch price data',
 )
 const bytes = entry.reduce((sum, path) => sum + statSync('dist' + path).size, 0)
@@ -52,6 +57,22 @@ for (const [index, row] of rateRows().entries()) {
   for (const key of ['rate_id', 'value', 'unit', 'period', 'source', 'publisher', 'license']) {
     assert.equal(data[index][key], String(row[key]), 'Export mismatch for ' + row.rate_id)
   }
+}
+const archive = JSON.parse(read('/tools/trends/history.json'))
+validateRateHistory(archive)
+for (const [feed, check] of Object.entries(updates)) {
+  const { revisions, ...snapshot } = archive.feeds[feed]
+  assert.deepEqual(snapshot, check, 'Stale history for ' + feed)
+}
+for (const rate of rates.filter((r) => r.feed)) {
+  const series = archive.series[rate.key]
+  assert.ok(
+    series && series.feed === rate.feed && series.period === rate.period,
+    'Missing history for ' + rate.key,
+  )
+  const point = series.points.at(-1)
+  for (const field of ['value', 'high', 'stat'])
+    assert.equal(point[field], rate[field], 'Stale ' + field + ' for ' + rate.key)
 }
 const { datasets } = JSON.parse(read('/tools/rates/index.json'))
 assert.equal(

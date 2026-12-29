@@ -38,9 +38,14 @@ export function forecastReference(query, channel) {
   return row?.cpc > 0 && study.platforms.includes(channel) ? { study, row } : null
 }
 
+export const comparableSeries = {
+  search: 'Google + Microsoft · Search',
+  'meta-leads': 'Meta · Leads',
+  'meta-traffic': 'Meta · Traffic',
+}
 export function priorEdition(study, industry) {
   // Only these series have consecutive editions with comparable reporting periods.
-  if (!['search', 'meta-leads', 'meta-traffic'].includes(study.series)) return null
+  if (!Object.hasOwn(comparableSeries, study.series)) return null
   const earlier = studies.find(
     (s) =>
       s.series === study.series &&

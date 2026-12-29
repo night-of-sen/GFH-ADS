@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { ArrowRight, Plus, ChartColumn, Globe2 } from 'lucide-react'
+import { ArrowRight, Plus } from 'lucide-react'
 import { byId, country } from './catalog'
 import { Mark } from './ui'
 import { checksFor } from './Checklist.jsx'
@@ -87,28 +87,28 @@ export default function ToolHub({ features, ...props }) {
   return (
     <>
       <div className="rate-entries">
-        <a href="/tools/rates/" className="panel bench-entry">
-          <Globe2 size={30} />
-          <div>
-            <h2>Global ad costs &amp; commissions</h2>
-            <p className="wk-note">
-              Browse rates for {references.marketCount} countries and territories, app installs,
-              affiliate payouts and niche placements.
-            </p>
-          </div>
-          <ArrowRight size={20} />
-        </a>
-        <a href="/tools/benchmarks/" className="panel bench-entry">
-          <ChartColumn size={30} />
-          <div>
-            <h2>Ad cost benchmarks</h2>
-            <p className="wk-note">
-              Explore {references.studyCount} datasets across paid search, Meta, TikTok and Amazon.
-              Estimate click, lead and purchase costs by industry.
-            </p>
-          </div>
-          <ArrowRight size={20} />
-        </a>
+        {features
+          .filter((tool) => tool.group === 2)
+          .map(({ href, title, Icon, description }) => (
+            <a key={href} href={href} className="panel bench-entry">
+              <Icon size={30} />
+              <div>
+                <h2>{title}</h2>
+                <p className="wk-note">
+                  {href === '/tools/rates/'
+                    ? 'Browse rates for ' +
+                      references.marketCount +
+                      ' countries and territories, app installs, affiliate payouts and niche placements.'
+                    : href === '/tools/benchmarks/'
+                      ? 'Explore ' +
+                        references.studyCount +
+                        ' datasets across paid search, Meta, TikTok and Amazon. Estimate click, lead and purchase costs by industry.'
+                      : description}
+                </p>
+              </div>
+              <ArrowRight size={20} />
+            </a>
+          ))}
       </div>
       {groups.map((label, i) => (
         <section key={label} className="wk-group">

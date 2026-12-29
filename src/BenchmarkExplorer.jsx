@@ -3,6 +3,7 @@ import { ArrowRight, ArrowDown, ArrowUp, ArrowUpDown, ChartColumn, Calculator } 
 import { External, Mark } from './ui'
 import BenchmarkCredit from './BenchmarkCredit'
 import { byId } from './catalog'
+import { trendFor, trendPath } from './trends.js'
 import { useQuery } from './useCampaigns'
 import { Csv } from './ToolFields'
 import { benchmarkPath } from './auditBenchmark.js'
@@ -111,6 +112,7 @@ function Estimator({ study, row, channel }) {
 
 function Summary({ study, row }) {
   const earlier = priorEdition(study, row.industry)
+  const trend = trendFor({ series: study.series, industry: row.industry })
   const keys = columns(study)
   return (
     <section className="panel wk-pane bench-metrics">
@@ -137,6 +139,11 @@ function Summary({ study, row }) {
           )
         })}
       </dl>
+      {trend && (
+        <a className="external" href={trendPath(trend)}>
+          See cost trend and budget impact <ArrowRight size={15} />
+        </a>
+      )}
       <p className="wk-note">
         {study.notes}
         {earlier ? ' Rate changes use percentage points (pp).' : ''}

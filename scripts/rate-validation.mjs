@@ -25,6 +25,9 @@ export function validateRates(groups) {
     ids.add(g.id)
     for (const key of ['publisher', 'channel', 'period', 'format', 'stat', 'notes'])
       assert.ok(validString(g[key]), g.id + ' needs ' + key)
+    for (const key of ['trackingWindow', 'payoutMinimum', 'payoutSchedule']) {
+      if (g[key] !== undefined) assert.ok(validString(g[key]), g.id + ' has invalid ' + key)
+    }
     if (g.platform) assert.ok(byId.has(g.platform), 'Unlinked channel ' + g.platform)
     verifyLink(g.url)
     if (g.table) verifyLink(g.table)
