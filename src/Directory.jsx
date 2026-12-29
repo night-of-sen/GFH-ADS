@@ -220,8 +220,13 @@ export default function Directory({ path, saved, toggle }) {
                 </button>
               ))}
               {path === '/' && (
-                <a href="/tools/benchmarks/">
-                  Ad costs by industry <ArrowRight size={14} />
+                <a href="/tools/rates/">
+                  Ad costs by market <ArrowRight size={14} />
+                </a>
+              )}
+              {path === '/affiliates/' && (
+                <a href="/tools/rates/?category=Affiliates">
+                  Commission rates <ArrowRight size={14} />
                 </a>
               )}
             </div>

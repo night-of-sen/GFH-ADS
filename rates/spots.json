@@ -1,0 +1,381 @@
+[
+  {
+    "id": "spots-dev-community",
+    "channel": "DEV Community",
+    "category": "Native",
+    "format": "Native Billboards",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://pro.dev.to/pricing",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L50",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Software development",
+        "metric": "CPM",
+        "value": 25
+      }
+    ]
+  },
+  {
+    "id": "spots-programiz",
+    "channel": "Programiz",
+    "category": "Niche",
+    "format": "Tutorial banners",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://www.programiz.com/advertise",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L147",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Coding education",
+        "metric": "CPM",
+        "value": 0.6,
+        "high": 1.4
+      }
+    ]
+  },
+  {
+    "id": "spots-codrops",
+    "channel": "Codrops",
+    "category": "Native",
+    "format": "Sponsored article or demo",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://discover.buysellads.com/codrops",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L137",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Software development",
+        "metric": "Post",
+        "value": 2150
+      }
+    ]
+  },
+  {
+    "id": "spots-smashing-magazine",
+    "channel": "Smashing Magazine",
+    "category": "Native",
+    "format": "Sponsored article",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://www.smashingmagazine.com/advertise/",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L134",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "EUR",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Design",
+        "metric": "Post",
+        "value": 5000
+      }
+    ]
+  },
+  {
+    "id": "spots-tecmint",
+    "channel": "TecMint",
+    "category": "Native",
+    "format": "Sponsored tutorial",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://www.tecmint.com/advertise/",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L151",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "DevOps",
+        "metric": "Post",
+        "value": 1000
+      }
+    ]
+  },
+  {
+    "id": "spots-devtools-daily",
+    "channel": "DevTools Daily",
+    "category": "Native",
+    "format": "Sponsored blog post",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://www.devtoolsdaily.com/advertise/",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L78",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Software development",
+        "metric": "Post",
+        "value": 149
+      }
+    ]
+  },
+  {
+    "id": "spots-codewithmukesh",
+    "channel": "codewithmukesh",
+    "category": "Native",
+    "format": "Dedicated tutorial article",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://codewithmukesh.com/sponsor/",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L178",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Software development",
+        "metric": "Post",
+        "value": 1200
+      }
+    ]
+  },
+  {
+    "id": "spots-pixel-envy",
+    "channel": "Pixel Envy",
+    "category": "Native",
+    "format": "Two sponsored links per week",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://pxlnv.com/sponsorship/",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L203",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Consumer technology",
+        "metric": "Week",
+        "value": 200
+      }
+    ]
+  },
+  {
+    "id": "spots-sidebar",
+    "channel": "Sidebar",
+    "category": "Native",
+    "format": "Sponsored homepage link bundle",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://sidebar.io/sponsor",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L92",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Design",
+        "metric": "Package",
+        "value": 950
+      }
+    ]
+  },
+  {
+    "id": "spots-write-the-docs",
+    "channel": "Write the Docs",
+    "category": "Niche",
+    "format": "Sidebar ad",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://writethedocs.org/sponsorship/website/",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L60",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Technical writing",
+        "metric": "Month",
+        "value": 250
+      }
+    ]
+  },
+  {
+    "id": "spots-converting-colors",
+    "channel": "Converting Colors",
+    "category": "Niche",
+    "format": "Sidebar ad",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://kkolma.gumroad.com/l/convertingcolorssponsorsubpageads",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L75",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Design",
+        "metric": "Month",
+        "value": 250
+      }
+    ]
+  },
+  {
+    "id": "spots-code-with-andrea",
+    "channel": "Code with Andrea",
+    "category": "Niche",
+    "format": "Flutter content sponsorship",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://codewithandrea.com/sponsorship",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L175",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Software development",
+        "metric": "Week",
+        "value": 135
+      }
+    ]
+  },
+  {
+    "id": "spots-fatbobman",
+    "channel": "Fatbobman",
+    "category": "Niche",
+    "format": "Sidebar and newsletter",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://fatbobman.com/en/sponsorship/",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L187",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "iOS development",
+        "metric": "Week",
+        "value": 1200
+      }
+    ]
+  },
+  {
+    "id": "spots-512-pixels",
+    "channel": "512 Pixels",
+    "category": "Niche",
+    "format": "Sidebar and blog bundle",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://512pixels.net/sponsorship/",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L202",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Consumer technology",
+        "metric": "Week",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "spots-babel",
+    "channel": "Babel",
+    "category": "Niche",
+    "format": "Silver logo sponsorship",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://opencollective.com/babel/contribute",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L105",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Software development",
+        "metric": "Month",
+        "value": 500
+      }
+    ]
+  },
+  {
+    "id": "spots-daisyui",
+    "channel": "daisyUI",
+    "category": "Niche",
+    "format": "Premium logo sponsorship",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://opencollective.com/daisyui",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L106",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Software development",
+        "metric": "Month",
+        "value": 700
+      }
+    ]
+  },
+  {
+    "id": "spots-bitdoze",
+    "channel": "Bitdoze",
+    "category": "Niche",
+    "format": "Sidebar ad",
+    "stat": "Listed price",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://www.bitdoze.com/advertise",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L143",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Software development",
+        "metric": "Month",
+        "value": 200
+      }
+    ]
+  },
+  {
+    "id": "spots-hackernoon",
+    "channel": "HackerNoon",
+    "category": "Niche",
+    "format": "Targeted ads",
+    "stat": "Published starting rate",
+    "period": "Checked Nov 2026",
+    "publisher": "Awesome Ad Spots",
+    "url": "https://business.hackernoon.com/",
+    "table": "https://github.com/atharvtathe/awesome-ad-spots/blob/75d1b8c1183f6944d05475bb2999ca2f972cbe39/README.md#L135",
+    "notes": "Selected rate from a public directory of publisher offers. No country breakdown is available. Confirm availability, targeting and included deliverables with the publisher.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Software development",
+        "metric": "Week",
+        "value": 5000
+      }
+    ]
+  }
+]

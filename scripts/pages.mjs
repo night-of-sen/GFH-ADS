@@ -1,3 +1,6 @@
+import { datasets, rateRows, updates } from '../src/rates.js'
+import { validateRates } from './rate-validation.mjs'
+import Papa from 'papaparse'
 import { readFile, writeFile, mkdir, copyFile } from 'node:fs/promises'
 import { render, paths, site } from '../node_modules/.ssr/render.js'
 
@@ -25,6 +28,12 @@ for (const path of [...paths, '/404/']) {
 await copyFile('dist/404/index.html', 'dist/404.html')
 await copyFile('reports.json', 'dist/reports/index.json')
 await copyFile('benchmarks.json', 'dist/tools/benchmarks/index.json')
+validateRates(datasets)
+await writeFile('dist/tools/rates/index.json', JSON.stringify({ updates, datasets }))
+await writeFile(
+  'dist/tools/rates/rates.csv',
+  '\ufeff' + Papa.unparse(rateRows(), { escapeFormulae: /^[\s\uFEFF]*[=+@＝＋－＠-]/ }),
+)
 const urls = paths
   .filter((path) => path !== '/saved/')
   .map((path) => '<url><loc>' + site + path + '</loc></url>')

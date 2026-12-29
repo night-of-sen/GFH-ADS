@@ -372,6 +372,9 @@ function Explorer({ query }) {
   }
   return (
     <div className="bench-page">
+      <a className="external" href="/tools/rates/">
+        Browse country rates, app installs and affiliate commissions <ArrowRight size={15} />
+      </a>
       {invalid && (
         <p role="alert">
           That selection is unavailable. The default values shown below may differ from your

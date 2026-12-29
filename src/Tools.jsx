@@ -1,3 +1,5 @@
+import RateExplorer from './RateExplorer'
+import { marketCount } from './rates.js'
 import React, { useState } from 'react'
 import {
   ArrowRight,
@@ -6,6 +8,7 @@ import {
   Scale,
   Calculator,
   ChartColumn,
+  Globe2,
   MapPin,
   ChartNoAxesCombined,
   FlaskConical,
@@ -25,6 +28,15 @@ import { studies } from './benchmarks.js'
 
 const groups = ['Before launch', 'Running campaigns']
 const features = [
+  [
+    'rates',
+    'Global ad costs & commissions',
+    'Find prices by country, industry and channel. Select a rate to check its source and estimate spend or earnings.',
+    Globe2,
+    RateExplorer,
+    2,
+    'Global rates',
+  ],
   [
     'benchmarks',
     'Ad cost benchmarks',
@@ -224,17 +236,30 @@ export default function Tools(props) {
         <Page {...props} />
       ) : (
         <>
-          <a href="/tools/benchmarks/" className="panel bench-entry">
-            <ChartColumn size={30} />
-            <div>
-              <h2>Ad cost benchmarks</h2>
-              <p className="wk-note">
-                Explore {studies.length} datasets across paid search, Meta, TikTok and Amazon.
-                Estimate click, lead and purchase costs by industry.
-              </p>
-            </div>
-            <ArrowRight size={20} />
-          </a>
+          <div className="rate-entries">
+            <a href="/tools/rates/" className="panel bench-entry">
+              <Globe2 size={30} />
+              <div>
+                <h2>Global ad costs &amp; commissions</h2>
+                <p className="wk-note">
+                  Browse rates for {marketCount} countries and territories, app installs, affiliate
+                  payouts and niche placements.
+                </p>
+              </div>
+              <ArrowRight size={20} />
+            </a>
+            <a href="/tools/benchmarks/" className="panel bench-entry">
+              <ChartColumn size={30} />
+              <div>
+                <h2>Ad cost benchmarks</h2>
+                <p className="wk-note">
+                  Explore {studies.length} datasets across paid search, Meta, TikTok and Amazon.
+                  Estimate click, lead and purchase costs by industry.
+                </p>
+              </div>
+              <ArrowRight size={20} />
+            </a>
+          </div>
           {groups.map((label, i) => (
             <section key={label} className="wk-group">
               <h2>{label}</h2>

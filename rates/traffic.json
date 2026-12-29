@@ -1,0 +1,545 @@
+[
+  {
+    "id": "mandeta-core",
+    "category": "Niche",
+    "channel": "Mandeta Ads",
+    "period": "Jul 2026",
+    "publisher": "Mandeta Media",
+    "url": "https://www.mandeta.com/pricing-calculator",
+    "table": "https://github.com/Mandeta-Media/mandeta-advertiser-kit/blob/20242945c313350224dec3aca9a46468dc31b923/README.md#L99-L120",
+    "stat": "Indicative rate",
+    "currency": "EUR",
+    "format": "Core · display, feed and in-banner video",
+    "notes": "The network quotes approximate CPMs across Albanian-language placements in Kosovo, Albania, North Macedonia and Montenegro. There is no country breakdown. Diaspora and open-market inventory use separate pricing.",
+    "rows": [
+      {
+        "market": "Western Balkans",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 0.65
+      }
+    ]
+  },
+  {
+    "id": "mandeta-wow",
+    "category": "Niche",
+    "channel": "Mandeta Ads",
+    "period": "Jul 2026",
+    "publisher": "Mandeta Media",
+    "url": "https://www.mandeta.com/pricing-calculator",
+    "table": "https://github.com/Mandeta-Media/mandeta-advertiser-kit/blob/20242945c313350224dec3aca9a46468dc31b923/README.md#L99-L120",
+    "stat": "Indicative rate",
+    "currency": "EUR",
+    "format": "Wow · rich media and video takeovers",
+    "notes": "The network quotes approximate CPMs across Albanian-language placements in Kosovo, Albania, North Macedonia and Montenegro. There is no country breakdown. Diaspora and open-market inventory use separate pricing.",
+    "rows": [
+      {
+        "market": "Western Balkans",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 1.5
+      }
+    ]
+  },
+  {
+    "id": "carbon-audiences",
+    "category": "Niche",
+    "channel": "Carbon Ads",
+    "platform": "buysellads",
+    "format": "Developer and creator sites",
+    "period": "Oct 2026",
+    "publisher": "rnui.dev · sponsorship research",
+    "url": "https://www.carbonads.net/media-kit",
+    "table": "https://github.com/mrpmohiburrahman/rnui.dev/blob/6dc1021b63a9c2a22953e73b93751134b090661c/docs/research/react-native-dev-sponsorship-pricing.md#L389-L403",
+    "stat": "Published rate",
+    "currency": "USD",
+    "notes": "A review of the Carbon Ads media kit reports different advertiser prices for developer and creator audiences. BuySellAds operates the network. Confirm prepayment and impression commitments before booking.",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Software development",
+        "metric": "CPM",
+        "value": 6
+      },
+      {
+        "market": "Unspecified",
+        "industry": "Creators",
+        "metric": "CPM",
+        "value": 5
+      }
+    ]
+  },
+  {
+    "id": "kakao-visits",
+    "category": "Niche",
+    "period": "Aug 2026",
+    "publisher": "Rutter · Korean advertising guide",
+    "stat": "Minimum bid",
+    "currency": "KRW",
+    "channel": "Kakao Moment",
+    "platform": "kakao",
+    "url": "https://business.kakao.com/",
+    "table": "https://github.com/svy04/rutter/blob/f21f90d0c18b7a3d413de03cd9ebd9c221d8a8ea/skills/kakao-ads-kr/references/kakao-creative-specs.md#L31-L51",
+    "format": "Site visits · manual bidding",
+    "notes": "The guide cites Kakao Business bidding rules. Manual bids exclude VAT. The daily budget and actual charges include VAT. Auction prices can exceed the minimum.",
+    "rows": [
+      {
+        "market": "KR",
+        "industry": "All industries",
+        "metric": "CPC",
+        "value": 10
+      }
+    ]
+  },
+  {
+    "id": "kakao-bizboard",
+    "category": "Niche",
+    "period": "Aug 2026",
+    "publisher": "Rutter · Korean advertising guide",
+    "stat": "Minimum bid",
+    "currency": "KRW",
+    "channel": "Kakao Moment",
+    "platform": "kakao",
+    "url": "https://business.kakao.com/",
+    "table": "https://github.com/svy04/rutter/blob/f21f90d0c18b7a3d413de03cd9ebd9c221d8a8ea/skills/kakao-ads-kr/references/kakao-creative-specs.md#L31-L51",
+    "format": "Bizboard",
+    "notes": "The guide cites Kakao Business bidding rules. Manual bids exclude VAT. The daily budget and actual charges include VAT. Auction prices can exceed the minimum.",
+    "rows": [
+      {
+        "market": "KR",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 1000
+      }
+    ]
+  },
+  {
+    "id": "kakao-display",
+    "category": "Niche",
+    "period": "Aug 2026",
+    "publisher": "Rutter · Korean advertising guide",
+    "stat": "Minimum bid",
+    "currency": "KRW",
+    "channel": "Kakao Moment",
+    "platform": "kakao",
+    "url": "https://business.kakao.com/",
+    "table": "https://github.com/svy04/rutter/blob/f21f90d0c18b7a3d413de03cd9ebd9c221d8a8ea/skills/kakao-ads-kr/references/kakao-creative-specs.md#L31-L51",
+    "format": "Display",
+    "notes": "The guide cites Kakao Business bidding rules. Manual bids exclude VAT. The daily budget and actual charges include VAT. Auction prices can exceed the minimum.",
+    "rows": [
+      {
+        "market": "KR",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 100
+      }
+    ]
+  },
+  {
+    "id": "naver-powerlink",
+    "category": "Niche",
+    "period": "Aug 2026",
+    "publisher": "Rutter · Korean advertising guide",
+    "stat": "Minimum bid",
+    "currency": "KRW",
+    "channel": "NAVER Ads",
+    "platform": "naver",
+    "url": "https://searchad.naver.com/",
+    "table": "https://github.com/svy04/rutter/blob/f21f90d0c18b7a3d413de03cd9ebd9c221d8a8ea/skills/naver-ads-kr/SKILL.md#L52-L55",
+    "format": "Powerlink · sponsored search",
+    "notes": "The guide reports the minimum keyword bid before VAT. NAVER also applies this floor after placement adjustments. Check live keyword competition when budgeting.",
+    "rows": [
+      {
+        "market": "KR",
+        "industry": "All industries",
+        "metric": "CPC",
+        "value": 70
+      }
+    ]
+  },
+  {
+    "id": "bitmedia-network",
+    "category": "Niche",
+    "publisher": "mbuy3447 · network comparison",
+    "table": "https://github.com/mbuy3447/bitmedia-alternatives-deposit-thresholds/blob/c98075dfc73b3e1f2fb18b2e418457b9f2381dd6/README.md#L9-L14",
+    "stat": "Minimum bid",
+    "period": "Aug 2026",
+    "currency": "USD",
+    "channel": "Bitmedia",
+    "url": "https://bitmedia.io/",
+    "format": "Network ads · mixed formats",
+    "notes": "An affiliate-supported comparison quotes Bitmedia’s FAQ for the two bidding options. The quoted $300 minimum deposit is a separate funding requirement. No placement-level breakdown is available.",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Crypto & Web3",
+        "metric": "CPC",
+        "value": 0.25
+      },
+      {
+        "market": "Unspecified",
+        "industry": "Crypto & Web3",
+        "metric": "CPM",
+        "value": 0.3
+      }
+    ]
+  },
+  {
+    "id": "mintfunnel-native",
+    "category": "Native",
+    "publisher": "mbuy3447 · network comparison",
+    "table": "https://github.com/mbuy3447/bitmedia-alternatives-deposit-thresholds/blob/c98075dfc73b3e1f2fb18b2e418457b9f2381dd6/README.md#L22-L35",
+    "stat": "Minimum bid",
+    "period": "Dec 2026",
+    "currency": "USD",
+    "channel": "Mintfunnel",
+    "url": "https://mintfunnel.co/pricing",
+    "format": "Native ads · self-service",
+    "notes": "An affiliate-supported comparison reports a starting bid for native clicks in a second-price auction. It also lists a separate $50 funding requirement. Verify both in the campaign form.",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Crypto & Web3",
+        "metric": "CPC",
+        "value": 0.25
+      }
+    ]
+  },
+  {
+    "id": "coinzilla-awareness",
+    "category": "Niche",
+    "publisher": "mbuy3447 · network comparison",
+    "table": "https://github.com/mbuy3447/bitmedia-alternatives-deposit-thresholds/blob/c98075dfc73b3e1f2fb18b2e418457b9f2381dd6/README.md#L22-L35",
+    "stat": "Minimum bid",
+    "period": "Aug 2026",
+    "currency": "EUR",
+    "channel": "Coinzilla",
+    "url": "https://coinzilla.com/",
+    "format": "Brand awareness inventory",
+    "notes": "An affiliate-supported comparison lists two bid floors by inventory tier. It does not establish prices for individual countries, ad sizes or publishers. Check current deposit terms separately.",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Crypto & Web3",
+        "metric": "CPM",
+        "value": 0.2
+      }
+    ]
+  },
+  {
+    "id": "coinzilla-premium",
+    "category": "Niche",
+    "publisher": "mbuy3447 · network comparison",
+    "table": "https://github.com/mbuy3447/bitmedia-alternatives-deposit-thresholds/blob/c98075dfc73b3e1f2fb18b2e418457b9f2381dd6/README.md#L22-L35",
+    "stat": "Minimum bid",
+    "period": "Aug 2026",
+    "currency": "EUR",
+    "channel": "Coinzilla",
+    "url": "https://coinzilla.com/",
+    "format": "Premium inventory",
+    "notes": "An affiliate-supported comparison lists two bid floors by inventory tier. It does not establish prices for individual countries, ad sizes or publishers. Check current deposit terms separately.",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Crypto & Web3",
+        "metric": "CPM",
+        "value": 3
+      }
+    ]
+  },
+  {
+    "id": "a-ads-banners",
+    "category": "Niche",
+    "publisher": "mbuy3447 · network comparison",
+    "table": "https://github.com/mbuy3447/bitmedia-alternatives-deposit-thresholds/blob/c98075dfc73b3e1f2fb18b2e418457b9f2381dd6/README.md#L22-L35",
+    "stat": "Reported average",
+    "period": "Oct 2026",
+    "currency": "USD",
+    "channel": "A-ADS",
+    "url": "https://a-ads.com/",
+    "format": "Banner ads · effective CPM",
+    "notes": "The comparison cites an approximate average on the A-ADS advertiser page. Campaigns are often priced per day. The source gives no sample size, time window or geographic weighting.",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Crypto & Web3",
+        "metric": "CPM",
+        "value": 0.04
+      }
+    ]
+  },
+  {
+    "id": "cointraffic-native",
+    "category": "Native",
+    "publisher": "csdo20 · network comparison",
+    "channel": "Cointraffic",
+    "table": "https://github.com/csdo20/mintfunnel-cointraffic-cpm-refunds/blob/6face33253a4d9a0e8869c41a0e8c3e27fc05358/README.md#L42",
+    "period": "Dec 2026",
+    "url": "https://cointraffic.io/",
+    "currency": "EUR",
+    "stat": "Indicative range",
+    "format": "Native ads",
+    "notes": "An affiliate-supported review quotes typical auction costs without sample size, geography or a measurement window. Obtain a forecast for the publishers and locations you plan to buy.",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Crypto & Web3",
+        "metric": "CPM",
+        "value": 6,
+        "high": 8
+      }
+    ]
+  },
+  {
+    "id": "cointraffic-banners",
+    "category": "Niche",
+    "publisher": "csdo20 · network comparison",
+    "channel": "Cointraffic",
+    "table": "https://github.com/csdo20/mintfunnel-cointraffic-cpm-refunds/blob/6face33253a4d9a0e8869c41a0e8c3e27fc05358/README.md#L42",
+    "period": "Dec 2026",
+    "url": "https://cointraffic.io/",
+    "currency": "EUR",
+    "stat": "Indicative range",
+    "format": "Display banners",
+    "notes": "An affiliate-supported review quotes typical auction costs without sample size, geography or a measurement window. Obtain a forecast for the publishers and locations you plan to buy.",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Crypto & Web3",
+        "metric": "CPM",
+        "value": 8,
+        "high": 9,
+        "detail": "The reviewer also quotes prices from about €6 to roughly €11 on the widest mix of inventory, including premium slots."
+      }
+    ]
+  },
+  {
+    "id": "cointraffic-pop",
+    "category": "Niche",
+    "publisher": "csdo20 · network comparison",
+    "channel": "Cointraffic",
+    "table": "https://github.com/csdo20/mintfunnel-cointraffic-cpm-refunds/blob/6face33253a4d9a0e8869c41a0e8c3e27fc05358/README.md#L42",
+    "period": "Dec 2026",
+    "url": "https://cointraffic.io/",
+    "currency": "EUR",
+    "stat": "Indicative range",
+    "format": "Pop-under ads",
+    "notes": "An affiliate-supported review quotes typical auction costs without sample size, geography or a measurement window. Obtain a forecast for the publishers and locations you plan to buy.",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Crypto & Web3",
+        "metric": "CPM",
+        "value": 1,
+        "high": 3
+      }
+    ]
+  },
+  {
+    "id": "wechat-moments-image-core-2022",
+    "category": "Native",
+    "channel": "Tencent Ads",
+    "platform": "tencent",
+    "format": "WeChat Moments feed image · Beijing and Shanghai",
+    "period": "Feb 2022 archive",
+    "publisher": "Tencent · WeChat Ads Help Center",
+    "url": "https://ad.weixin.qq.com/guide/150",
+    "table": "https://github.com/tianrking/dont_ban_me/blob/fc1563b9dc9f784ece4ed51419bcc1529ae294aa/app/1%E5%BE%AE%E4%BF%A1%E5%B9%BF%E5%91%8A%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83/selenium_version/all_in_one_html_dir/%E5%94%AE%E5%8D%96%E7%AD%96%E7%95%A5150.html#L8524-L8582",
+    "stat": "Historical rate",
+    "currency": "CNY",
+    "notes": "Historical price per 1,000 reserved impressions. The guide listed a CNY 50,000 minimum booking for Moments feed ads. Ecommerce product campaigns required auction buying. Check current prices and city groups with Tencent before booking.",
+    "rows": [
+      {
+        "market": "CN",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 150,
+        "detail": "Tencent grouped Beijing and Shanghai together as the two core cities."
+      }
+    ]
+  },
+  {
+    "id": "wechat-moments-image-priority-2022",
+    "category": "Native",
+    "channel": "Tencent Ads",
+    "platform": "tencent",
+    "format": "WeChat Moments feed image · 20 key cities",
+    "period": "Feb 2022 archive",
+    "publisher": "Tencent · WeChat Ads Help Center",
+    "url": "https://ad.weixin.qq.com/guide/150",
+    "table": "https://github.com/tianrking/dont_ban_me/blob/fc1563b9dc9f784ece4ed51419bcc1529ae294aa/app/1%E5%BE%AE%E4%BF%A1%E5%B9%BF%E5%91%8A%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83/selenium_version/all_in_one_html_dir/%E5%94%AE%E5%8D%96%E7%AD%96%E7%95%A5150.html#L8524-L8582",
+    "stat": "Historical rate",
+    "currency": "CNY",
+    "notes": "Historical price per 1,000 reserved impressions. The guide listed a CNY 50,000 minimum booking for Moments feed ads. Ecommerce product campaigns required auction buying. Check current prices and city groups with Tencent before booking.",
+    "rows": [
+      {
+        "market": "CN",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 100,
+        "detail": "This group covered Guangzhou, Chengdu, Shenzhen, Hangzhou, Wuhan, Suzhou, Chongqing, Nanjing, Tianjin, Xi’an, Shenyang, Changsha, Qingdao, Ningbo, Zhengzhou, Dalian, Xiamen, Jinan, Harbin and Fuzhou."
+      }
+    ]
+  },
+  {
+    "id": "wechat-moments-image-other-2022",
+    "category": "Native",
+    "channel": "Tencent Ads",
+    "platform": "tencent",
+    "format": "WeChat Moments feed image · Other cities",
+    "period": "Feb 2022 archive",
+    "publisher": "Tencent · WeChat Ads Help Center",
+    "url": "https://ad.weixin.qq.com/guide/150",
+    "table": "https://github.com/tianrking/dont_ban_me/blob/fc1563b9dc9f784ece4ed51419bcc1529ae294aa/app/1%E5%BE%AE%E4%BF%A1%E5%B9%BF%E5%91%8A%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83/selenium_version/all_in_one_html_dir/%E5%94%AE%E5%8D%96%E7%AD%96%E7%95%A5150.html#L8524-L8582",
+    "stat": "Historical rate",
+    "currency": "CNY",
+    "notes": "Historical price per 1,000 reserved impressions. The guide listed a CNY 50,000 minimum booking for Moments feed ads. Ecommerce product campaigns required auction buying. Check current prices and city groups with Tencent before booking.",
+    "rows": [
+      {
+        "market": "CN",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 50,
+        "detail": "This tier excluded Beijing, Shanghai and all 20 key cities listed in the guide."
+      }
+    ]
+  },
+  {
+    "id": "wechat-moments-video-core-2022",
+    "category": "Native",
+    "channel": "Tencent Ads",
+    "platform": "tencent",
+    "format": "WeChat Moments feed video · Beijing and Shanghai",
+    "period": "Feb 2022 archive",
+    "publisher": "Tencent · WeChat Ads Help Center",
+    "url": "https://ad.weixin.qq.com/guide/150",
+    "table": "https://github.com/tianrking/dont_ban_me/blob/fc1563b9dc9f784ece4ed51419bcc1529ae294aa/app/1%E5%BE%AE%E4%BF%A1%E5%B9%BF%E5%91%8A%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83/selenium_version/all_in_one_html_dir/%E5%94%AE%E5%8D%96%E7%AD%96%E7%95%A5150.html#L8524-L8582",
+    "stat": "Historical rate",
+    "currency": "CNY",
+    "notes": "Historical price per 1,000 reserved impressions. The guide listed a CNY 50,000 minimum booking for Moments feed ads. Ecommerce product campaigns required auction buying. Check current prices and city groups with Tencent before booking.",
+    "rows": [
+      {
+        "market": "CN",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 180,
+        "detail": "Tencent grouped Beijing and Shanghai together as the two core cities."
+      }
+    ]
+  },
+  {
+    "id": "wechat-moments-video-priority-2022",
+    "category": "Native",
+    "channel": "Tencent Ads",
+    "platform": "tencent",
+    "format": "WeChat Moments feed video · 20 key cities",
+    "period": "Feb 2022 archive",
+    "publisher": "Tencent · WeChat Ads Help Center",
+    "url": "https://ad.weixin.qq.com/guide/150",
+    "table": "https://github.com/tianrking/dont_ban_me/blob/fc1563b9dc9f784ece4ed51419bcc1529ae294aa/app/1%E5%BE%AE%E4%BF%A1%E5%B9%BF%E5%91%8A%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83/selenium_version/all_in_one_html_dir/%E5%94%AE%E5%8D%96%E7%AD%96%E7%95%A5150.html#L8524-L8582",
+    "stat": "Historical rate",
+    "currency": "CNY",
+    "notes": "Historical price per 1,000 reserved impressions. The guide listed a CNY 50,000 minimum booking for Moments feed ads. Ecommerce product campaigns required auction buying. Check current prices and city groups with Tencent before booking.",
+    "rows": [
+      {
+        "market": "CN",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 120,
+        "detail": "This group covered Guangzhou, Chengdu, Shenzhen, Hangzhou, Wuhan, Suzhou, Chongqing, Nanjing, Tianjin, Xi’an, Shenyang, Changsha, Qingdao, Ningbo, Zhengzhou, Dalian, Xiamen, Jinan, Harbin and Fuzhou."
+      }
+    ]
+  },
+  {
+    "id": "wechat-moments-video-other-2022",
+    "category": "Native",
+    "channel": "Tencent Ads",
+    "platform": "tencent",
+    "format": "WeChat Moments feed video · Other cities",
+    "period": "Feb 2022 archive",
+    "publisher": "Tencent · WeChat Ads Help Center",
+    "url": "https://ad.weixin.qq.com/guide/150",
+    "table": "https://github.com/tianrking/dont_ban_me/blob/fc1563b9dc9f784ece4ed51419bcc1529ae294aa/app/1%E5%BE%AE%E4%BF%A1%E5%B9%BF%E5%91%8A%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83/selenium_version/all_in_one_html_dir/%E5%94%AE%E5%8D%96%E7%AD%96%E7%95%A5150.html#L8524-L8582",
+    "stat": "Historical rate",
+    "currency": "CNY",
+    "notes": "Historical price per 1,000 reserved impressions. The guide listed a CNY 50,000 minimum booking for Moments feed ads. Ecommerce product campaigns required auction buying. Check current prices and city groups with Tencent before booking.",
+    "rows": [
+      {
+        "market": "CN",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 60,
+        "detail": "This tier excluded Beijing, Shanghai and all 20 key cities listed in the guide."
+      }
+    ]
+  },
+  {
+    "id": "wechat-mid-article-core-2022",
+    "category": "Native",
+    "channel": "Tencent Ads",
+    "platform": "tencent",
+    "format": "WeChat Mid-article ad · Beijing and Shanghai",
+    "period": "Feb 2022 archive",
+    "publisher": "Tencent · WeChat Ads Help Center",
+    "url": "https://ad.weixin.qq.com/guide/150",
+    "table": "https://github.com/tianrking/dont_ban_me/blob/fc1563b9dc9f784ece4ed51419bcc1529ae294aa/app/1%E5%BE%AE%E4%BF%A1%E5%B9%BF%E5%91%8A%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83/selenium_version/all_in_one_html_dir/%E5%94%AE%E5%8D%96%E7%AD%96%E7%95%A5150.html#L8524-L8582",
+    "stat": "Historical rate",
+    "currency": "CNY",
+    "notes": "Historical price per 1,000 reserved impressions. The guide listed a CNY 1,000 minimum booking for placements within WeChat Official Account articles. Check current prices and city groups with Tencent before booking.",
+    "rows": [
+      {
+        "market": "CN",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 25,
+        "detail": "Tencent grouped Beijing and Shanghai together as the two core cities."
+      }
+    ]
+  },
+  {
+    "id": "wechat-mid-article-priority-2022",
+    "category": "Native",
+    "channel": "Tencent Ads",
+    "platform": "tencent",
+    "format": "WeChat Mid-article ad · 20 key cities",
+    "period": "Feb 2022 archive",
+    "publisher": "Tencent · WeChat Ads Help Center",
+    "url": "https://ad.weixin.qq.com/guide/150",
+    "table": "https://github.com/tianrking/dont_ban_me/blob/fc1563b9dc9f784ece4ed51419bcc1529ae294aa/app/1%E5%BE%AE%E4%BF%A1%E5%B9%BF%E5%91%8A%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83/selenium_version/all_in_one_html_dir/%E5%94%AE%E5%8D%96%E7%AD%96%E7%95%A5150.html#L8524-L8582",
+    "stat": "Historical rate",
+    "currency": "CNY",
+    "notes": "Historical price per 1,000 reserved impressions. The guide listed a CNY 1,000 minimum booking for placements within WeChat Official Account articles. Check current prices and city groups with Tencent before booking.",
+    "rows": [
+      {
+        "market": "CN",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 20,
+        "detail": "This group covered Guangzhou, Chengdu, Shenzhen, Hangzhou, Wuhan, Suzhou, Chongqing, Nanjing, Tianjin, Xi’an, Shenyang, Changsha, Qingdao, Ningbo, Zhengzhou, Dalian, Xiamen, Jinan, Harbin and Fuzhou."
+      }
+    ]
+  },
+  {
+    "id": "wechat-mid-article-other-2022",
+    "category": "Native",
+    "channel": "Tencent Ads",
+    "platform": "tencent",
+    "format": "WeChat Mid-article ad · Other cities",
+    "period": "Feb 2022 archive",
+    "publisher": "Tencent · WeChat Ads Help Center",
+    "url": "https://ad.weixin.qq.com/guide/150",
+    "table": "https://github.com/tianrking/dont_ban_me/blob/fc1563b9dc9f784ece4ed51419bcc1529ae294aa/app/1%E5%BE%AE%E4%BF%A1%E5%B9%BF%E5%91%8A%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83/selenium_version/all_in_one_html_dir/%E5%94%AE%E5%8D%96%E7%AD%96%E7%95%A5150.html#L8524-L8582",
+    "stat": "Historical rate",
+    "currency": "CNY",
+    "notes": "Historical price per 1,000 reserved impressions. The guide listed a CNY 1,000 minimum booking for placements within WeChat Official Account articles. Check current prices and city groups with Tencent before booking.",
+    "rows": [
+      {
+        "market": "CN",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 15,
+        "detail": "This tier excluded Beijing, Shanghai and all 20 key cities listed in the guide."
+      }
+    ]
+  }
+]

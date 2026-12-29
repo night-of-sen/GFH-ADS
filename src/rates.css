@@ -1,0 +1,358 @@
+.rate-entries,
+.rate-layout,
+.rate-checks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.rate-page {
+  display: grid;
+  gap: 19px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.rate-controls {
+  gap: 16px;
+  padding-bottom: 14px;
+}
+.rate-types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.rate-types button {
+  border-radius: 8px;
+  background: #f1f4fa;
+  padding: 9px 14px;
+  min-height: 40px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.rate-types button span {
+  font-size: 12px;
+  opacity: 0.83;
+  margin-left: 5px;
+  font-variant-numeric: tabular-nums;
+}
+.rate-types button:hover {
+  background: var(--soft);
+}
+.rate-types button[aria-pressed='true'] {
+  background: var(--accent);
+  color: white;
+}
+.rate-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.rate-search {
+  grid-column: span 2;
+}
+.rate-grid label {
+  min-width: 0;
+}
+.rate-controls .text-button {
+  padding: 4px;
+  min-height: 30px;
+}
+.rate-grid select {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.rate-list-top {
+  margin-top: 6px;
+  scroll-margin-top: 20px;
+}
+.rate-list-top h2 {
+  font-size: 23px;
+}
+.rate-list-top h2 span {
+  font-size: 15px;
+  color: var(--muted);
+  letter-spacing: 0;
+  font-weight: 500;
+}
+.rate-layout {
+  grid-template-columns: minmax(0, 1.98fr) minmax(310px, 1fr);
+  align-items: start;
+}
+.workshop .rate-table {
+  padding: 0;
+  overflow: hidden;
+}
+.rate-table table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+.rate-table th,
+.rate-table td {
+  padding: 15px 18px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+  font-weight: 500;
+}
+.rate-table th:first-child {
+  width: 34%;
+}
+.rate-table thead th {
+  background: #fafbfe;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 650;
+}
+.rate-table td:last-child,
+.rate-table th:last-child {
+  text-align: right;
+  width: 30%;
+}
+.rate-table tbody tr {
+  cursor: pointer;
+}
+.rate-table tbody tr:hover {
+  background: #f7f9fe;
+}
+.rate-table tbody tr.rate-active {
+  background: #eef3ff;
+  box-shadow: inset 3px 0 var(--accent);
+}
+.rate-table td strong {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.rate-table th button {
+  font-weight: 680;
+  text-align: left;
+  color: var(--accent);
+}
+.rate-table th button:hover {
+  text-decoration: underline;
+}
+.rate-table small {
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 13px;
+  display: block;
+  margin-top: 5px;
+  line-height: 1.4;
+}
+.rate-pager {
+  padding: 16px;
+}
+.rate-detail {
+  scroll-margin-top: 18px;
+}
+.rate-detail .wk-row {
+  gap: 9px;
+}
+.rate-kicker {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.rate-detail h2 {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+.rate-detail h3 {
+  font-size: 17px;
+  margin: 0 0 5px;
+}
+.rate-detail h3 svg {
+  color: var(--accent);
+  margin-bottom: 3px;
+}
+.rate-detail .rate-big {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+.rate-big strong {
+  font-size: clamp(24px, 2vw, 30px);
+  color: var(--accent);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  display: block;
+  margin-bottom: 6px;
+}
+.rate-math {
+  background: #f3f6ff;
+  padding: 16px;
+  gap: 9px;
+  border-radius: 10px;
+}
+.rate-math .wk-note {
+  font-size: 13px;
+}
+.rate-answer {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  font-size: 19px;
+}
+.rate-source .actions,
+.rate-source p {
+  margin-bottom: 9px;
+}
+.rate-detail .external,
+.rate-info .external {
+  max-width: 100%;
+}
+.rate-back {
+  display: none;
+}
+.rate-info summary {
+  cursor: pointer;
+  font-weight: 630;
+  color: var(--accent);
+}
+.rate-info summary svg {
+  margin-inline: 3px;
+}
+.rate-info p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin: 13px 0;
+}
+.rate-checks article {
+  padding: 14px;
+  border-radius: 8px;
+  background: #f5f7fb;
+}
+.rate-checks p {
+  margin: 5px 0 0;
+}
+@media (max-width: 1100px) {
+  .rate-table th,
+  .rate-table td {
+    padding: 13px 12px;
+  }
+  .rate-detail {
+    padding: 16px;
+  }
+  .rate-layout {
+    gap: 14px;
+  }
+}
+@media (max-width: 900px) {
+  .rate-entries,
+  .rate-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .rate-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .rate-back {
+    display: inline-flex;
+  }
+  .rate-table th,
+  .rate-table td {
+    padding: 14px;
+  }
+}
+@media (max-width: 600px) {
+  .rate-types {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .rate-types button {
+    font-size: 13px;
+    padding: 7px 3px;
+  }
+  .rate-types button span {
+    font-size: 11px;
+    margin-left: 3px;
+  }
+  .rate-grid {
+    gap: 11px 9px;
+  }
+  .rate-grid label {
+    font-size: 13px;
+  }
+  .rate-grid label select {
+    font-size: 14px;
+    padding: 7px;
+  }
+  .rate-table table,
+  .rate-table tbody {
+    display: block;
+  }
+  .rate-table thead {
+    display: none;
+  }
+  .rate-table tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    padding: 14px;
+    gap: 7px;
+    border-bottom: 1px solid var(--line);
+  }
+  .rate-table th:first-child,
+  .rate-table td,
+  .rate-table td:last-child {
+    padding: 0;
+    border: 0;
+    width: auto;
+  }
+  .rate-table td:nth-child(2) {
+    grid-column: 1/-1;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .rate-table td:nth-child(2) small {
+    display: inline;
+  }
+  .rate-table td:nth-child(2) small:before {
+    content: ' · ';
+  }
+  .rate-table td:last-child {
+    grid-area: 1 / 2;
+  }
+  .rate-table small {
+    font-size: 12px;
+  }
+  .rate-checks {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
+  }
+  .rate-pager {
+    padding: 12px 10px;
+    gap: 4px;
+  }
+  .rate-pager .outline {
+    font-size: 13px;
+    padding: 8px;
+    gap: 3px;
+  }
+  .rate-list-top h2 span {
+    font-size: 13px;
+    display: block;
+  }
+  .rate-list-top h2 {
+    font-size: 21px;
+  }
+  .rate-controls {
+    gap: 13px;
+  }
+  .rate-page {
+    gap: 14px;
+  }
+}
+@media (max-width: 380px) {
+  .rate-types button span {
+    display: none;
+  }
+  .rate-grid label {
+    font-size: 12px;
+  }
+  .rate-grid label select {
+    font-size: 13px;
+    padding: 5px;
+  }
+  .rate-list-top .outline {
+    padding: 8px;
+  }
+}

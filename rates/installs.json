@@ -1,0 +1,1551 @@
+[
+  {
+    "id": "appsflyer-gaming-ios-q3-2026",
+    "channel": "Mobile app ads",
+    "format": "Gaming · iOS",
+    "period": "Q3 2026",
+    "publisher": "AppsFlyer",
+    "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/#h-cost-per-install-cpi",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/tree/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/appsflyer-gaming-q3-2026",
+    "stat": "Reported CPI",
+    "notes": "AppsFlyer measures 100,000+ apps worldwide. CPI divides paid media spend by attributed installs. The report omits low-volume cells and does not specify weighting or counts per genre and market. In the archive, open the CPI chart for the selected genre.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "AU",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 6.04
+      },
+      {
+        "market": "CA",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 5.37
+      },
+      {
+        "market": "FR",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 2.85
+      },
+      {
+        "market": "DE",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 4.23
+      },
+      {
+        "market": "GB",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 4.71
+      },
+      {
+        "market": "US",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 9.48
+      },
+      {
+        "market": "AU",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 1.43
+      },
+      {
+        "market": "BR",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.43
+      },
+      {
+        "market": "CA",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 1.27
+      },
+      {
+        "market": "FR",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.72
+      },
+      {
+        "market": "DE",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.88
+      },
+      {
+        "market": "IN",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.13
+      },
+      {
+        "market": "ID",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.37
+      },
+      {
+        "market": "JP",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 1.31
+      },
+      {
+        "market": "MY",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.58
+      },
+      {
+        "market": "MX",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.44
+      },
+      {
+        "market": "PH",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.32
+      },
+      {
+        "market": "TH",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.53
+      },
+      {
+        "market": "GB",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 1.14
+      },
+      {
+        "market": "US",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 1.96
+      },
+      {
+        "market": "VN",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.17
+      },
+      {
+        "market": "AU",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 16.77
+      },
+      {
+        "market": "BR",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 3.18
+      },
+      {
+        "market": "CA",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 15.34
+      },
+      {
+        "market": "FR",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 7.46
+      },
+      {
+        "market": "DE",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 12.6
+      },
+      {
+        "market": "JP",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 13.39
+      },
+      {
+        "market": "MX",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 3.61
+      },
+      {
+        "market": "GB",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 13.54
+      },
+      {
+        "market": "US",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 21.63
+      },
+      {
+        "market": "AU",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 3.35
+      },
+      {
+        "market": "BR",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 0.76
+      },
+      {
+        "market": "CA",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 2.49
+      },
+      {
+        "market": "FR",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 1.71
+      },
+      {
+        "market": "DE",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 2.74
+      },
+      {
+        "market": "IN",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 0.55
+      },
+      {
+        "market": "ID",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 1.01
+      },
+      {
+        "market": "JP",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 3.24
+      },
+      {
+        "market": "MY",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 1.22
+      },
+      {
+        "market": "MX",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 0.72
+      },
+      {
+        "market": "PH",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 0.79
+      },
+      {
+        "market": "TH",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 1.34
+      },
+      {
+        "market": "GB",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 2.78
+      },
+      {
+        "market": "US",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 4.23
+      },
+      {
+        "market": "VN",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 0.38
+      },
+      {
+        "market": "JP",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 3.52
+      },
+      {
+        "market": "US",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 7.93
+      },
+      {
+        "market": "US",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 18.45
+      },
+      {
+        "market": "BR",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 1.33
+      },
+      {
+        "market": "US",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 5.06
+      },
+      {
+        "market": "US",
+        "industry": "Sports",
+        "metric": "CPI",
+        "value": 7.27
+      },
+      {
+        "market": "GB",
+        "industry": "Casino",
+        "metric": "CPI",
+        "value": 20.85
+      },
+      {
+        "market": "US",
+        "industry": "Casino",
+        "metric": "CPI",
+        "value": 24.45
+      }
+    ]
+  },
+  {
+    "id": "appsflyer-gaming-android-q3-2026",
+    "channel": "Mobile app ads",
+    "format": "Gaming · Android",
+    "period": "Q3 2026",
+    "publisher": "AppsFlyer",
+    "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/#h-cost-per-install-cpi",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/tree/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/appsflyer-gaming-q3-2026",
+    "stat": "Reported CPI",
+    "notes": "AppsFlyer measures 100,000+ apps worldwide. CPI divides paid media spend by attributed installs. The report omits low-volume cells and does not specify weighting or counts per genre and market. In the archive, open the CPI chart for the selected genre.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "AU",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 4.54
+      },
+      {
+        "market": "BR",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 0.49
+      },
+      {
+        "market": "CA",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 3.62
+      },
+      {
+        "market": "FR",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 1.56
+      },
+      {
+        "market": "DE",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 3.1
+      },
+      {
+        "market": "IN",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 0.1
+      },
+      {
+        "market": "ID",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 0.26
+      },
+      {
+        "market": "JP",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 2.4
+      },
+      {
+        "market": "MY",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 0.69
+      },
+      {
+        "market": "MX",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 0.44
+      },
+      {
+        "market": "PH",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 0.29
+      },
+      {
+        "market": "TH",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 0.61
+      },
+      {
+        "market": "GB",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 3.45
+      },
+      {
+        "market": "US",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 4.81
+      },
+      {
+        "market": "VN",
+        "industry": "Puzzle",
+        "metric": "CPI",
+        "value": 0.22
+      },
+      {
+        "market": "AU",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 1.29
+      },
+      {
+        "market": "BR",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.14
+      },
+      {
+        "market": "CA",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 1.19
+      },
+      {
+        "market": "FR",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.41
+      },
+      {
+        "market": "DE",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.73
+      },
+      {
+        "market": "IN",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.03
+      },
+      {
+        "market": "ID",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.06
+      },
+      {
+        "market": "JP",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 1.6
+      },
+      {
+        "market": "MY",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.16
+      },
+      {
+        "market": "MX",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.14
+      },
+      {
+        "market": "PH",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.09
+      },
+      {
+        "market": "TH",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.16
+      },
+      {
+        "market": "GB",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 1.03
+      },
+      {
+        "market": "US",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 1.55
+      },
+      {
+        "market": "VN",
+        "industry": "Hypercasual",
+        "metric": "CPI",
+        "value": 0.06
+      },
+      {
+        "market": "AU",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 11.2
+      },
+      {
+        "market": "BR",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 1.05
+      },
+      {
+        "market": "CA",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 8.42
+      },
+      {
+        "market": "FR",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 3.87
+      },
+      {
+        "market": "DE",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 8.21
+      },
+      {
+        "market": "IN",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 0.2
+      },
+      {
+        "market": "ID",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 0.5
+      },
+      {
+        "market": "JP",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 7.71
+      },
+      {
+        "market": "MY",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 1.57
+      },
+      {
+        "market": "MX",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 0.88
+      },
+      {
+        "market": "PH",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 0.6
+      },
+      {
+        "market": "TH",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 0.97
+      },
+      {
+        "market": "GB",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 8.18
+      },
+      {
+        "market": "US",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 10.71
+      },
+      {
+        "market": "VN",
+        "industry": "Match",
+        "metric": "CPI",
+        "value": 0.37
+      },
+      {
+        "market": "AU",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 2.83
+      },
+      {
+        "market": "BR",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 0.12
+      },
+      {
+        "market": "CA",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 1.69
+      },
+      {
+        "market": "FR",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 1.1
+      },
+      {
+        "market": "DE",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 2.05
+      },
+      {
+        "market": "IN",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 0.03
+      },
+      {
+        "market": "ID",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 0.15
+      },
+      {
+        "market": "JP",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 2.76
+      },
+      {
+        "market": "MY",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 0.63
+      },
+      {
+        "market": "MX",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 0.14
+      },
+      {
+        "market": "PH",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 0.23
+      },
+      {
+        "market": "TH",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 0.58
+      },
+      {
+        "market": "GB",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 2.45
+      },
+      {
+        "market": "US",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 2.5
+      },
+      {
+        "market": "VN",
+        "industry": "Simulation",
+        "metric": "CPI",
+        "value": 0.06
+      },
+      {
+        "market": "AU",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 7.31
+      },
+      {
+        "market": "BR",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 0.87
+      },
+      {
+        "market": "CA",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 5.97
+      },
+      {
+        "market": "FR",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 4.13
+      },
+      {
+        "market": "DE",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 6.79
+      },
+      {
+        "market": "IN",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 0.38
+      },
+      {
+        "market": "ID",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 1.07
+      },
+      {
+        "market": "JP",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 7.21
+      },
+      {
+        "market": "MY",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 2.04
+      },
+      {
+        "market": "MX",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 0.77
+      },
+      {
+        "market": "PH",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 1.12
+      },
+      {
+        "market": "TH",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 1.64
+      },
+      {
+        "market": "GB",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 5.9
+      },
+      {
+        "market": "US",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 8.95
+      },
+      {
+        "market": "VN",
+        "industry": "RPG",
+        "metric": "CPI",
+        "value": 1.35
+      },
+      {
+        "market": "BR",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 1.09
+      },
+      {
+        "market": "CA",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 7.15
+      },
+      {
+        "market": "FR",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 4.27
+      },
+      {
+        "market": "DE",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 6.68
+      },
+      {
+        "market": "IN",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 0.42
+      },
+      {
+        "market": "ID",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 0.88
+      },
+      {
+        "market": "JP",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 10.5
+      },
+      {
+        "market": "MY",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 2.08
+      },
+      {
+        "market": "MX",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 0.9
+      },
+      {
+        "market": "PH",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 0.84
+      },
+      {
+        "market": "TH",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 1.8
+      },
+      {
+        "market": "GB",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 7.24
+      },
+      {
+        "market": "US",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 11.17
+      },
+      {
+        "market": "VN",
+        "industry": "Strategy",
+        "metric": "CPI",
+        "value": 0.62
+      },
+      {
+        "market": "AU",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 2.37
+      },
+      {
+        "market": "BR",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 0.33
+      },
+      {
+        "market": "CA",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 1.93
+      },
+      {
+        "market": "FR",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 0.71
+      },
+      {
+        "market": "DE",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 1.46
+      },
+      {
+        "market": "IN",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 0.03
+      },
+      {
+        "market": "ID",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 0.11
+      },
+      {
+        "market": "JP",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 3.51
+      },
+      {
+        "market": "MY",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 0.33
+      },
+      {
+        "market": "MX",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 0.3
+      },
+      {
+        "market": "PH",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 0.1
+      },
+      {
+        "market": "TH",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 0.67
+      },
+      {
+        "market": "GB",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 1.45
+      },
+      {
+        "market": "US",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 2.6
+      },
+      {
+        "market": "VN",
+        "industry": "Action",
+        "metric": "CPI",
+        "value": 0.07
+      },
+      {
+        "market": "AU",
+        "industry": "Sports",
+        "metric": "CPI",
+        "value": 3.08
+      },
+      {
+        "market": "BR",
+        "industry": "Sports",
+        "metric": "CPI",
+        "value": 0.17
+      },
+      {
+        "market": "CA",
+        "industry": "Sports",
+        "metric": "CPI",
+        "value": 2.49
+      },
+      {
+        "market": "FR",
+        "industry": "Sports",
+        "metric": "CPI",
+        "value": 1.75
+      },
+      {
+        "market": "DE",
+        "industry": "Sports",
+        "metric": "CPI",
+        "value": 3.13
+      },
+      {
+        "market": "ID",
+        "industry": "Sports",
+        "metric": "CPI",
+        "value": 0.18
+      },
+      {
+        "market": "MY",
+        "industry": "Sports",
+        "metric": "CPI",
+        "value": 0.6
+      },
+      {
+        "market": "MX",
+        "industry": "Sports",
+        "metric": "CPI",
+        "value": 0.18
+      },
+      {
+        "market": "TH",
+        "industry": "Sports",
+        "metric": "CPI",
+        "value": 0.3
+      },
+      {
+        "market": "GB",
+        "industry": "Sports",
+        "metric": "CPI",
+        "value": 2.87
+      },
+      {
+        "market": "US",
+        "industry": "Sports",
+        "metric": "CPI",
+        "value": 3.71
+      },
+      {
+        "market": "CA",
+        "industry": "Casino",
+        "metric": "CPI",
+        "value": 8.99
+      },
+      {
+        "market": "FR",
+        "industry": "Casino",
+        "metric": "CPI",
+        "value": 6.99
+      },
+      {
+        "market": "DE",
+        "industry": "Casino",
+        "metric": "CPI",
+        "value": 9.38
+      },
+      {
+        "market": "ID",
+        "industry": "Casino",
+        "metric": "CPI",
+        "value": 2.01
+      },
+      {
+        "market": "MX",
+        "industry": "Casino",
+        "metric": "CPI",
+        "value": 1.53
+      },
+      {
+        "market": "TH",
+        "industry": "Casino",
+        "metric": "CPI",
+        "value": 2.01
+      },
+      {
+        "market": "GB",
+        "industry": "Casino",
+        "metric": "CPI",
+        "value": 20.86
+      },
+      {
+        "market": "US",
+        "industry": "Casino",
+        "metric": "CPI",
+        "value": 12.68
+      }
+    ]
+  },
+  {
+    "id": "adapty-meta-apps-q3-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Subscription apps",
+    "period": "Q3 2026",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=5",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/blob/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/adapty-meta-q3-2026/baseline.webp",
+    "stat": "Median",
+    "notes": "Adapty tracked 5,000 subscription apps in 45 countries. Subgroup counts are unavailable. Each metric has its own distribution. Meta counts installs within 7 days of a click or 1 day of a view. Meta models some iOS installs.",
+    "currency": "USD",
+    "credit": "Adapty State of Meta Ads 2026 · Q3 2026, p. 5",
+    "rows": [
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPI",
+        "value": 1.84,
+        "detail": "Middle 50% of apps · $0.82–$4.33"
+      },
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 8.87,
+        "detail": "Middle 50% of apps · $3.66–$19.25"
+      },
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPC",
+        "value": 0.48,
+        "detail": "Link clicks · Middle 50% of apps $0.28–$0.87"
+      }
+    ]
+  },
+  {
+    "id": "adapty-meta-country-q3-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Subscription apps by country",
+    "period": "Q3 2026",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=25",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/blob/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/adapty-meta-q3-2026/country-cpm.webp",
+    "stat": "Median",
+    "notes": "Adapty tracked 5,000 subscription apps in 45 countries. Subgroup counts are unavailable. The report lists only the eight highest and eight lowest median CPMs among the 45 countries.",
+    "currency": "USD",
+    "credit": "Adapty State of Meta Ads 2026 · Q3 2026, p. 25",
+    "rows": [
+      {
+        "market": "US",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 22.23
+      },
+      {
+        "market": "NO",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 13.36
+      },
+      {
+        "market": "CH",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 12.56
+      },
+      {
+        "market": "DE",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 11.91
+      },
+      {
+        "market": "GB",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 11.78
+      },
+      {
+        "market": "AU",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 11.27
+      },
+      {
+        "market": "NL",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 11.1
+      },
+      {
+        "market": "SE",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 10.53
+      },
+      {
+        "market": "AR",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 1.55
+      },
+      {
+        "market": "ID",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 1.71
+      },
+      {
+        "market": "PH",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 1.78
+      },
+      {
+        "market": "TR",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 2.03
+      },
+      {
+        "market": "CL",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 2.13
+      },
+      {
+        "market": "VN",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 2.14
+      },
+      {
+        "market": "CO",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 2.52
+      },
+      {
+        "market": "MX",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 3.0
+      }
+    ]
+  },
+  {
+    "id": "adapty-meta-instagram-reels-q3-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Instagram Reels",
+    "period": "Q3 2026",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=8",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/blob/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/adapty-meta-q3-2026/placements.webp",
+    "stat": "Median",
+    "notes": "Adapty tracked 5,000 subscription apps in 45 countries. Subgroup counts are unavailable. Medians by placement. Meta counts installs within 7 days of a click or 1 day of a view. Meta models some iOS installs.",
+    "currency": "USD",
+    "credit": "Adapty State of Meta Ads 2026 · Q3 2026, p. 8",
+    "rows": [
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPI",
+        "value": 1.32
+      },
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 6.4
+      }
+    ]
+  },
+  {
+    "id": "adapty-meta-instagram-stories-q3-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Instagram Stories",
+    "period": "Q3 2026",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=8",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/blob/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/adapty-meta-q3-2026/placements.webp",
+    "stat": "Median",
+    "notes": "Adapty tracked 5,000 subscription apps in 45 countries. Subgroup counts are unavailable. Medians by placement. Meta counts installs within 7 days of a click or 1 day of a view. Meta models some iOS installs.",
+    "currency": "USD",
+    "credit": "Adapty State of Meta Ads 2026 · Q3 2026, p. 8",
+    "rows": [
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPI",
+        "value": 2.39
+      },
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 7.77
+      }
+    ]
+  },
+  {
+    "id": "adapty-meta-instagram-feed-q3-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Instagram Feed",
+    "period": "Q3 2026",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=8",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/blob/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/adapty-meta-q3-2026/placements.webp",
+    "stat": "Median",
+    "notes": "Adapty tracked 5,000 subscription apps in 45 countries. Subgroup counts are unavailable. Medians by placement. Meta counts installs within 7 days of a click or 1 day of a view. Meta models some iOS installs.",
+    "currency": "USD",
+    "credit": "Adapty State of Meta Ads 2026 · Q3 2026, p. 8",
+    "rows": [
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPI",
+        "value": 1.83
+      },
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 8.61
+      }
+    ]
+  },
+  {
+    "id": "adapty-meta-facebook-reels-q3-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Facebook Reels",
+    "period": "Q3 2026",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=8",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/blob/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/adapty-meta-q3-2026/placements.webp",
+    "stat": "Median",
+    "notes": "Adapty tracked 5,000 subscription apps in 45 countries. Subgroup counts are unavailable. Medians by placement. Meta counts installs within 7 days of a click or 1 day of a view. Meta models some iOS installs.",
+    "currency": "USD",
+    "credit": "Adapty State of Meta Ads 2026 · Q3 2026, p. 8",
+    "rows": [
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPI",
+        "value": 2.28
+      },
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 8.89
+      }
+    ]
+  },
+  {
+    "id": "adapty-meta-facebook-feed-q3-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Facebook Feed",
+    "period": "Q3 2026",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=8",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/blob/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/adapty-meta-q3-2026/placements.webp",
+    "stat": "Median",
+    "notes": "Adapty tracked 5,000 subscription apps in 45 countries. Subgroup counts are unavailable. Medians by placement. Meta counts installs within 7 days of a click or 1 day of a view. Meta models some iOS installs.",
+    "currency": "USD",
+    "credit": "Adapty State of Meta Ads 2026 · Q3 2026, p. 8",
+    "rows": [
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPI",
+        "value": 3.12
+      },
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 10.86
+      }
+    ]
+  },
+  {
+    "id": "adapty-meta-facebook-stories-q3-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Facebook Stories",
+    "period": "Q3 2026",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=8",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/blob/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/adapty-meta-q3-2026/placements.webp",
+    "stat": "Median",
+    "notes": "Adapty tracked 5,000 subscription apps in 45 countries. Subgroup counts are unavailable. Medians by placement. Meta counts installs within 7 days of a click or 1 day of a view. Meta models some iOS installs.",
+    "currency": "USD",
+    "credit": "Adapty State of Meta Ads 2026 · Q3 2026, p. 8",
+    "rows": [
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPI",
+        "value": 4.43
+      },
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 16.72
+      }
+    ]
+  },
+  {
+    "id": "adapty-meta-ios-q3-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Subscription apps · iOS",
+    "period": "Q3 2026",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=17",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/blob/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/adapty-meta-q3-2026/platforms.webp",
+    "stat": "Median",
+    "notes": "Adapty tracked 5,000 subscription apps in 45 countries. Subgroup counts are unavailable. Medians by operating system. Meta counts installs within 7 days of a click or 1 day of a view. Meta models some iOS installs.",
+    "currency": "USD",
+    "credit": "Adapty State of Meta Ads 2026 · Q3 2026, p. 17",
+    "rows": [
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPI",
+        "value": 2.73,
+        "detail": "Middle 50% of apps · $1.18–$4.28"
+      }
+    ]
+  },
+  {
+    "id": "adapty-meta-android-q3-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Subscription apps · Android",
+    "period": "Q3 2026",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=17",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/blob/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/adapty-meta-q3-2026/platforms.webp",
+    "stat": "Median",
+    "notes": "Adapty tracked 5,000 subscription apps in 45 countries. Subgroup counts are unavailable. Medians by operating system. Meta counts installs within 7 days of a click or 1 day of a view. Meta models some iOS installs.",
+    "currency": "USD",
+    "credit": "Adapty State of Meta Ads 2026 · Q3 2026, p. 17",
+    "rows": [
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPI",
+        "value": 0.85,
+        "detail": "Middle 50% of apps · $0.38–$1.42"
+      }
+    ]
+  },
+  {
+    "id": "adapty-meta-category-q3-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Subscription apps by genre",
+    "period": "Q3 2026",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=22",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/blob/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/adapty-meta-q3-2026/categories.webp",
+    "stat": "Median",
+    "notes": "Adapty tracked 5,000 subscription apps in 45 countries. Subgroup counts are unavailable. App grouping follows the primary App Store genre. These medians span the study markets.",
+    "currency": "USD",
+    "credit": "Adapty State of Meta Ads 2026 · Q3 2026, p. 22",
+    "rows": [
+      {
+        "market": "Global",
+        "industry": "Education",
+        "metric": "CPM",
+        "value": 4.7
+      },
+      {
+        "market": "Global",
+        "industry": "Productivity",
+        "metric": "CPM",
+        "value": 13.19
+      },
+      {
+        "market": "Global",
+        "industry": "Lifestyle",
+        "metric": "CPM",
+        "value": 7.89
+      },
+      {
+        "market": "Global",
+        "industry": "Health & Fitness",
+        "metric": "CPM",
+        "value": 5.07
+      },
+      {
+        "market": "Global",
+        "industry": "Photo & Video",
+        "metric": "CPM",
+        "value": 12.16
+      },
+      {
+        "market": "Global",
+        "industry": "Utilities",
+        "metric": "CPM",
+        "value": 19.44
+      },
+      {
+        "market": "Global",
+        "industry": "Reference",
+        "metric": "CPM",
+        "value": 13.43
+      }
+    ]
+  },
+  {
+    "id": "adapty-meta-video-q3-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Subscription apps · Video",
+    "period": "Q3 2026",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=12",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/blob/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/adapty-meta-q3-2026/formats.webp",
+    "stat": "Median",
+    "notes": "Adapty tracked 5,000 subscription apps in 45 countries. Subgroup counts are unavailable. Medians by ad creative format across study markets. The publisher does not break these figures down by placement.",
+    "currency": "USD",
+    "credit": "Adapty State of Meta Ads 2026 · Q3 2026, p. 12",
+    "rows": [
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 11.74
+      }
+    ]
+  },
+  {
+    "id": "adapty-meta-image-q3-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Subscription apps · Image",
+    "period": "Q3 2026",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=12",
+    "table": "https://github.com/best-trading-indicator-tools/mobile-apps-chat/blob/2b25dec4f71ab9f4ad07bfcaefe01e55c63b28c7/public/research/adapty-meta-q3-2026/formats.webp",
+    "stat": "Median",
+    "notes": "Adapty tracked 5,000 subscription apps in 45 countries. Subgroup counts are unavailable. Medians by ad creative format across study markets. The publisher does not break these figures down by placement.",
+    "currency": "USD",
+    "credit": "Adapty State of Meta Ads 2026 · Q3 2026, p. 12",
+    "rows": [
+      {
+        "market": "Global",
+        "industry": "Subscription apps",
+        "metric": "CPM",
+        "value": 6.96
+      }
+    ]
+  }
+]

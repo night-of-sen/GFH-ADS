@@ -4,7 +4,7 @@ The English directory and campaign tools are built as static pages for ads.globa
 
 ## Development
 
-Use Node.js 22.12 or later.
+Use Node.js 22.12 or later for the site. Use Node.js 24.5 or later for the public feed refresh.
 
 ```sh
 npm ci
@@ -41,3 +41,38 @@ The directory, relevant channel profiles and reports point to `/tools/benchmarks
 Each dataset records the report link, public table used, sample size when known, method and limitations. For the 2025 and 2026 US search, Meta traffic and Meta lead datasets, 386 industry values were checked against four archived publisher pages linked in the data. The 2026 median and sample details use supplementary method notes. Other datasets rely on public transcriptions. Overall and industry samples may differ. Do not infer a CPC from purchase rates or combine publisher samples. The panel mainly covers Eastern Europe, and its 2026 edition covers only half the year. The US search figures combine Google and Microsoft. The site compares editions only for the same industry in comparable series. Consecutive Meta editions have overlapping dates.
 
 Selected data from [Ivitskiy Ads Lab, Google Ads Benchmarks 2026](https://ivitskiy.com/blog/en/google-ads-benchmarks-2026/) and [Luckee, amazon-ppc-benchmarks](https://github.com/LuckeeAI/amazon-ppc-benchmarks) is adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Category names and columns are normalized. Source links and credit travel with each applicable CSV row. See the individual publishers for terms on other data.
+
+## Global ad costs and commissions
+
+Open `/tools/rates/` to filter by category, region, market, industry, channel, pricing unit and placement. The page exports the current selection. The production build creates the full `/tools/rates/rates.csv` and `/tools/rates/index.json` with source records and feed metadata. The older industry explorer remains at `/tools/benchmarks/`. Its monetary observations are also included in the global table. Count each price once across both views.
+
+- Prices retain their original currency. Commission percentages apply to eligible sales for a single commission period. Payouts use qualifying events. Confirm order approval, refunds, tiers, caps and settlement windows with the operator.
+- Country filtering includes only that exact market. Geographic bundles, global totals and unknown markets stay separate. The region selector uses editorial country groupings. For a published bundle, choose **Regions & pooled markets** and its exact market name.
+- Apple Ads reports downloads and taps for subscription apps. CPI uses attributed installs from distinct sources. App genres and markets are crossed only where the publisher broke them out together. The older Tencent card is for historical comparisons.
+- `rates/paid.json`, `rates/commissions.json`, `rates/traffic.json`, `rates/installs.json` and `benchmarks.json` are editorial snapshots. Check the source links, periods, statistic, currency and eligibility before adding a record. Store unsplit markets as `Unspecified`. Add new country codes to the region map in `src/rates.js`. Report periods can predate the source check.
+
+### Refresh and release
+
+Run these commands in the repository root using Node 24.5 or later.
+
+```sh
+npm ci
+npm run rates:refresh
+npm test
+npm run build
+```
+
+The refresh command checks four public feeds. It needs network access to api.github.com and raw.githubusercontent.com. It uses no advertiser credentials. Each adapter pins all input files to a single commit for that run.
+
+| Generated file | Input and limitations |
+| --- | --- |
+| `rates/adapty.json` | [Adapty Apple Ads](https://github.com/adaptyteam/apple-ads-benchmarks) 2026 edition, 2025 campaign data. Refreshes publisher corrections within this edition. Review new editions before changing the adapter. The MIT notice accompanies the data. |
+| `rates/affiliate-feed.json` | [AdToolBench](https://adtoolbench.com/) affiliate commission data, adapted from [tools.csv](https://github.com/adtoolbench/ai-ad-tools-dataset) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Retains dated, parseable rates and terms. |
+| `rates/ethicalads.json` | [EthicalAds](https://github.com/readthedocs/ethicalads.io) base CPM matrix before discounts. The adapter reads a data literal without executing remote code. |
+| `rates/spots.json` | [Awesome Ad Spots](https://github.com/atharvtathe/awesome-ad-spots) selected public sponsored posts, placements and packages. New placements require a pricing rule in the adapter. |
+
+The editorial program data also includes selected, reformatted observations from [OpenAffiliate by Affitor](https://github.com/Affitor/open-affiliate), which declares MIT in its README. Keep each program’s public evidence, verification dates, credits and terms when redistributing data.
+
+`rates/checks.json` records successful checks. Source errors, incompatible schemas, a drop of more than 10% in a feed’s row count or a change beyond fourfold in a matched rate stop the refresh before the batch is written. Investigate the failed input, then rerun the checks. Tests and the production build must pass before CI commits updated snapshots.
+
+`.github/workflows/refresh-rates.yml` runs Mondays at 04:27 UTC and supports a manual run from the default branch. Scheduling begins when this workflow is on the repository’s default branch with GitHub Actions enabled. The workflow needs permission to commit the generated JSON files. Branch protection may require a review-based release process. Each successful build saves the complete web root as the **GlobalFactHub-Ads** artifact. The published site changes when the new build is deployed. A standalone HTML download or manually uploaded ZIP remains a snapshot.

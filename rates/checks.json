@@ -1,0 +1,26 @@
+{
+  "ethicalads": {
+    "checked": "2026-12-29",
+    "revision": "a1db4c7c9cc1ab650a56fd570ebd54ecc5afc427",
+    "repo": "readthedocs/ethicalads.io",
+    "rows": 42
+  },
+  "adapty": {
+    "checked": "2026-12-29",
+    "revision": "929baebff0f70c30b818ec5a9c47ed94c32b3b4c",
+    "repo": "adaptyteam/apple-ads-benchmarks",
+    "rows": 342
+  },
+  "affiliate-feed": {
+    "checked": "2026-12-29",
+    "revision": "b75301314d00e33ae457d2c0de5ef31cf143b603",
+    "repo": "adtoolbench/ai-ad-tools-dataset",
+    "rows": 70
+  },
+  "spots": {
+    "checked": "2026-12-29",
+    "revision": "75d1b8c1183f6944d05475bb2999ca2f972cbe39",
+    "repo": "atharvtathe/awesome-ad-spots",
+    "rows": 18
+  }
+}

@@ -1,0 +1,445 @@
+[
+  {
+    "id": "meta-lebesgue-2026",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Facebook · ecommerce",
+    "period": "2026 edition",
+    "publisher": "Lebesgue",
+    "url": "https://lebesgue.io/facebook-ads/facebook-cpm-by-country",
+    "table": "https://github.com/Chiver/hachimi-ecom/blob/4d5bec859199709c797b41d80e95085af667553c/webapp/src/data/lebesgue-cpm.json",
+    "stat": "Reported CPM",
+    "notes": "Ecommerce advertiser panel. Exact collection dates, weighting and country sample sizes were not disclosed. Selected markets from public transcriptions of the same report.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "US",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 16.08
+      },
+      {
+        "market": "SA",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 12.01
+      },
+      {
+        "market": "GB",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 11.81
+      },
+      {
+        "market": "AU",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 11.63
+      },
+      {
+        "market": "CA",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 11.47
+      },
+      {
+        "market": "AE",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 10.0
+      },
+      {
+        "market": "DE",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 9.05
+      },
+      {
+        "market": "NL",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 8.58
+      },
+      {
+        "market": "CH",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 8.4
+      },
+      {
+        "market": "SE",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 8.12
+      },
+      {
+        "market": "NO",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 7.31
+      },
+      {
+        "market": "SG",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 7.21
+      },
+      {
+        "market": "FR",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 6.95
+      },
+      {
+        "market": "JP",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 6.73
+      },
+      {
+        "market": "ES",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 6.65
+      },
+      {
+        "market": "IT",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 6.06
+      },
+      {
+        "market": "KR",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 5.8
+      },
+      {
+        "market": "PL",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 5.55
+      },
+      {
+        "market": "MY",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 5.39
+      },
+      {
+        "market": "RO",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 5.38
+      },
+      {
+        "market": "MX",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 3.92
+      },
+      {
+        "market": "PH",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 3.4
+      },
+      {
+        "market": "ZA",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 2.99
+      },
+      {
+        "market": "BR",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 2.63
+      },
+      {
+        "market": "CL",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 2.44
+      },
+      {
+        "market": "IN",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 1.36
+      }
+    ]
+  },
+  {
+    "id": "meta-lebesgue-2026-mena",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Facebook · ecommerce",
+    "period": "2026 edition",
+    "publisher": "Lebesgue",
+    "url": "https://lebesgue.io/facebook-ads/facebook-cpm-by-country",
+    "table": "https://github.com/growthack88/growth-marketing-os/blob/7ef9f7630370c87ef87a32030d1436df337343f2/benchmarks/paid-ads-benchmarks.md",
+    "stat": "Reported CPM",
+    "notes": "Ecommerce advertiser panel. Exact collection dates, weighting and country sample sizes were not disclosed. Selected markets from public transcriptions of the same report.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "QA",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 12.67
+      },
+      {
+        "market": "KW",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 8.07
+      },
+      {
+        "market": "EG",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 1.81
+      }
+    ]
+  },
+  {
+    "id": "meta-lebesgue-2026-co",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Facebook · ecommerce",
+    "period": "2026 edition",
+    "publisher": "Lebesgue",
+    "url": "https://lebesgue.io/facebook-ads/facebook-cpm-by-country",
+    "table": "https://github.com/DarkWorldCoder/market-mirror/blob/65945d5858636e3b70f24a99896515e6704ef938/benchmarks/launch_patterns.json",
+    "stat": "Reported CPM",
+    "notes": "Ecommerce advertiser panel. Exact collection dates, weighting and country sample sizes were not disclosed. Selected markets from public transcriptions of the same report.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "CO",
+        "industry": "Ecommerce",
+        "metric": "CPM",
+        "value": 2
+      }
+    ]
+  },
+  {
+    "id": "meta-superads-in-cpc",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Facebook",
+    "period": "Jul 2025 – Jul 2026",
+    "publisher": "Superads",
+    "url": "https://www.superads.ai/facebook-ads-costs/cpc-cost-per-click/india",
+    "table": "https://github.com/DarkWorldCoder/market-mirror/blob/65945d5858636e3b70f24a99896515e6704ef938/benchmarks/launch_patterns.json",
+    "stat": "Mean of monthly medians",
+    "notes": "Superads advertiser panel. The country sample size and click definition are unspecified. Results vary with campaign mix.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "IN",
+        "industry": "All industries",
+        "metric": "CPC",
+        "value": 0.1,
+        "detail": "Monthly medians ranged from USD 0.025 to 0.209. The source rounds the period average to USD 0.10."
+      }
+    ]
+  },
+  {
+    "id": "meta-superads-in-cpm",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Facebook",
+    "period": "Jul 2025 – Jul 2026",
+    "publisher": "Superads",
+    "url": "https://www.superads.ai/facebook-ads-costs/cpm-cost-per-mille/india",
+    "table": "https://github.com/DarkWorldCoder/market-mirror/blob/65945d5858636e3b70f24a99896515e6704ef938/benchmarks/launch_patterns.json",
+    "stat": "Mean of monthly medians",
+    "notes": "Superads advertiser panel. The country sample size and click definition are unspecified. Results vary with campaign mix.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "IN",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 1.35,
+        "detail": "Monthly medians ranged from USD 0.36 to 5.02. Small sample and high variation."
+      }
+    ]
+  },
+  {
+    "id": "meta-superads-ph-cpm",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Facebook",
+    "period": "Jul 2025 – Jul 2026",
+    "publisher": "Superads",
+    "url": "https://www.superads.ai/facebook-ads-costs/cpm-cost-per-mille/philippines",
+    "table": "https://github.com/DarkWorldCoder/market-mirror/blob/65945d5858636e3b70f24a99896515e6704ef938/benchmarks/launch_patterns.json",
+    "stat": "Mean of monthly medians",
+    "notes": "Superads advertiser panel. The country sample size and click definition are unspecified. Results vary with campaign mix.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "PH",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 1.39,
+        "detail": "Monthly medians ranged from USD 0.76 to 3.39."
+      }
+    ]
+  },
+  {
+    "id": "meta-superads-ph-cpc",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Facebook",
+    "period": "Jul 2025 – Jul 2026",
+    "publisher": "Superads",
+    "url": "https://www.superads.ai/facebook-ads-costs/cpc-cost-per-click/philippines",
+    "table": "https://github.com/DarkWorldCoder/market-mirror/blob/65945d5858636e3b70f24a99896515e6704ef938/benchmarks/launch_patterns.json",
+    "stat": "Mean of monthly medians",
+    "notes": "Superads advertiser panel. The country sample size and click definition are unspecified. Results vary with campaign mix.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "PH",
+        "industry": "All industries",
+        "metric": "CPC",
+        "value": 0.075,
+        "detail": "Monthly medians ranged from about USD 0.044 to 0.149."
+      }
+    ]
+  },
+  {
+    "id": "superads-it-cpm",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Facebook",
+    "period": "Jul 2025 – Jul 2026",
+    "publisher": "Superads",
+    "url": "https://www.superads.ai/facebook-ads-costs/cpm-cost-per-mille/italy",
+    "table": "https://github.com/10210STUDIO/studio-kit/blob/7cf330e7c491c0ef45a26e03af8b2cde4e455697/templates/studio/benchmarks/media-italia-2026-11.md",
+    "stat": "Approx. monthly median average",
+    "notes": "Secondary summary of an Italian advertiser panel. Country sample size is unknown. Monthly values varied widely.",
+    "currency": "EUR",
+    "rows": [
+      {
+        "market": "IT",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 10.5,
+        "detail": "Monthly medians ranged from EUR 7.05 to 15.54."
+      }
+    ]
+  },
+  {
+    "id": "superads-it-cpl",
+    "channel": "Meta Ads",
+    "platform": "meta",
+    "format": "Facebook",
+    "period": "Jul 2025 – Jun 2026",
+    "publisher": "Superads",
+    "url": "https://www.superads.ai/facebook-ads-costs/cost-per-lead/italy",
+    "table": "https://github.com/10210STUDIO/studio-kit/blob/7cf330e7c491c0ef45a26e03af8b2cde4e455697/templates/studio/benchmarks/media-italia-2026-11.md",
+    "stat": "Approx. monthly median average",
+    "notes": "Secondary summary of an Italian advertiser panel. Country sample size is unknown. Monthly values varied widely.",
+    "currency": "EUR",
+    "rows": [
+      {
+        "market": "IT",
+        "industry": "All industries",
+        "metric": "CPL",
+        "value": 22.9,
+        "detail": "Monthly medians ranged from EUR 3.61 to 47.88."
+      }
+    ]
+  },
+  {
+    "id": "smec-search-2026",
+    "channel": "Google Ads",
+    "platform": "google",
+    "format": "Search",
+    "period": "Snapshot 2 Nov 2026",
+    "publisher": "smec Market Observer",
+    "url": "https://smarter-ecommerce.com/en/smec-market-observer/metrics/cpc/",
+    "table": "https://github.com/10210STUDIO/studio-kit/blob/7cf330e7c491c0ef45a26e03af8b2cde4e455697/templates/studio/benchmarks/media-italia-2026-11.md",
+    "stat": "Median",
+    "notes": "European ecommerce and retail sample. The report covers EUR 650 million in ad spend. No country breakout in the cited table.",
+    "currency": "EUR",
+    "rows": [
+      {
+        "market": "Europe",
+        "industry": "Ecommerce",
+        "metric": "CPC",
+        "value": 0.43,
+        "format": "Search"
+      },
+      {
+        "market": "Europe",
+        "industry": "Ecommerce",
+        "metric": "CPC",
+        "value": 0.39,
+        "format": "Performance Max"
+      },
+      {
+        "market": "Europe",
+        "industry": "Ecommerce",
+        "metric": "CPC",
+        "value": 0.34,
+        "format": "Shopping"
+      }
+    ]
+  },
+  {
+    "id": "kiin-linkedin-2026",
+    "channel": "LinkedIn Ads",
+    "platform": "linkedin",
+    "format": "Single-country campaigns",
+    "period": "8 Sep 2025 – 7 Sep 2026",
+    "publisher": "Kiin Labs",
+    "url": "https://kiin.co/linkedin-ads-benchmarks",
+    "table": "https://github.com/10210STUDIO/studio-kit/blob/7cf330e7c491c0ef45a26e03af8b2cde4e455697/templates/studio/benchmarks/media-italia-2026-11.md",
+    "stat": "Panel benchmark",
+    "notes": "Excludes Audience Network. Europe groups 114 accounts targeting individual countries. The worldwide panel covers 944 accounts. Figures follow the tables with explicit dates.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Europe",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 33.09,
+        "format": "Single-country campaigns"
+      },
+      {
+        "market": "Europe",
+        "industry": "All industries",
+        "metric": "CPC",
+        "value": 17.68,
+        "format": "Landing page clicks"
+      },
+      {
+        "market": "Global",
+        "industry": "All industries",
+        "metric": "CPM",
+        "value": 36.23,
+        "format": "All campaigns"
+      },
+      {
+        "market": "Global",
+        "industry": "All industries",
+        "metric": "CPC",
+        "value": 4.19,
+        "format": "Any LinkedIn click"
+      },
+      {
+        "market": "Global",
+        "industry": "All industries",
+        "metric": "CPC",
+        "value": 17.54,
+        "format": "Landing page clicks"
+      }
+    ]
+  }
+]

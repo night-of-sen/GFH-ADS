@@ -8,6 +8,7 @@ import './performance.css'
 import './reconcile.css'
 import './benchmarks.css'
 import './auditBenchmark.css'
+import './rates.css'
 
 const root = document.getElementById('root')
 const path = location.pathname.replace(/(index\.html)?\/?$/, '').replace(/\/$/, '') + '/'

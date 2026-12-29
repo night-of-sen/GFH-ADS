@@ -1,0 +1,277 @@
+[
+  {
+    "id": "ethicalads-developer-cpm",
+    "category": "Niche",
+    "channel": "EthicalAds",
+    "platform": "ethicalads",
+    "format": "Developer audience",
+    "period": "Rate card checked 2026-12-29",
+    "publisher": "EthicalAds",
+    "url": "https://www.ethicalads.io/advertisers/pricing/",
+    "table": "https://github.com/readthedocs/ethicalads.io/blob/a1db4c7c9cc1ab650a56fd570ebd54ecc5afc427/pelicanconf.py",
+    "stat": "Published base rate",
+    "notes": "Prices come from the publisher’s campaign calculator before any discounts. Geographic bundles are sold together. Global and run-of-network buys have different targeting rules. Confirm campaign minimums and final pricing before booking.",
+    "currency": "USD",
+    "rows": [
+      {
+        "market": "Run of Network",
+        "industry": "Custom niche targeting",
+        "metric": "CPM",
+        "value": 5,
+        "detail": "~33% English speaking, ~33% Western Europe, ~33% APAC/E-EU"
+      },
+      {
+        "market": "US, Canada, UK, Australia, New Zealand, Ireland",
+        "industry": "Custom niche targeting",
+        "metric": "CPM",
+        "value": 8
+      },
+      {
+        "market": "Western Europe, US, Canada, UK, Australia, New Zealand",
+        "industry": "Custom niche targeting",
+        "metric": "CPM",
+        "value": 6.5
+      },
+      {
+        "market": "Western Europe",
+        "industry": "Custom niche targeting",
+        "metric": "CPM",
+        "value": 5
+      },
+      {
+        "market": "Eastern EU, Asia Pacific",
+        "industry": "Custom niche targeting",
+        "metric": "CPM",
+        "value": 2.25
+      },
+      {
+        "market": "Global",
+        "industry": "Custom niche targeting",
+        "metric": "CPM",
+        "value": 1
+      },
+      {
+        "market": "Run of Network",
+        "industry": "Security & privacy",
+        "metric": "CPM",
+        "value": 4.35,
+        "detail": "~33% English speaking, ~33% Western Europe, ~33% APAC/E-EU"
+      },
+      {
+        "market": "US, Canada, UK, Australia, New Zealand, Ireland",
+        "industry": "Security & privacy",
+        "metric": "CPM",
+        "value": 6.95
+      },
+      {
+        "market": "Western Europe, US, Canada, UK, Australia, New Zealand",
+        "industry": "Security & privacy",
+        "metric": "CPM",
+        "value": 5.6
+      },
+      {
+        "market": "Western Europe",
+        "industry": "Security & privacy",
+        "metric": "CPM",
+        "value": 4.25
+      },
+      {
+        "market": "Eastern EU, Asia Pacific",
+        "industry": "Security & privacy",
+        "metric": "CPM",
+        "value": 1.65
+      },
+      {
+        "market": "Global",
+        "industry": "Security & privacy",
+        "metric": "CPM",
+        "value": 0.7
+      },
+      {
+        "market": "Run of Network",
+        "industry": "AI & machine learning",
+        "metric": "CPM",
+        "value": 4.6,
+        "detail": "~33% English speaking, ~33% Western Europe, ~33% APAC/E-EU"
+      },
+      {
+        "market": "US, Canada, UK, Australia, New Zealand, Ireland",
+        "industry": "AI & machine learning",
+        "metric": "CPM",
+        "value": 7.5
+      },
+      {
+        "market": "Western Europe, US, Canada, UK, Australia, New Zealand",
+        "industry": "AI & machine learning",
+        "metric": "CPM",
+        "value": 6
+      },
+      {
+        "market": "Western Europe",
+        "industry": "AI & machine learning",
+        "metric": "CPM",
+        "value": 4.5
+      },
+      {
+        "market": "Eastern EU, Asia Pacific",
+        "industry": "AI & machine learning",
+        "metric": "CPM",
+        "value": 1.9
+      },
+      {
+        "market": "Global",
+        "industry": "AI & machine learning",
+        "metric": "CPM",
+        "value": 0.8
+      },
+      {
+        "market": "Run of Network",
+        "industry": "DevOps",
+        "metric": "CPM",
+        "value": 4.1,
+        "detail": "~33% English speaking, ~33% Western Europe, ~33% APAC/E-EU"
+      },
+      {
+        "market": "US, Canada, UK, Australia, New Zealand, Ireland",
+        "industry": "DevOps",
+        "metric": "CPM",
+        "value": 6.5
+      },
+      {
+        "market": "Western Europe, US, Canada, UK, Australia, New Zealand",
+        "industry": "DevOps",
+        "metric": "CPM",
+        "value": 5.25
+      },
+      {
+        "market": "Western Europe",
+        "industry": "DevOps",
+        "metric": "CPM",
+        "value": 4
+      },
+      {
+        "market": "Eastern EU, Asia Pacific",
+        "industry": "DevOps",
+        "metric": "CPM",
+        "value": 1.65
+      },
+      {
+        "market": "Global",
+        "industry": "DevOps",
+        "metric": "CPM",
+        "value": 0.7
+      },
+      {
+        "market": "Run of Network",
+        "industry": "Frontend web development",
+        "metric": "CPM",
+        "value": 4.35,
+        "detail": "~33% English speaking, ~33% Western Europe, ~33% APAC/E-EU"
+      },
+      {
+        "market": "US, Canada, UK, Australia, New Zealand, Ireland",
+        "industry": "Frontend web development",
+        "metric": "CPM",
+        "value": 6.95
+      },
+      {
+        "market": "Western Europe, US, Canada, UK, Australia, New Zealand",
+        "industry": "Frontend web development",
+        "metric": "CPM",
+        "value": 5.6
+      },
+      {
+        "market": "Western Europe",
+        "industry": "Frontend web development",
+        "metric": "CPM",
+        "value": 4.25
+      },
+      {
+        "market": "Eastern EU, Asia Pacific",
+        "industry": "Frontend web development",
+        "metric": "CPM",
+        "value": 1.65
+      },
+      {
+        "market": "Global",
+        "industry": "Frontend web development",
+        "metric": "CPM",
+        "value": 0.7
+      },
+      {
+        "market": "Run of Network",
+        "industry": "Backend web development",
+        "metric": "CPM",
+        "value": 3.8,
+        "detail": "~33% English speaking, ~33% Western Europe, ~33% APAC/E-EU"
+      },
+      {
+        "market": "US, Canada, UK, Australia, New Zealand, Ireland",
+        "industry": "Backend web development",
+        "metric": "CPM",
+        "value": 6.25
+      },
+      {
+        "market": "Western Europe, US, Canada, UK, Australia, New Zealand",
+        "industry": "Backend web development",
+        "metric": "CPM",
+        "value": 5
+      },
+      {
+        "market": "Western Europe",
+        "industry": "Backend web development",
+        "metric": "CPM",
+        "value": 3.75
+      },
+      {
+        "market": "Eastern EU, Asia Pacific",
+        "industry": "Backend web development",
+        "metric": "CPM",
+        "value": 1.4
+      },
+      {
+        "market": "Global",
+        "industry": "Backend web development",
+        "metric": "CPM",
+        "value": 0.6
+      },
+      {
+        "market": "Run of Network",
+        "industry": "All developers",
+        "metric": "CPM",
+        "value": 3.1,
+        "detail": "~33% English speaking, ~33% Western Europe, ~33% APAC/E-EU"
+      },
+      {
+        "market": "US, Canada, UK, Australia, New Zealand, Ireland",
+        "industry": "All developers",
+        "metric": "CPM",
+        "value": 5.25
+      },
+      {
+        "market": "Western Europe, US, Canada, UK, Australia, New Zealand",
+        "industry": "All developers",
+        "metric": "CPM",
+        "value": 4.12
+      },
+      {
+        "market": "Western Europe",
+        "industry": "All developers",
+        "metric": "CPM",
+        "value": 3
+      },
+      {
+        "market": "Eastern EU, Asia Pacific",
+        "industry": "All developers",
+        "metric": "CPM",
+        "value": 1.1
+      },
+      {
+        "market": "Global",
+        "industry": "All developers",
+        "metric": "CPM",
+        "value": 0.5
+      }
+    ]
+  }
+]

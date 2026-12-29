@@ -1,0 +1,2072 @@
+[
+  {
+    "id": "adapty-apple-ads-2026",
+    "channel": "Apple Ads",
+    "platform": "apple",
+    "format": "Subscription apps",
+    "period": "Jan–Dec 2025",
+    "publisher": "Adapty",
+    "url": "https://adapty.io/apple-ads-for-subscription-apps/",
+    "table": "https://github.com/adaptyteam/apple-ads-benchmarks/blob/929baebff0f70c30b818ec5a9c47ed94c32b3b4c/data/2026/acquisition.csv",
+    "stat": "Aggregate",
+    "notes": "Adapty’s 2026 report covers 8,000+ subscription apps and 1,000,000+ ad groups. CPD is spend per App Store download (the report’s CPA). A download does not confirm an install or a paid subscription. CPT is spend per tap. Country figures span all genres. The 22 genres and 59 niches are global only. Adapty does not disclose app counts per row.",
+    "currency": "USD",
+    "credit": "Apple Ads for subscription apps 2026 · Copyright (c) 2026 Adapty",
+    "license": "https://github.com/adaptyteam/apple-ads-benchmarks/blob/929baebff0f70c30b818ec5a9c47ed94c32b3b4c/LICENSE",
+    "licenseText": "MIT License\n\nCopyright (c) 2026 Adapty\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "rows": [
+      {
+        "market": "RO",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.339
+      },
+      {
+        "market": "RO",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.46
+      },
+      {
+        "market": "ZA",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.408
+      },
+      {
+        "market": "ZA",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.56
+      },
+      {
+        "market": "BR",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.29
+      },
+      {
+        "market": "BR",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.41
+      },
+      {
+        "market": "AZ",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.221
+      },
+      {
+        "market": "AZ",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.31
+      },
+      {
+        "market": "AL",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.196
+      },
+      {
+        "market": "AL",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.28
+      },
+      {
+        "market": "EC",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.312
+      },
+      {
+        "market": "EC",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.45
+      },
+      {
+        "market": "HR",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.365
+      },
+      {
+        "market": "HR",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.53
+      },
+      {
+        "market": "PT",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.356
+      },
+      {
+        "market": "PT",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.52
+      },
+      {
+        "market": "JO",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.163
+      },
+      {
+        "market": "JO",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.24
+      },
+      {
+        "market": "CO",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.305
+      },
+      {
+        "market": "CO",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.45
+      },
+      {
+        "market": "OM",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.255
+      },
+      {
+        "market": "OM",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.38
+      },
+      {
+        "market": "FR",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.747
+      },
+      {
+        "market": "FR",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1.11
+      },
+      {
+        "market": "KE",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.177
+      },
+      {
+        "market": "KE",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.27
+      },
+      {
+        "market": "AE",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.485
+      },
+      {
+        "market": "AE",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.73
+      },
+      {
+        "market": "UA",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.318
+      },
+      {
+        "market": "UA",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.48
+      },
+      {
+        "market": "SA",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.427
+      },
+      {
+        "market": "SA",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.64
+      },
+      {
+        "market": "PL",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.409
+      },
+      {
+        "market": "PL",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.62
+      },
+      {
+        "market": "KW",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.408
+      },
+      {
+        "market": "KW",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.62
+      },
+      {
+        "market": "PE",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.374
+      },
+      {
+        "market": "PE",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.57
+      },
+      {
+        "market": "PY",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.216
+      },
+      {
+        "market": "PY",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.33
+      },
+      {
+        "market": "GR",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.38
+      },
+      {
+        "market": "GR",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.58
+      },
+      {
+        "market": "AR",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.38
+      },
+      {
+        "market": "AR",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.58
+      },
+      {
+        "market": "IT",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.465
+      },
+      {
+        "market": "IT",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.71
+      },
+      {
+        "market": "MY",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.279
+      },
+      {
+        "market": "MY",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.43
+      },
+      {
+        "market": "MA",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.148
+      },
+      {
+        "market": "MA",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.23
+      },
+      {
+        "market": "ES",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.458
+      },
+      {
+        "market": "ES",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.71
+      },
+      {
+        "market": "DO",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.255
+      },
+      {
+        "market": "DO",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.39
+      },
+      {
+        "market": "GB",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 1.308
+      },
+      {
+        "market": "GB",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 2.02
+      },
+      {
+        "market": "LB",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.188
+      },
+      {
+        "market": "LB",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.29
+      },
+      {
+        "market": "VN",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.16
+      },
+      {
+        "market": "VN",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.25
+      },
+      {
+        "market": "PH",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.228
+      },
+      {
+        "market": "PH",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.35
+      },
+      {
+        "market": "BH",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.226
+      },
+      {
+        "market": "BH",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.35
+      },
+      {
+        "market": "CL",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.366
+      },
+      {
+        "market": "CL",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.57
+      },
+      {
+        "market": "LV",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.286
+      },
+      {
+        "market": "LV",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.45
+      },
+      {
+        "market": "MN",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.123
+      },
+      {
+        "market": "MN",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.19
+      },
+      {
+        "market": "DE",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.858
+      },
+      {
+        "market": "DE",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1.34
+      },
+      {
+        "market": "IL",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 1.005
+      },
+      {
+        "market": "IL",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1.58
+      },
+      {
+        "market": "QA",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.374
+      },
+      {
+        "market": "QA",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.59
+      },
+      {
+        "market": "DK",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.657
+      },
+      {
+        "market": "DK",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1.04
+      },
+      {
+        "market": "PA",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.256
+      },
+      {
+        "market": "PA",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.41
+      },
+      {
+        "market": "BE",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.53
+      },
+      {
+        "market": "BE",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.84
+      },
+      {
+        "market": "CZ",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.394
+      },
+      {
+        "market": "CZ",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.63
+      },
+      {
+        "market": "US",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 1.576
+      },
+      {
+        "market": "US",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 2.51
+      },
+      {
+        "market": "HU",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.453
+      },
+      {
+        "market": "HU",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.72
+      },
+      {
+        "market": "GT",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.237
+      },
+      {
+        "market": "GT",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.38
+      },
+      {
+        "market": "AU",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 1.17
+      },
+      {
+        "market": "AU",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1.89
+      },
+      {
+        "market": "IQ",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.133
+      },
+      {
+        "market": "IQ",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.22
+      },
+      {
+        "market": "SK",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.314
+      },
+      {
+        "market": "SK",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.51
+      },
+      {
+        "market": "EG",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.191
+      },
+      {
+        "market": "EG",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.31
+      },
+      {
+        "market": "NZ",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.612
+      },
+      {
+        "market": "NZ",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1
+      },
+      {
+        "market": "CY",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.242
+      },
+      {
+        "market": "CY",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.4
+      },
+      {
+        "market": "GH",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.129
+      },
+      {
+        "market": "GH",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.21
+      },
+      {
+        "market": "MX",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.446
+      },
+      {
+        "market": "MX",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.74
+      },
+      {
+        "market": "BG",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.275
+      },
+      {
+        "market": "BG",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.45
+      },
+      {
+        "market": "CA",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.957
+      },
+      {
+        "market": "CA",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1.58
+      },
+      {
+        "market": "NL",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.649
+      },
+      {
+        "market": "NL",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1.07
+      },
+      {
+        "market": "IN",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.178
+      },
+      {
+        "market": "IN",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.3
+      },
+      {
+        "market": "DZ",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.109
+      },
+      {
+        "market": "DZ",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.18
+      },
+      {
+        "market": "AT",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.621
+      },
+      {
+        "market": "AT",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1.06
+      },
+      {
+        "market": "BO",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.215
+      },
+      {
+        "market": "BO",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.37
+      },
+      {
+        "market": "IE",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.595
+      },
+      {
+        "market": "IE",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1.02
+      },
+      {
+        "market": "CR",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.317
+      },
+      {
+        "market": "CR",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.55
+      },
+      {
+        "market": "TH",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.283
+      },
+      {
+        "market": "TH",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.49
+      },
+      {
+        "market": "SI",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.296
+      },
+      {
+        "market": "SI",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.51
+      },
+      {
+        "market": "FI",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.514
+      },
+      {
+        "market": "FI",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.89
+      },
+      {
+        "market": "AM",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.149
+      },
+      {
+        "market": "AM",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.26
+      },
+      {
+        "market": "SE",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.572
+      },
+      {
+        "market": "SE",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.99
+      },
+      {
+        "market": "KZ",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.185
+      },
+      {
+        "market": "KZ",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.32
+      },
+      {
+        "market": "CH",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.945
+      },
+      {
+        "market": "CH",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1.66
+      },
+      {
+        "market": "EE",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.285
+      },
+      {
+        "market": "EE",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.5
+      },
+      {
+        "market": "ID",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.199
+      },
+      {
+        "market": "ID",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.35
+      },
+      {
+        "market": "NO",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.755
+      },
+      {
+        "market": "NO",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1.34
+      },
+      {
+        "market": "HN",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.218
+      },
+      {
+        "market": "HN",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.39
+      },
+      {
+        "market": "TR",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.314
+      },
+      {
+        "market": "TR",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.56
+      },
+      {
+        "market": "SV",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.237
+      },
+      {
+        "market": "SV",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.43
+      },
+      {
+        "market": "KR",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.478
+      },
+      {
+        "market": "KR",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.87
+      },
+      {
+        "market": "UZ",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.128
+      },
+      {
+        "market": "UZ",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.23
+      },
+      {
+        "market": "LU",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.349
+      },
+      {
+        "market": "LU",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.64
+      },
+      {
+        "market": "KH",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.178
+      },
+      {
+        "market": "KH",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.34
+      },
+      {
+        "market": "TW",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.34
+      },
+      {
+        "market": "TW",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.66
+      },
+      {
+        "market": "NP",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.11
+      },
+      {
+        "market": "NP",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.21
+      },
+      {
+        "market": "KG",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.153
+      },
+      {
+        "market": "KG",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.3
+      },
+      {
+        "market": "SG",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.496
+      },
+      {
+        "market": "SG",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1
+      },
+      {
+        "market": "CN",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 1.254
+      },
+      {
+        "market": "CN",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 2.54
+      },
+      {
+        "market": "JP",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.732
+      },
+      {
+        "market": "JP",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1.49
+      },
+      {
+        "market": "PK",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.167
+      },
+      {
+        "market": "PK",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.34
+      },
+      {
+        "market": "MO",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.298
+      },
+      {
+        "market": "MO",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.62
+      },
+      {
+        "market": "HK",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.476
+      },
+      {
+        "market": "HK",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 1.05
+      },
+      {
+        "market": "IS",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.434
+      },
+      {
+        "market": "IS",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.97
+      },
+      {
+        "market": "LK",
+        "industry": "All industries",
+        "metric": "CPT",
+        "value": 0.156
+      },
+      {
+        "market": "LK",
+        "industry": "All industries",
+        "metric": "CPD",
+        "value": 0.39
+      },
+      {
+        "market": "Global",
+        "industry": "Utilities",
+        "metric": "CPT",
+        "value": 0.51
+      },
+      {
+        "market": "Global",
+        "industry": "Utilities",
+        "metric": "CPD",
+        "value": 0.69
+      },
+      {
+        "market": "Global",
+        "industry": "Medical",
+        "metric": "CPT",
+        "value": 1.21
+      },
+      {
+        "market": "Global",
+        "industry": "Medical",
+        "metric": "CPD",
+        "value": 1.92
+      },
+      {
+        "market": "Global",
+        "industry": "Sports",
+        "metric": "CPT",
+        "value": 0.31
+      },
+      {
+        "market": "Global",
+        "industry": "Sports",
+        "metric": "CPD",
+        "value": 0.47
+      },
+      {
+        "market": "Global",
+        "industry": "Graphics & Design",
+        "metric": "CPT",
+        "value": 1.17
+      },
+      {
+        "market": "Global",
+        "industry": "Graphics & Design",
+        "metric": "CPD",
+        "value": 1.73
+      },
+      {
+        "market": "Global",
+        "industry": "Education",
+        "metric": "CPT",
+        "value": 1.38
+      },
+      {
+        "market": "Global",
+        "industry": "Education",
+        "metric": "CPD",
+        "value": 2.09
+      },
+      {
+        "market": "Global",
+        "industry": "Lifestyle",
+        "metric": "CPT",
+        "value": 0.63
+      },
+      {
+        "market": "Global",
+        "industry": "Lifestyle",
+        "metric": "CPD",
+        "value": 1.13
+      },
+      {
+        "market": "Global",
+        "industry": "Finance",
+        "metric": "CPT",
+        "value": 0.91
+      },
+      {
+        "market": "Global",
+        "industry": "Finance",
+        "metric": "CPD",
+        "value": 2.05
+      },
+      {
+        "market": "Global",
+        "industry": "Social Networking",
+        "metric": "CPT",
+        "value": 0.61
+      },
+      {
+        "market": "Global",
+        "industry": "Social Networking",
+        "metric": "CPD",
+        "value": 1
+      },
+      {
+        "market": "Global",
+        "industry": "Business",
+        "metric": "CPT",
+        "value": 2.14
+      },
+      {
+        "market": "Global",
+        "industry": "Business",
+        "metric": "CPD",
+        "value": 3.42
+      },
+      {
+        "market": "Global",
+        "industry": "Navigation",
+        "metric": "CPT",
+        "value": 0.24
+      },
+      {
+        "market": "Global",
+        "industry": "Navigation",
+        "metric": "CPD",
+        "value": 0.44
+      },
+      {
+        "market": "Global",
+        "industry": "Music",
+        "metric": "CPT",
+        "value": 1.05
+      },
+      {
+        "market": "Global",
+        "industry": "Music",
+        "metric": "CPD",
+        "value": 1.76
+      },
+      {
+        "market": "Global",
+        "industry": "Photo & Video",
+        "metric": "CPT",
+        "value": 0.69
+      },
+      {
+        "market": "Global",
+        "industry": "Photo & Video",
+        "metric": "CPD",
+        "value": 1.09
+      },
+      {
+        "market": "Global",
+        "industry": "Reference",
+        "metric": "CPT",
+        "value": 0.53
+      },
+      {
+        "market": "Global",
+        "industry": "Reference",
+        "metric": "CPD",
+        "value": 0.93
+      },
+      {
+        "market": "Global",
+        "industry": "Travel",
+        "metric": "CPT",
+        "value": 0.61
+      },
+      {
+        "market": "Global",
+        "industry": "Travel",
+        "metric": "CPD",
+        "value": 1.03
+      },
+      {
+        "market": "Global",
+        "industry": "Productivity",
+        "metric": "CPT",
+        "value": 0.89
+      },
+      {
+        "market": "Global",
+        "industry": "Productivity",
+        "metric": "CPD",
+        "value": 1.48
+      },
+      {
+        "market": "Global",
+        "industry": "Weather",
+        "metric": "CPT",
+        "value": 0.37
+      },
+      {
+        "market": "Global",
+        "industry": "Weather",
+        "metric": "CPD",
+        "value": 0.69
+      },
+      {
+        "market": "Global",
+        "industry": "Games",
+        "metric": "CPT",
+        "value": 0.3
+      },
+      {
+        "market": "Global",
+        "industry": "Games",
+        "metric": "CPD",
+        "value": 0.52
+      },
+      {
+        "market": "Global",
+        "industry": "Entertainment",
+        "metric": "CPT",
+        "value": 0.36
+      },
+      {
+        "market": "Global",
+        "industry": "Entertainment",
+        "metric": "CPD",
+        "value": 0.85
+      },
+      {
+        "market": "Global",
+        "industry": "Health & Fitness",
+        "metric": "CPT",
+        "value": 1.62
+      },
+      {
+        "market": "Global",
+        "industry": "Health & Fitness",
+        "metric": "CPD",
+        "value": 3.14
+      },
+      {
+        "market": "Global",
+        "industry": "Book",
+        "metric": "CPT",
+        "value": 0.36
+      },
+      {
+        "market": "Global",
+        "industry": "Book",
+        "metric": "CPD",
+        "value": 0.71
+      },
+      {
+        "market": "Global",
+        "industry": "Food & Drink",
+        "metric": "CPT",
+        "value": 1.47
+      },
+      {
+        "market": "Global",
+        "industry": "Food & Drink",
+        "metric": "CPD",
+        "value": 3.16
+      },
+      {
+        "market": "Global",
+        "industry": "Shopping",
+        "metric": "CPT",
+        "value": 3.15
+      },
+      {
+        "market": "Global",
+        "industry": "Shopping",
+        "metric": "CPD",
+        "value": 22.05
+      },
+      {
+        "market": "Global",
+        "industry": "AI (niche)",
+        "metric": "CPT",
+        "value": 1.55
+      },
+      {
+        "market": "Global",
+        "industry": "AI (niche)",
+        "metric": "CPD",
+        "value": 2.32
+      },
+      {
+        "market": "Global",
+        "industry": "AI Art Generator (niche)",
+        "metric": "CPT",
+        "value": 0.98
+      },
+      {
+        "market": "Global",
+        "industry": "AI Art Generator (niche)",
+        "metric": "CPD",
+        "value": 1.39
+      },
+      {
+        "market": "Global",
+        "industry": "AI Chatbot (niche)",
+        "metric": "CPT",
+        "value": 1.28
+      },
+      {
+        "market": "Global",
+        "industry": "AI Chatbot (niche)",
+        "metric": "CPD",
+        "value": 2.28
+      },
+      {
+        "market": "Global",
+        "industry": "AI Music Generator (niche)",
+        "metric": "CPT",
+        "value": 1.68
+      },
+      {
+        "market": "Global",
+        "industry": "AI Music Generator (niche)",
+        "metric": "CPD",
+        "value": 2.64
+      },
+      {
+        "market": "Global",
+        "industry": "Apps (niche)",
+        "metric": "CPT",
+        "value": 0.86
+      },
+      {
+        "market": "Global",
+        "industry": "Apps (niche)",
+        "metric": "CPD",
+        "value": 1.35
+      },
+      {
+        "market": "Global",
+        "industry": "Apps for Games (niche)",
+        "metric": "CPT",
+        "value": 0.34
+      },
+      {
+        "market": "Global",
+        "industry": "Apps for Games (niche)",
+        "metric": "CPD",
+        "value": 1.03
+      },
+      {
+        "market": "Global",
+        "industry": "Audio/Music Editor (niche)",
+        "metric": "CPT",
+        "value": 0.53
+      },
+      {
+        "market": "Global",
+        "industry": "Audio/Music Editor (niche)",
+        "metric": "CPD",
+        "value": 1.62
+      },
+      {
+        "market": "Global",
+        "industry": "Audiobooks & Ebooks (niche)",
+        "metric": "CPT",
+        "value": 1.14
+      },
+      {
+        "market": "Global",
+        "industry": "Audiobooks & Ebooks (niche)",
+        "metric": "CPD",
+        "value": 1.61
+      },
+      {
+        "market": "Global",
+        "industry": "Auto & Vehicles (niche)",
+        "metric": "CPT",
+        "value": 1.2
+      },
+      {
+        "market": "Global",
+        "industry": "Auto & Vehicles (niche)",
+        "metric": "CPD",
+        "value": 2.21
+      },
+      {
+        "market": "Global",
+        "industry": "Books & Reference (niche)",
+        "metric": "CPT",
+        "value": 1.13
+      },
+      {
+        "market": "Global",
+        "industry": "Books & Reference (niche)",
+        "metric": "CPD",
+        "value": 1.62
+      },
+      {
+        "market": "Global",
+        "industry": "Calorie & Weight Tracker (niche)",
+        "metric": "CPT",
+        "value": 1.72
+      },
+      {
+        "market": "Global",
+        "industry": "Calorie & Weight Tracker (niche)",
+        "metric": "CPD",
+        "value": 2.69
+      },
+      {
+        "market": "Global",
+        "industry": "Document Scanner (niche)",
+        "metric": "CPT",
+        "value": 2.36
+      },
+      {
+        "market": "Global",
+        "industry": "Document Scanner (niche)",
+        "metric": "CPD",
+        "value": 3.74
+      },
+      {
+        "market": "Global",
+        "industry": "Driver License (niche)",
+        "metric": "CPT",
+        "value": 1.29
+      },
+      {
+        "market": "Global",
+        "industry": "Driver License (niche)",
+        "metric": "CPD",
+        "value": 2.28
+      },
+      {
+        "market": "Global",
+        "industry": "Education (niche)",
+        "metric": "CPT",
+        "value": 1.42
+      },
+      {
+        "market": "Global",
+        "industry": "Education (niche)",
+        "metric": "CPD",
+        "value": 2.18
+      },
+      {
+        "market": "Global",
+        "industry": "Education: Other (niche)",
+        "metric": "CPT",
+        "value": 1.85
+      },
+      {
+        "market": "Global",
+        "industry": "Education: Other (niche)",
+        "metric": "CPD",
+        "value": 3.13
+      },
+      {
+        "market": "Global",
+        "industry": "Entertainment (niche)",
+        "metric": "CPT",
+        "value": 0.55
+      },
+      {
+        "market": "Global",
+        "industry": "Entertainment (niche)",
+        "metric": "CPD",
+        "value": 1
+      },
+      {
+        "market": "Global",
+        "industry": "Entertainment: Other (niche)",
+        "metric": "CPT",
+        "value": 0.55
+      },
+      {
+        "market": "Global",
+        "industry": "Entertainment: Other (niche)",
+        "metric": "CPD",
+        "value": 0.88
+      },
+      {
+        "market": "Global",
+        "industry": "Exam Preparation (niche)",
+        "metric": "CPT",
+        "value": 3.45
+      },
+      {
+        "market": "Global",
+        "industry": "Exam Preparation (niche)",
+        "metric": "CPD",
+        "value": 10.34
+      },
+      {
+        "market": "Global",
+        "industry": "Fitness & Workouts (niche)",
+        "metric": "CPT",
+        "value": 1.6
+      },
+      {
+        "market": "Global",
+        "industry": "Fitness & Workouts (niche)",
+        "metric": "CPD",
+        "value": 3.2
+      },
+      {
+        "market": "Global",
+        "industry": "Flight Tracking (niche)",
+        "metric": "CPT",
+        "value": 0.49
+      },
+      {
+        "market": "Global",
+        "industry": "Flight Tracking (niche)",
+        "metric": "CPD",
+        "value": 0.79
+      },
+      {
+        "market": "Global",
+        "industry": "GPS Search & Tracking (niche)",
+        "metric": "CPT",
+        "value": 1.15
+      },
+      {
+        "market": "Global",
+        "industry": "GPS Search & Tracking (niche)",
+        "metric": "CPD",
+        "value": 2.3
+      },
+      {
+        "market": "Global",
+        "industry": "Generative AI (niche)",
+        "metric": "CPT",
+        "value": 1.08
+      },
+      {
+        "market": "Global",
+        "industry": "Generative AI (niche)",
+        "metric": "CPD",
+        "value": 1.56
+      },
+      {
+        "market": "Global",
+        "industry": "Graphics & Design (niche)",
+        "metric": "CPT",
+        "value": 0.68
+      },
+      {
+        "market": "Global",
+        "industry": "Graphics & Design (niche)",
+        "metric": "CPD",
+        "value": 1.11
+      },
+      {
+        "market": "Global",
+        "industry": "Health & Fitness (niche)",
+        "metric": "CPT",
+        "value": 1.64
+      },
+      {
+        "market": "Global",
+        "industry": "Health & Fitness (niche)",
+        "metric": "CPD",
+        "value": 3.02
+      },
+      {
+        "market": "Global",
+        "industry": "Health Tracker (niche)",
+        "metric": "CPT",
+        "value": 1.25
+      },
+      {
+        "market": "Global",
+        "industry": "Health Tracker (niche)",
+        "metric": "CPD",
+        "value": 1.89
+      },
+      {
+        "market": "Global",
+        "industry": "Home & Garden (niche)",
+        "metric": "CPT",
+        "value": 1.81
+      },
+      {
+        "market": "Global",
+        "industry": "Home & Garden (niche)",
+        "metric": "CPD",
+        "value": 2.67
+      },
+      {
+        "market": "Global",
+        "industry": "Horoscope & Astrology (niche)",
+        "metric": "CPT",
+        "value": 1.06
+      },
+      {
+        "market": "Global",
+        "industry": "Horoscope & Astrology (niche)",
+        "metric": "CPD",
+        "value": 1.8
+      },
+      {
+        "market": "Global",
+        "industry": "Lifestyle (niche)",
+        "metric": "CPT",
+        "value": 1.32
+      },
+      {
+        "market": "Global",
+        "industry": "Lifestyle (niche)",
+        "metric": "CPD",
+        "value": 2.04
+      },
+      {
+        "market": "Global",
+        "industry": "Music Apps (niche)",
+        "metric": "CPT",
+        "value": 0.65
+      },
+      {
+        "market": "Global",
+        "industry": "Music Apps (niche)",
+        "metric": "CPD",
+        "value": 1.19
+      },
+      {
+        "market": "Global",
+        "industry": "Music Apps: Other (niche)",
+        "metric": "CPT",
+        "value": 0.8
+      },
+      {
+        "market": "Global",
+        "industry": "Music Apps: Other (niche)",
+        "metric": "CPD",
+        "value": 1.3
+      },
+      {
+        "market": "Global",
+        "industry": "Navigation (niche)",
+        "metric": "CPT",
+        "value": 0.45
+      },
+      {
+        "market": "Global",
+        "industry": "Navigation (niche)",
+        "metric": "CPD",
+        "value": 0.83
+      },
+      {
+        "market": "Global",
+        "industry": "Navigation: Other (niche)",
+        "metric": "CPT",
+        "value": 0.54
+      },
+      {
+        "market": "Global",
+        "industry": "Navigation: Other (niche)",
+        "metric": "CPD",
+        "value": 0.85
+      },
+      {
+        "market": "Global",
+        "industry": "Notes (niche)",
+        "metric": "CPT",
+        "value": 3.08
+      },
+      {
+        "market": "Global",
+        "industry": "Notes (niche)",
+        "metric": "CPD",
+        "value": 6.53
+      },
+      {
+        "market": "Global",
+        "industry": "Office Suite (niche)",
+        "metric": "CPT",
+        "value": 0.94
+      },
+      {
+        "market": "Global",
+        "industry": "Office Suite (niche)",
+        "metric": "CPD",
+        "value": 1.4
+      },
+      {
+        "market": "Global",
+        "industry": "PDF Reader (niche)",
+        "metric": "CPT",
+        "value": 3.36
+      },
+      {
+        "market": "Global",
+        "industry": "PDF Reader (niche)",
+        "metric": "CPD",
+        "value": 4.31
+      },
+      {
+        "market": "Global",
+        "industry": "Personalization (niche)",
+        "metric": "CPT",
+        "value": 0.51
+      },
+      {
+        "market": "Global",
+        "industry": "Personalization (niche)",
+        "metric": "CPD",
+        "value": 0.83
+      },
+      {
+        "market": "Global",
+        "industry": "Photo & Video (niche)",
+        "metric": "CPT",
+        "value": 0.94
+      },
+      {
+        "market": "Global",
+        "industry": "Photo & Video (niche)",
+        "metric": "CPD",
+        "value": 1.62
+      },
+      {
+        "market": "Global",
+        "industry": "Photo & Video: Other (niche)",
+        "metric": "CPT",
+        "value": 0.46
+      },
+      {
+        "market": "Global",
+        "industry": "Photo & Video: Other (niche)",
+        "metric": "CPD",
+        "value": 0.8
+      },
+      {
+        "market": "Global",
+        "industry": "Photo Editor (niche)",
+        "metric": "CPT",
+        "value": 0.81
+      },
+      {
+        "market": "Global",
+        "industry": "Photo Editor (niche)",
+        "metric": "CPD",
+        "value": 1.43
+      },
+      {
+        "market": "Global",
+        "industry": "Poster & Card Maker (niche)",
+        "metric": "CPT",
+        "value": 0.73
+      },
+      {
+        "market": "Global",
+        "industry": "Poster & Card Maker (niche)",
+        "metric": "CPD",
+        "value": 1.05
+      },
+      {
+        "market": "Global",
+        "industry": "Productivity (niche)",
+        "metric": "CPT",
+        "value": 1.05
+      },
+      {
+        "market": "Global",
+        "industry": "Productivity (niche)",
+        "metric": "CPD",
+        "value": 1.69
+      },
+      {
+        "market": "Global",
+        "industry": "Recorder (niche)",
+        "metric": "CPT",
+        "value": 0.61
+      },
+      {
+        "market": "Global",
+        "industry": "Recorder (niche)",
+        "metric": "CPD",
+        "value": 0.98
+      },
+      {
+        "market": "Global",
+        "industry": "Religion (niche)",
+        "metric": "CPT",
+        "value": 0.24
+      },
+      {
+        "market": "Global",
+        "industry": "Religion (niche)",
+        "metric": "CPD",
+        "value": 0.4
+      },
+      {
+        "market": "Global",
+        "industry": "Remote Control (niche)",
+        "metric": "CPT",
+        "value": 0.44
+      },
+      {
+        "market": "Global",
+        "industry": "Remote Control (niche)",
+        "metric": "CPD",
+        "value": 0.56
+      },
+      {
+        "market": "Global",
+        "industry": "Screen Recorder (niche)",
+        "metric": "CPT",
+        "value": 0.26
+      },
+      {
+        "market": "Global",
+        "industry": "Screen Recorder (niche)",
+        "metric": "CPD",
+        "value": 0.34
+      },
+      {
+        "market": "Global",
+        "industry": "Social (niche)",
+        "metric": "CPT",
+        "value": 0.49
+      },
+      {
+        "market": "Global",
+        "industry": "Social (niche)",
+        "metric": "CPD",
+        "value": 0.81
+      },
+      {
+        "market": "Global",
+        "industry": "Social Account Stats (niche)",
+        "metric": "CPT",
+        "value": 0.51
+      },
+      {
+        "market": "Global",
+        "industry": "Social Account Stats (niche)",
+        "metric": "CPD",
+        "value": 0.81
+      },
+      {
+        "market": "Global",
+        "industry": "Stickers, GIFs, Smileys, Emoji (niche)",
+        "metric": "CPT",
+        "value": 0.48
+      },
+      {
+        "market": "Global",
+        "industry": "Stickers, GIFs, Smileys, Emoji (niche)",
+        "metric": "CPD",
+        "value": 0.76
+      },
+      {
+        "market": "Global",
+        "industry": "Study (niche)",
+        "metric": "CPT",
+        "value": 3.45
+      },
+      {
+        "market": "Global",
+        "industry": "Study (niche)",
+        "metric": "CPD",
+        "value": 10.3
+      },
+      {
+        "market": "Global",
+        "industry": "Time Planner (niche)",
+        "metric": "CPT",
+        "value": 0.36
+      },
+      {
+        "market": "Global",
+        "industry": "Time Planner (niche)",
+        "metric": "CPD",
+        "value": 1.25
+      },
+      {
+        "market": "Global",
+        "industry": "Tools (niche)",
+        "metric": "CPT",
+        "value": 0.58
+      },
+      {
+        "market": "Global",
+        "industry": "Tools (niche)",
+        "metric": "CPD",
+        "value": 0.82
+      },
+      {
+        "market": "Global",
+        "industry": "Tools: Other (niche)",
+        "metric": "CPT",
+        "value": 1.13
+      },
+      {
+        "market": "Global",
+        "industry": "Tools: Other (niche)",
+        "metric": "CPD",
+        "value": 1.98
+      },
+      {
+        "market": "Global",
+        "industry": "Translator (niche)",
+        "metric": "CPT",
+        "value": 0.68
+      },
+      {
+        "market": "Global",
+        "industry": "Translator (niche)",
+        "metric": "CPD",
+        "value": 1.13
+      },
+      {
+        "market": "Global",
+        "industry": "Travel (niche)",
+        "metric": "CPT",
+        "value": 0.64
+      },
+      {
+        "market": "Global",
+        "industry": "Travel (niche)",
+        "metric": "CPD",
+        "value": 1.04
+      },
+      {
+        "market": "Global",
+        "industry": "VPN (niche)",
+        "metric": "CPT",
+        "value": 0.39
+      },
+      {
+        "market": "Global",
+        "industry": "VPN (niche)",
+        "metric": "CPD",
+        "value": 0.6
+      },
+      {
+        "market": "Global",
+        "industry": "Video Editor (niche)",
+        "metric": "CPT",
+        "value": 1.32
+      },
+      {
+        "market": "Global",
+        "industry": "Video Editor (niche)",
+        "metric": "CPD",
+        "value": 2.17
+      },
+      {
+        "market": "Global",
+        "industry": "Video Players (niche)",
+        "metric": "CPT",
+        "value": 0.33
+      },
+      {
+        "market": "Global",
+        "industry": "Video Players (niche)",
+        "metric": "CPD",
+        "value": 0.55
+      },
+      {
+        "market": "Global",
+        "industry": "Weather (niche)",
+        "metric": "CPT",
+        "value": 0.37
+      },
+      {
+        "market": "Global",
+        "industry": "Weather (niche)",
+        "metric": "CPD",
+        "value": 0.69
+      },
+      {
+        "market": "Global",
+        "industry": "Yoga (niche)",
+        "metric": "CPT",
+        "value": 2.16
+      },
+      {
+        "market": "Global",
+        "industry": "Yoga (niche)",
+        "metric": "CPD",
+        "value": 3.97
+      }
+    ]
+  }
+]

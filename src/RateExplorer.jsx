@@ -1,0 +1,469 @@
+import React, { useRef, useState } from 'react'
+import {
+  ArrowRight,
+  ChevronLeft,
+  ChevronRight,
+  RotateCcw,
+  Calculator,
+  Database,
+} from 'lucide-react'
+import { Csv } from './ToolFields'
+import { External, channelHref } from './ui'
+import { byId } from './catalog.js'
+import { benchmarkPath } from './auditBenchmark.js'
+import { useQuery } from './useCampaigns'
+import {
+  blank,
+  facetOptions,
+  filterRates,
+  marketName,
+  marketCount,
+  channelCount,
+  quote,
+  rateFilters,
+  rateLabel,
+  ratePath,
+  rateRows,
+  rates,
+  singleMarket,
+  types,
+  units,
+  updates,
+} from './rates.js'
+
+const labels = {
+  region: 'Region',
+  market: 'Country or market',
+  industry: 'Industry',
+  channel: 'Channel or program',
+  metric: 'Pricing unit',
+  format: 'Placement or format',
+}
+const any = {
+  region: 'All regions',
+  market: 'All markets',
+  industry: 'Any industry',
+  channel: 'All channels',
+  metric: 'All units',
+  format: 'All formats',
+}
+const pageSize = 10
+const counts = new Map(types.map((k) => [k, rates.filter((r) => r.category === k).length]))
+const localCount = (list) => new Set(list.map((r) => r.market).filter(singleMarket)).size
+const number = (n) => n.toLocaleString('en-US')
+const tag = (kind) =>
+  kind === 'Native' ? 'Native ads' : kind === 'Niche' ? 'Niche channels' : kind
+
+function Filters({ filters, change }) {
+  return (
+    <section className="panel wk-inputs rate-controls" aria-label="Rate filters">
+      <div className="rate-types" role="group" aria-label="Price category">
+        {['', ...types].map((kind) => (
+          <button
+            key={kind}
+            aria-pressed={kind === filters.category}
+            onClick={() => change({ ...filters, category: kind })}
+          >
+            {kind ? tag(kind) : 'All rates'} <span>{number(counts.get(kind) ?? rates.length)}</span>
+          </button>
+        ))}
+      </div>
+      <div className="rate-grid">
+        {Object.entries(labels).map(([key, label]) => (
+          <label key={key}>
+            {label}
+            <select
+              value={filters[key]}
+              onChange={(event) => change({ ...filters, [key]: event.target.value })}
+            >
+              <option value="">{any[key]}</option>
+              {facetOptions(filters, key).map((v) => (
+                <option key={v} value={v}>
+                  {key === 'market' ? marketName(v) : v}
+                </option>
+              ))}
+            </select>
+          </label>
+        ))}
+        <label className="rate-search">
+          Search rates
+          <input
+            type="search"
+            value={filters.q}
+            maxLength={180}
+            onChange={(e) => change({ ...filters, q: e.target.value })}
+            placeholder="Try Japan, gaming, web hosting or Meta"
+          />
+        </label>
+      </div>
+      <div className="wk-row">
+        <p className="wk-note">
+          Country filters show local observations only. Regional, global and unspecified prices stay
+          separate.
+        </p>
+        <button className="text-button" onClick={() => change(blank)}>
+          <RotateCcw size={15} /> Reset filters
+        </button>
+      </div>
+    </section>
+  )
+}
+
+function PriceCalculator({ row }) {
+  const share = row.metric === 'Commission'
+  const earning = row.category === 'Affiliates'
+  const historical = row.stat === 'Historical rate'
+  const [qty, edit] = useState(
+    share || row.metric === 'CPM'
+      ? '1000'
+      : earning || ['Post', 'Week', 'Month', 'Package'].includes(row.metric)
+        ? '1'
+        : '100',
+  )
+  const estimate = quote(row, qty)
+  const caption = share
+    ? 'Eligible sales value'
+    : row.metric === 'Payout'
+      ? 'Qualifying events'
+      : 'Number of ' + units[row.metric][1]
+  return (
+    <div className="rate-math wk-inputs">
+      <h3>
+        <Calculator size={17} />{' '}
+        {earning ? 'Commission estimate' : historical ? 'Historical cost example' : 'Cost estimate'}
+      </h3>
+      <label>
+        {caption}
+        <input
+          type="number"
+          min={share ? 0 : 1}
+          max="1000000000000"
+          step={share ? 'any' : 1}
+          value={qty}
+          onChange={(e) => edit(e.target.value)}
+        />
+      </label>
+      <div className="rate-answer" role="status">
+        {estimate
+          ? rateLabel(estimate)
+          : 'Enter a positive ' + (share ? 'amount' : 'whole number') + ' up to one trillion.'}
+      </div>
+      <p className="wk-note">
+        {share
+          ? 'In the same currency as eligible sales, for one commission period. Check tiers and exclusions.'
+          : earning
+            ? 'One payout per approved event, subject to program rules.'
+            : historical
+              ? 'This calculation uses an archived rate and excludes minimum bookings. Confirm current terms before budgeting.'
+              : /minimum bid/i.test(row.stat)
+                ? 'Illustration at the bid floor. Actual clearing prices and delivery vary.'
+                : 'Estimate at the selected rate before taxes, discounts and campaign minimums.'}
+      </p>
+    </div>
+  )
+}
+
+function Detail({ row }) {
+  const profile = byId.get(row.platform)
+  return (
+    <>
+      <div className="wk-row">
+        <span className="rate-kicker">{tag(row.category)}</span>
+        <span className="wk-note">{row.period}</span>
+      </div>
+      <div>
+        <h2>{row.channel}</h2>
+        <p className="wk-note">
+          {marketName(row.market)} · {row.industry} · {row.format}
+        </p>
+      </div>
+      <div className="rate-big">
+        <strong>{rateLabel(row)}</strong>
+        <div>
+          {units[row.metric][0]} · {row.stat}
+        </div>
+      </div>
+      {row.detail && <p>{row.detail}</p>}
+      {!singleMarket(row.market) && row.market === 'Unspecified' && (
+        <p className="wk-note">
+          The source gives no country breakdown. Confirm eligibility in your market.
+        </p>
+      )}
+      <PriceCalculator key={row.key} row={row} />
+      <div className="rate-source">
+        <h3>{row.publisher}</h3>
+        <p className="wk-note">{row.notes}</p>
+        <div className="actions">
+          <External href={row.url}>Source</External>
+          {row.table && <External href={row.table}>Data reference</External>}
+          {row.extra && <External href={row.extra}>Additional table</External>}
+        </div>
+        <p className="wk-note">{row.feed ? 'Feed checked ' + row.checked : 'Editorial snapshot'}</p>
+        {row.credit && (
+          <p className="wk-note">
+            {row.creditUrl ? <External href={row.creditUrl}>{row.credit}</External> : row.credit}{' '}
+            {row.license?.startsWith('https:') ? (
+              <External href={row.license}>License</External>
+            ) : (
+              row.license
+            )}
+          </p>
+        )}
+        {row.licenseText && (
+          <details>
+            <summary>License notice</summary>
+            <p className="wk-note">{row.licenseText}</p>
+          </details>
+        )}
+      </div>
+      {row.benchmark && (
+        <a className="outline" href={benchmarkPath(row.id, row.industry)}>
+          Full industry report <ArrowRight size={15} />
+        </a>
+      )}
+      {profile && (
+        <a className="outline" href={channelHref(profile)}>
+          View {profile.name} <ArrowRight size={15} />
+        </a>
+      )}
+    </>
+  )
+}
+
+function Method() {
+  const names = {
+    'affiliate-feed': 'AdToolBench commissions',
+    adapty: 'Adapty Apple Ads',
+    ethicalads: 'EthicalAds base rates',
+    spots: 'Awesome Ad Spots',
+  }
+  return (
+    <details className="panel rate-info">
+      <summary>
+        <Database size={16} /> Data coverage and updates
+      </summary>
+      <p>
+        {number(rates.length)} individual prices across {channelCount} channel and program names.{' '}
+        {marketCount} countries or territories have at least one local price. Coverage differs by
+        category. A market may refer to an ad audience or to a program’s qualifying referral
+        location.
+      </p>
+      <div className="wk-scroll" tabIndex={0} role="region" aria-label="Coverage by price category">
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Prices</th>
+              <th>Countries &amp; territories</th>
+              <th>Feed records</th>
+            </tr>
+          </thead>
+          <tbody>
+            {types.map((kind) => {
+              const list = rates.filter((r) => r.category === kind)
+              return (
+                <tr key={kind}>
+                  <th scope="row">{tag(kind)}</th>
+                  <td>{list.length}</td>
+                  <td>{localCount(list)}</td>
+                  <td>{list.filter((r) => r.feed).length}</td>
+                </tr>
+              )
+            })}
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Each record retains its original currency and period. A feed check date tells you when we
+        retrieved the source. Campaign dates may be much earlier. Industry and country data come
+        from separate samples unless the source provides both together.
+      </p>
+      <div className="rate-checks">
+        {Object.entries(updates).map(([id, check]) => (
+          <article key={id}>
+            <External href={'https://github.com/' + check.repo + '/tree/' + check.revision}>
+              {names[id]}
+            </External>
+            <p>
+              {check.rows} rates · checked {check.checked}
+            </p>
+          </article>
+        ))}
+      </div>
+      <p>
+        Other sources are dated editorial snapshots. CPI measures attributed installs, CPD measures
+        downloads, and CPT measures ad taps. Minimum bids and fixed sponsorships have different cost
+        structures. Commission ceilings depend on the program’s approval and payout rules.
+      </p>
+      <a className="external" href="/tools/benchmarks/">
+        See industry trends and compare your campaign <ArrowRight size={15} />
+      </a>
+    </details>
+  )
+}
+
+function Explorer({ query }) {
+  const [filters, set] = useState(() => rateFilters(query))
+  const [page, setPage] = useState(0)
+  const [selected, select] = useState(null)
+  const top = useRef(null)
+  const card = useRef(null)
+  const matches = filterRates(rates, filters)
+  const rows = matches.slice(page * pageSize, (page + 1) * pageSize)
+  const countries = localCount(matches)
+  const row = rows.find((r) => r.key === selected) || rows[0]
+  function change(next) {
+    set(next)
+    select(null)
+    setPage(0)
+    const path = ratePath(next)
+    if (location.pathname.startsWith('/tools/rates/')) history.replaceState(null, '', path)
+    else if (location.hash.startsWith('#/')) history.replaceState(null, '', '#' + path)
+  }
+  function move(n) {
+    select(null)
+    setPage(n)
+    top.current.scrollIntoView({ block: 'start' })
+  }
+  function show(r) {
+    select(r.key)
+    if (matchMedia('(max-width: 900px)').matches)
+      requestAnimationFrame(() => {
+        card.current.focus({ preventScroll: true })
+        card.current.scrollIntoView({ block: 'start' })
+      })
+  }
+  return (
+    <div className="rate-page">
+      <Filters filters={filters} change={change} />
+      <div ref={top} className="rate-list-top wk-row">
+        <h2 aria-live="polite">
+          {number(matches.length)} {matches.length === 1 ? 'rate' : 'rates'}{' '}
+          {countries > 0 && (
+            <span>
+              · {countries === 1 ? '1 local market' : countries + ' countries & territories'}
+            </span>
+          )}
+        </h2>
+        <Csv filename="globalfacthub-rates.csv" rows={rateRows(matches)}>
+          Export results
+        </Csv>
+      </div>
+      {row ? (
+        <div className="rate-layout">
+          <section className="panel rate-table" aria-label="Matching prices">
+            <table>
+              <thead>
+                <tr>
+                  <th>Channel & placement</th>
+                  <th>Market & industry</th>
+                  <th>Rate</th>
+                </tr>
+              </thead>
+              <tbody>
+                {rows.map((r) => (
+                  <tr
+                    key={r.key}
+                    className={r === row ? 'rate-active' : ''}
+                    onClick={() => show(r)}
+                  >
+                    <th scope="row">
+                      <button
+                        aria-label={
+                          'View ' +
+                          r.channel +
+                          ' · ' +
+                          marketName(r.market) +
+                          ' · ' +
+                          r.industry +
+                          ' · ' +
+                          r.format +
+                          ' · ' +
+                          r.metric +
+                          ' · ' +
+                          r.period
+                        }
+                        aria-pressed={r === row}
+                        onClick={(e) => {
+                          e.stopPropagation()
+                          show(r)
+                        }}
+                      >
+                        {r.channel}
+                      </button>
+                      <small>
+                        {r.format} · {r.period}
+                      </small>
+                    </th>
+                    <td>
+                      {marketName(r.market)}
+                      <small>{r.industry}</small>
+                    </td>
+                    <td>
+                      <strong>{rateLabel(r)}</strong>
+                      <small>
+                        {r.metric} · {r.stat}
+                      </small>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <div className="wk-row rate-pager">
+              <button className="outline" disabled={!page} onClick={() => move(page - 1)}>
+                <ChevronLeft size={15} /> Previous
+              </button>
+              <span className="wk-note">
+                {page + 1} / {Math.ceil(matches.length / pageSize)}
+              </span>
+              <button
+                className="outline"
+                disabled={(page + 1) * pageSize >= matches.length}
+                onClick={() => move(page + 1)}
+              >
+                Next <ChevronRight size={15} />
+              </button>
+            </div>
+          </section>
+          <aside
+            className="panel wk-pane rate-detail"
+            tabIndex={-1}
+            ref={card}
+            aria-label="Selected rate"
+          >
+            <Detail row={row} />
+            <button className="text-button rate-back" onClick={() => top.current.scrollIntoView()}>
+              Back to results
+            </button>
+          </aside>
+        </div>
+      ) : (
+        <section className="panel wk-pane">
+          <h2>No published price matches those filters</h2>
+          <p>
+            Try a wider market or a different industry. We leave coverage gaps visible and never
+            fill them with another country’s prices.
+          </p>
+          <div className="actions">
+            {filters.category && types.includes(filters.category) && (
+              <button
+                className="primary"
+                onClick={() => change({ ...blank, category: filters.category })}
+              >
+                Show all {tag(filters.category).toLowerCase()}
+              </button>
+            )}
+            <button className="outline" onClick={() => change(blank)}>
+              Show all rates
+            </button>
+          </div>
+        </section>
+      )}
+      <Method />
+    </div>
+  )
+}
+export default function RateExplorer() {
+  const query = useQuery()
+  return <Explorer query={query} key={query.toString()} />
+}

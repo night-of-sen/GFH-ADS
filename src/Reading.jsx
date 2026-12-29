@@ -16,6 +16,7 @@ import Globe from './Globe'
 import { byId, isAffiliate, isPublisher, billing, country } from './catalog'
 import reports from '../reports.json'
 import guides from '../guides.json'
+import { rates, ratePath } from './rates.js'
 import { studies } from './benchmarks.js'
 
 const guideIcons = {
@@ -159,6 +160,7 @@ export function Article({ section, entry }) {
 }
 export function Profile({ item, toggle, saved, plan }) {
   const matches = reports.filter((entry) => entry.channels.includes(item.id))
+  const rate = rates.find((r) => r.platform === item.id && !r.benchmark)
   const affiliate = isAffiliate(item)
   const publisher = isPublisher(item)
   return (
@@ -257,6 +259,12 @@ export function Profile({ item, toggle, saved, plan }) {
             <div className="panel">
               <h3>Campaign tools</h3>
               <CostLinks channels={[item.id]} />
+              {rate && (
+                <a className="row-link" href={ratePath({ channel: rate.channel })}>
+                  {affiliate ? 'Review commission rates' : 'Find rates by market'}{' '}
+                  <ArrowRight size={17} />
+                </a>
+              )}
               <a className="row-link" href={'/tools/forecast/?channel=' + item.id}>
                 Estimate break-even costs <ArrowRight size={17} />
               </a>

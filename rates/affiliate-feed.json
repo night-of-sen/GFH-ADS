@@ -1,0 +1,1543 @@
+[
+  {
+    "id": "adtoolbench-adalysis",
+    "channel": "Adalysis",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/adalysis",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Google Ads / PPC AI & Audits",
+        "metric": "Commission",
+        "value": 10,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-adcreative-ai",
+    "channel": "AdCreative.ai",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/adcreative-ai",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Ad Creative Generators",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "30% on every paying customer, no cap (PartnerStack program terms, 2026-10-30). no direct linking from paid search, display or paid social ads. no typosquatting. Public affiliate page: tiered 30/35/40% for life by referred revenue. affiliate page 2026-11-06: no minimum payout, 30-day validation, paid ~60 days after invoice"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-adskull",
+    "channel": "AdSkull",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/adskull",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Meta & Social Ads Automation",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-adstellar",
+    "channel": "AdStellar",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/adstellar",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Ad Creative Generators",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "30% for 12 months"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-adsturbo",
+    "channel": "AdsTurbo",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/adsturbo",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI UGC & Avatar Video Ads",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "30% recurring on subscription payments, including renewals, for the lifetime of each referral. credit-pack sales (including Black Friday packs) also earn 30% until Dec 31, 2026, then subscriptions only. 60-day cookie, first-click attribution. paid monthly via PayPal, Wise or Airwallex, $50 minimum. paid ads allowed but no bidding on AdsTurbo brand keywords. orders paid on adsturbo.cn (WeChat Pay / Alipay) are not commissionable"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-affiliatewp",
+    "channel": "AffiliateWP",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/affiliatewp",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Affiliate Tracking & Partner Software",
+        "metric": "Commission",
+        "value": 20,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-aiclicks",
+    "channel": "AIClicks",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/aiclicks",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Search Visibility (GEO) & SEO",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-anstrex",
+    "channel": "Anstrex",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-25",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/anstrex",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Competitor Ad Research & Ad Spy",
+        "metric": "Commission",
+        "value": 50,
+        "detail": "50% first month, then 25% recurring. 1-year cookie. PayPal-only payout"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-arcads",
+    "channel": "Arcads",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/arcads",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI UGC & Avatar Video Ads",
+        "metric": "Commission",
+        "value": 25,
+        "detail": "25% recurring for 12 months"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-atria",
+    "channel": "Atria",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-25",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/atria",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Competitor Ad Research & Ad Spy",
+        "metric": "Commission",
+        "value": 25,
+        "detail": "25% recurring"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-attention-insight",
+    "channel": "Attention Insight",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/attention-insight",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Creative Analytics, Testing & Compliance",
+        "metric": "Commission",
+        "value": 20,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-bannerbear",
+    "channel": "Bannerbear",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/bannerbear",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Ad Creative Generators",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-birch-formerly-revealbot",
+    "channel": "Birch (formerly Revealbot)",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/birch-formerly-revealbot",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Meta & Social Ads Automation",
+        "metric": "Commission",
+        "value": 15,
+        "detail": "15% for first 12 months"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-capcut",
+    "channel": "CapCut",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/capcut",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published maximum commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Video Creation & Editing",
+        "metric": "Commission",
+        "value": 35,
+        "detail": "up to 35% recurring"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-claid-ai",
+    "channel": "Claid.ai",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/claid-ai",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Product Photography & Images",
+        "metric": "Commission",
+        "value": 20,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-clickcease",
+    "channel": "ClickCease",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-25",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/clickcease",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Google Ads / PPC AI & Audits",
+        "metric": "Commission",
+        "value": 25,
+        "detail": "25% monthly for first two years"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-clickflare",
+    "channel": "ClickFlare",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-25",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/clickflare",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Attribution, Tracking & Server-side",
+        "metric": "Commission",
+        "value": 15,
+        "detail": "15% recurring (Rewardful)"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-clickmagick",
+    "channel": "ClickMagick",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/clickmagick",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Attribution, Tracking & Server-side",
+        "metric": "Commission",
+        "value": 35,
+        "detail": "35% recurring, paid daily via PayPal MassPay with a 14-day lag ($50 minimum). No PPC ads, coupon sites, self-referrals or brand domains. no cookie window published (referral page, 2026-11-05)"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-colossyan",
+    "channel": "Colossyan",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-25",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/colossyan",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published maximum commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI UGC & Avatar Video Ads",
+        "metric": "Commission",
+        "value": 50,
+        "detail": "Starts at 25% recurring, tiers up to 50%. paid for up to 12 months. 90-day cookie"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-cometly",
+    "channel": "Cometly",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/cometly",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Attribution, Tracking & Server-side",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "30% recurring for agency partners"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-creatify",
+    "channel": "Creatify",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/creatify",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI UGC & Avatar Video Ads",
+        "metric": "Commission",
+        "value": 25,
+        "detail": "Rewardful. 25% on all payments within the first 12 months (+5% above $5k/mo). monthly payouts via PayPal, $20 minimum (affiliate page + Rewardful terms, joined 2026-11-09)"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-customers-ai",
+    "channel": "Customers.ai",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/customers-ai",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Marketing Automation, Chat & Lead Flows",
+        "metric": "Commission",
+        "value": 10,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-durable",
+    "channel": "Durable",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/durable",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Landing Pages & CRO",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-fastlane",
+    "channel": "Fastlane",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-25",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/fastlane",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI UGC & Avatar Video Ads",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "30% of every referred sale (Affonso portal)"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-fliki",
+    "channel": "Fliki",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/fliki",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Video Creation & Editing",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-foreplay",
+    "channel": "Foreplay",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/foreplay",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Competitor Ad Research & Ad Spy",
+        "metric": "Commission",
+        "value": 20,
+        "detail": "20% of all payments for 12 months incl. plan expansion. 60-day cookie. Rewardful, monthly PayPal payouts. no direct paid ads to foreplay.co"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-framer",
+    "channel": "Framer",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/framer",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published maximum commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Landing Pages & CRO",
+        "metric": "Commission",
+        "value": 50,
+        "detail": "up to 50% (creator program)"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-frase",
+    "channel": "Frase",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/frase",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Search Visibility (GEO) & SEO",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "30% recurring for 12 months"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-funnelflux",
+    "channel": "FunnelFlux",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/funnelflux",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Attribution, Tracking & Server-side",
+        "metric": "Commission",
+        "value": 25,
+        "detail": "25% lifetime + 5% 2nd tier"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-gethookd",
+    "channel": "Gethookd",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/gethookd",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Competitor Ad Research & Ad Spy",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "Rewardful program \"Friends of Gethookd.ai\", joined 2026-10-26. 30% of every payment for life, 60-day cookie, $500 payout minimum paid monthly, affiliate promo codes. no brand-term bidding or self-referrals (affiliate page read 2026-11-04)"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-heatmap",
+    "channel": "Heatmap",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/heatmap",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published maximum commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Landing Pages & CRO",
+        "metric": "Commission",
+        "value": 20,
+        "detail": "up to 20% commission or discount (agency partner)"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-heygen",
+    "channel": "HeyGen",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-11-01",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/heygen",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published maximum commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI UGC & Avatar Video Ads",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "From Nov 1, 2026: tiered 20% (<100 conversions), 25% (100-299), 30% (300+), each paid for 6 months. 30-day tracking window. $100 minimum, PayPal. creators with 5K+ followers. original video content only, no SEO/blog-only promotion or paid search"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-higgsfield",
+    "channel": "Higgsfield",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/higgsfield",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published maximum commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Video Creation & Editing",
+        "metric": "Commission",
+        "value": 25,
+        "detail": "up to 25% recurring for up to 12 months (cash)"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-highlevel",
+    "channel": "HighLevel",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/highlevel",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Marketing Automation, Chat & Lead Flows",
+        "metric": "Commission",
+        "value": 40,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-hyros",
+    "channel": "Hyros",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-11-24",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/hyros",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Attribution, Tracking & Server-side",
+        "metric": "Commission",
+        "value": 10,
+        "detail": "Tiered (affiliate page, 2026-11-24): 10% for 1 year + $500 first-referral bonus. 20% lifetime at 3 active clients or $1,500 MRR. 30% at 5 or $4,500. 40% lifetime at 10 or $10,000 MRR. lifetime commissions paid after 90 days. Affiliate page says Hyros only accepts referred customers spending at least $5k/mo on ads. Runs on FirstPromoter."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-icon",
+    "channel": "Icon",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/icon",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Ad Creative Generators",
+        "metric": "Commission",
+        "value": 20,
+        "detail": "20% revshare"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-invideo",
+    "channel": "InVideo",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-25",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/invideo",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Video Creation & Editing",
+        "metric": "Commission",
+        "value": 50,
+        "detail": "One-time: 50% on monthly plans, 25% on annual plans (Impact)"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-klap",
+    "channel": "Klap",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/klap",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Video Creation & Editing",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-leadpages",
+    "channel": "Leadpages",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/leadpages",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Landing Pages & CRO",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-leadsbridge",
+    "channel": "LeadsBridge",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/leadsbridge",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Attribution, Tracking & Server-side",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-loopholes",
+    "channel": "Loopholes",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/loopholes",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Creative Analytics, Testing & Compliance",
+        "metric": "Commission",
+        "value": 10,
+        "detail": "10% recurring for 12 months"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-make",
+    "channel": "Make",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/make",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Marketing Automation, Chat & Lead Flows",
+        "metric": "Commission",
+        "value": 35,
+        "detail": "35% for 12 months"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-makeugc",
+    "channel": "MakeUGC",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/makeugc",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI UGC & Avatar Video Ads",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "30% recurring while the customer stays subscribed. 60-day cookie. $50 minimum, PayPal or bank. no search ads on MakeUGC brand terms (affiliate FAQ re-read 2026-11-18). Referral tracked via Tolt"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-marpipe",
+    "channel": "Marpipe",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/marpipe",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Ad Creative Generators",
+        "metric": "Commission",
+        "value": 10,
+        "detail": "10% recurring for first 12 months"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-minea",
+    "channel": "Minea",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/minea",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Competitor Ad Research & Ad Spy",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "30% recurring for life. payout from €20 on invoice, by PayPal or bank transfer"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-mixo",
+    "channel": "Mixo",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/mixo",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Landing Pages & CRO",
+        "metric": "Commission",
+        "value": 20,
+        "detail": "20% recurring for 12 months"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-n8n",
+    "channel": "n8n",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/n8n",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Marketing Automation, Chat & Lead Flows",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "30% for 12 months (n8n Cloud)"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-omneky",
+    "channel": "Omneky",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/omneky",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Ad Creative Generators",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-photoroom",
+    "channel": "Photoroom",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/photoroom",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Product Photography & Images",
+        "metric": "Commission",
+        "value": 20,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-picturesque-ai",
+    "channel": "Picturesque AI",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/picturesque-ai",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Video Creation & Editing",
+        "metric": "Commission",
+        "value": 20,
+        "detail": "20% on subscriptions, credit packs, and renewals every month the customer stays a referral. 180-day cookie. payouts on the 1st and 15th. Apply via Creem (https://affiliates.creem.io/join/picturesque-partners). Official terms also on https://aipicturesque.com/partners (checked 2026-11-16). Approved 2026-11-18 (Creem). referral link redirects to aipicturesque.com with creem_ref (verified 2026-11-19)."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-pipiads",
+    "channel": "PiPiADS",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-11-02",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/pipiads",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Competitor Ad Research & Ad Spy",
+        "metric": "Commission",
+        "value": 20,
+        "detail": "20% recurring for life incl. renewals. referrals get 20% off at checkout. 90-day cookie. commissions confirm after 30 days, paid on the 20th once over $50 via PayPal (Payoneer elsewhere). no Google Ads or brand-term bidding. must refer 1 customer every 3 months"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-pixelcut",
+    "channel": "Pixelcut",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/pixelcut",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Product Photography & Images",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "30% of first-year revenue"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-placid",
+    "channel": "Placid",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/placid",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Ad Creative Generators",
+        "metric": "Commission",
+        "value": 20,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-poweradspy",
+    "channel": "PowerAdSpy",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/poweradspy",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Competitor Ad Research & Ad Spy",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-rankscale",
+    "channel": "Rankscale",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/rankscale",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Search Visibility (GEO) & SEO",
+        "metric": "Commission",
+        "value": 10,
+        "detail": "10% for up to 12 months"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-redtrack",
+    "channel": "RedTrack",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/redtrack",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Attribution, Tracking & Server-side",
+        "metric": "Commission",
+        "value": 10,
+        "detail": "10% recurring for 5 years, 30-day cookie"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-rewardful",
+    "channel": "Rewardful",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/rewardful",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Affiliate Tracking & Partner Software",
+        "metric": "Commission",
+        "value": 25,
+        "detail": "25% for 12 months, 60-day cookie"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-rytr",
+    "channel": "Rytr",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/rytr",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Ad Copy & Messaging",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "30% recurring for 12 months"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-simplified",
+    "channel": "Simplified",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/simplified",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Ad Creative Generators",
+        "metric": "Commission",
+        "value": 40,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-submagic",
+    "channel": "Submagic",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/submagic",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Video Creation & Editing",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-synthesia",
+    "channel": "Synthesia",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-12-06",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/synthesia",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI UGC & Avatar Video Ads",
+        "metric": "Commission",
+        "value": 25,
+        "detail": "25% of all Starter and Creator/Pro plan payments, 60-day cookie. 'up to $267 per customer' (25% of 12 months of Pro at $89)"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-thoughtmetric",
+    "channel": "ThoughtMetric",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/thoughtmetric",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Attribution, Tracking & Server-side",
+        "metric": "Commission",
+        "value": 10,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-trueclicks",
+    "channel": "TrueClicks",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/trueclicks",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Google Ads / PPC AI & Audits",
+        "metric": "Commission",
+        "value": 30,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-unbounce",
+    "channel": "Unbounce",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/unbounce",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published maximum commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Landing Pages & CRO",
+        "metric": "Commission",
+        "value": 35,
+        "detail": "up to 35% recurring"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-veed",
+    "channel": "VEED",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-11-01",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/veed",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Video Creation & Editing",
+        "metric": "Commission",
+        "value": 20,
+        "detail": "20% initial commission plus 20% recurring. bonus commissions up to 50% and cash incentives"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-vizard",
+    "channel": "Vizard",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/vizard",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Video Creation & Editing",
+        "metric": "Commission",
+        "value": 25,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-voluum",
+    "channel": "Voluum",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-11-29",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/voluum",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published maximum commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Attribution, Tracking & Server-side",
+        "metric": "Commission",
+        "value": 10,
+        "detail": "Referral program: up to 10% of the monthly subscription value (voluum.com/referral-program, read 2026-11-29)"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-vwo",
+    "channel": "VWO",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/vwo",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Landing Pages & CRO",
+        "metric": "Commission",
+        "value": 10,
+        "detail": "The source lists this rate without a payout duration or eligibility breakdown."
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-wati",
+    "channel": "WATI",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/wati",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "Marketing Automation, Chat & Lead Flows",
+        "metric": "Commission",
+        "value": 15,
+        "high": 20,
+        "detail": "15–20% for 12 months"
+      }
+    ]
+  },
+  {
+    "id": "adtoolbench-writesonic",
+    "channel": "Writesonic",
+    "format": "Affiliate sales",
+    "period": "Checked 2026-10-20",
+    "publisher": "AdToolBench",
+    "url": "https://adtoolbench.com/tools/writesonic",
+    "table": "https://github.com/adtoolbench/ai-ad-tools-dataset/blob/b75301314d00e33ae457d2c0de5ef31cf143b603/tools.csv",
+    "stat": "Published commission",
+    "notes": "Independent publisher snapshot of listed affiliate terms. Market eligibility and account-specific terms come from the operator.",
+    "credit": "Adapted from the AdToolBench AI Ad Tools Dataset.",
+    "license": "CC BY 4.0",
+    "rows": [
+      {
+        "market": "Unspecified",
+        "industry": "AI Ad Copy & Messaging",
+        "metric": "Commission",
+        "value": 20,
+        "detail": "20% recurring for 12 months"
+      }
+    ]
+  }
+]
