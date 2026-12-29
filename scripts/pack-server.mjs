@@ -10,7 +10,7 @@ const output = resolve('GFH-Ads-Node.zip')
 const stage = await mkdtemp(join(tmpdir(), 'gfh-ads-'))
 try {
   await cp('dist', join(stage, 'dist'), { recursive: true })
-  for (const f of ['api.mjs', 'providers.mjs', 'index.mjs']) {
+  for (const f of ['api.mjs', 'providers.mjs', 'site.mjs', 'index.mjs']) {
     await cp('server/' + f, join(stage, 'server', f))
   }
   await copyFile('docs/ad-accounts.md', join(stage, 'ad-accounts.md'))

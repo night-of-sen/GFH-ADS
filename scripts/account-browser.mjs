@@ -5,7 +5,7 @@ import { readFile } from 'node:fs/promises'
 import { createServer } from 'node:http'
 import Papa from 'papaparse'
 import { chromium } from 'playwright'
-import { siteServer } from '../server/index.mjs'
+import { siteServer } from '../server/site.mjs'
 
 const endpoints = {
   google: {
