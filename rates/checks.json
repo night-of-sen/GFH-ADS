@@ -29,7 +29,8 @@
     "url": "https://lebesgue.io/facebook-ads/facebook-cpm-by-country",
     "parent": "",
     "revision": "4d9fb83d3cb76c83b83b07079ccf3b2e0e7fe11b52857543972f91ac4a1abbd5",
-    "rows": 52
+    "rows": 52,
+    "lastFailure": "2026-12-29"
   },
   "remoby": {
     "checked": "2026-12-29",
@@ -176,7 +177,7 @@
   "openaffiliate": {
     "checked": "2026-12-29",
     "repo": "Affitor/open-affiliate",
-    "revision": "0f1aa3e8526658dd31bdbacc5a049383efd261c6",
+    "revision": "44301d613039430007459d082829b2ae5ca1cbd7",
     "rows": 586
   }
 }
