@@ -12,6 +12,7 @@ import {
   Rocket,
 } from 'lucide-react'
 import { Mark, Flag, Save, External, channelHref } from './ui'
+import Globe from './Globe'
 import { byId, isAffiliate, isPublisher, billing, country } from './catalog'
 import reports from '../reports.json'
 import guides from '../guides.json'
@@ -72,6 +73,7 @@ export function Collection({ section }) {
     <>
       <section className="hero compact">
         <div className="wrap">
+          <Globe />
           <h1>
             {heading} <em>{name}</em>
           </h1>

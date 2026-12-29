@@ -23,6 +23,7 @@ import {
   filterCatalog,
 } from './catalog'
 import { Mark, Flag, Filter, Save, channelHref } from './ui'
+import Globe from './Globe'
 
 const directories = {
   '/': {
@@ -52,37 +53,21 @@ const directories = {
 }
 const PAGE_SIZE = 12
 const empty = { q: '', market: '', category: '', price: '', page: 1, view: 'grid' }
-const categoryColor = {
-  Search: 'green',
-  Social: 'blue',
-  'Retail media': 'orange',
-  'Affiliate network': 'plum',
-  'Brand program': 'orange',
-  'Video & audio': 'plum',
-  'Mobile apps': 'blue',
-  Programmatic: 'plum',
-}
-
 function Card({ item, market, saved, toggle }) {
   const codes = market ? [market, ...item.codes.filter((code) => code !== market)] : item.codes
   return (
     <article className="card">
       <div className="identity">
         <Mark item={item} />
-        <h3>
-          <a href={channelHref(item)}>{item.name}</a>
-        </h3>
+        <div>
+          <h3>
+            <a href={channelHref(item)}>{item.name}</a>
+          </h3>
+          <span className="category">{item.category}</span>
+        </div>
       </div>
       <Save item={item} saved={saved} toggle={toggle} />
       <p>{item.description}</p>
-      <div className="tags">
-        <span className={'tag ' + (categoryColor[item.category] || 'green')}>{item.category}</span>
-        {item.prices.slice(0, 2).map((price) => (
-          <span key={price} className="tag">
-            {price}
-          </span>
-        ))}
-      </div>
       <div className="card-bottom">
         <span className="market-flags">
           {codes.slice(0, 3).map((code) => (
@@ -90,6 +75,13 @@ function Card({ item, market, saved, toggle }) {
           ))}
         </span>
         <span>{codes.length === 1 ? country(codes[0]) : codes.length + ' markets'}</span>
+        <div className="tags">
+          {item.prices.slice(0, 2).map((price) => (
+            <span key={price} className="tag">
+              {price}
+            </span>
+          ))}
+        </div>
         <ArrowRight size={18} />
       </div>
     </article>
@@ -127,6 +119,8 @@ export default function Directory({ path, saved, toggle }) {
   const [text, setText] = useState('')
   const [filters, setFilters] = useState(empty)
   const directory = useRef(null)
+  const cards = useRef(null)
+  const pageTurn = useRef(0)
   useEffect(() => {
     function load() {
       const next = fromLocation()
@@ -150,6 +144,31 @@ export default function Directory({ path, saved, toggle }) {
   const results = filterCatalog(items, filters)
   const pages = Math.ceil(results.length / PAGE_SIZE)
   const page = Math.min(filters.page, pages || 1)
+  function turnTo(next) {
+    if (next === page) return
+    pageTurn.current = next > page ? 1 : -1
+    change({ page: next }, true)
+  }
+  useEffect(() => {
+    const direction = pageTurn.current
+    pageTurn.current = 0
+    if (!direction || !cards.current) return
+    directory.current.focus({ preventScroll: true })
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const origin = direction === 1 ? 'left top' : 'right top'
+    const turn = cards.current.animate?.(
+      [
+        {
+          transformOrigin: origin,
+          transform: `perspective(2400px) rotateY(${direction * 24}deg)`,
+          opacity: 0.35,
+        },
+        { transformOrigin: origin, transform: 'perspective(2400px) rotateY(0deg)', opacity: 1 },
+      ],
+      { duration: 420, easing: 'cubic-bezier(.2,.74,.26,1)' },
+    )
+    return () => turn?.cancel()
+  }, [page])
   const links = pageLinks(page, pages)
   const active = filters.q || filters.category || filters.market || filters.price
   const clear = () => change({ ...empty, view: filters.view })
@@ -158,6 +177,7 @@ export default function Directory({ path, saved, toggle }) {
       {!favorites && (
         <section className="hero">
           <div className="wrap">
+            <Globe />
             <h1>
               {heading} <em>{accent}</em>
             </h1>
@@ -178,7 +198,7 @@ export default function Directory({ path, saved, toggle }) {
                 aria-label="Search channels"
                 value={text}
                 onChange={(e) => setText(e.target.value)}
-                placeholder="Platform, country, or keyword..."
+                placeholder="Platform or country"
               />
               {text && (
                 <button
@@ -203,7 +223,13 @@ export default function Directory({ path, saved, toggle }) {
           </div>
         </section>
       )}
-      <main className="wrap directory" ref={directory} id="directory">
+      <main
+        className="wrap directory"
+        ref={directory}
+        id="directory"
+        tabIndex={-1}
+        aria-label={pages ? `${title}, page ${page} of ${pages}` : title}
+      >
         <div className="toolbar">
           <h2>
             {active ? 'Results' : title}{' '}
@@ -266,7 +292,7 @@ export default function Directory({ path, saved, toggle }) {
           </div>
         )}
         {results.length ? (
-          <div className={'cards ' + filters.view}>
+          <div className={'cards ' + filters.view} ref={cards}>
             {results.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE).map((item) => (
               <Card
                 item={item}
@@ -305,17 +331,14 @@ export default function Directory({ path, saved, toggle }) {
             <button
               aria-label="Previous page"
               disabled={page === 1}
-              onClick={() => change({ page: page - 1 }, true)}
+              onClick={() => turnTo(page - 1)}
             >
               <ChevronLeft size={16} />
             </button>
             {links.map((n, i) => (
               <React.Fragment key={n}>
                 {n - links[i - 1] > 1 && <span>…</span>}
-                <button
-                  aria-current={page === n ? 'page' : undefined}
-                  onClick={() => change({ page: n }, true)}
-                >
+                <button aria-current={page === n ? 'page' : undefined} onClick={() => turnTo(n)}>
                   {n}
                 </button>
               </React.Fragment>
@@ -323,7 +346,7 @@ export default function Directory({ path, saved, toggle }) {
             <button
               aria-label="Next page"
               disabled={page === pages}
-              onClick={() => change({ page: page + 1 }, true)}
+              onClick={() => turnTo(page + 1)}
             >
               <ChevronRight size={16} />
             </button>

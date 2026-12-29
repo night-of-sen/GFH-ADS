@@ -11,7 +11,7 @@ for (const path of [...paths, '/404/']) {
     '<meta name="description" content="' + escape(description) + '">',
     '<meta property="og:title" content="' + escape(title) + '">',
     '<meta property="og:description" content="' + escape(description) + '">',
-    '<meta property="og:image" content="' + site + '/flight.webp">',
+    '<meta property="og:image" content="' + site + '/globe.webp">',
     path === '/saved/' || missing
       ? '<meta name="robots" content="noindex">'
       : '<link rel="canonical" href="' + site + path + '">',

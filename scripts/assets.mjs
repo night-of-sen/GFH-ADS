@@ -81,9 +81,9 @@ for (const { id } of catalog) {
 }
 writeFileSync('src/logos.json', JSON.stringify(available))
 const licenses = [
+  'cobe/LICENSE',
   'flag-icons/LICENSE',
   '@fontsource-variable/dm-sans/LICENSE',
-  '@fontsource-variable/source-serif-4/LICENSE',
   'simple-icons/LICENSE.md',
 ].map((file) => file + '\n' + readFileSync('node_modules/' + file, 'utf8'))
 writeFileSync(
