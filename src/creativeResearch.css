@@ -1,0 +1,232 @@
+.cr-page,
+.cr-two,
+.cr-search,
+.cr-libraries,
+.cr-trio,
+.cr-library,
+.cr-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+.cr-page .wk-pane + .wk-pane {
+  margin-top: 0;
+}
+.cr-libraries {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.cr-page details .cr-libraries {
+  margin-top: 12px;
+}
+.cr-trio,
+.cr-search {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.cr-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.cr-library,
+.cr-card {
+  padding: 16px;
+  gap: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.cr-library {
+  grid-template-rows: auto 1fr auto;
+  background: #f8faff;
+}
+.cr-library > div:first-child {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.cr-library .mark {
+  width: 32px;
+  height: 32px;
+  padding: 4px;
+  flex-shrink: 0;
+}
+.cr-library .actions {
+  gap: 7px 12px;
+}
+.cr-page .cr-library h3,
+.cr-page .cr-card h3,
+.cr-page .cr-patterns h3 {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.35;
+}
+.cr-dialog {
+  width: 690px;
+}
+.cr-dialog form {
+  padding: clamp(16px, 4vw, 28px);
+}
+.cr-dialog h2 {
+  font-size: 23px;
+}
+.cr-dialog .wk-note {
+  margin: 0;
+}
+.cr-dialog label,
+.cr-page label,
+.cr-dialog .wk-inputs input[type='date'] {
+  min-width: 0;
+}
+.cr-dialog .actions {
+  position: sticky;
+  bottom: 0;
+  background: white;
+  padding-block: 8px;
+}
+.cr-dialog .actions:not(:last-child) {
+  position: static;
+}
+.cr-filters {
+  grid-template-columns: minmax(0, 1.5fr) repeat(4, minmax(0, 1fr));
+}
+.cr-card {
+  align-content: start;
+}
+.cr-example {
+  background: #eef4ff;
+  color: #244f92;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 14px;
+}
+.cr-card .actions {
+  justify-content: space-between;
+}
+.cr-page .text-button {
+  padding-inline: 4px;
+}
+.cr-thumb {
+  width: 100%;
+  object-fit: contain;
+  background: #f5f7fb;
+  border-radius: 6px;
+  max-height: 225px;
+}
+.cr-card .cr-check,
+.cr-tags {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.cr-check {
+  font-weight: 600;
+  cursor: pointer;
+}
+.cr-check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+}
+.cr-tags:empty {
+  display: none;
+}
+.cr-tags span {
+  padding: 4px 9px;
+  background: var(--soft);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 6px;
+}
+.cr-scroll {
+  overflow-x: auto;
+}
+.cr-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+  table-layout: auto;
+}
+.cr-scroll th,
+.cr-scroll td {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  min-width: 170px;
+  max-width: 375px;
+  vertical-align: top;
+  white-space: pre-wrap;
+}
+.cr-scroll th:first-child {
+  min-width: 122px;
+  width: 16%;
+  position: sticky;
+  left: 0;
+  background-color: #f8faff;
+}
+.cr-scroll thead {
+  background: #f8faff;
+}
+.cr-scroll .external {
+  display: flex;
+  margin-top: 3px;
+}
+.cr-tally {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  border-block-end: 1px solid var(--line);
+  padding-block: 10px;
+  font-size: 14px;
+}
+.cr-tally small {
+  flex-shrink: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.cr-idea {
+  grid-template-columns: minmax(160px, 1fr) 2fr;
+  align-items: center;
+  border-radius: 10px;
+  background: #f3f6ff;
+  padding: 16px;
+  font-size: 15px;
+}
+.cr-idea .actions {
+  grid-column: 1 / -1;
+}
+@media (max-width: 1050px) {
+  .cr-libraries,
+  .cr-trio,
+  .cr-page .cr-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cr-filters label:first-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 720px) {
+  .cr-search,
+  .cr-trio,
+  .cr-idea,
+  .cr-two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 550px) {
+  .cr-libraries {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cr-library {
+    padding: 12px;
+    gap: 7px;
+  }
+  .cr-page .actions {
+    gap: 8px 13px;
+  }
+  .cr-page .outline,
+  .cr-page .primary {
+    padding-inline: 12px;
+  }
+}

@@ -12,6 +12,10 @@ import './auditBenchmark.css'
 import './rates.css'
 import './trends.css'
 import './affiliateCompare.css'
+import './creativeResearch.css'
+import './policyReview.css'
+import './optimize.css'
+import './accounts.css'
 
 const root = document.getElementById('root')
 const path = location.pathname.replace(/\/index\.html$/, '/').replace(/\/$/, '') + '/'

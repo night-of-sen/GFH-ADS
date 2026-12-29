@@ -1,0 +1,204 @@
+.account-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+.account-platforms {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.account-platforms button.panel {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  min-height: 94px;
+  padding: 18px 20px;
+}
+.account-platforms button.panel[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 1px var(--accent);
+  border-color: var(--accent);
+  background: #f9fbff;
+}
+.account-platforms svg {
+  color: var(--accent);
+  margin-left: auto;
+}
+.account-platforms .mark {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+.account-platforms strong {
+  font-size: 18px;
+  color: var(--ink);
+}
+.account-platforms small {
+  display: block;
+  color: var(--muted);
+  margin-top: 3px;
+  font-size: 14px;
+}
+.account-platforms button:hover {
+  border-color: var(--accent);
+}
+.account-page .wk-pane + .wk-pane {
+  margin: 0;
+}
+.account-control h2 svg {
+  color: var(--accent);
+  vertical-align: middle;
+  margin-right: 5px;
+}
+.account-info {
+  background: #f3f6ff;
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+.account-info p {
+  margin: 4px 0 8px;
+  color: var(--muted);
+}
+.account-page details summary {
+  cursor: pointer;
+}
+.account-range {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
+}
+.account-range select {
+  text-overflow: ellipsis;
+}
+.account-filter.wk-inputs {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto auto;
+  align-items: end;
+}
+.account-filter label.wk-check,
+.account-filter button {
+  min-height: 42px;
+  align-items: center;
+}
+.account-page .account-stats dd,
+.account-chips button {
+  overflow-wrap: anywhere;
+}
+.account-stats {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-radius: 12px;
+  background: var(--navy);
+  padding: 20px;
+  color: white;
+}
+.account-stats dd {
+  font-size: clamp(18px, 2vw, 24px);
+  font-weight: 680;
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+}
+.account-stats dt {
+  color: #d4dff3;
+  font-size: 14px;
+}
+.account-stats div:first-child dd {
+  color: var(--gold);
+}
+.account-results .wk-scroll tbody tr:nth-child(2) {
+  background: transparent;
+}
+.account-results .wk-scroll th:first-child {
+  min-width: 160px;
+  white-space: normal;
+}
+.account-results .wk-scroll {
+  max-height: 430px;
+}
+.account-results .wk-scroll thead th {
+  position: sticky;
+  top: 0;
+  background: #f5f7fd;
+}
+.account-results .wk-row.wk-inputs {
+  display: flex;
+}
+.account-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.account-chips button {
+  font-size: 14px;
+}
+.account-page .wk-check {
+  display: flex;
+}
+.account-page button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+@media (max-width: 900px) {
+  .account-filter.wk-inputs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .account-range {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .account-range label:first-child {
+    grid-column: 1 / -1;
+  }
+  .account-platforms button.panel {
+    padding: 14px;
+    gap: 10px;
+  }
+  .account-platforms strong {
+    font-size: 15px;
+  }
+  .account-platforms .mark {
+    width: 30px;
+    height: 30px;
+  }
+}
+@media (max-width: 680px) {
+  .account-filter.wk-inputs {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .account-page {
+    gap: 14px;
+  }
+  .account-platforms {
+    gap: 7px;
+  }
+  .account-platforms button.panel {
+    flex-direction: column;
+    padding: 12px 4px;
+    gap: 6px;
+    text-align: center;
+  }
+  .account-platforms button.panel > svg {
+    display: none;
+  }
+  .account-platforms small {
+    font-size: 12px;
+  }
+  .account-platforms strong {
+    font-size: 14px;
+    line-height: 1.2;
+  }
+  .account-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .account-info {
+    padding: 12px;
+  }
+  .account-range {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .account-control .actions,
+  .account-results .actions {
+    gap: 10px;
+  }
+}

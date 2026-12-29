@@ -12,6 +12,10 @@ import {
   BookOpen,
   TrendingUp,
   HandCoins,
+  Images,
+  ShieldCheck,
+  SlidersHorizontal,
+  Cable,
 } from 'lucide-react'
 
 const features = [
@@ -50,6 +54,42 @@ const features = [
     async () => (await import('./AffiliateCompare.jsx')).default,
     2,
     'Commissions',
+  ],
+  [
+    'creatives',
+    'Competitor ad research',
+    'Search public ad libraries, compare creative approaches and save references for your next test.',
+    Images,
+    async () => (await import('./CreativeResearch.jsx')).default,
+    3,
+    'Creatives',
+  ],
+  [
+    'policy',
+    'Ad policy review',
+    'Check ad copy, targeting and landing page details for common risks. Review flagged items against the provider’s policies.',
+    ShieldCheck,
+    async () => (await import('./PolicyReview.jsx')).default,
+    3,
+    'Policy',
+  ],
+  [
+    'optimize',
+    'Budget optimizer',
+    'Use past performance and spending limits to compare a proposed allocation with your current plan.',
+    SlidersHorizontal,
+    async () => (await import('./BudgetOptimizer.jsx')).default,
+    3,
+    'Optimize',
+  ],
+  [
+    'accounts',
+    'Ad account reports',
+    'Import campaign results from Google Ads, Meta Ads or TikTok Ads. Review the numbers before sending them to an audit or budget plan.',
+    Cable,
+    async () => (await import('./AdAccounts.jsx')).default,
+    3,
+    'Accounts',
   ],
   [
     'match',
@@ -137,7 +177,8 @@ export const toolPages = {
   '/tools/': {
     title: 'Ad tools',
     load: async () => (await import('./ToolHub.jsx')).default,
-    description: 'Plan a launch or check results. Your campaign data stays in this browser.',
+    description:
+      'Research ads, prepare a launch and improve performance. You choose when to connect an account.',
   },
   ...Object.fromEntries(features.map((t) => [t.href, t])),
 }

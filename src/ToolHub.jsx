@@ -5,7 +5,11 @@ import { Mark } from './ui'
 import { checksFor } from './Checklist.jsx'
 import references from './referenceIndex.json'
 
-const groups = ['Before launch', 'Running campaigns']
+const groups = [
+  [3, 'Research & optimization'],
+  [0, 'Before launch'],
+  [1, 'Running campaigns'],
+]
 function Campaigns({ campaigns, plan }) {
   const [deleting, confirmDelete] = useState(null)
   return (
@@ -57,6 +61,9 @@ function Campaigns({ campaigns, plan }) {
                 <>
                   <a className="outline" href={'/tools/checklist/?draft=' + row.id}>
                     Checklist
+                  </a>
+                  <a className="outline" href={'/tools/policy/?draft=' + row.id}>
+                    Review policy
                   </a>
                   {row.fields.budget ? (
                     <a className="outline" href={'/tools/performance/?draft=' + row.id}>
@@ -110,7 +117,7 @@ export default function ToolHub({ features, ...props }) {
             </a>
           ))}
       </div>
-      {groups.map((label, i) => (
+      {groups.map(([i, label]) => (
         <section key={label} className="wk-group">
           <h2>{label}</h2>
           <div className="wk-grid">

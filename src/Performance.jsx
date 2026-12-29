@@ -1,8 +1,9 @@
-import React, { useRef, useState } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import { Plus, Upload, X } from 'lucide-react'
 import { auditCampaigns, auditExportRows, fields, importCampaigns, maxRows } from './performance.js'
 import { Csv } from './ToolFields'
 import { currencies, decimals } from './metrics'
+import { sendReport, takeReport } from './reportBridge.js'
 import { useQuery } from './useCampaigns'
 import { byId } from './catalog'
 import AuditBenchmark from './AuditBenchmark.jsx'
@@ -87,6 +88,7 @@ function Metric({ title, value }) {
 
 function Results({ audit, sample }) {
   const { total, channels, rows, pace, targets } = audit
+  const [transferError, setTransferError] = useState('')
   const [view, setView] = useState('channel')
   const [limit, setLimit] = useState(20)
   const visible = view === 'channel' ? channels : rows
@@ -105,6 +107,32 @@ function Results({ audit, sample }) {
           Export CSV
         </Csv>
       </div>
+      <button
+        type="button"
+        className="outline"
+        onClick={() => {
+          try {
+            if (view === 'row' && rows.length > 32)
+              throw Error('Switch to channel grouping or import up to 32 rows.')
+            sendReport(
+              'optimize',
+              rows,
+              targets.currency,
+              (sample ? 'Example audit' : 'Performance audit') +
+                (view === 'row' ? ' · By row' : ''),
+              view === 'row',
+            )
+          } catch (error) {
+            setTransferError(error.message)
+          }
+        }}
+      >
+        Optimize this budget
+      </button>
+      <p className="perf-note">
+        Uses the current grouping. Choose “By row” below to allocate by campaign.
+      </p>
+      {transferError && <p role="alert">{transferError}</p>}
       <dl className="perf-kpis">
         <Metric title="Total spend" value={cash(total.spend)} />
         <Metric title="Conversions" value={display(total.conversions)} />
@@ -182,6 +210,7 @@ function Results({ audit, sample }) {
           aria-label="Group results"
           value={view}
           onChange={(event) => {
+            setTransferError('')
             setView(event.target.value)
             setLimit(20)
           }}
@@ -278,12 +307,17 @@ export default function Performance({ campaigns }) {
           The saved budget was not found on this device. Enter your budget manually.
         </p>
       )}
-      <AuditForm key={draft?.id || 'manual'} draft={draft} benchmark={selection(query)} />
+      <AuditForm
+        incoming={query.get('source') === 'report' && !draft}
+        key={draft?.id || 'manual'}
+        draft={draft}
+        benchmark={selection(query)}
+      />
     </>
   )
 }
 
-function AuditForm({ draft, benchmark }) {
+function AuditForm({ draft, benchmark, incoming }) {
   const fieldsFromPlan = draft?.fields
   const [rows, setRows] = useState(() =>
     draft ? [{ campaign: fieldsFromPlan.name, channel: byId.get(draft.channel).name }] : [{}],
@@ -310,6 +344,27 @@ function AuditForm({ draft, benchmark }) {
   const [reading, setReading] = useState(false)
   const file = useRef(null)
   const results = useRef(null)
+  useEffect(() => {
+    if (!incoming) return
+    const report = takeReport()
+    if (!report) {
+      setError('The transfer expired or was already opened. Reopen the report to send it again.')
+      return
+    }
+    try {
+      const imported = importCampaigns(report.csv)
+      const options = { ...initial, currency: report.currency }
+      const result = auditCampaigns(imported.rows, options)
+      setRows(imported.rows)
+      setSettings(options)
+      lock(report.currency)
+      setSample(report.label.startsWith('Example'))
+      setNotes(report.label + ' · ' + imported.notes.join(' '))
+      setAudit(result)
+    } catch (e) {
+      setError(e.message)
+    }
+  }, [incoming])
   const start = page * pageSize
   const lastPage = Math.ceil(rows.length / pageSize) - 1
 
@@ -420,6 +475,9 @@ function AuditForm({ draft, benchmark }) {
             Use one currency and reporting period. Spend is required. Leave unknown metrics blank
             and enter 0 for a measured zero.
           </p>
+          <a className="external" href="/tools/accounts/">
+            Import from an ad account
+          </a>
           <details>
             <summary>CSV format and limits</summary>
             <p>

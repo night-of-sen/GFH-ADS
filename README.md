@@ -1,6 +1,6 @@
 # GlobalFactHub Ads
 
-The English directory and campaign tools are built as static pages for ads.globalfacthub.com. A browser handles filtering, planning, calculations and CSV files. No API keys, account connections or ad spend are required.
+The English directory and campaign tools are built as static pages for ads.globalfacthub.com. The browser handles filtering, planning, calculations and CSV imports without credentials. Optionally run the Node server for on-demand, read-only reporting from authorized ad accounts. No tool can publish ads or update provider budgets.
 
 ## Development
 
@@ -18,6 +18,19 @@ Each tool has a loader in `src/Tools.jsx`. The HTML generator and the browser us
 
 The build checks rendered routes, internal targets, the sitemap, indexing tags and price exports. After a build, run `npx playwright install --only-shell chromium` once and `npm run test:browser` to check all tool routes, country comparisons, deep links and recovery from failed script downloads. Set `CHROMIUM_PATH` to an existing Chromium executable to skip the browser download. The checks run in GitHub Actions on pull requests, pushes to main and scheduled rate refreshes.
 
+## Research, review and optimization
+
+- Use `/tools/creatives/` to open public ad libraries with the supported search fields. Record verified links, observations and optional local thumbnails. Compare two to four references and start a test brief from a creative pattern. The tool does not crawl libraries or estimate competitor performance.
+- Use `/tools/policy/` or **Review policy** on a saved brief for English copy checks, audience and URL warnings and a manual review list. Rules in `src/policyRules.js` and `src/policyReview.js` cover selected risks. Verify the cited guidance, language, market and actual media before launch. Update the editorial rules as policies change.
+- Use `/tools/accounts/` to try a fictional report or import from authorized Google Ads, Meta Ads or TikTok Ads accounts when configured. Search for comparable campaigns. Filters apply to all totals, CSV rows, audits and optimizer transfers. Confirm that Google conversion value measures sales revenue before including it in ROAS.
+- Use `/tools/optimize/` to allocate a budget from an account report, an audit, a CSV or manual inputs. Use one period, currency and outcome definition. Group by channel or use one complete row per campaign. The model ranks the estimated marginal return in three spending bands, with adjustable discounts for sparse data and incremental spend. It respects locks, minimums, caps, change limits, new-channel limits and an optional marginal ROAS floor. Review unallocated funds, missing evidence and the cautious scenario before acting.
+
+### Optional account service
+
+Follow [the operator guide](docs/ad-accounts.md) for credentials, scopes, Hostinger Node hosting, HTTPS callbacks and provider tests. After building, run `npm start` for a single-process server on `127.0.0.1:3000`. Without provider credentials, the tools remain available in local analysis mode. The browser test suite intercepts provider consent pages and tests the complete flow using synthetic responses. Verify production apps and consent separately.
+
+Run `npm run package:node` with the `zip` command installed to generate a standalone `GFH-Ads-Node.zip`. Unpack it into a private Node application directory. Use `server/index.mjs` as the entry point. It serves the built site and account API without npm dependencies. For static hosting, publish only the contents of `dist/`.
+
 ## Campaign workflow
 
 1. Use `/tools/match/` to compare up to three profiles for one target country and objective. Product and audience preferences rank matching profiles using editorial rules in `src/match.js`. The tool shows which criteria apply. Market examples do not establish account eligibility. An optional total test budget funds one pick by default. Enter a minimum per test to divide the budget across up to three matching channels. Flat-fee, sponsorship or custom-only profiles need quotes and receive no daily allocation. Daily amounts round down to the currency's minor unit. The unallocated remainder stays visible. No bids or charges are submitted.
@@ -30,7 +43,7 @@ The build checks rendered routes, internal targets, the sitemap, indexing tags a
 
 ## Data and maintenance
 
-The campaign and order CSV tools process data in memory. Do not include customer details or credentials. Saved briefs use `gfh-campaigns-v1` and bookmarks use `gfh-bookmarks`. Local storage is specific to the browser and origin. Clearing site data removes these records. Imported reports are not saved.
+The campaign and order CSV tools process data in browser memory. Saved creative references use `gfh-creative-library-v1`. Their CSV backups exclude thumbnails. Do not include customer details or credentials. Saved briefs use `gfh-campaigns-v1` and bookmarks use `gfh-bookmarks`. Local storage is specific to the browser and origin. Clearing site data removes these records. Transferring a report temporarily uses `gfh-report-in-transit` in this tab’s session storage. The destination removes it on read and rejects transfers older than two minutes. Interrupted transfers can remain until cleared. See `/guides/account-data/` for deletion instructions.
 
 If a different tab has already saved edits to a brief, review the latest version or save your changes as a new brief. The check detects stale drafts but browser storage cannot guarantee atomic simultaneous writes. Review the selected click metric when importing platform exports. Where Meta provides both link clicks and all clicks, the audit uses link clicks.
 

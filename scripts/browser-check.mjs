@@ -124,6 +124,69 @@ try {
       assert.equal(await page.locator('dialog [name=budget]').inputValue(), '7.14')
       assert.equal(await page.locator('dialog [name=days]').inputValue(), '7')
     }
+    const click = (name) => page.getByRole('button', { name, exact: true }).click()
+    const smallScreen = async () => {
+      await page.setViewportSize({ width: 320, height: 780 })
+      assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth), path)
+    }
+    if (path === '/tools/creatives/') {
+      await click('Add reference')
+      await page.locator('dialog [name=brand]').fill('Sample brand')
+      await page.locator('dialog [name=source]').fill('https://example.org/ad-a')
+      await click('Save reference')
+      await page.reload(settle)
+      assert.match(await page.locator('.cr-card').innerText(), /Sample brand/)
+      await click('Try examples')
+      const cards = page.locator('.cr-card')
+      assert.equal(await cards.count(), 3)
+      for (const index of [0, 1]) await cards.nth(index).getByRole('checkbox').check()
+      assert.match(await page.locator('.cr-patterns h2').innerText(), /2 selected/)
+      await smallScreen()
+      await page.getByRole('button', { name: /Plan test on/ }).click()
+      await page.locator('dialog [name=budget]').waitFor()
+    }
+    if (path === '/tools/policy/') {
+      await click('Load example')
+      await click('Review ad')
+      assert.ok((await page.locator('.policy-finding').count()) > 0)
+      await smallScreen()
+      await page.getByRole('textbox', { name: 'Ad copy' }).fill('New campaign text')
+      assert.equal(await page.locator('.policy-finding').count(), 0)
+    }
+    if (path === '/tools/optimize/') {
+      await click('Load example')
+      await click('Optimize budget')
+      await page.getByRole('heading', { name: 'Budget recommendation' }).waitFor()
+      await smallScreen()
+      const download = page.waitForEvent('download')
+      await click('Download recommendations CSV')
+      assert.ok((await readFile(await (await download).path(), 'utf8')).length > 100)
+    }
+    if (path === '/tools/accounts/') {
+      await click('Try example report')
+      assert.equal(await page.locator('.account-results tbody tr').count(), 4)
+      await page.getByLabel('Find campaigns').fill('Search')
+      assert.equal(await page.locator('.account-results tbody tr').count(), 2)
+      assert.match(await page.locator('.account-stats').innerText(), /\$2,800\.00/)
+      await page.getByLabel('Find campaigns').fill('Missing campaign')
+      assert.equal(await page.locator('.account-stats').count(), 0)
+      await click('Reset filters')
+      assert.ok(!requests.some((url) => url.includes('/api/ads/')))
+      await smallScreen()
+      await select('Optimize by', 'campaign')
+      await click('Optimize budget')
+      assert.match(await page.locator('.opt-imported').innerText(), /By campaign.*4 channel/)
+      await click('Optimize budget')
+      await page.getByRole('heading', { name: 'Budget recommendation' }).waitFor()
+      await page.goto(path, settle)
+      await click('Try example report')
+      await click('Audit performance')
+      await page.getByRole('region', { name: 'Audit results' }).waitFor()
+      await click('Optimize this budget')
+      assert.match(await page.locator('.opt-imported').innerText(), /3 channel/)
+      assert.equal(await page.evaluate(() => sessionStorage.getItem('gfh-report-in-transit')), null)
+      assert.equal(new URL(page.url()).search, '?source=report')
+    }
     if (path === '/tools/rates/') {
       await page.setViewportSize({ width: 360, height: 800 })
       const card = page.locator('.rate-detail')
@@ -171,7 +234,7 @@ try {
   console.log(
     'Passed ' +
       tools.length +
-      ' tool routes, lazy loading, annual trends, price history, affiliate comparisons, budget allocation, deep links and network recovery.',
+      ' tool routes, ad research, policy review, report transfers, budget optimization, lazy loading, annual trends, price history, affiliate comparisons, budget allocation, deep links and network recovery.',
   )
 } finally {
   await browser?.close()

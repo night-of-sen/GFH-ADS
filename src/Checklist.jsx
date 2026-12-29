@@ -199,6 +199,12 @@ function CheckForm({ draft, channel, campaigns, plan }) {
               Account guide
             </a>
             <External href={item.policy || item.url}>Provider guidance</External>
+            <a
+              className="external"
+              href={'/tools/policy/?' + (draft ? 'draft=' + draft.id : 'channel=' + item.id)}
+            >
+              Review ad policy
+            </a>
           </div>
         </section>
         {campaigns.list.length > 0 && (

@@ -48,6 +48,16 @@ assert.ok(
   'The directory should not eagerly fetch price data',
 )
 const bytes = entry.reduce((sum, path) => sum + statSync('dist' + path).size, 0)
+assert.ok(
+  !entry.some((path) =>
+    /\/(?:CreativeResearch|BudgetOptimizer|PolicyReview|AdAccounts)-/.test(path),
+  ),
+  'Campaign tools should load on demand',
+)
+assert.ok(
+  !read('/tools/accounts/index.html').includes('name="gfh-accounts"'),
+  'The static site must work without a reporting service',
+)
 
 const { data, errors } = Papa.parse(read('/tools/rates/rates.csv'), { header: true })
 assert.deepEqual(errors, [])

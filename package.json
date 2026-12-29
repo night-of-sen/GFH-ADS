@@ -10,7 +10,9 @@
     "preview": "vite preview",
     "test": "node --test",
     "rates:refresh": "node --use-env-proxy scripts/refresh-rates.mjs",
-    "test:browser": "node scripts/browser-check.mjs"
+    "test:browser": "node scripts/browser-check.mjs && node scripts/account-browser.mjs",
+    "start": "node server/index.mjs",
+    "package:node": "npm run build && node scripts/pack-server.mjs"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.2.5",

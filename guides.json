@@ -232,5 +232,132 @@
         "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/"
       }
     ]
+  },
+  {
+    "id": "creative-testing",
+    "title": "Turn competitor research into a creative test",
+    "summary": "Collect comparable public ads, identify a pattern and test an original idea against your current creative.",
+    "sections": [
+      {
+        "heading": "Start with a specific question",
+        "body": "Consider a meal kit company trying to increase first orders in Canada. The team wants to know whether a short demonstration of preparation time works better than a finished meal photograph. Set the market, placement, audience and offer before collecting examples."
+      },
+      {
+        "heading": "Verify the advertiser",
+        "body": "Check the business name, page identity and destination domain in the official library. A reseller may advertise the same product with a different price. Record the public ad link, market, date observed and any reported run dates separately. The date you first found an ad may be well after launch."
+      },
+      {
+        "heading": "Compare like placements",
+        "body": "Collect the hook, visual format, offer, proof and call to action for each ad. Compare two to four examples from similar placements. Group minor edits from the same campaign so a single advertiser with many versions does not dominate the tally. A repeated format suggests a testable idea. Library visibility alone cannot establish spend, sales, margin or performance."
+      },
+      {
+        "heading": "Create an original variation",
+        "body": "Use your own footage, licensed audio and verified claims. For the meal kit, film a complete preparation with an accurate timer. Keep the price, landing page and offer fixed. Record whether the timer includes preheating and cleanup. Check that any timing claim is representative."
+      },
+      {
+        "heading": "Choose a decision rule",
+        "body": "Randomize eligible viewers between the two versions where the platform supports it. Use a single primary outcome such as first paid orders per assigned visitor. Define the sample size and conversion window in advance. Check for refunds, delivery gaps and repeated exposure before interpreting the result."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meta Ad Library",
+        "url": "https://www.facebook.com/ads/library/"
+      },
+      {
+        "title": "Google Ads Transparency Center",
+        "url": "https://adstransparency.google.com/"
+      },
+      {
+        "title": "TikTok Commercial Content Library",
+        "url": "https://library.tiktok.com/ads"
+      },
+      {
+        "title": "LinkedIn Ad Library",
+        "url": "https://www.linkedin.com/ad-library/"
+      }
+    ]
+  },
+  {
+    "id": "budget-allocation",
+    "title": "Decide how much budget to move",
+    "summary": "Use a worked example to compare allocations, protect essential campaigns and judge the assumptions behind a forecast.",
+    "sections": [
+      {
+        "heading": "Prepare a comparable period",
+        "body": "Use the same dates, currency and business outcome. Remove duplicate campaigns and check reporting lag. A purchase on one platform and a signup on another need separate conversion models. Use the order ledger to check whether multiple networks are claiming the same purchase."
+      },
+      {
+        "heading": "Set operational limits",
+        "body": "For this illustrative calculation, campaigns A and B each spent $1,000. They produced 50 and 20 purchases respectively. Set a $2,000 budget, a 20% maximum shift and no other constraints. Each campaign can receive between $800 and $1,200. Lock any committed placement before assigning the rest."
+      },
+      {
+        "heading": "Estimate the next dollar",
+        "body": "Keep the default 30% reduction for incremental spend beyond the observed amount. Campaign A averaged 0.05 purchases per dollar. Its next $200 would yield 0.035 per dollar, or 7 additional purchases. Removing $200 from B would reduce expected purchases by 4. Each campaign has at least 20 purchases, so the conversion model gives both full weight."
+      },
+      {
+        "heading": "Read the recommendation",
+        "body": "Under these assumptions, allocating $1,200 to A and $800 to B produces a modeled 73 purchases, up from 70. The recommendation is sensitive to the reduction you enter. If A loses 70% of its efficiency above $1,000, that additional dollar produces 0.015 purchases. Keeping it in B at 0.02 becomes preferable."
+      },
+      {
+        "heading": "Check what the model cannot see",
+        "body": "A new placement needs a test cap and a credible assumption. A channel with missing evidence can remain locked without contributing to the modeled result. A marginal return floor applies to additional spend and can leave cash unallocated. Review the modeled share, check contribution margins and confirm tracking before deciding on a change in the provider portal."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Ads · Average cost per action",
+        "url": "https://support.google.com/google-ads/answer/6310?hl=en"
+      },
+      {
+        "title": "Google Analytics · Attribution models",
+        "url": "https://support.google.com/analytics/answer/10596866?hl=en"
+      }
+    ]
+  },
+  {
+    "id": "account-data",
+    "title": "Manage ad account access and remove your data",
+    "summary": "Learn what the reporting service reads, where your work is kept and how to disconnect or delete local copies.",
+    "sections": [
+      {
+        "heading": "Choose how to work",
+        "body": "You can use example reports and local CSV files without connecting any account. Do not enter passwords, developer tokens or personal customer data into a form. Opening an external research link sends the selected search fields to that library. Review its terms before saving public links or authorized thumbnails."
+      },
+      {
+        "heading": "Understand account permissions",
+        "body": "When enabled, sign-in takes place with Google, Meta or TikTok. Google grants a broad Ads permission that can allow writes. Use a user with read-only access where possible. Meta uses ads_read. Check the advertiser list and granted app permissions on TikTok. The service uses these connections only to list accounts and read campaign reports you request. It cannot launch ads or submit budget changes."
+      },
+      {
+        "heading": "Know where reports go",
+        "body": "The service stores a connection token and authorized account details in server memory for up to 45 minutes. An HTTP-only session cookie identifies your browser. It retrieves campaign names, identifiers, spend, clicks, impressions, available conversion metrics, currency and time zone for analysis. The service has no report database or background synchronization."
+      },
+      {
+        "heading": "Remove results and end access",
+        "body": "Open Ad account reports, choose Clear results, then select each connected platform and choose Disconnect. This removes the local connection and drops its server token. Revoke the app separately in Google Account connections, Meta Business Integrations or your TikTok for Business app authorizations. Review other signed-in browsers and devices separately. A provider may retain its own records."
+      },
+      {
+        "heading": "Clear your device",
+        "body": "Transfers to the performance audit or optimizer use temporary storage in the current tab. The receiving tool deletes the transfer when it reads it and rejects transfers older than two minutes. If a transfer was interrupted, close the tab and clear site data. Delete any downloaded reports and backups separately."
+      },
+      {
+        "heading": "Remove saved work",
+        "body": "Saved channels, campaign briefs and creative references including thumbnails stay in this browser. Delete individual entries in their tools or clear the site’s browser storage to remove all saved work. Clearing site data also removes the session cookie, so disconnect first."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Account connections",
+        "url": "https://myaccount.google.com/connections"
+      },
+      {
+        "title": "Meta Business Integrations",
+        "url": "https://www.facebook.com/settings?tab=business_tools"
+      },
+      {
+        "title": "TikTok API for Business",
+        "url": "https://business-api.tiktok.com/portal/"
+      }
+    ]
   }
 ]

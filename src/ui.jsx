@@ -87,7 +87,8 @@ export function Footer() {
         </div>
         <p>
           Markets are examples of audience reach. Account eligibility, prices and policies vary by
-          location and product. Confirm current terms with each provider before committing funds.
+          location and product. Confirm current terms with each provider before committing funds.{' '}
+          <a href="/guides/account-data/">Account data and deletion</a>
         </p>
       </div>
     </footer>
@@ -161,7 +162,11 @@ export function Filter({ title, icon: Icon, value, options, onChange, countries 
     close()
   }
   const show = (value) => (value && countries ? country(value) : value || title)
-  const compact = { 'All countries': 'Country', 'All categories': 'Category', 'Pricing model': 'Pricing' }
+  const compact = {
+    'All countries': 'Country',
+    'All categories': 'Category',
+    'Pricing model': 'Pricing',
+  }
   const results = countries
     ? countryOptions(options, term)
     : options.filter((option) => normalize(option).includes(normalize(term)))

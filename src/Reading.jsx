@@ -10,6 +10,9 @@ import {
   Handshake,
   Plus,
   Rocket,
+  Images,
+  SlidersHorizontal,
+  ShieldCheck,
 } from 'lucide-react'
 import { Mark, Flag, Save, External, channelHref } from './ui'
 import Globe from './Globe'
@@ -25,6 +28,33 @@ const guideIcons = {
   'affiliate-publishing': Handshake,
   pricing: CircleDollarSign,
   measurement: ChartNoAxesCombined,
+  'creative-testing': Images,
+  'budget-allocation': SlidersHorizontal,
+  'account-data': ShieldCheck,
+}
+const relatedTools = {
+  'creative-testing': [
+    ['creatives', 'Compare competitor ads'],
+    ['policy', 'Review your ad'],
+    ['experiment', 'Check A/B results'],
+  ],
+  'policy-review': [
+    ['policy', 'Screen an ad for risks'],
+    ['checklist', 'Open the launch checklist'],
+  ],
+  'budget-allocation': [
+    ['accounts', 'Import campaign results'],
+    ['performance', 'Audit performance'],
+    ['optimize', 'Optimize an allocation'],
+  ],
+  'account-data': [
+    ['accounts', 'Manage account connections'],
+    ['creatives', 'Manage creative references'],
+  ],
+  measurement: [
+    ['reconcile', 'Check for duplicate orders'],
+    ['experiment', 'Analyze a controlled test'],
+  ],
 }
 export const collections = {
   guides: {
@@ -150,6 +180,12 @@ export function Article({ section, entry }) {
         ))}
       </section>
       <section>
+        {section === 'guides' &&
+          relatedTools[entry.id]?.map(([tool, label]) => (
+            <a className="row-link" href={'/tools/' + tool + '/'} key={tool}>
+              {label} <ArrowRight size={17} />
+            </a>
+          ))}
         <a className="outline" href="/tools/">
           Explore ad tools <ArrowRight size={17} />
         </a>
@@ -258,6 +294,19 @@ export function Profile({ item, toggle, saved, plan }) {
             <div className="panel">
               <h3>Campaign tools</h3>
               <CostLinks channels={[item.id]} />
+              {!affiliate && (
+                <a className="row-link" href={'/tools/creatives/?channel=' + item.id}>
+                  Research competitor ads <ArrowRight size={17} />
+                </a>
+              )}
+              <a className="row-link" href={'/tools/policy/?channel=' + item.id}>
+                Review ad policy <ArrowRight size={17} />
+              </a>
+              {['google', 'meta', 'tiktok'].includes(item.id) && (
+                <a className="row-link" href={'/tools/accounts/?channel=' + item.id}>
+                  Import campaign results <ArrowRight size={17} />
+                </a>
+              )}
               {rate && (
                 <a className="row-link" href={rate}>
                   {affiliate ? 'Review commission rates' : 'Find rates by market'}{' '}

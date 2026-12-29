@@ -138,12 +138,21 @@ export function importCampaigns(text) {
   return { rows, currency, notes }
 }
 
+// API conversions can be fractional enough to use exponent notation in JSON.
+// Keep decimal CSVs round-trippable without accepting arbitrary numeric syntax from a file.
+const decimal = new Intl.NumberFormat('en-US', { useGrouping: false, maximumSignificantDigits: 21 })
+export function reportValue(value) {
+  return typeof value === 'number' && value !== 0 && Math.abs(value) < 1e-6
+    ? decimal.format(value)
+    : value
+}
+
 function readNumber(
   raw,
   label,
   { required = false, integer = false, positive = false, signed = false, currency } = {},
 ) {
-  let value = String(raw ?? '').trim()
+  let value = String(reportValue(raw) ?? '').trim()
   if (!value && !required) return null
   const symbol = value[0]
   if (symbols[symbol]) {
