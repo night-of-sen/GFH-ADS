@@ -61,11 +61,14 @@ test('country, industry, format, channel and unit are intersected without invent
   assert.equal(find({ ...usa, format: 'Gaming · iOS' }).length, 1)
   assert.equal(find({ ...usa, category: 'Native' }).length, 0)
   const usApple = find({ market: 'US', channel: 'Apple Ads' })
-  assert.equal(usApple.length, 2)
-  assert.ok(usApple.every((r) => r.industry === 'All industries'))
-  assert.equal(find({ market: 'US', channel: 'Apple Ads', industry: 'Education' }).length, 0)
+  const adapty = usApple.filter(r => r.feed === 'adapty')
+  assert.equal(adapty.length, 2)
+  assert.ok(adapty.every((r) => r.industry === 'All industries'))
+  const education = find({ market: 'US', channel: 'Apple Ads', industry: 'Education' })
+  assert.ok(education.every(r => r.feed === 'apptweak-apple'))
+  assert.deepEqual(education.map(r => r.metric).sort(), ['CPI','CPT'])
   assert.ok(find({ market: 'Global', channel: 'Apple Ads', industry: 'Education' }).length)
-  assert.ok(find({ channel: 'Apple Ads', metric: 'CPI' }).length === 0)
+  assert.ok(find({ channel: 'Apple Ads', metric: 'CPI' }).every(r => r.feed === 'apptweak-apple'))
   assert.ok(find({ market: 'US' }).every((r) => r.market === 'US'))
   assert.ok(find({ region: 'Europe' }).some((r) => r.market === 'DE'))
   assert.ok(find({ region: 'Europe' }).every((r) => r.market !== 'Global'))
@@ -120,7 +123,7 @@ test('the export keeps the unit, bounds, reporting period, terms, and credit', (
   assert.equal(parsed.data.length, rates.length)
   assert.equal(parsed.data.find((r) => r.channel === 'CapCut').unit, 'percent')
   assert.ok(
-    parsed.data.find((r) => r.channel === 'Apple Ads').license_notice.includes('MIT License'),
+    parsed.data.find((r) => r.channel === 'Apple Ads' && r.feed === 'adapty').license_notice.includes('MIT License'),
   )
   assert.ok(parsed.data.every((r) => r.source && r.period && r.unit && r.statistic))
 })

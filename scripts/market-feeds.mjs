@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 
 const lebesgue = 'https://lebesgue.io/facebook-ads/facebook-cpm-by-country'
+export const articleJson = 'https://lebesgue.io/wp-json/wp/v2/posts/305'
 const adflex = 'https://adflex.network/pricing'
 const remoby = 'https://remoby.com/traffic-chart/'
 const ids = ['meta-lebesgue-2026', 'meta-lebesgue-2026-mena', 'meta-lebesgue-2026-co']
@@ -25,7 +26,14 @@ function tableRows(block, pattern, minimum, count, transform) {
   return rows
 }
 
-export function parseLebesgue(html, previous) {
+export function parseLebesgue(html, previous, json = false) {
+  if (json) {
+    const post = JSON.parse(html)
+    assert.ok(post.id === 305 && post.link === lebesgue && post.status === 'publish' &&
+      post.type === 'post' && post.content?.protected === false, 'Unexpected publisher article')
+    assert.match(post.content.rendered, /Facebook Ads CPM by Country \(2026 Update\)/)
+    html = '<title>' + post.yoast_head_json.title + '</title>' + post.content.rendered
+  }
   const body = html.replace(/\s+/g, ' ')
   assert.match(body, /<title>Facebook Ads CPM by Country: 2026 Ecommerce Benchmarks<\/title>/i)
   const table = body.match(/<th>Country<\/th>\s*<th>Facebook Ads CPM<\/th>\s*<th>Relative Cost<\/th>.*?<\/table>/)?.[0]
@@ -45,6 +53,10 @@ export function parseLebesgue(html, previous) {
     notes: 'Lebesgue ecommerce benchmark table. Collection dates, weighting and country sample sizes were not disclosed. Extracted from the country table, excluding article previews and rankings.',
     rows: rows.filter(r => (buckets.get(r.market) || ids[0]) === id),
   }))
+}
+
+export function marketCode(name) {
+  return codes.get(name === 'Hong Kong SAR China' ? 'Hong Kong' : name)
 }
 
 export function parseRemoby(html, day) {

@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { rateKey } from '../src/rateKey.js'
+import { mirrors } from './lebesgue-references.mjs'
 
 const dimensions = ['id', 'market', 'industry', 'channel', 'metric', 'format', 'currency']
 const sourceFields = ['publisher', 'url', 'credit', 'creditUrl', 'license', 'licenseText', 'verification', 'reviewRequired', 'category']
@@ -46,12 +47,17 @@ function verifyCheck(check) {
     assert.ok(check.parent === '' || revisionPattern(check).test(check.parent), 'Invalid parent digest')
   }
   if (check.lastFailure) assert.ok(isoDate(check.lastFailure) && check.lastFailure >= check.checked)
+  if (check.via) verifySource(check.via)
   if (check.references) {
-    const {matched, conflicts} = check.references
-    assert.ok(check.lastFailure && isRecord(matched) && Array.isArray(conflicts))
+    const {matched, conflicts, checked, tables = []} = check.references
+    assert.ok(isoDate(checked || check.lastFailure) && isRecord(matched) && Array.isArray(conflicts))
+    for (const table of tables) {
+      verifySource(table.url)
+      assert.ok(Number.isInteger(table.matches) && table.matches >= 0 && table.matches <= check.rows)
+    }
     for (const [code, link] of Object.entries(matched)) {
       assert.match(code, /^[A-Z]{2}$/)
-      assert.match(link, /^https:\/\/github\.com\/[^/]+\/[^/]+\/blob\/[a-f0-9]{40}\//)
+      if (!mirrors.includes(link)) assert.match(link, /^https:\/\/github\.com\/[^/]+\/[^/]+\/blob\/[a-f0-9]{40}\//)
       assert.ok(!conflicts.includes(code))
     }
   }

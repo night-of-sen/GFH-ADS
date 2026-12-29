@@ -1,7 +1,7 @@
 import { normalize } from './catalog.js'
 import { currencies, decimals } from './metrics.js'
 import { rates, rateRows, rateQualifier, rateLabel } from './rates.js'
-import { trackingTerm } from './rateDisplay.js'
+import { monthlyRate, trackingTerm } from './rateDisplay.js'
 export { trackingTerm }
 
 export const offers = rates
@@ -62,8 +62,8 @@ export function exampleScenario(row) {
     sale: '100',
     clicks: '1000',
     currency:
-      row.id === 'openaffiliate-vpsbg'
-        ? 'EUR'
+      row.monthlyTiers
+        ? row.monthlyTiers.currency
         : { JP: 'JPY', BR: 'BRL' }[row.market] || row.currency || 'USD',
   }
 }
@@ -73,8 +73,6 @@ export function exampleScenario(row) {
 const capPhrases = {
   'openaffiliate-agencyanalytics': 'per customer at every tier',
   'openaffiliate-daydrill': 'per business',
-  'openaffiliate-invoice-data-extraction': 'on any one purchase',
-  'openaffiliate-scrapingbee': 'per customer per month',
   'openaffiliate-webstarts': 'per referral',
   'adtoolbench-synthesia': 'per customer',
 }
@@ -127,19 +125,19 @@ export function earnings(row, scenario) {
   if (row.id === 'openaffiliate-google-workspace' && events > 200)
     return { error: 'Limit the example to 200 users per year and 100 per account.' }
 
-  const cap = dollarCap(row)
+  const cap = row.commissionCap?.amount ?? dollarCap(row)
   if (cap != null && currency !== 'USD')
     return { error: 'This offer has a dollar cap. Enter eligible sales in USD.' }
 
   let prices = [row.value, row.high].filter((v) => v != null)
   let basis = rateLabel(row)
   const notes = []
-  if (row.id === 'openaffiliate-vpsbg') {
-    if (currency !== 'EUR')
+  if (row.monthlyTiers) {
+    if (currency !== row.monthlyTiers.currency)
       return { error: 'The monthly revenue tiers use EUR. Enter sales in EUR.' }
     // This offer applies one tier to combined monthly sales, not marginal bands.
     const cents = Math.round(sale * 100) * events
-    const tierRate = cents > 200000 ? 20 : cents > 50000 ? 15 : cents > 10000 ? 10 : 5
+    const tierRate = monthlyRate(row.monthlyTiers, cents / 100)
     prices = [tierRate]
     basis = tierRate + '% of monthly sales'
     notes.push('Enter all qualifying sales for one month. Earnings are account credit.')
@@ -148,6 +146,8 @@ export function earnings(row, scenario) {
       'The two figures use the published endpoints. Check the exact tier or plan you qualify for.',
     )
   }
+  if (row.ceilingConflict)
+    notes.push('The calculation uses the brand ceiling per customer. The network quotes a separate qualified-lead payout. Do not add them together.')
   if (cap != null)
     notes.push(
       'This scenario treats the $' +

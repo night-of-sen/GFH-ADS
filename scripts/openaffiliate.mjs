@@ -82,11 +82,74 @@ const protectedScopes = new Set([
   'vpsbg', 'lorikeet-security', 'infomaniak',
 ])
 
+// Prices in these records also define how an earnings example is calculated.
+// Each repeated name must agree. The digest guards all surrounding wording,
+// including the relationship between each cap, its unit and the earning event.
+const formulas = {
+  'housecall-pro': ['brand', 'brand brand network', 'brand brand', 'brand'],
+  'invoice-data-extraction': ['rate', '- cap - basis', 'rate', 'rate'],
+  scrapingbee: ['rate', 'rate cap basis', 'rate', 'rate'],
+  vpsbg: ['first last', 'edge first edge second middle third upper last', 'first last', 'last'],
+}
+
+const money = n => Number.isFinite(n) && n >= 0.01 && Math.round(n * 100) / 100 === n
+const percent = n => money(n) && n <= 100
+
+function calculateTerms(x, amounts, rows) {
+  const values = Object.fromEntries(amounts)
+  const { slug, commission, payout } = x
+  if (slug === 'housecall-pro') {
+    const { brand, network } = values
+    if (!money(brand) || !money(network) || brand === network || commission.currency !== 'USD' ||
+        payout?.currency !== 'USD' || x.network !== 'partnerstack' || rows.length !== 2) return
+    // The registry quotes both ceilings. Keep the existing customer observation
+    // separate from the network's qualified-lead offer, even if the latter rises.
+    const detail = 'Housecall Pro advertises up to USD ' + brand +
+      ' per customer, depending on industry and enrollment. PartnerStack advertises up to USD ' +
+      network + ' per qualified lead. These are separate offers.'
+    return {
+      notes: 'The registry reports different brand and network ceilings. The estimate uses only the brand ceiling. Confirm eligibility before relying on either amount.',
+      ceilingConflict: {
+        brand: { currency: 'USD', amount: brand, unit: 'customer', url: x.signup_url },
+        network: { currency: 'USD', amount: network, unit: 'qualified lead', url: 'https://market.partnerstack.com/program/housecallpro' },
+      },
+      rows: rows.map(row => ({ ...row, detail })),
+    }
+  }
+  if (rows.length !== 1) return
+  const row = { ...rows[0], detail: commission.conditions }
+  if (slug === 'vpsbg') {
+    const { edge, middle, upper, first, second, third, last } = values
+    if (commission.currency !== 'EUR' || payout?.currency !== 'EUR' ||
+        ![edge, middle, upper].every(money) || !(edge < middle && middle < upper) ||
+        ![first, second, third, last].every(percent) || !(first < second && second < third && third < last)) return
+    // Thresholds are exclusive. Apply the selected rate to the entire month.
+    row.monthlyTiers = {
+      currency: 'EUR',
+      tiers: [
+        { over: 0, rate: first }, { over: edge, rate: second },
+        { over: middle, rate: third }, { over: upper, rate: last },
+      ],
+    }
+  } else {
+    const { rate, cap, basis } = values
+    const invoice = slug === 'invoice-data-extraction'
+    if ((!invoice && slug !== 'scrapingbee') || (commission.currency ?? payout?.currency) !== 'USD' ||
+        payout?.currency !== 'USD' || !percent(rate) || !money(cap) || !money(basis)) return
+    // Use cents and basis points. Do not infer the cap from the percentage:
+    // both the explicitly published cap and its calculation must agree.
+    if (Math.round(basis * 100) * Math.round(rate * 100) !== Math.round(cap * 100) * 10000) return
+    row.commissionCap = { currency: 'USD', amount: cap, basis, unit: invoice ? 'purchase' : 'customer-month' }
+  }
+  return { rows: [row] }
+}
+
 // Each name binds a number in the headline, terms and output rows. A dash
 // leaves a number fixed (e.g. "90 days"). A digest binds the complete text
 // around these slots, including countries, currency, conditions and row order.
 // A new tier or a changed qualifier therefore requires a fresh review.
 const plans = {
+  ...formulas,
   'agencyanalytics': ['partner elite', '- partner - elite', 'partner elite', 'elite', '- partner - elite'],
   'bolt-for-business': ['reward', 'reward', 'reward'],
   capcut: ['max', '', 'max max max max', 'max'],
@@ -160,6 +223,11 @@ export function extractPlan(x, previous) {
   const { table: prior, verification, reviewRequired, checked, feed, period, category, rows, ...group } = previous
   const { description, short_description, agents, last_verified_at, updated_at, ...record } = x
   record.commission = { ...c, rate, conditions, value: structured || c.value }
+  const formula = Object.hasOwn(formulas, x.slug)
+  if (x.slug === 'housecall-pro') {
+    delete group.notes
+    delete group.ceilingConflict
+  }
   const fields = details.split(' ')
   let index = 0
   const next = []
@@ -169,6 +237,14 @@ export function extractPlan(x, previous) {
     const high = row.high === undefined ? undefined : prices.shift()
     if (!value || (row.high !== undefined && !(high > value)) ||
         (row.metric === 'Commission' && (high ?? value) > 100)) return
+    if (formula) {
+      // Formula outputs are always regenerated from the source, never copied
+      // from a prior calculation or used to approve the source template.
+      const { detail, commissionCap, monthlyTiers, ...scope } = row
+      identity.push({ ...scope, value: null, ...(high && { high: null }) })
+      next.push({ ...scope, value, ...(high && { high }) })
+      continue
+    }
     const detail = row.detail.replace(/\d+(?:,\d{3})*(?:\.\d+)?/g, (token) => {
       const name = fields[index++]
       return name && name !== '-' ? String(amounts.get(name)) : token
@@ -178,7 +254,8 @@ export function extractPlan(x, previous) {
   }
   if (prices.length || conflict) return
   const signature = createHash('sha256').update(JSON.stringify([record, group, identity])).digest('hex')
-  return { signature, rows: next }
+  const result = formula ? calculateTerms(x, amounts, next) : { rows: next }
+  if (result) return { signature, ...result }
 }
 
 function groupFor(x, raw, slug, previous, table, day) {
@@ -187,13 +264,17 @@ function groupFor(x, raw, slug, previous, table, day) {
   const c = x.commission
   const rate = parseCommission(c)
   const old = previous?.rows[0]
+  if (Object.hasOwn(formulas, slug) && !previous) return
   const single = !previous || (previous.rows.length === 1 && old.market === 'Unspecified' &&
     old.metric === rate?.metric && (old.currency ?? previous.currency) === rate?.currency)
   if (Object.hasOwn(plans, slug) && previous) {
     const { verification, reviewRequired, ...prior } = previous
     const result = extractPlan(x, prior)
-    if (result && result.signature === baseline.templates?.[slug])
-      return { ...prior, period: 'Checked ' + x.last_verified_at, table, rows: result.rows }
+    if (result && result.signature === baseline.templates?.[slug]) {
+      const { signature, ...updates } = result
+      return { ...prior, period: 'Checked ' + x.last_verified_at, table, ...updates }
+    }
+    if (Object.hasOwn(formulas, slug)) return
     if (!reviewed(raw, previous, slug)) return
   }
   if (reviewed(raw, previous, slug)) {
@@ -286,7 +367,10 @@ export function parseOpenAffiliate(zip, sha, day, previous = [], other = adTools
   assert.ok(pending.length <= Math.max(3, old.size * 0.1), 'Too many changed or missing OpenAffiliate programs')
   for (const [slug, group] of pending) {
     console.warn('Review OpenAffiliate terms for ' + slug)
-    groups.push({ ...group, verification: 'evidence', reviewRequired: 'Program changed or unavailable. Prior evidence retained.' })
+    const reviewRequired = Object.hasOwn(formulas, slug)
+      ? 'Conflicting or unavailable commission terms. Prior rates and calculation rules retained.'
+      : 'Program changed or unavailable. Prior evidence retained.'
+    groups.push({ ...group, verification: 'evidence', reviewRequired })
   }
   assert.ok(visited.size, 'No verified OpenAffiliate programs')
   return groups

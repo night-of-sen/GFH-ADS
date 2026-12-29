@@ -7,6 +7,11 @@ The [rates explorer](https://ads.globalfacthub.com/tools/rates/) separates the o
 | Source | Published scope | Limits |
 | --- | --- | --- |
 | [Lebesgue](https://lebesgue.io/facebook-ads/facebook-cpm-by-country) | Facebook ecommerce CPM by country | 2026 table only. Page metadata and summary rankings are excluded. |
+| [ADSUX](https://www.adsux.com/traffic-inventory) | Average winning CPC by location over the network's stated 30-day period | Excludes anonymous proxies, missing bids and zero clicks. Listed inventory clicks can differ from the denominator for CPC. See the [USD convention](https://www.adsux.com/ecommerce-ads). |
+| [AppTweak](https://www.apptweak.com/en/aso-blog/apple-ads-benchmarks), [AgencyAnalytics](https://agencyanalytics.com/blog/google-ads-cost) and [Gupta Media](https://www.guptamedia.com/insights/social-media-ads-cost) | Apple Ads, Google Ads and social campaign benchmarks | See [the report-specific inclusion criteria](buyer-sources.md). Country, category and monthly breakdowns are separate. |
+| [PPCmate](https://ppcmate.com/pop-push-cpm-benchmarks-by-country/) | Pop and push campaign costs | Includes country and device summaries in separate groups. |
+| [Kiin Labs](https://kiin.co/linkedin-ads-benchmarks) and [LinkedIn lead report](https://kiin.co/research/linkedin-cost-per-lead-by-industry) | LinkedIn cost by audience, region and format | Coverage includes B2B audiences and lead generation. Pooled regions stay pooled. |
+| [Snap public archives](https://www.snap.com/political-ads) | Political and advocacy advertising only | Per target country, account currency and start-year archive, divide total spend by total impressions and multiply by 1,000. Use positive, non-duplicate entries and at least two ads per group. Cumulative delivery can extend beyond the archive year. |
 | [Remoby](https://remoby.com/traffic-chart/) | Auction CPM and impression counts for the visible markets | The operator describes a rolling 24-hour window. The exact cutoff is unknown. Only public rows are used. |
 | [Yandex Direct](https://yandex.com/support/direct/en/products-cpm-campaign-frontpage/min-bid) | New-tab banner floors by billing currency and geography | Excludes VAT. Moscow and other Russian regions stay separate. The seasonal ruble table is excluded. |
 | [EZmob](https://helpdesk.ezmob.com/en/article/how-high-or-low-should-i-bid-1llkllw/) | CPC and CPM bid floors by format | Three tiers, with no inferred country mapping. |
@@ -17,7 +22,11 @@ The [rates explorer](https://ads.globalfacthub.com/tools/rates/) separates the o
 | US benchmarks, Ivitskiy, Triple Whale and Amazon Ads datasets | Historical prices and industry panels | Archived publisher tables and attributed CSV compilations. Corrections also update corresponding monetary cells in the original industry explorer. |
 | Other versioned sources | Japan and Brazil affiliate references, media kits, bids and regional industry research | Sources include third-party transcriptions. Follow the data reference to the actual file and the publisher link to check context. The WeChat card is a February 2022 archive. |
 
-If the Lebesgue page cannot be checked, three versioned public transcriptions provide secondary checks for 30 markets. The CSV records matching evidence and its date separately. A discrepancy requires review. These checks never replace a publisher amount or advance its check date.
+Choose **Observed ad costs** to restrict the table to reported campaign measurements. Bid floors, rate cards, affiliate payments and publisher earnings have separate classifications. Report dates and the details of each sample matter. A country with a single documented click is a recorded observation with little evidence for planning. The optional ADSUX filter removes markets with fewer than 30 listed clicks. This cutoff is a display choice and does not certify statistical significance.
+
+The Lebesgue importer tries the original article and its [publisher-provided JSON](https://lebesgue.io/wp-json/wp/v2/posts/305). It verifies the article ID, publication state, edition and table. It also compares all 52 markets against two separately maintained transcriptions at [Stackranked](https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html) and [ADS Beast](https://adsbeast.pro/benchmarks). Both reproduce the same underlying study. If coverage is incomplete, three pinned GitHub references can check 30 of the markets. A conflict removes that market's corroboration and displays a review note.
+
+The CSV records the matching transcription and date separately from the last successful publisher check. When both publisher formats are unavailable the prior amounts stay in place, even when a transcription has changed. Only a publisher read can advance the publisher date. The dataset and historical JSON include the number of matches per reference.
 
 ## Reproduce a price
 

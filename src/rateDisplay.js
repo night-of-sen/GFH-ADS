@@ -23,6 +23,8 @@ export const marketName = (m) =>
   singleMarket(m) ? fixedNames.get(m) ?? country(m) : m === 'Unspecified' ? 'Market unspecified' : m
 
 export const fields = [
+  'priceType',
+  'hideLowVolume',
   'category',
   'region',
   'market',
@@ -32,6 +34,28 @@ export const fields = [
   'format',
   'q',
 ]
+
+// Separate observed campaign benchmarks from rate cards, floors and earnings.
+const observed = new Set([
+  'lebesgue', 'remoby', 'appsflyer-gaming', 'adapty-meta', 'adapty',
+  'bench-us', 'bench-ivitskiy', 'bench-sales', 'bench-amazon',
+  'quote-market-mirror', 'quote-studio-kit', 'adsux', 'apptweak-apple',
+  'agency-google', 'gupta-social', 'ppcmate', 'kiin', 'kiin-cpl',
+  'snap-2025', 'snap-2026',
+])
+export function priceType(feed, category) {
+  if (category === 'Affiliates') return 'Affiliate rewards'
+  if (category === 'Publisher earnings') return category
+  return observed.has(feed) ? 'Observed ad costs' : 'Bids and rate cards'
+}
+
+export function monthlyRate(schedule, total) {
+  const cents = Math.round(total * 100)
+  return schedule.tiers.reduce(
+    (active, tier) => cents > Math.round(tier.over * 100) ? tier.rate : active,
+    schedule.tiers[0].rate,
+  )
+}
 export const blank = Object.fromEntries(fields.map((k) => [k, '']))
 export function rateFilters(query) {
   return Object.fromEntries(fields.map((k) => [k, (query.get(k) || '').slice(0, 180)]))

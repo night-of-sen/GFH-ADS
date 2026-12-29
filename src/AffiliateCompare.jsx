@@ -243,6 +243,7 @@ function Offer({ side, row, other, choose, result }) {
             </a>
           )}
           <External href={row.url}>Source</External>
+          {row.ceilingConflict && <External href={row.ceilingConflict.network.url}>Network terms</External>}
           {row.table && <External href={row.table}>Data reference</External>}
           <a className="external" href={ratePath({ category: 'Affiliates' }, row.key)}>
             Rate details <ArrowRight size={15} />

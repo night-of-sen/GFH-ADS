@@ -64,7 +64,14 @@ assert.deepEqual(errors, [])
 assert.equal(data.length, rates.length)
 assert.equal(new Set(data.map((r) => r.rate_id)).size, rates.length, 'Ambiguous rate links')
 for (const [index, row] of rateRows().entries()) {
-  for (const key of ['rate_id', 'value', 'unit', 'period', 'source', 'publisher', 'license', 'feed_revision', 'feed_checked', 'verification', 'evidence', 'failed_check', 'review_required']) {
+  for (const key of [
+    'rate_id', 'value', 'unit', 'period', 'source', 'publisher', 'license',
+    'feed_revision', 'feed_checked', 'verification', 'evidence', 'failed_check',
+    'review_required', 'corroborated_on', 'corroborating_source', 'price_type',
+    'sample_ads', 'sample_spend', 'sample_impressions', 'listed_clicks',
+    'commission_cap', 'cap_currency', 'cap_unit', 'monthly_tiers',
+    'brand_ceiling', 'network_ceiling', 'network_terms',
+  ]) {
     assert.equal(data[index][key], String(row[key]), 'Export mismatch for ' + row.rate_id)
   }
 }

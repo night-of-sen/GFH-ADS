@@ -4,7 +4,7 @@ import ethicalads from '../rates/ethicalads.json' with { type: 'json' }
 import spots from '../rates/spots.json' with { type: 'json' }
 import checks from '../rates/checks.json' with { type: 'json' }
 import { rateKey } from './rateKey.js'
-import { marketName, singleMarket, trackingTerm, units } from './rateDisplay.js'
+import { marketName, singleMarket, trackingTerm, units, monthlyRate, priceType } from './rateDisplay.js'
 import { normalize, sortedUnique } from './catalog.js'
 import collected from '../rates/collected.json' with { type: 'json' }
 import { license as cc } from './benchmarks.js'
@@ -44,9 +44,11 @@ export const datasets = sources.flatMap(([groups, category, feed]) =>
   groups.map((s) => ({
     ...s,
     category: s.category || category,
+    priceType: priceType(feed, s.category || category),
     feed,
     checked: checks[feed]?.checked,
     lastFailure: checks[feed]?.lastFailure,
+    alternateSource: checks[feed]?.via,
     revision: checks[feed]?.revision,
     verification: s.verification || (checks[feed]?.url ? 'publisher' : 'extracted'),
     creditUrl: feed === 'affiliate-feed' ? 'https://adtoolbench.com/' : s.creditUrl,
@@ -58,7 +60,10 @@ const records = datasets.flatMap(({ rows, ...group }) =>
   rows.map((r) => {
     const value = { ...group, ...r, region: regionOf(r.market) }
     const refs = checks[group.feed]?.references
-    if (refs?.matched[r.market]) value.corroboration = refs.matched[r.market]
+    if (refs?.matched[r.market]) {
+      value.corroboration = refs.matched[r.market]
+      value.corroboratedOn = refs.checked || group.lastFailure
+    }
     if (refs?.conflicts.includes(r.market))
       value.reviewRequired = 'A secondary source disagrees with this price. The prior publisher value is shown.'
     if (r.metric === 'Commission') delete value.currency
@@ -103,7 +108,7 @@ const marketNames = new RegExp(
 )
 export const channelCount = new Set(rates.map((r) => r.channel)).size
 export function filterRates(list, filters, skip) {
-  const active = Object.entries(filters).filter(([k, v]) => v && k !== 'q' && k !== skip)
+  const active = Object.entries(filters).filter(([k, v]) => v && k !== 'q' && k !== 'hideLowVolume' && k !== skip)
   const search = (filters.q || '')
     .replace(/\s+in\s+/g, ' ')
     .replace(/\b([a-z])\.([a-z])\b/gi, '$1$2')
@@ -117,7 +122,9 @@ export function filterRates(list, filters, skip) {
     if (word.length === 2) return (r) => (' ' + r.keywords + ' ').includes(' ' + word + ' ')
     return (r) => r.keywords.includes(word)
   })
-  return list.filter((r) => active.every(([k, v]) => r[k] === v) && tests.every((test) => test(r)))
+  return list.filter((r) =>
+    !(filters.hideLowVolume === '1' && r.feed === 'adsux' && r.clicks < 30) &&
+    active.every(([k, v]) => r[k] === v) && tests.every((test) => test(r)))
 }
 export function marketPeers(row) {
   if (!singleMarket(row.market) || row.category === 'Affiliates') return []
@@ -147,16 +154,22 @@ export function quote(r, input) {
   const n = Number(input)
   if (!(n > 0 && n <= 1e12) || (r.metric !== 'Commission' && !Number.isInteger(n))) return null
   const factor = r.metric === 'Commission' ? 100 : ['CPM', 'eCPM'].includes(r.metric) ? 1000 : 1
+  const schedule = r.monthlyTiers
+  const cap = r.commissionCap
+  if ((schedule || cap) && Math.round(n * 100) / 100 !== n) return null
+  const rate = schedule ? monthlyRate(schedule, n) : r.value
   return {
     ...r,
     metric: 'Amount',
-    value: (n * r.value) / factor,
-    high: r.high != null ? (n * r.high) / factor : undefined,
+    currency: schedule?.currency || cap?.currency || r.currency,
+    value: Math.min((n * rate) / factor, cap?.amount ?? Infinity),
+    high: !schedule && r.high != null ? (n * r.high) / factor : undefined,
   }
 }
 export function rateRows(list = rates) {
   return list.map((r) => ({
     category: r.category,
+    price_type: r.priceType,
     region: r.region,
     market: marketName(r.market),
     country_code: singleMarket(r.market) ? r.market : '',
@@ -166,6 +179,10 @@ export function rateRows(list = rates) {
     metric: r.metric,
     basis: units[r.metric][0],
     statistic: r.stat,
+    listed_clicks: r.clicks ?? '',
+    sample_ads: r.sample?.ads ?? '',
+    sample_spend: r.sample?.spend ?? '',
+    sample_impressions: r.sample?.impressions ?? '',
     value: r.value,
     range_high: r.high ?? '',
     unit: r.metric === 'Commission' ? 'percent' : r.currency,
@@ -174,6 +191,16 @@ export function rateRows(list = rates) {
     tracking_window: r.category === 'Affiliates' ? trackingTerm(r) || '' : '',
     payout_minimum: r.payoutMinimum || '',
     payout_schedule: r.payoutSchedule || '',
+    commission_cap: r.commissionCap?.amount ?? '',
+    cap_currency: r.commissionCap?.currency ?? '',
+    cap_unit: r.commissionCap?.unit ?? '',
+    cap_basis: r.commissionCap?.basis ?? '',
+    monthly_tiers: r.monthlyTiers ? JSON.stringify(r.monthlyTiers) : '',
+    brand_ceiling: r.ceilingConflict?.brand.amount ?? '',
+    brand_unit: r.ceilingConflict?.brand.unit ?? '',
+    network_ceiling: r.ceilingConflict?.network.amount ?? '',
+    network_unit: r.ceilingConflict?.network.unit ?? '',
+    network_terms: r.ceilingConflict?.network.url ?? '',
     notes: r.notes,
     publisher: r.publisher,
     source: r.url,
@@ -184,7 +211,8 @@ export function rateRows(list = rates) {
     refresh: r.feed ? 'Feed' : 'Editorial',
     feed_checked: r.checked || '',
     failed_check: r.lastFailure || '',
-    corroborated_on: r.corroboration ? r.lastFailure : '',
+    publisher_alternate: r.alternateSource || '',
+    corroborated_on: r.corroboratedOn || '',
     corroborating_source: r.corroboration || '',
     feed: r.feed || '',
     feed_revision: r.revision || '',

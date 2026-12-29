@@ -11,7 +11,11 @@ import { checkRefresh, validateRates } from './rate-validation.mjs'
 
 import { createHash } from 'node:crypto'
 import { originalGroups } from './original-rates.mjs'
-import { marketFeeds } from './market-feeds.mjs'
+import { marketFeeds, articleJson, parseLebesgue } from './market-feeds.mjs'
+import { adsuxFeed } from './adsux.mjs'
+import { buyerFeeds } from './buyer-feeds.mjs'
+import { networkFeeds } from './network-feeds.mjs'
+import { snapFeeds } from './snap-costs.mjs'
 import { corroborate } from './lebesgue-references.mjs'
 import { appMarketFeeds } from './app-market-feeds.mjs'
 import { benchmarkFeeds } from './benchmark-feeds.mjs'
@@ -22,7 +26,11 @@ import { amazonBrazilFeed } from './amazon-brazil.mjs'
 import { yandexFeed } from './yandex-direct.mjs'
 import { ezmobFeed } from './ezmob.mjs'
 
-const additional = [...marketFeeds, yandexFeed, ezmobFeed, ...appMarketFeeds, ...benchmarkFeeds, ...trafficFeeds, ...quoteFeeds, amazonBrazilFeed, openAffiliateFeed]
+const additional = [
+  ...marketFeeds, yandexFeed, ezmobFeed, ...appMarketFeeds, ...benchmarkFeeds,
+  ...trafficFeeds, ...quoteFeeds, amazonBrazilFeed, openAffiliateFeed,
+  adsuxFeed, ...buyerFeeds, ...networkFeeds, ...snapFeeds,
+]
 export const feeds = [
   {
     file: 'spots',
@@ -146,8 +154,16 @@ async function saveBatch(dir, updates) {
 
 async function collect(input, get, day, previous, other, checkpoint) {
   if (input.url) {
-    const html = await get(input.url)
-    const groups = await input.load(async () => html, null, day, previous)
+    let groups, via
+    try {
+      const data = await get(input.url, Boolean(input.binary))
+      groups = await input.load(async () => data, null, day, previous)
+    } catch (err) {
+      if (input.file !== 'lebesgue') throw err
+      // Use the public alternate representation linked by the publisher.
+      groups = parseLebesgue(await get(articleJson), previous, true)
+      via = articleJson
+    }
     for (const g of groups) {
       g.table ??= input.url
       assert.equal(g.table.split('#')[0], input.url, 'Unexpected publisher table')
@@ -157,7 +173,7 @@ async function collect(input, get, day, previous, other, checkpoint) {
     const unchanged = checkpoint && JSON.stringify(groups) === JSON.stringify(previous)
     const parent = unchanged ? checkpoint.parent : checkpoint?.revision ?? ''
     const revision = createHash('sha256').update(JSON.stringify([parent, groups])).digest('hex')
-    return { groups, identity: { repo:input.url, url:input.url, parent, revision } }
+    return { groups, identity: { repo:input.url, url:input.url, parent, revision, ...(via && {via}) } }
   }
   const {raw, sha} = await resolveGit(input, get)
   const groups = await input.load(raw, sha, day, previous, other)
@@ -195,6 +211,15 @@ export function syncStudies(studies, groups) {
       }
     } else study.table = group.table
   }
+}
+
+async function checkReferences(groups, get, day) {
+  const references = await corroborate(groups, f => resolveGit(f, get), get)
+  const { matched, conflicts } = references
+  console.log('Lebesgue secondary references confirmed ' + Object.keys(matched).length + ' of ' + countRows(groups) + ' saved rates.')
+  if (conflicts.length) console.warn('::warning::Review discrepancies in ' + conflicts.join(', '))
+  if (Object.keys(matched).length < countRows(groups)) console.warn('::warning::Incomplete secondary coverage for Lebesgue')
+  return { ...references, checked:day }
 }
 
 export async function refresh({
@@ -274,10 +299,7 @@ export async function refresh({
       if (!keepLastGood || !checkpoint) throw error
       checkpoint.lastFailure = day
       if (input.file === 'lebesgue') {
-        checkpoint.references = await corroborate(previous.value, f => resolveGit(f, get))
-        const { matched, conflicts } = checkpoint.references
-        console.log('Lebesgue secondary references confirmed ' + Object.keys(matched).length + ' of ' + checkpoint.rows + ' saved rates.')
-        if (conflicts.length) console.warn('::warning::Review discrepancies in ' + conflicts.join(', '))
+        checkpoint.references = await checkReferences(previous.value, get, day)
       }
       if (tracked.has(input.file)) Object.assign(history.value.feeds[input.file], checkpoint)
       console.warn('::warning::' + input.file + ' retained data from ' + checkpoint.checked + '. ' +
@@ -289,6 +311,7 @@ export async function refresh({
     successes++
     combined.push(...groups)
     const next = { checked: day, ...identity, rows: countRows(groups) }
+    if (input.file === 'lebesgue') next.references = await checkReferences(groups, get, day)
     const pending = groups.filter(g => g.reviewRequired)
     if (pending.length) console.warn('::warning::' + input.file + ' requires review for ' + countRows(pending) + ' rows')
     if (tracked.has(input.file)) {

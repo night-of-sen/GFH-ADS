@@ -27,6 +27,15 @@ export const feedNames = {
   'yandex-direct': 'Yandex Direct · minimum CPM',
   ezmob: 'EZmob · minimum bids',
   openaffiliate: 'OpenAffiliate by Affitor',
+  adsux: 'ADSUX · winning bids',
+  'apptweak-apple': 'AppTweak · Apple Ads',
+  'agency-google': 'AgencyAnalytics · Google Ads',
+  'gupta-social': 'Gupta Media · social advertising',
+  ppcmate: 'PPCmate · pop and push campaigns',
+  kiin: 'Kiin · LinkedIn Ads',
+  'kiin-cpl': 'Kiin · LinkedIn lead costs',
+  'snap-2025': 'Snap · advocacy archive 2025',
+  'snap-2026': 'Snap · advocacy archive 2026',
 }
 
 export function verificationLabel(row) {
@@ -45,6 +54,8 @@ export function daysSince(day, today) {
 export function reviewNotes(row, today) {
   const notes = []
   if (row.reviewRequired) notes.push(row.reviewRequired)
+  if (row.ceilingConflict)
+    notes.push('The brand and network use different payout events. Confirm which agreement applies before forecasting earnings.')
   if (row.lastFailure) notes.push('The check on ' + row.lastFailure + ' failed. Showing the last successful snapshot.')
   const age = daysSince(row.checked, today)
   if (age > 14)

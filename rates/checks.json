@@ -30,41 +30,73 @@
     "parent": "",
     "revision": "4d9fb83d3cb76c83b83b07079ccf3b2e0e7fe11b52857543972f91ac4a1abbd5",
     "rows": 52,
-    "lastFailure": "2026-12-29",
     "references": {
       "matched": {
-        "US": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "SA": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "GB": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "AU": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "CA": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "AE": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "DE": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "NL": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "CH": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "SE": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "NO": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "SG": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "FR": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "JP": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "ES": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "IT": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "KR": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "PL": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "MY": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "RO": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "MX": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "PH": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "ZA": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "BR": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "CL": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "IN": "https://github.com/Chiver/hachimi-ecom/blob/85a174cddc00ac93b56bf0860d6e0b5b8a89fed8/webapp/src/data/lebesgue-cpm.json",
-        "QA": "https://github.com/growthack88/growth-marketing-os/blob/81b1c85b7603d3cec6cca97a7bc4e47899c94cd7/benchmarks/paid-ads-benchmarks.md",
-        "KW": "https://github.com/growthack88/growth-marketing-os/blob/81b1c85b7603d3cec6cca97a7bc4e47899c94cd7/benchmarks/paid-ads-benchmarks.md",
-        "EG": "https://github.com/growthack88/growth-marketing-os/blob/81b1c85b7603d3cec6cca97a7bc4e47899c94cd7/benchmarks/paid-ads-benchmarks.md",
-        "CO": "https://github.com/DarkWorldCoder/market-mirror/blob/f2424f97c6213217cce61c578724c14e83bf16ea/benchmarks/launch_patterns.json"
+        "US": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "ES": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "QA": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "LT": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "SA": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "IS": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "GB": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "IT": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "AU": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "LV": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "CA": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "PT": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "AE": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "KR": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "DE": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "CZ": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "NZ": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "PL": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "DK": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "HR": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "AT": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "MY": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "NL": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "RO": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "CH": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "HU": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "IE": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "SI": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "SE": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "SK": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "KW": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "GR": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "BE": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "BG": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "FI": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "MX": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "IL": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "PH": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "LU": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "ZA": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "NO": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "RS": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "SG": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "BR": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "FR": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "CL": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "EE": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "CO": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "HK": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "EG": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "JP": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+        "IN": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html"
       },
-      "conflicts": []
+      "conflicts": [],
+      "tables": [
+        {
+          "url": "https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html",
+          "matches": 52
+        },
+        {
+          "url": "https://adsbeast.pro/benchmarks",
+          "matches": 52
+        }
+      ],
+      "checked": "2026-12-29"
     }
   },
   "remoby": {
@@ -212,7 +244,79 @@
   "openaffiliate": {
     "checked": "2026-12-29",
     "repo": "Affitor/open-affiliate",
-    "revision": "3b8d8c3918f20530b45463f61ee2846f913518c2",
+    "revision": "501831dcb5a61c50366030a14a8ba6af4af9b201",
     "rows": 586
+  },
+  "adsux": {
+    "checked": "2026-12-29",
+    "repo": "https://www.adsux.com/traffic-inventory",
+    "url": "https://www.adsux.com/traffic-inventory",
+    "parent": "",
+    "revision": "79134187e038766664c83719186e47d94dc7311144b70c36d9476dbbfc482c77",
+    "rows": 185
+  },
+  "apptweak-apple": {
+    "checked": "2026-12-29",
+    "repo": "https://www.apptweak.com/en/aso-blog/apple-ads-benchmarks",
+    "url": "https://www.apptweak.com/en/aso-blog/apple-ads-benchmarks",
+    "parent": "",
+    "revision": "d1cc48463e21eb9ca5e1b28790d104ba916e6ae00495327c0d2b341a10212952",
+    "rows": 255
+  },
+  "agency-google": {
+    "checked": "2026-12-29",
+    "repo": "https://agencyanalytics.com/blog/google-ads-cost",
+    "url": "https://agencyanalytics.com/blog/google-ads-cost",
+    "parent": "",
+    "revision": "fdb477d7f8348f05ef7ca1ef3376818ed903ac819302c7ebb06de12a25af8cf2",
+    "rows": 40
+  },
+  "gupta-social": {
+    "checked": "2026-12-29",
+    "repo": "https://www.guptamedia.com/insights/social-media-ads-cost",
+    "url": "https://www.guptamedia.com/insights/social-media-ads-cost",
+    "parent": "",
+    "revision": "3c369630c4ec657e99f7a05d91931689ee689bbcf8a1101b8d4aec848b333630",
+    "rows": 167
+  },
+  "ppcmate": {
+    "checked": "2026-12-29",
+    "repo": "https://ppcmate.com/pop-push-cpm-benchmarks-by-country/",
+    "url": "https://ppcmate.com/pop-push-cpm-benchmarks-by-country/",
+    "parent": "",
+    "revision": "1412c65b7a676df54564f7c8353e9835579364794d018680e82a45161cde8e4e",
+    "rows": 26
+  },
+  "kiin": {
+    "checked": "2026-12-29",
+    "repo": "https://kiin.co/linkedin-ads-benchmarks",
+    "url": "https://kiin.co/linkedin-ads-benchmarks",
+    "parent": "",
+    "revision": "2ab96a4974102e347f295ae1ea2f107a1c6d6455c300fe24c1cf753431875baf",
+    "rows": 440
+  },
+  "kiin-cpl": {
+    "checked": "2026-12-29",
+    "repo": "https://kiin.co/research/linkedin-cost-per-lead-by-industry",
+    "url": "https://kiin.co/research/linkedin-cost-per-lead-by-industry",
+    "parent": "",
+    "revision": "344760f0fc15e31eaaaa692e18d7e20366e6ddaf9b8c926805dd2d6d5dc26c85",
+    "rows": 30
+  },
+  "snap-2025": {
+    "checked": "2026-12-29",
+    "repo": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
+    "url": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
+    "parent": "",
+    "revision": "5c1b72634498fc41c2b7004977639fa3fa544950a68f1d023f45cc244167fc37",
+    "rows": 40
+  },
+  "snap-2026": {
+    "checked": "2026-12-29",
+    "repo": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+    "url": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+    "parent": "",
+    "revision": "a2fbec65b6cd2fca7d4e09375c0ec60cbb7fd84db13dd245a589e58454ef9be5",
+    "rows": 44
   }
 }

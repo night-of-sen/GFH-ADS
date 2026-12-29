@@ -37,6 +37,7 @@ import {
 } from './rates.js'
 
 const labels = {
+  priceType: 'Price type',
   region: 'Region',
   market: 'Country or market',
   industry: 'Industry',
@@ -45,6 +46,7 @@ const labels = {
   format: 'Placement or format',
 }
 const any = {
+  priceType: 'All price types',
   region: 'All regions',
   market: 'All markets',
   industry: 'Any industry',
@@ -101,10 +103,14 @@ function Filters({ filters, change }) {
           />
         </label>
       </div>
+      <label className="wk-check">
+        <input type="checkbox" checked={filters.hideLowVolume === '1'}
+          onChange={e => change({ ...filters, hideLowVolume: e.target.checked ? '1' : '' })} />
+        Hide ADSUX markets with fewer than 30 listed clicks
+      </label>
       <div className="wk-row">
         <p className="wk-note">
-          Country filters show local observations only. Regional, global and unspecified prices stay
-          separate.
+          Choose “Observed ad costs” for campaign data. Country filters exclude regional and global totals.
         </p>
         <button className="text-button" onClick={() => change(blank)}>
           <RotateCcw size={15} /> Reset filters
@@ -130,7 +136,11 @@ function PriceCalculator({ row }) {
   const [comparison, compare] = useState('')
   const peers = marketPeers(row)
   const other = peers.find((r) => r.market === comparison)
-  const caption = share
+  const caption = row.monthlyTiers
+    ? 'Total eligible sales this month (EUR)'
+    : row.commissionCap
+    ? (row.commissionCap.unit === 'purchase' ? 'One purchase (USD)' : 'One customer’s monthly payment (USD)')
+    : share
     ? 'Eligible sales value'
     : row.metric === 'Payout'
       ? 'Qualifying events'
@@ -155,10 +165,18 @@ function PriceCalculator({ row }) {
       <div className="rate-answer" role="status">
         {estimate
           ? rateLabel(estimate)
+          : row.commissionCap || row.monthlyTiers
+          ? 'Enter a positive amount with up to two decimal places.'
           : 'Enter a positive ' + (share ? 'amount' : 'whole number') + ' up to one trillion.'}
       </div>
       <p className="wk-note">
-        {share
+        {row.monthlyTiers
+          ? 'One rate applies to the full monthly total. Earnings are account credit.'
+          : row.commissionCap
+          ? 'This estimate applies the published USD cap to one qualifying event.'
+          : row.ceilingConflict
+          ? 'Uses the brand ceiling per customer. The separate network offer is excluded.'
+          : share
           ? 'For one period in the currency of eligible sales, before caps and tier adjustments. Compare earnings to check event limits.'
           : publisher
             ? 'Only confirmed views count toward this publisher payout.'
@@ -206,7 +224,7 @@ function Detail({ row }) {
   return (
     <>
       <div className="wk-row">
-        <span className="rate-kicker">{tag(row.category)}</span>
+        <span className="rate-kicker">{tag(row.category)}{row.category === 'Paid ads' || row.category === 'App acquisition' || row.category === 'Niche' || row.category === 'Native' ? ' · ' + row.priceType : ''}</span>
         <span className="wk-note">{row.period}</span>
       </div>
       <div>
@@ -254,8 +272,10 @@ function Detail({ row }) {
         <p className="wk-note">{row.notes}</p>
         <div className="actions">
           <External href={row.url}>Source</External>
+          {row.ceilingConflict && <External href={row.ceilingConflict.network.url}>Network terms</External>}
+          {row.alternateSource && <External href={row.alternateSource}>Publisher JSON</External>}
           {row.table && <External href={row.table}>Data reference</External>}
-            {row.corroboration && <External href={row.corroboration}>Matching transcription · {row.lastFailure}</External>}
+          {row.corroboration && <External href={row.corroboration}>Matching transcription · {row.corroboratedOn}</External>}
           {row.extra && <External href={row.extra}>Additional table</External>}
         </div>
         <p className="wk-note">{verificationLabel(row)}</p>
@@ -347,8 +367,11 @@ function Method() {
             </External>
             <p>
               {check.rows} rates · checked {check.checked}
-              {check.references && <> · {Object.keys(check.references.matched).length} also matched secondary tables on {check.lastFailure}</>}
+              {check.references && <> · {Object.keys(check.references.matched).length} matched secondary tables on {check.references.checked || check.lastFailure}</>}
             </p>
+            {check.references?.tables?.map(t => (
+              <p key={t.url}><External href={t.url}>{new URL(t.url).hostname} · {t.matches} matches</External></p>
+            ))}
             <ReviewNotes row={check} />
           </article>
         ))}
