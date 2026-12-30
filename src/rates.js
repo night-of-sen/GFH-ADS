@@ -212,6 +212,7 @@ export function rateRows(list = rates) {
     network_ceiling: r.ceilingConflict?.network.amount ?? '',
     network_unit: r.ceilingConflict?.network.unit ?? '',
     network_terms: r.ceilingConflict?.network.url ?? '',
+    network_checked: r.ceilingConflict?.network.checked ?? '',
     notes: r.notes,
     publisher: r.publisher,
     source: r.url,

@@ -4,6 +4,7 @@ import { unzipSync } from 'fflate'
 import { parse } from 'yaml'
 import baseline from './openaffiliate-baseline.json' with { type: 'json' }
 import adTools from '../rates/affiliate-feed.json' with { type: 'json' }
+import { confirmedClosure, revisedTerms, partnerUrl, partnerOffer } from './affiliate-revisions.mjs'
 
 const repo = 'Affitor/open-affiliate'
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
@@ -258,9 +259,12 @@ export function extractPlan(x, previous) {
   if (result) return { signature, ...result }
 }
 
-function groupFor(x, raw, slug, previous, table, day) {
+function groupFor(x, raw, slug, previous, table, day, network) {
   const legacy = Object.hasOwn(baseline, slug)
   if (!eligible(x, slug, day, legacy)) return
+  if (previous && x.last_verified_at >= '2026-12-29' &&
+      ['housecall-pro', 'bunny-net', 'generatepress'].includes(slug))
+    return revisedTerms(x, previous, table, network)
   const c = x.commission
   const rate = parseCommission(c)
   const old = previous?.rows[0]
@@ -325,7 +329,7 @@ function groupFor(x, raw, slug, previous, table, day) {
   return group
 }
 
-export function parseOpenAffiliate(zip, sha, day, previous = [], other = adTools) {
+export function parseOpenAffiliate(zip, sha, day, previous = [], other = adTools, network) {
   assert.match(sha, /^[a-f0-9]{40}$/)
   assert.ok(date(day))
   assert.ok(zip instanceof Uint8Array && zip.length <= 48 * 1024 * 1024)
@@ -354,9 +358,13 @@ export function parseOpenAffiliate(zip, sha, day, previous = [], other = adTools
     const raw = entries[path]
     const x = parse(decoder.decode(raw), { maxAliasCount: 0, logLevel: 'error' })
     const previousGroup = old.get(slug)
+    if (slug === 'mindstamp' && confirmedClosure(x, day)) {
+      visited.add(slug)
+      continue
+    }
     if (!previousGroup && (!text(x?.name, 100) || !normalize(x.name) || blocked.has(normalize(x.name)))) continue
     const table = 'https://github.com/' + repo + '/blob/' + sha + '/programs/' + slug + '.yaml'
-    const group = groupFor(x, raw, slug, previousGroup, table, day)
+    const group = groupFor(x, raw, slug, previousGroup, table, day, network)
     if (group) {
       blocked.add(normalize(group.channel))
       visited.add(slug)
@@ -379,6 +387,9 @@ export function parseOpenAffiliate(zip, sha, day, previous = [], other = adTools
 export const openAffiliateFeed = {
   file: 'openaffiliate',
   repo,
-  load: async (read, sha, day, previous, other) =>
-    parseOpenAffiliate(await read.archive(), sha, day, previous, Array.isArray(other) ? other : adTools),
+  load: async (read, sha, day, previous, other, get) => {
+    const network = get && partnerOffer(await get(partnerUrl), day)
+    if (get) assert.ok(network, 'Unverified Housecall Pro network ceiling')
+    return parseOpenAffiliate(await read.archive(), sha, day, previous, Array.isArray(other) ? other : adTools, network)
+  },
 }

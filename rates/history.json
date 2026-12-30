@@ -326,15 +326,16 @@
       ]
     },
     "openaffiliate": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "Affitor/open-affiliate",
-      "revision": "501831dcb5a61c50366030a14a8ba6af4af9b201",
+      "revision": "46a9f8608fd026fa5575249ebee1cac8c5566e78",
       "rows": 586,
       "revisions": [
         "0f1aa3e8526658dd31bdbacc5a049383efd261c6",
         "44301d613039430007459d082829b2ae5ca1cbd7",
         "3b8d8c3918f20530b45463f61ee2846f913518c2",
-        "501831dcb5a61c50366030a14a8ba6af4af9b201"
+        "501831dcb5a61c50366030a14a8ba6af4af9b201",
+        "46a9f8608fd026fa5575249ebee1cac8c5566e78"
       ]
     },
     "adsux": {
@@ -6921,6 +6922,13 @@
       "publisher": "AdKit",
       "url": "https://adkit.so/benchmarks",
       "category": "Paid ads"
+    },
+    "openaffiliate-sevdesk": {
+      "publisher": "OpenAffiliate by Affitor",
+      "url": "https://sevdesk.de/affiliate-partner-werden/",
+      "credit": "Adapted from the OpenAffiliate registry maintained by Affitor.",
+      "license": "MIT (as declared in the source repository README)",
+      "category": "Affiliates"
     }
   },
   "series": {
@@ -41079,7 +41087,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-aioseo-unspecified-marketing-commission-affiliate-sales": {
       "id": "openaffiliate-aioseo",
@@ -42176,7 +42184,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-12"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-build-to-own-replay-unspecified-ai-commission-affiliate-sales": {
       "id": "openaffiliate-build-to-own-replay",
@@ -42217,6 +42225,12 @@
           "period": "Checked 2026-10-13",
           "value": 20,
           "stat": "Published payout"
+        },
+        {
+          "kind": "removed",
+          "checked": "2026-12-30",
+          "revision": "46a9f8608fd026fa5575249ebee1cac8c5566e78",
+          "source": "https://github.com/Affitor/open-affiliate/tree/46a9f8608fd026fa5575249ebee1cac8c5566e78"
         }
       ],
       "period": "Checked 2026-10-13"
@@ -42771,7 +42785,7 @@
           "stat": "Published payout by product"
         }
       ],
-      "period": "Checked 2026-10-19"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-contabo-unspecified-cloud-hosting-payout-performance-vps-eur": {
       "id": "openaffiliate-contabo",
@@ -42794,7 +42808,7 @@
           "stat": "Published payout by product"
         }
       ],
-      "period": "Checked 2026-10-19"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-contabo-unspecified-cloud-hosting-payout-vds-eur": {
       "id": "openaffiliate-contabo",
@@ -42817,7 +42831,7 @@
           "stat": "Published payout by product"
         }
       ],
-      "period": "Checked 2026-10-19"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-contabo-unspecified-cloud-hosting-payout-storage-vps-eur": {
       "id": "openaffiliate-contabo",
@@ -42840,7 +42854,7 @@
           "stat": "Published payout by product"
         }
       ],
-      "period": "Checked 2026-10-19"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-contabo-unspecified-cloud-hosting-payout-dedicated-servers-eur": {
       "id": "openaffiliate-contabo",
@@ -42863,7 +42877,7 @@
           "stat": "Published payout by product"
         }
       ],
-      "period": "Checked 2026-10-19"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-context-dev-unspecified-developer-tools-commission-affiliate-sales": {
       "id": "openaffiliate-context-dev",
@@ -42947,7 +42961,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-copper-unspecified-crm-commission-affiliate-sales": {
       "id": "openaffiliate-copper",
@@ -43094,7 +43108,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-creatorping-unspecified-marketing-commission-affiliate-sales": {
       "id": "openaffiliate-creatorping",
@@ -43201,7 +43215,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-23"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-dar-ion-unspecified-ai-commission-affiliate-sales": {
       "id": "openaffiliate-dar-ion",
@@ -43602,7 +43616,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-dotmoose-unspecified-infrastructure-commission-affiliate-sales": {
       "id": "openaffiliate-dotmoose",
@@ -43646,7 +43660,7 @@
           "stat": "Published payout"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-droply-unspecified-infrastructure-commission-affiliate-sales": {
       "id": "openaffiliate-droply",
@@ -44666,7 +44680,7 @@
           "stat": "Published maximum commission"
         }
       ],
-      "period": "Checked 2026-10-17"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-ganttpro-unspecified-productivity-commission-affiliate-sales": {
       "id": "openaffiliate-ganttpro",
@@ -44727,9 +44741,18 @@
           "period": "Checked 2026-10-13",
           "value": 30,
           "stat": "Published commission"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "46a9f8608fd026fa5575249ebee1cac8c5566e78",
+          "source": "https://github.com/Affitor/open-affiliate/blob/46a9f8608fd026fa5575249ebee1cac8c5566e78/programs/generatepress.yaml",
+          "period": "Checked 2026-12-29",
+          "value": 30,
+          "stat": "Published maximum commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-getimg-ai-unspecified-ai-commission-affiliate-sales": {
       "id": "openaffiliate-getimg-ai",
@@ -44945,7 +44968,7 @@
           "stat": "Published payout"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-growave-unspecified-ecommerce-commission-affiliate-sales": {
       "id": "openaffiliate-growave",
@@ -45368,7 +45391,7 @@
           "stat": "Brand-published maximum payout"
         }
       ],
-      "period": "Checked 2026-10-12"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-housecall-pro-ca-field-service-software-payout-affiliate-sales-usd": {
       "id": "openaffiliate-housecall-pro",
@@ -45390,7 +45413,7 @@
           "stat": "Brand-published maximum payout"
         }
       ],
-      "period": "Checked 2026-10-12"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-hover-unspecified-infrastructure-commission-affiliate-sales": {
       "id": "openaffiliate-hover",
@@ -45644,7 +45667,7 @@
           "stat": "Published tiered commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-insightful-unspecified-analytics-commission-affiliate-sales": {
       "id": "openaffiliate-insightful",
@@ -45750,7 +45773,7 @@
           "stat": "Published maximum payout"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-invoice-data-extraction-unspecified-finance-commission-affiliate-sales": {
       "id": "openaffiliate-invoice-data-extraction",
@@ -46215,7 +46238,7 @@
           "stat": "Published referral bonus and renewal rate"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-kinsta-unspecified-managed-wordpress-hosting-commission-affiliate-sales": {
       "id": "openaffiliate-kinsta",
@@ -46236,7 +46259,7 @@
           "stat": "Published referral bonus and renewal rate"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-klenty-unspecified-sales-commission-affiliate-sales": {
       "id": "openaffiliate-klenty",
@@ -46768,7 +46791,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-lunacal-unspecified-productivity-commission-affiliate-sales": {
       "id": "openaffiliate-lunacal",
@@ -47254,6 +47277,12 @@
           "period": "Checked 2026-10-13",
           "value": 30,
           "stat": "Published commission"
+        },
+        {
+          "kind": "removed",
+          "checked": "2026-12-30",
+          "revision": "46a9f8608fd026fa5575249ebee1cac8c5566e78",
+          "source": "https://github.com/Affitor/open-affiliate/tree/46a9f8608fd026fa5575249ebee1cac8c5566e78"
         }
       ],
       "period": "Checked 2026-10-13"
@@ -47596,7 +47625,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-23"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-novlr-unspecified-productivity-commission-affiliate-sales": {
       "id": "openaffiliate-novlr",
@@ -47680,7 +47709,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-odoo-unspecified-business-operations-commission-affiliate-sales": {
       "id": "openaffiliate-odoo",
@@ -48080,7 +48109,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-pagergpt-unspecified-ai-commission-affiliate-sales": {
       "id": "openaffiliate-pagergpt",
@@ -48651,7 +48680,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-17"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-qr-lion-unspecified-marketing-commission-affiliate-sales": {
       "id": "openaffiliate-qr-lion",
@@ -49052,7 +49081,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-11-21"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-revid-unspecified-ai-commission-affiliate-sales": {
       "id": "openaffiliate-revid",
@@ -49560,7 +49589,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-secure-privacy-unspecified-security-commission-affiliate-sales": {
       "id": "openaffiliate-secure-privacy",
@@ -49624,7 +49653,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-23"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-sellerapp-unspecified-ecommerce-commission-affiliate-sales": {
       "id": "openaffiliate-sellerapp",
@@ -49750,7 +49779,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-seopress-unspecified-marketing-commission-affiliate-sales": {
       "id": "openaffiliate-seopress",
@@ -49919,9 +49948,18 @@
           "period": "Checked 2026-10-12",
           "value": 150,
           "stat": "Published maximum referral payout"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "46a9f8608fd026fa5575249ebee1cac8c5566e78",
+          "source": "https://github.com/Affitor/open-affiliate/blob/46a9f8608fd026fa5575249ebee1cac8c5566e78/programs/shopify.yaml",
+          "period": "Checked 2026-12-29",
+          "value": 150,
+          "stat": "Published maximum payout"
         }
       ],
-      "period": "Checked 2026-10-12"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-shortcut-chat-unspecified-ai-commission-affiliate-sales": {
       "id": "openaffiliate-shortcut-chat",
@@ -50448,7 +50486,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-storepanes-unspecified-design-commission-affiliate-sales": {
       "id": "openaffiliate-storepanes",
@@ -50724,7 +50762,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-sweep-unspecified-developer-tools-commission-affiliate-sales": {
       "id": "openaffiliate-sweep",
@@ -50850,7 +50888,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-tally-unspecified-productivity-commission-customer-referral": {
       "id": "openaffiliate-tally",
@@ -51166,7 +51204,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-12"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-tim-nguon-youtube-unspecified-content-management-commission-affiliate-sales": {
       "id": "openaffiliate-tim-nguon-youtube",
@@ -51419,7 +51457,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-twin-unspecified-ai-commission-affiliate-sales": {
       "id": "openaffiliate-twin",
@@ -51696,7 +51734,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-useful-goods-co-unspecified-ecommerce-commission-affiliate-sales": {
       "id": "openaffiliate-useful-goods-co",
@@ -51951,7 +51989,7 @@
           "stat": "Published maximum payout"
         }
       ],
-      "period": "Checked 2026-10-17"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-versoly-unspecified-design-commission-affiliate-sales": {
       "id": "openaffiliate-versoly",
@@ -52247,7 +52285,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-vyond-unspecified-ai-commission-affiliate-sales": {
       "id": "openaffiliate-vyond",
@@ -53093,7 +53131,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-17"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-youart-unspecified-ai-commission-affiliate-sales": {
       "id": "openaffiliate-youart",
@@ -53220,7 +53258,7 @@
           "stat": "Published commission"
         }
       ],
-      "period": "Checked 2026-10-13"
+      "period": "Checked 2026-12-29"
     },
     "openaffiliate-zonpages-unspecified-ecommerce-commission-affiliate-sales": {
       "id": "openaffiliate-zonpages",
@@ -123720,6 +123758,50 @@
         }
       ],
       "period": "November 2026"
+    },
+    "openaffiliate-bunny-net-unspecified-infrastructure-payout-cash-reward-by-first-year-customer-spend-usd": {
+      "id": "openaffiliate-bunny-net",
+      "market": "Unspecified",
+      "industry": "Infrastructure",
+      "channel": "Bunny.net",
+      "metric": "Payout",
+      "format": "Cash reward by first-year customer spend",
+      "currency": "USD",
+      "feed": "openaffiliate",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "46a9f8608fd026fa5575249ebee1cac8c5566e78",
+          "source": "https://github.com/Affitor/open-affiliate/blob/46a9f8608fd026fa5575249ebee1cac8c5566e78/programs/bunny-net.yaml",
+          "period": "Checked 2026-12-29",
+          "value": 125,
+          "stat": "Published maximum payout"
+        }
+      ],
+      "period": "Checked 2026-12-29"
+    },
+    "openaffiliate-sevdesk-unspecified-finance-payout-affiliate-sales-eur": {
+      "id": "openaffiliate-sevdesk",
+      "market": "Unspecified",
+      "industry": "Finance",
+      "channel": "sevdesk",
+      "metric": "Payout",
+      "format": "Affiliate sales",
+      "currency": "EUR",
+      "feed": "openaffiliate",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "46a9f8608fd026fa5575249ebee1cac8c5566e78",
+          "source": "https://github.com/Affitor/open-affiliate/blob/46a9f8608fd026fa5575249ebee1cac8c5566e78/programs/sevdesk.yaml",
+          "period": "Checked 2026-12-29",
+          "value": 200,
+          "stat": "Published maximum payout"
+        }
+      ],
+      "period": "Checked 2026-12-29"
     }
   }
 }

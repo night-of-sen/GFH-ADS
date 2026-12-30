@@ -184,7 +184,7 @@ async function collect(input, get, day, previous, other, checkpoint) {
     return { groups, identity: { repo:input.url, url:input.url, parent, revision, ...(via && {via}) } }
   }
   const {raw, sha} = await resolveGit(input, get)
-  const groups = await input.load(raw, sha, day, previous, other)
+  const groups = await input.load(raw, sha, day, previous, other, get)
   if (input.file === 'openaffiliate') for (const group of groups) group.category = 'Affiliates'
   return { groups, identity: { repo: input.repo, revision: sha } }
 }
@@ -302,7 +302,11 @@ export async function refresh({
       const result = await collect(input, get, day, previous.value, other, checkpoint)
       groups = result.groups
       identity = result.identity
-      checkRefresh(previous.value, groups)
+      // The registry parser keeps missing programs for review. Only the
+      // confirmed Mindstamp closure intentionally retires a whole dataset.
+      const comparison = input.file === 'openaffiliate' && !groups.some(g => g.id === 'openaffiliate-mindstamp')
+        ? previous.value.filter(g => g.id !== 'openaffiliate-mindstamp') : previous.value
+      checkRefresh(comparison, groups)
     } catch (error) {
       if (!keepLastGood || !checkpoint) throw error
       checkpoint.lastFailure = day
