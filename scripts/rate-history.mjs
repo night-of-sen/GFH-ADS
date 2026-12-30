@@ -190,7 +190,7 @@ function observations(groups) {
         clicks: row.clicks,
         reviewRequired: item.reviewRequired,
         source: row.table ?? row.url,
-        reportUrl: row.countryChecked ? row.url : undefined,
+        reportUrl: row.countryChecked || (row.reportAt && row.url !== row.table) ? row.url : undefined,
         price: select(row, ['value', 'high', 'stat']),
       })
     }

@@ -325,10 +325,10 @@
     "checked": "2026-12-30",
     "repo": "https://dao.ad/traffic-volumes/",
     "url": "https://dao.ad/traffic-volumes/",
-    "parent": "ebfcb108f6c62a4adcbf2c640c1fadb7a741ef7c02bea99fd9955a3d68038a7b",
-    "revision": "235be4ff73dfc30adf2eb60f1f7845b9cf3e09d1c7f11d3a027c62e01292c263",
-    "tableDigest": "b76514503c1ea118f76f8c20ab96c5cd9bebd378bb9b11f55e884fd0d81c14b3",
-    "rows": 184
+    "parent": "a6b816be65f1f83a39e44092f8577f349f68c1b772bec24ebd38d23315970743",
+    "revision": "8f429fadb37e8fd73168202cb7c6474994924320b836e9f3d9acf06eb472c822",
+    "tableDigest": "646aecc4196a173e36d760e960a9ad4a06777a4100628ae922ab90cd1b52511f",
+    "rows": 195
   },
   "dao-pops": {
     "checked": "2026-12-30",
@@ -342,10 +342,10 @@
     "checked": "2026-12-30",
     "repo": "https://dao.ad/traffic-volumes/?adFormat=inpage",
     "url": "https://dao.ad/traffic-volumes/?adFormat=inpage",
-    "parent": "f37f83afe3f5bfd07ab6907cfa323e694eda33b64574d51c1d978d061c2ba837",
-    "revision": "f9d183fd962c54901654f0b1b270452b150c851974cf01a3d16b04fe8f29c692",
-    "tableDigest": "3538abb34ac235e72a47e8411a5384d37a695d9e9a988168cfcd8443eb9cb026",
-    "rows": 143
+    "parent": "cf11528573b4c25207bdc334ba49faae9d11259a35b19b7277247be2a7abf5bc",
+    "revision": "e226c9329caf001283454da065951a1433898ea9b04a01fbd68ba41125ad634d",
+    "tableDigest": "56f293357fdb6158ecd6bb5346041e07660d6a909bda53d9ec8c2bf98dba0f4a",
+    "rows": 149
   },
   "dao-video": {
     "checked": "2026-12-30",
@@ -433,8 +433,7 @@
     "url": "https://csabaionlinemarketing.hu/google-ads-benchmark/",
     "parent": "",
     "revision": "1d14b317586b4c0cb05a7357984fa39e800446d5edbc3416af59c23fe81aa8bd",
-    "rows": 2,
-    "lastFailure": "2026-12-30"
+    "rows": 2
   },
   "google-cl": {
     "checked": "2026-12-30",
@@ -474,8 +473,7 @@
     "url": "https://gietworldwide.com/ghana-facebook-instagram-ads-benchmarks-2026/",
     "parent": "",
     "revision": "1b57d26872e862eeb59738a96eaa7f963e849efe62b1ad30d0261368fff4fec9",
-    "rows": 2,
-    "lastFailure": "2026-12-30"
+    "rows": 2
   },
   "tiktok-metricool": {
     "checked": "2026-12-30",
@@ -523,8 +521,7 @@
     "url": "https://palmerston.nt.gov.au/system/files/uploads/meetings/2025-08/20250819%20-%20ORDINARY%20Council%20Agenda%20-%2019%20August%202025.pdf",
     "parent": "",
     "revision": "78211c6f017caf804beb1dc14ed248c245a105116261a300236ad25ccc92717a",
-    "rows": 4,
-    "lastFailure": "2026-12-30"
+    "rows": 4
   },
   "tiktok-brazil-health": {
     "checked": "2026-12-30",

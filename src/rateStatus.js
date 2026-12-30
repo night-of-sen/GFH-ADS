@@ -99,6 +99,8 @@ export function reviewNotes(row, today) {
   const notes = []
   if (row.reviewRequired) notes.push(row.reviewRequired)
   if (row.archived) notes.push('Archived observation. Check the original reporting period before using this price.')
+  if (row.withdrawnAt) notes.push('This market was absent from the ' + row.withdrawnAt.slice(0,10) +
+    ' inventory update. The previous price is shown for reference only.')
   if (row.provisional) notes.push('Partial reporting period. Figures can change before the period closes. Reference only.')
   if (row.early) notes.push('Small advertiser sample. Use this result as a reference only.')
   if (row.ceilingConflict)

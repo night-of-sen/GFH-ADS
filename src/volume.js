@@ -12,7 +12,7 @@ export const referenceOnly = r => lowVolume(r) || Boolean(r.pending || r.early |
 export function networkCoverage(rows) {
   const coverage = new Map()
   for (const row of rows.filter(lowVolume)) {
-    coverage.set(row.market, { row, CPC: [], CPM: [], platforms: [], historical: [], campaigns: [], prior: [] })
+    coverage.set(row.market, { row, CPC: [], CPM: [], platforms: [], historical: [], campaigns: [], prior: [], withdrawn: [] })
   }
   for (const r of rows) {
     const item = coverage.get(r.market)
@@ -22,6 +22,10 @@ export function networkCoverage(rows) {
       !['CPC', 'CPM'].includes(r.metric) || r.industry !== 'All industries' ||
       r.priceType !== 'Observed ad costs') continue
     if (r.archived) {
+      if (r.withdrawnAt && r.metric === 'CPC' && ['dao-push','dao-inpage'].includes(r.feed)) {
+        const age = Date.parse(item.row.checked) - Date.parse(r.reportAt?.slice(0,10))
+        if (age >= 0 && age <= 7 * 86400000) item.withdrawn.push(r)
+      }
       if (['adkit-markets','adkit-mtd'].includes(r.feed) && r.accountSample && r.metric === 'CPC')
         item.historical.push(r)
       continue
@@ -31,8 +35,8 @@ export function networkCoverage(rows) {
       item[r.metric].push(r)
   }
   for (const item of coverage.values()) {
-    const current = [...item.CPC,...item.platforms.filter(r => r.metric === 'CPC')]
-    if (current.every(referenceOnly))
+    const medians = item.platforms.filter(r => r.metric === 'CPC')
+    if (medians.every(referenceOnly))
       item.prior = priorBenchmarks(item.historical, item.row.checked)
     if (item.CPC.length || item.platforms.some(r => r.metric === 'CPC')) item.historical = []
     else item.historical = item.historical.sort((a,b) =>
@@ -66,7 +70,7 @@ export function coverageRows(coverage) {
     if (Array.from(coverage.values()).some(c => c.platforms.some(r => r.feed === 'adkit-mtd' && r.platform === name)))
       columns.push(['adkit-mtd',name])
   }
-  return Array.from(coverage.values(), ({row, CPC, CPM, platforms, historical, campaigns, prior}) => {
+  return Array.from(coverage.values(), ({row, CPC, CPM, platforms, historical, campaigns, prior, withdrawn}) => {
     const hasCpc = CPC.length || platforms.some(r => r.metric === 'CPC')
     const data = {
       country_code: row.market, market: marketName(row.market),
@@ -89,9 +93,17 @@ export function coverageRows(coverage) {
       data[prefix + 'impressions'] = r?.estimatedDailyVolume ? '' : r?.sample.impressions ?? ''
       data[prefix + 'estimated_daily_impressions'] = r?.estimatedDailyVolume ? r.sample.impressions : ''
       data[prefix + 'period'] = r?.period ?? ''
-      data[prefix + 'source'] = r?.table ?? ''
+      data[prefix + 'source'] = r?.url ?? r?.table ?? ''
       data[prefix + 'revision'] = r?.revision ?? ''
       data[prefix + 'checked'] = r?.checked ?? ''
+      if (unit === 'cpc') {
+        const past = withdrawn.find(r => r.feed === id)
+        data[prefix+'archived_cpc_usd'] = past?.value ?? ''
+        data[prefix+'archived_report'] = past?.reportAt ?? ''
+        data[prefix+'archived_source'] = past?.url ?? ''
+        data[prefix+'archived_revision'] = past?.originalRevision ?? ''
+        data[prefix+'withdrawn_at'] = past?.withdrawnAt ?? ''
+      }
     }
     for (const [feed,name] of columns) {
       const platform = feed === 'adkit-markets' ? name : name + '_' + feed.slice(6)

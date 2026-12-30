@@ -56,6 +56,7 @@ export function countryTimeline(rows, market, asOf) {
 function status(row) {
   if (row.lastFailure) return 'Last check failed'
   if (row.pending || row.reviewRequired) return 'Held for review'
+  if (row.withdrawnAt) return 'No longer listed, archived price'
   if (row.metric !== 'CPC') return 'No verified CPC in this table'
   if (row.feed === 'adsux') return row.clicks >= 30 ? 'At least 30 listed clicks' : 'Below 30 listed clicks'
   if (row.feed.startsWith('dao-')) return 'Paid placement mean, clicks undisclosed'
@@ -97,9 +98,10 @@ export function watchRows(rates, checks) {
         archived:row.archived ? 'yes' : '', status:status(row),
         cpc_usd:cpc ? row.value : '', p25_usd:cpc ? row.p25 ?? '' : '', p75_usd:cpc ? row.p75 ?? '' : '',
         cpc_advertisers:cpc ? row.accountSample ?? '' : '', listed_clicks:row.clicks ?? '',
-        source:row.url, checked:row.countryChecked ?? row.checked, failed_check:row.lastFailure ?? '',
-        feed:row.feed, feed_revision:row.revision,
-        evidence_sha256:row.pending ? '' : row.tableDigest ?? checks[row.feed]?.tableDigest ?? '',
+        source:row.url, checked:row.withdrawnAt ? row.originalCheck ?? '' : row.countryChecked ?? row.checked,
+        failed_check:row.lastFailure ?? '', feed:row.feed,
+        feed_revision:row.withdrawnAt ? row.originalRevision ?? '' : row.revision,
+        evidence_sha256:row.pending ? '' : row.withdrawnAt ? row.tableDigest ?? '' : row.tableDigest ?? checks[row.feed]?.tableDigest ?? '',
         rate_id:cpc ? row.key : '',
       })
     }

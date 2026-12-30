@@ -174,8 +174,9 @@ async function collect(input, get, day, previous, other, checkpoint, gaps) {
   if (input.url) {
     let groups, via, tableDigest
     try {
-      const data = await get(input.url, Boolean(input.binary))
+      const data = await get(input.reportUrl ?? input.url, Boolean(input.binary))
       groups = await input.load(async () => data, null, day, previous, gaps)
+      if (input.reconcile) await input.reconcile(groups,previous,checkpoint,day,get)
       if (inventoryFeeds.includes(input.file)) {
         const bodies = [...data.matchAll(/<tbody\b[^>]*>([\s\S]*?)<\/tbody>/gi)]
         assert.equal(bodies.length,1,'Expected one inventory table')
@@ -434,7 +435,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     for (const {file} of inputs) {
       const {rows, checked, lastFailure, revision} = status[file]
       const groups = data[file] ?? []
-      const evidence = countRows(groups.filter(g => g.verification === 'evidence'))
+      const evidence = groups.reduce((sum,g) => sum + g.rows.filter(r =>
+        (r.verification ?? g.verification) === 'evidence').length, 0)
       const review = groups.flatMap(g => g.rows.filter(r => g.reviewRequired || r.reviewRequired)).length
       summary.push('| ' + [file, rows, evidence, review, checked, lastFailure || '—', revision.slice(0,12)].join(' | ') + ' |')
     }

@@ -67,7 +67,7 @@ export function parseDao(html, id, day, previous = []) {
     const old = byMarket.get(market)
     if (old && (value / old.value > 4 || value / old.value < 0.25)) {
       rows.push({
-        ...old, period: old.period ?? prior.period, reportAt: old.reportAt ?? prior.reportAt,
+        ...old, verification:'evidence', period: old.period ?? prior.period, reportAt: old.reportAt ?? prior.reportAt,
         reviewRequired: 'DAO.AD reported a change beyond the fourfold limit. The earlier price and impression count are shown.',
         pending: { value, impressions, reportAt },
       })
@@ -93,7 +93,57 @@ export function parseDao(html, id, day, previous = []) {
   }]
 }
 
+// The default landing page can lag the explicit Push filter by one daily
+// edition. The filter is the report URL. Keep the original feed identity
+// so existing rate links, checks and the price history remain continuous.
+export async function reconcileInventory(id, current, previous, checkpoint, day, read) {
+  const [group] = current
+  const [prior] = previous
+  group.url = base + '?adFormat=' + id
+  if (!prior) return
+  const live = new Set(group.rows.map(r => r.market))
+  const past = prior.rows.filter(r => !r.archived)
+  const gone = past.filter(r => !live.has(r.market))
+  if (gone.length) {
+    assert.ok(group.reportAt > prior.reportAt, 'Market loss within one DAO.AD edition')
+    assert.ok(gone.length <= past.length * 0.25, 'Widespread DAO.AD country loss')
+  }
+  // A large membership change needs a matching full report with the
+  // all-device and all-category controls stated explicitly. Never substitute
+  // a different country, advertiser price, format or day.
+  if (gone.length > past.length * 0.1) {
+    const url = group.url + '&osType=&categoryId='
+    const [other] = parseDao(await read(url), id, day, previous)
+    assert.equal(other.reportAt,group.reportAt,'DAO.AD confirmation date differs')
+    assert.deepEqual(other.rows,group.rows,'DAO.AD country confirmation differs')
+    group.confirmedTable = url
+    console.warn('::warning::DAO.AD ' + id + ' archived ' + gone.length +
+      ' withdrawn country prices after checking both all-device tables.')
+  } else if (prior.reportAt === group.reportAt && prior.confirmedTable) {
+    group.confirmedTable = prior.confirmedTable
+  }
+  for (const row of prior.rows) {
+    if (live.has(row.market)) continue
+    if (row.archived) {
+      group.rows.push(row)
+      continue
+    }
+    const {pending, reviewRequired, ...last} = row
+    group.rows.push({...last, archived:true, referenceOnly:true,
+      period:last.period ?? prior.period, reportAt:last.reportAt ?? prior.reportAt,
+      url:last.url ?? prior.url, withdrawnAt:group.reportAt,
+      originalCheck:pending ? null : checkpoint.checked,
+      originalRevision:pending ? null : checkpoint.revision,
+      tableDigest:pending ? null : checkpoint.tableDigest ?? null})
+  }
+  group.rows.sort((a,b) => a.market.localeCompare(b.market,'en'))
+}
+
 export const daoFeeds = Object.keys(formats).map(id => ({
   file:'dao-'+id, url:urlFor(id),
   load:async (read,sha,day,previous) => parseDao(await read(),id,day,previous),
+  ...(formats[id][1] === 'CPC' && {
+    reportUrl:base + '?adFormat=' + id,
+    reconcile:(...args) => reconcileInventory(id,...args),
+  }),
 }))

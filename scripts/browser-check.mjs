@@ -236,12 +236,12 @@ try {
         await page.goto('/tools/rates/?rate=' + sample.row.key, settle)
         assert.equal(await card.locator('.rate-math').count(), 0)
         const links = card.locator('.network-context button')
-        assert.equal(await links.count(), sample.historical.length + sample.campaigns.length + sample.prior.length +
+        assert.equal(await links.count(), sample.historical.length + sample.campaigns.length + sample.prior.length + sample.withdrawn.length +
           sample.platforms.length + sample.CPC.length + sample.CPM.length)
         assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth))
         await links.first().click()
         const target = sample.historical[0] || sample.platforms[0] || sample.CPC[0] || sample.CPM[0] ||
-          sample.prior[0] || sample.campaigns[0]
+          sample.prior[0] || sample.withdrawn[0] || sample.campaigns[0]
         await card.getByRole('heading', { name: target.channel, level: 2, exact: true }).waitFor()
         assert.equal(new URL(page.url()).searchParams.get('rate'), target.key)
         assert.equal(await card.locator('.rate-big strong').innerText(), rateLabel(target))

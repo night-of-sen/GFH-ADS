@@ -326,6 +326,12 @@ function NetworkContext({ row, choose }) {
           ))}
         </div>
       )}
+      {alternatives.withdrawn.map(r => (
+        <button key={r.key} onClick={() => choose(r)}>
+          <span>Archived · DAO.AD {r.format} · {rateLabel(r)} CPC <ArrowRight size={14} /></span>
+          <small>{r.reportAt.slice(0,10)} UTC · No longer listed · Reference only</small>
+        </button>
+      ))}
       {alternatives.campaigns.map(r => (
         <button key={r.key} onClick={() => choose(r)}>
           <span>Archived · Facebook survey · {rateLabel(r)} CPC <ArrowRight size={14} /></span>
@@ -347,7 +353,7 @@ function Detail({ row, choose }) {
   const trend = row.benchmark && trendFor(row)
   const origin = coverage.get(row.market)
   const alternate = origin && [...origin.CPC, ...origin.CPM, ...origin.platforms,
-    ...origin.historical, ...origin.prior, ...origin.campaigns].includes(row)
+    ...origin.historical, ...origin.prior, ...origin.withdrawn, ...origin.campaigns].includes(row)
   return (
     <>
       {alternate && (
@@ -406,6 +412,7 @@ function Detail({ row, choose }) {
         <p className="wk-note">{row.notes}</p>
         <div className="actions">
           <External href={row.url}>Source</External>
+          {row.confirmedTable && !row.archived && <External href={row.confirmedTable}>Matching inventory table</External>}
           {row.ceilingConflict && <External href={row.ceilingConflict.network.url}>Network terms</External>}
           {row.alternateSource && <External href={row.alternateSource}>Publisher JSON</External>}
           {row.table && row.table !== row.url && <External href={row.table}>Data reference</External>}

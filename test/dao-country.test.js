@@ -1,10 +1,13 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { daoFeeds, parseDao } from '../scripts/dao-country.mjs'
+import { daoFeeds, parseDao, reconcileInventory } from '../scripts/dao-country.mjs'
+import { networkCoverage, coverageRows, coverageSummary } from '../src/volume.js'
+import { quote } from '../src/rates.js'
 import { checkRefresh } from '../scripts/rate-validation.mjs'
 import { rateKey } from '../src/rateKey.js'
 
 const day = '2026-12-30'
+const check = {checked:day, revision:'a'.repeat(64), tableDigest:'b'.repeat(64)}
 const names = new Intl.DisplayNames(['en'], { type: 'region' })
 const codes = (
   'US GB MX AR CA BR CO CL EC PE VE CR PA UY PY BO JM DO TT GT HN SV NI PR BS ' +
@@ -83,12 +86,15 @@ test('DAO.AD isolates extreme changes, preserves the prior evidence date and rec
   checkRefresh(first, next)
   const us = next[0].rows.find(r => r.market === 'US')
   assert.ok(us.reviewRequired)
+  assert.equal(us.verification,'evidence')
+  assert.equal(quote(us,100),null)
   assert.equal(us.pending.value, 1.20)
   assert.equal(us.value, 0.01234)
   assert.equal(us.period, first[0].period)
   assert.equal(next[0].rows.find(r => r.market === 'GB').value, 0.02)
   const later = parseDao(html.replace('10:15','12:15').replace('$1.20','$0.02'), 'push', day, next)
   assert.equal(later[0].rows.find(r => r.market === 'US').reviewRequired, undefined)
+  assert.equal(later[0].rows.find(r => r.market === 'US').verification, undefined)
   assert.throws(() => parseDao(html.replaceAll('$0.01234', '$2.00'), 'push', day, first), /Widespread/)
 })
 
@@ -113,4 +119,51 @@ test('DAO.AD rejects substituted metrics, segments, currencies, invalid prices a
     html.replace('$0.01234', '$-0.1'), html.replace('$0.01234', '$9.81'),
     html.replace('$0.01234', '$1e-2'), html.replace('$0.01234', '$0.01 to $0.02'),
   ]) assert.throws(() => parseDao(bad, 'push', day))
+})
+
+test('a withdrawn CPC remains dated and cannot become a live substitute or estimate', async () => {
+  const old = parseDao(fixture('Push','CPC',[...codes, 'AI']), 'push',day)
+  const current = fixture().replace('08:15','09:15')
+  const next = parseDao(current,'push',day,old)
+  await reconcileInventory('push',next,old,check,day,assert.fail)
+  checkRefresh(old,next)
+  const archived = next[0].rows.find(r=>r.market==='AI')
+  assert.ok(archived.archived)
+  assert.equal(archived.reportAt,old[0].reportAt)
+  assert.equal(archived.originalRevision,check.revision)
+  assert.equal(archived.tableDigest,check.tableDigest)
+  assert.equal(quote(archived,200),null)
+  const view = networkCoverage([{feed:'adsux',market:'AI',clicks:2,checked:day},
+    {...archived,feed:'dao-push',priceType:'Observed ad costs'}])
+  assert.equal(coverageSummary(view).cpc,0)
+  assert.equal(coverageRows(view)[0].dao_push_cpc_usd,'')
+  assert.equal(coverageRows(view)[0].dao_push_archived_cpc_usd,archived.value)
+  const replay = parseDao(current,'push',day,next)
+  await reconcileInventory('push',replay,next,check,day,assert.fail)
+  assert.deepEqual(replay,next)
+  const recovered = parseDao(fixture('Push','CPC',[...codes,'AI']).replace('08:15','10:15'),'push',day,next)
+  await reconcileInventory('push',recovered,next,check,day,assert.fail)
+  assert.equal(recovered[0].rows.find(r=>r.market==='AI').archived,undefined)
+})
+
+test('a large inventory loss requires a second matching publication and cannot mask a broken report', async () => {
+  const extra = 'AI AG BM KN LC MF SC SX TC VC VI WS YT GF'.split(' ')
+  const old = parseDao(fixture('Push','CPC',[...codes,...extra]),'push',day)
+  const h = fixture().replace('08:15','10:00')
+  const parse = () => parseDao(h,'push',day,old)
+  const confirm = read => reconcileInventory('push',parse(),old,check,day,read)
+  await assert.rejects(confirm(async()=>h.replace('10:00','10:01')), /date differs/)
+  await assert.rejects(confirm(async()=>h.replace('$0.01234','$0.015')), /country confirmation differs/)
+  await assert.rejects(reconcileInventory('push',parseDao(fixture(),'push',day),old,check,day,assert.fail),
+    /one DAO.AD edition/)
+  const next = parse()
+  await reconcileInventory('push',next,old,check,day,async url=>{
+    assert.equal(url,'https://dao.ad/traffic-volumes/?adFormat=push&osType=&categoryId=')
+    return h
+  })
+  assert.equal(next[0].rows.filter(r=>r.archived).length,extra.length)
+  checkRefresh(old,next)
+  const replay = parseDao(h,'push',day,next)
+  await reconcileInventory('push',replay,next,check,day,assert.fail)
+  assert.deepEqual(replay,next)
 })
