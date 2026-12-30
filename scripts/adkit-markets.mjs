@@ -4,7 +4,7 @@ const dashboard = 'https://adkit.so/benchmarks'
 const titles = { google:'Google', meta:'Meta', tiktok:'TikTok', linkedin:'LinkedIn' }
 const names = new Intl.DisplayNames('en', {type:'region', fallback:'none'})
 const exceptions = { FK:'Falkland Islands (Islas Malvinas)', MO:'Macao', HK:'Hong Kong' }
-const periodName = month => new Date(month+'-01').toLocaleString('en-US', {
+const periodName = month => month.length === 4 ? month : new Date(month+'-01').toLocaleString('en-US', {
   month:'long', year:'numeric', timeZone:'UTC',
 })
 const clean = s => s.replaceAll('&amp;', '&').replaceAll('&#39;', "'").replace(/\s+/g,' ').trim()
@@ -21,10 +21,10 @@ export function reportMonth(html, day) {
   return month
 }
 
-export function parseMarket({code, label, platform, caption, text, url:observedUrl}, month) {
+export function parseMarket({code, label, platform, caption, text, url:observedUrl}, month, partial = false) {
   assert.ok(Object.hasOwn(titles, platform) && /^[A-Z]{2}$/.test(code) && !['EU','UK','ZZ'].includes(code))
   assert.ok(label && (exceptions[code] ?? names.of(code)) === label, 'AdKit market mismatch: ' + code)
-  const period = periodName(month)
+  const period = periodName(month) + (partial ? ' so far' : '')
   const short = titles[platform] + ' Ads benchmarks' + (platform === 'meta' ? ' (Facebook and Instagram)' : '')
   const expected = short + ', ' + period + ', ' + label + ': 25th percentile, median and 75th percentile per metric'
   assert.equal(clean(caption), expected, 'Stale or global AdKit caption')
@@ -37,7 +37,7 @@ export function parseMarket({code, label, platform, caption, text, url:observedU
     const parts = table.split(prefix)
     assert.equal(parts.length,2,'Missing or repeated ' + metric + ' for ' + code)
     if (parts[1].startsWith('— — — Not enough cohort data')) continue
-    const match = parts[1].match(/^(\$\d{1,6}\.\d\d) (\$\d{1,6}\.\d\d) (\$\d{1,6}\.\d\d) Typical range ([A-Za-z]+ 20\d\d) (early data \(under 20 advertisers\)|[\d,]+\+ advertisers) (.{1,65}?) Middle 50% (\$\d+\.\d\d) (\$\d+\.\d\d) Median (\$\d+\.\d\d) /)
+    const match = parts[1].match(/^(\$\d{1,6}\.\d\d) (\$\d{1,6}\.\d\d) (\$\d{1,6}\.\d\d) Typical range ((?:[A-Za-z]+ )?20\d\d(?: so far)?) (early data \(under 20 advertisers\)|[\d,]+\+ advertisers) (.{1,65}?) Middle 50% (\$\d+\.\d\d) (\$\d+\.\d\d) Median (\$\d+\.\d\d) /)
     assert.ok(match, 'Missing quartiles or advertiser sample for ' + code + ' ' + metric)
     const [,low,median,high,date,sample,location,mid2,low2,high2] = match
     assert.ok(date === period && location === label && low === low2 && high === high2 && median === mid2,
@@ -103,11 +103,16 @@ export const marketReportFeed = {
     const {renderMarkets} = await import('./adkit-browser.mjs')
     const records = []
     const old = previous.filter(g => g.month === month).flatMap(g => g.rows)
-    // An immediate CI replay can reuse today's verified cells. Check France
-    // again to exercise the live selector, and visit all remaining markets.
-    const skipCodes = new Set(old.filter(r => !r.archived && r.countryChecked === day).map(r => r.market))
-    skipCodes.delete('FR')
-    await renderMarkets(month, async record => { records.push(record) }, { skipCodes })
+    // A same-day rerun checks a live control and spends the remaining time
+    // on missing platform/country pairs. Each weekly sweep starts afresh.
+    const skipPairs = new Set(previous.filter(g => g.month === month && !g.archived)
+      .flatMap(g => g.rows.filter(r => !r.archived && r.countryChecked === day)
+        .map(r => g.platform + '-' + r.market)))
+    const replay = skipPairs.size && old.every(r => r.archived || r.countryChecked === day)
+    skipPairs.delete('google-FR')
+    const options = {skipPairs, platforms:['linkedin','tiktok','google','meta'],
+      deadline:Date.now() + (replay ? 7 : 39) * 60000}
+    await renderMarkets(month, async record => { records.push(record) }, options)
     const groups = marketGroups(records, month, day, previous)
     const fresh = groups.flatMap(g => g.archived ? [] : g.rows.filter(r => !r.archived))
     assert.ok(fresh.length >= old.length * 0.9, 'Incomplete AdKit country refresh')

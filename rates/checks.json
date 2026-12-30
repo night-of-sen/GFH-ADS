@@ -324,32 +324,32 @@
     "checked": "2026-12-30",
     "repo": "https://dao.ad/traffic-volumes/",
     "url": "https://dao.ad/traffic-volumes/",
-    "parent": "",
-    "revision": "ebfcb108f6c62a4adcbf2c640c1fadb7a741ef7c02bea99fd9955a3d68038a7b",
+    "parent": "ebfcb108f6c62a4adcbf2c640c1fadb7a741ef7c02bea99fd9955a3d68038a7b",
+    "revision": "235be4ff73dfc30adf2eb60f1f7845b9cf3e09d1c7f11d3a027c62e01292c263",
     "rows": 184
   },
   "dao-pops": {
     "checked": "2026-12-30",
     "repo": "https://dao.ad/traffic-volumes/?adFormat=pops",
     "url": "https://dao.ad/traffic-volumes/?adFormat=pops",
-    "parent": "",
-    "revision": "5d79a47d991806f9b7d59c0794ef504b2d15be4ad0a437475b0ceb3893a80b12",
+    "parent": "5d79a47d991806f9b7d59c0794ef504b2d15be4ad0a437475b0ceb3893a80b12",
+    "revision": "236ba8db5d19a07343dd1f8042ef3eaad27809405156ac9188415dbe13011799",
     "rows": 231
   },
   "dao-inpage": {
     "checked": "2026-12-30",
     "repo": "https://dao.ad/traffic-volumes/?adFormat=inpage",
     "url": "https://dao.ad/traffic-volumes/?adFormat=inpage",
-    "parent": "",
-    "revision": "f37f83afe3f5bfd07ab6907cfa323e694eda33b64574d51c1d978d061c2ba837",
+    "parent": "f37f83afe3f5bfd07ab6907cfa323e694eda33b64574d51c1d978d061c2ba837",
+    "revision": "f9d183fd962c54901654f0b1b270452b150c851974cf01a3d16b04fe8f29c692",
     "rows": 143
   },
   "dao-video": {
     "checked": "2026-12-30",
     "repo": "https://dao.ad/traffic-volumes/?adFormat=video",
     "url": "https://dao.ad/traffic-volumes/?adFormat=video",
-    "parent": "",
-    "revision": "b8067b097df3740fe35962feab8b379fd3b6f078cd879d659df41a8962c16370",
+    "parent": "b8067b097df3740fe35962feab8b379fd3b6f078cd879d659df41a8962c16370",
+    "revision": "a3463caa324af3d5d43d7870a6a6a0b52377e57dac8ab1537130b9134199586e",
     "rows": 230
   },
   "google-adkit": {
@@ -492,8 +492,104 @@
     "checked": "2026-12-30",
     "repo": "https://adkit.so/benchmarks",
     "url": "https://adkit.so/benchmarks",
-    "parent": "f84890d209db5a6ecd8660003fad148e70fea3adb29a349375f04218e5a238f3",
-    "revision": "ef052efbd6ae462b55c21e7db61e9df5e32a3adad3544a5e7414952106fabc60",
-    "rows": 624
+    "parent": "f1e26ee2838597a40fb8ed4ea970a1384975e7a7f4bc9d38db81b27dc80195ec",
+    "revision": "b8a61632cc8c003f326ec41122ed8a7a63e550c4390e50ba2085ae593406058b",
+    "rows": 782
+  },
+  "kiin-country": {
+    "checked": "2026-12-30",
+    "repo": "https://kiin.co/research/linkedin-cpm-by-country",
+    "url": "https://kiin.co/research/linkedin-cpm-by-country",
+    "parent": "336eff533bf1a79b20534e376bfb4315e69ffc652bd99bb1748d8d3c3dbb2163",
+    "revision": "2a310aefb282a7311f5734e553aa0a9adc9373f67e3a2d1d9b60ee5a255ebf66",
+    "rows": 30
+  },
+  "zenabm-country": {
+    "checked": "2026-12-30",
+    "repo": "https://zenabm.com/linkedin-abm-benchmarks-report",
+    "url": "https://zenabm.com/linkedin-abm-benchmarks-report",
+    "parent": "ca2d47c75a6285a9163641676231e63180b18371b205efe566504cda3eca6d48",
+    "revision": "d08f0f85b241be3c2da07e1cac278c32a9ab61556fa2e61d5a2917d777f61a72",
+    "rows": 30
+  },
+  "tiktok-palmerston": {
+    "checked": "2026-12-30",
+    "repo": "https://palmerston.nt.gov.au/system/files/uploads/meetings/2025-08/20250819%20-%20ORDINARY%20Council%20Agenda%20-%2019%20August%202025.pdf",
+    "url": "https://palmerston.nt.gov.au/system/files/uploads/meetings/2025-08/20250819%20-%20ORDINARY%20Council%20Agenda%20-%2019%20August%202025.pdf",
+    "parent": "",
+    "revision": "78211c6f017caf804beb1dc14ed248c245a105116261a300236ad25ccc92717a",
+    "rows": 4
+  },
+  "tiktok-brazil-health": {
+    "checked": "2026-12-30",
+    "repo": "https://www.gov.br/saude/pt-br/campanhas-da-saude/planos-de-midia/2026/vacinacao/relatorio-de-resultados-1o-semestre-de-2026/%40%40download/file",
+    "url": "https://www.gov.br/saude/pt-br/campanhas-da-saude/planos-de-midia/2026/vacinacao/relatorio-de-resultados-1o-semestre-de-2026/%40%40download/file",
+    "parent": "",
+    "revision": "8abc69f967b3277ac6a6ca3195a65230b3850201ce23c944414aff6c87254f40",
+    "rows": 14
+  },
+  "tiktok-elrow": {
+    "checked": "2026-12-30",
+    "repo": "https://ads.tiktok.com/business/en/inspiration/elrox-nyba-tiktok-success-stories",
+    "url": "https://ads.tiktok.com/business/en/inspiration/elrox-nyba-tiktok-success-stories",
+    "parent": "",
+    "revision": "ff62522d9eb7134370e5ede8592e30bf66ac884aa85712a6b7516bb63c4007c5",
+    "rows": 3
+  },
+  "tiktok-lavera": {
+    "checked": "2026-12-30",
+    "repo": "https://ads.tiktok.com/business/en-GB/inspiration/lavera-clinic-tiktok-success-story",
+    "url": "https://ads.tiktok.com/business/en-GB/inspiration/lavera-clinic-tiktok-success-story",
+    "parent": "",
+    "revision": "4b294395b80998b55599f9e916430b1b2258de0bdb49d70c70acac44724ab80f",
+    "rows": 2
+  },
+  "tiktok-nonstop": {
+    "checked": "2026-12-30",
+    "repo": "https://ads.tiktok.com/business/en/inspiration/nonstop-entertainment-tiktok-success-stories?redirected=1",
+    "url": "https://ads.tiktok.com/business/en/inspiration/nonstop-entertainment-tiktok-success-stories?redirected=1",
+    "parent": "",
+    "revision": "68c6734a76281b0977ac6c7c33a672210ddd64e84fa47c792e830b4b6f5ad2fc",
+    "rows": 2
+  },
+  "tiktok-ninja": {
+    "checked": "2026-12-30",
+    "repo": "https://ads.tiktok.com/business/en/inspiration/ninja-x-social-and-impact-tiktok-success-story",
+    "url": "https://ads.tiktok.com/business/en/inspiration/ninja-x-social-and-impact-tiktok-success-story",
+    "parent": "",
+    "revision": "de2066f8d85fe0ff94c0c96ad515d7cde5ebd15ba6563fa7c33a9d41e5419fd5",
+    "rows": 1
+  },
+  "tiktok-itforce": {
+    "checked": "2026-12-30",
+    "repo": "https://itforce.ua/en/cases/meta-ads-and-tiktok-for-a-sports-nutrition-brand-in-europe/",
+    "url": "https://itforce.ua/en/cases/meta-ads-and-tiktok-for-a-sports-nutrition-brand-in-europe/",
+    "parent": "",
+    "revision": "ffc89ae1d599f870df61c95febe4f74869725fc452a394d4fffd71f003f57bbc",
+    "rows": 5
+  },
+  "tiktok-maskun": {
+    "checked": "2026-12-30",
+    "repo": "https://ads.tiktok.com/business/en/inspiration/maskun-kalustetalo-tiktok-success-stories?redirected=1",
+    "url": "https://ads.tiktok.com/business/en/inspiration/maskun-kalustetalo-tiktok-success-stories?redirected=1",
+    "parent": "",
+    "revision": "f030118286fb280bae47b1ac2b415638775b74cb4beb5c29f75c339ba7e3a7dd",
+    "rows": 1
+  },
+  "adkit-mtd": {
+    "checked": "2026-12-30",
+    "repo": "https://adkit.so/benchmarks",
+    "url": "https://adkit.so/benchmarks",
+    "parent": "",
+    "revision": "63301e1028bce3c01003d77b228637225be54029e6a8c27806bcea517a46c89b",
+    "rows": 31
+  },
+  "meta-survey": {
+    "checked": "2026-12-30",
+    "repo": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12318213.1/pnas.2415324122.sapp.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12318213.1/pnas.2415324122.sapp.pdf",
+    "parent": "",
+    "revision": "0be357196c0b72bdda44a415112cd1660c0cb68ed7c37fe6800c904eda344e27",
+    "rows": 88
   }
 }

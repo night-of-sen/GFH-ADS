@@ -20,6 +20,7 @@ export const singleMarket = (m) => /^[A-Z]{2}$/.test(m)
 // ICU versions used by the server and browser disagree on these labels.
 const fixedNames = new Map([
   ['MO', 'Macao'], ['PS', 'Palestinian Territories'], ['FK', 'Falkland Islands'],
+  ['MF', 'Saint Martin (French part)'], ['SX', 'Sint Maarten (Dutch part)'],
 ])
 export const marketName = (m) =>
   singleMarket(m) ? fixedNames.get(m) ?? country(m) : m === 'Unspecified' ? 'Market unspecified' : m
@@ -44,7 +45,9 @@ const observed = new Set([
   'quote-market-mirror', 'quote-studio-kit', 'adsux', 'apptweak-apple',
   'agency-google', 'gupta-social', 'ppcmate', 'kiin', 'kiin-cpl',
   'snap-2025', 'snap-2026',
-  'adkit-markets',
+  'adkit-markets', 'adkit-mtd', 'meta-survey', 'kiin-country', 'zenabm-country',
+  'tiktok-palmerston', 'tiktok-brazil-health', 'tiktok-elrow', 'tiktok-lavera',
+  'tiktok-nonstop', 'tiktok-ninja', 'tiktok-itforce', 'tiktok-maskun',
   'dao-push', 'dao-pops', 'dao-inpage', 'dao-video',
   'google-adkit', 'google-scaley', 'google-br', 'google-pl',
   'google-pl2', 'google-pl3', 'google-sk', 'google-sk2',

@@ -55,6 +55,18 @@ export const feedNames = {
   'adkit-meta': 'AdKit · Meta by country',
   'adkit-monthly': 'AdKit · monthly reports',
   'adkit-markets': 'AdKit · monthly country reports',
+  'adkit-mtd': 'AdKit · month to date by country',
+  'meta-survey': 'PNAS · Facebook recruitment campaigns',
+  'kiin-country': 'Kiin · LinkedIn by country',
+  'zenabm-country': 'ZenABM · LinkedIn by country',
+  'tiktok-palmerston': 'City of Palmerston · Australia',
+  'tiktok-brazil-health': 'Ministry of Health · Brazil',
+  'tiktok-elrow': 'TikTok · elrow',
+  'tiktok-lavera': 'TikTok · lavera',
+  'tiktok-nonstop': 'TikTok · Nonstop',
+  'tiktok-ninja': 'TikTok · Ninja',
+  'tiktok-itforce': 'ITForce · TikTok',
+  'tiktok-maskun': 'TikTok · Maskun',
   'giet-ghana': 'GIET · Ghanaian accounts',
   'tiktok-metricool': 'Metricool · TikTok Ads',
   'tiktok-methods-bites': 'Methods Bites · TikTok recruitment',
@@ -77,7 +89,8 @@ export function reviewNotes(row, today) {
   const notes = []
   if (row.reviewRequired) notes.push(row.reviewRequired)
   if (row.archived) notes.push('Archived observation. Check the original reporting period before using this price.')
-  if (row.early) notes.push('Small advertiser sample. Use this median as a historical reference only.')
+  if (row.provisional) notes.push('Partial reporting period. Figures can change before the period closes. Reference only.')
+  if (row.early) notes.push('Small advertiser sample. Use this result as a reference only.')
   if (row.ceilingConflict)
     notes.push('The brand and network use different payout events. Confirm which agreement applies before forecasting earnings.')
   if (row.lastFailure) notes.push('The check on ' + row.lastFailure + ' failed. Showing the last successful snapshot.')

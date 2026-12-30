@@ -15,7 +15,7 @@ import { trendFor, trendPath } from './trends.js'
 import { feedNames, sourcePath, verificationLabel } from './rateStatus.js'
 import ReviewNotes from './ReviewNotes.jsx'
 import { useQuery } from './useCampaigns'
-import { coverageSummary, lowVolume, referenceOnly } from './volume.js'
+import { coverageSummary, lowVolume, referenceOnly, referenceOnlyCpc } from './volume.js'
 import {
   blank,
   coverage,
@@ -58,6 +58,7 @@ const any = {
 }
 const pageSize = 10
 const sample = coverageSummary(coverage)
+const limitedCpc = [...coverage.values()].filter(referenceOnlyCpc).length
 const counts = new Map(types.map((k) => [k, rates.filter((r) => r.category === k).length]))
 const localCount = (list) => new Set(list.map((r) => r.market).filter(singleMarket)).size
 const number = (n) => n.toLocaleString('en-US')
@@ -118,8 +119,8 @@ function Filters({ filters, change }) {
       </div>
       {sample.total > 0 && filters.channel === 'ADSUX' && (
         <p className="wk-note">
-          Across all {sample.total} small samples, {sample.cpc} have a CPC from another source, {sample.onlyCpm} have
-          only CPM and {sample.missing} have neither. This includes small advertiser samples. Select a price for details.
+          Of {sample.total} small-sample markets, {sample.cpc} have a separate CPC. In {limitedCpc} of those markets,
+          only early or provisional observations are available. {sample.onlyCpm} have only CPM and {sample.missing} have neither.
         </p>
       )}
       <div className="wk-row">
@@ -251,11 +252,11 @@ function NetworkContext({ row, choose }) {
       ))}
       {alternatives.platforms.length > 0 && (
         <div>
-          <p className="wk-note">Monthly advertiser medians · AdKit</p>
+          <p className="wk-note">Advertiser medians · AdKit</p>
           {alternatives.platforms.map(r => (
             <button key={r.key} onClick={() => choose(r)}>
               <span>{r.channel} · {rateLabel(r)} {r.metric} <ArrowRight size={14} /></span>
-              <small>{r.period} · {r.accountSample} advertisers{r.early && ' · Reference only'}</small>
+              <small>{r.period} · {r.accountSample} advertisers{referenceOnly(r) && ' · Reference only'}</small>
             </button>
           ))}
         </div>
@@ -266,15 +267,21 @@ function NetworkContext({ row, choose }) {
           {alternatives[unit].map(r => (
             <button key={r.key} onClick={() => choose(r)}>
               <span>{r.format} · {rateLabel(r)} {unit} <ArrowRight size={14} /></span>
-              <small>{number(r.sample.impressions)} impressions · {r.reportAt.slice(0, 10)} UTC</small>
+              <small>{number(r.sample.impressions)} estimated daily impressions · {r.reportAt.slice(0, 10)} UTC</small>
             </button>
           ))}
         </div>
       ))}
+      {alternatives.campaigns.map(r => (
+        <button key={r.key} onClick={() => choose(r)}>
+          <span>Archived · Facebook survey · {rateLabel(r)} CPC <ArrowRight size={14} /></span>
+          <small>{r.period} · {number(r.sample.clicks)} link clicks · Single campaign, reference only</small>
+        </button>
+      ))}
       {(alternatives.CPC.length + alternatives.CPM.length > 0) && (
         <p className="wk-note">
-          Separate 24-hour samples. DAO.AD reports impressions, with no click count. We never
-          combine these samples with ADSUX or convert CPM to CPC.
+          DAO.AD reports 24-hour prices and estimates daily impressions. It does not disclose click counts.
+          We never pool these figures with ADSUX or convert CPM to CPC.
         </p>
       )}
     </section>
@@ -285,7 +292,7 @@ function Detail({ row, choose }) {
   const profile = byId.get(row.platform)
   const trend = row.benchmark && trendFor(row)
   const origin = coverage.get(row.market)
-  const alternate = origin && [...origin.CPC, ...origin.CPM, ...origin.platforms, ...origin.historical].includes(row)
+  const alternate = origin && [...origin.CPC, ...origin.CPM, ...origin.platforms, ...origin.historical, ...origin.campaigns].includes(row)
   return (
     <>
       {alternate && (
@@ -574,7 +581,9 @@ function Explorer({ query }) {
                       {lowVolume(r) && <small className="sample-flag">
                         {r.clicks} {r.clicks === 1 ? 'click' : 'clicks'} · Reference only
                       </small>}
-                      {r.early && <small className="sample-flag">Under 20 advertisers · Reference only</small>}
+                      {(r.early || r.provisional || (r.archived && referenceOnly(r))) && <small className="sample-flag">
+                        {r.archived ? 'Archived' : r.early ? 'Under 20 advertisers' : 'Provisional'} · Reference only
+                      </small>}
                     </td>
                   </tr>
                 ))}

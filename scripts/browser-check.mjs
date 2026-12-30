@@ -235,16 +235,33 @@ try {
         await page.goto('/tools/rates/?rate=' + sample.row.key, settle)
         assert.equal(await card.locator('.rate-math').count(), 0)
         const links = card.locator('.network-context button')
-        assert.equal(await links.count(), sample.historical.length + sample.platforms.length + sample.CPC.length + sample.CPM.length)
+        assert.equal(await links.count(), sample.historical.length + sample.campaigns.length +
+          sample.platforms.length + sample.CPC.length + sample.CPM.length)
         assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth))
         await links.first().click()
-        const target = sample.historical[0] || sample.platforms[0] || sample.CPC[0] || sample.CPM[0]
+        const target = sample.historical[0] || sample.platforms[0] || sample.CPC[0] || sample.CPM[0] || sample.campaigns[0]
         await card.getByRole('heading', { name: target.channel, level: 2, exact: true }).waitFor()
         assert.equal(new URL(page.url()).searchParams.get('rate'), target.key)
         assert.equal(await card.locator('.rate-big strong').innerText(), rateLabel(target))
         await card.getByRole('button', { name: /ADSUX and other prices/ }).click()
         await card.locator('.network-context').waitFor()
         assert.equal(new URL(page.url()).searchParams.get('rate'), sample.row.key)
+      }
+      for (const market of ['MF','AI']) {
+        const item = coverage.get(market)
+        if (!item) continue
+        const refs = [...item.campaigns, ...item.platforms.filter(r => r.provisional && r.metric === 'CPC')]
+        for (const ref of refs) {
+          await page.goto('/tools/rates/?rate=' + item.row.key, settle)
+          await card.locator('.network-context button').filter({hasText:ref.period})
+            .filter({hasText:ref.feed === 'meta-survey' ? 'Facebook survey' : ref.channel})
+            .filter({hasText:' CPC'}).first().click()
+          await page.waitForURL(url => url.searchParams.get('rate') === ref.key)
+          assert.equal(await card.locator('.rate-math').count(), 0)
+          assert.equal(await card.locator('.rate-big strong').innerText(), rateLabel(ref))
+          assert.ok((await card.locator('.rate-source a').evaluateAll(list => list.map(a => a.href))).includes(ref.url))
+          assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth))
+        }
       }
       const tier = rates.find(r => r.monthlyTiers)
       await page.goto('/tools/rates/?rate=' + tier.key, settle)

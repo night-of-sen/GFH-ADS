@@ -30,6 +30,10 @@ import { googleCountryFeeds } from './google-country.mjs'
 import { metaCountryFeeds } from './meta-country.mjs'
 import { tiktokCountryFeeds } from './tiktok-country.mjs'
 import { marketReportFeed } from './adkit-markets.mjs'
+import { provisionalFeed } from './adkit-current.mjs'
+import { socialEvidenceFeeds } from './social-evidence.mjs'
+import { metaSurveyFeed } from './meta-survey.mjs'
+import { tiktokEvidenceFeeds } from './tiktok-evidence.mjs'
 import { networkCoverage, coverageSummary } from '../src/volume.js'
 import { priceType } from '../src/rateDisplay.js'
 
@@ -37,7 +41,9 @@ const additional = [
   ...marketFeeds, yandexFeed, ezmobFeed, ...appMarketFeeds, ...benchmarkFeeds,
   ...trafficFeeds, ...quoteFeeds, amazonBrazilFeed, openAffiliateFeed,
   adsuxFeed, ...buyerFeeds, ...networkFeeds, ...snapFeeds,
-  ...daoFeeds, ...googleCountryFeeds, ...metaCountryFeeds, ...tiktokCountryFeeds, marketReportFeed,
+  ...daoFeeds, ...googleCountryFeeds, ...metaCountryFeeds, ...tiktokCountryFeeds,
+  provisionalFeed(), marketReportFeed,
+  ...socialEvidenceFeeds, ...tiktokEvidenceFeeds, metaSurveyFeed,
 ]
 export const feeds = [
   {
@@ -362,7 +368,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     const observations = Object.entries(data).flatMap(([feed,groups]) => groups.flatMap(
       ({rows,...group}) => rows.map(row => ({...group,...row,feed,priceType:priceType(feed,group.category),
         lastFailure:status[feed].lastFailure}))))
-    const small = coverageSummary(networkCoverage(observations))
+    const coverage = networkCoverage(observations)
+    const small = coverageSummary(coverage)
     const monthly = observations.filter(r => r.feed === 'adkit-markets' && !r.archived &&
       !r.lastFailure && r.countryChecked === status['adkit-markets'].checked)
     const summary = [
@@ -370,12 +377,25 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       '',
       'ADSUX markets below 30 listed clicks: ' + small.total + '. Other sources with CPC: ' +
         small.cpc + '. CPM only: ' + small.onlyCpm + '. No alternative: ' + small.missing + '.',
-      'Counts include early advertiser medians. No other network contributes clicks to ADSUX.',
+      'Counts include early and provisional medians. No other network contributes clicks to ADSUX.',
+      '',
+      ...['MF','AI'].map(code => {
+        const c = coverage.get(code)
+        if (!c) return '- ' + code + ' · outside the ADSUX low-volume list.'
+        const prices = [...c.CPC,...c.platforms.filter(r => r.metric === 'CPC')]
+        const lines = prices.map(r => r.channel + ' USD ' + r.value + ' (' + r.period +
+          (r.accountSample ? ', ' + r.accountSample + ' advertisers' : ', click count unavailable') + ')')
+        return '- ' + code + ' · ' + c.row.clicks + ' listed clicks. ' +
+          (lines.length ? 'Separate CPC: ' + lines.join(', ') : 'No separate current CPC verified.')
+      }),
       '',
       ...['Google Ads', 'Meta Ads', 'TikTok Ads', 'LinkedIn Ads'].map(name => {
         const list = monthly.filter(r => r.channel === name)
+        const provisional = observations.filter(r => r.feed === 'adkit-mtd' && r.channel === name &&
+          !r.archived && !r.lastFailure)
         return '- ' + name + ' · AdKit monthly data verified for ' + new Set(list.map(r => r.market)).size +
-          ' markets (' + list.filter(r => r.early).length + ' early observations).'
+          ' markets (' + list.filter(r => r.early).length + ' early observations). Month to date: ' +
+          new Set(provisional.map(r => r.market)).size + ' provisional markets.'
       }),
       '',
       '## Source checks',

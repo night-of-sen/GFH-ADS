@@ -14,6 +14,8 @@ The [price explorer](https://ads.globalfacthub.com/tools/rates/) exposes the pub
 
 ## Other network placements
 
+DAO.AD describes daily impressions as estimated volume. These counts go in `estimated_daily_impressions` in the CSV. The campaign delivery column `sample_impressions` stays empty for this source. A second, undated push table on the operator's account site lacks a verifiable cutoff and is excluded.
+
 [DAO.AD](https://dao.ad/traffic-volumes/) reports average prices paid during the previous 24 hours. Collect [push](https://dao.ad/traffic-volumes/), [in-page](https://dao.ad/traffic-volumes/?adFormat=inpage), [popunder](https://dao.ad/traffic-volumes/?adFormat=pops) and [video](https://dao.ad/traffic-volumes/?adFormat=video) separately, across platforms and categories. Push and in-page use CPC. Popunder and video use CPM. The operator publishes [billing currency information](https://wiki.dao.ad/books/billing/page/currencies-fees-exchange-rates). Its impression count cannot confirm click volume. Maximum prices are used only to check the published mean.
 
 The importer checks the placement, headers, country identity, UTC timestamp, unit, price, row count and maximum. It rejects reports more than seven days old, future dates and regressing timestamps. A change above four times or below one quarter of the previous price puts that cell on hold with its original report date. The new observation stays in the pending field of the JSON export. Held prices cannot serve as comparisons. More than 10% on hold fails the entire placement. A later in-range observation releases a hold.
@@ -21,6 +23,20 @@ The importer checks the placement, headers, country identity, UTC timestamp, uni
 [MyBid’s chart guide](https://help.mybid.io/advertising-guides/traffic-chart-how-to-find-launchable-segments) defines its volumes as estimates and prices as bids. Neither qualifies here.
 
 ## Public platform reports
+
+The weekly job separately checks [French Saint Martin](https://adkit.so/benchmarks?period=2026-12&platform=google&country=MF) and [Anguilla](https://adkit.so/benchmarks?period=2026-12&platform=google&country=AI) on Google and Meta, plus the current TikTok and LinkedIn country menus. MF denotes the French territory. SX identifies Dutch Sint Maarten. These territories have separate records. The job summary reports gaps in MF and AI individually.
+
+The month-to-date feed uses the selected platform's visible USD date range. It requires the first day of the current month, a cutoff within the last seven days, and matching country, platform and period throughout the table. Each platform can report through a different day. All provisional observations are for reference only. Neither the calculator nor cross-country comparisons use them. Empty or suppressed cells stay empty. A later missing cell retains the last verified date in the archive.
+
+The complete CSV exports `reporting_window`, `reported_through`, `provisional` and quartiles. The small-sample CSV separates current-month medians in columns such as `google_mtd_cpc_median_usd`. Its `separate_cpc_reference_only` flag indicates when all CPC alternatives are early or provisional. Historical Facebook survey columns document campaign spend and link clicks separately. The survey has no effect on the current coverage count. A source retrieval date does not change the underlying campaign dates.
+
+### Additional cost evidence
+
+- [LinkedIn studies](social-evidence.md) report single-country targeting. Each metric uses its own eligible account count and spend base.
+- [TikTok and government campaign reports](tiktok-evidence.md) include individual campaigns and retain original currencies.
+- [Facebook recruitment campaigns](meta-survey.md) report the costs of a 2022 survey. These archived observations have no budget calculator.
+
+### Collection and source checks
 
 - [AdKit’s monthly dashboard](https://adkit.so/benchmarks) reports USD account medians and quartiles. The platform’s reported country breakdown determines the market. LinkedIn member locations can be approximate. Each advertiser has equal weight. The publisher suppresses metrics below ten advertisers. A country CPC based on 10–19 advertisers is marked as an early sample and excluded from the calculator and peer comparisons. This count measures advertisers, not clicks.
 - Global monthly series remain pooled. A second importer uses an isolated Playwright session to select public country reports for Google, Meta, TikTok and LinkedIn. It verifies the completed month, USD, platform, visible country selection, table caption, country-specific sample, column order and repeated quartile values. An unfiltered server response or an inactive tab may show a global or previous table. Mismatches never create country rows. Zeroes below display precision and suppressed observations remain absent.

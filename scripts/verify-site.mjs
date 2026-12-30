@@ -78,6 +78,7 @@ for (const [index, row] of rateRows().entries()) {
     'review_required', 'corroborated_on', 'corroborating_source', 'price_type',
     'sample_ads', 'sample_spend', 'sample_impressions', 'sample_clicks', 'listed_clicks',
     'sample_status', 'reference_only', 'archived', 'sample_accounts', 'country_checked', 'p25', 'p75',
+    'reporting_window', 'reported_through', 'provisional', 'estimated_daily_impressions',
     'commission_cap', 'cap_currency', 'cap_unit', 'monthly_tiers',
     'brand_ceiling', 'network_ceiling', 'network_terms',
   ]) {

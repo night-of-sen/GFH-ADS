@@ -75,7 +75,7 @@ export function parseDao(html, id, day, previous = []) {
     }
     rows.push({
       market, industry:'All industries', metric, value, sample:{impressions},
-      detail: volume + ' impressions reported for this placement across all devices and categories.' +
+      detail: volume + ' estimated daily impressions for this placement across all devices and categories.' +
         (metric === 'CPC' ? ' Click count was not disclosed.' : ''),
     })
   }
@@ -87,7 +87,8 @@ export function parseDao(html, id, day, previous = []) {
     currency:'USD', format, url, table:url, extra:billing, reportAt,
     period:'Previous 24 hours · network update ' + reportAt.slice(0,16).replace('T',' ') + ' UTC',
     stat:'Average paid ' + metric,
-    notes:'DAO.AD reports the price advertisers paid on its own network. The impression count describes the placement, not unique users or clicks. The network does not disclose the number of buyers.',
+    estimatedDailyVolume:true,
+    notes:'DAO.AD reports the price advertisers paid on its own network. Daily impressions are estimated traffic volume. The network does not disclose the number of buyers or clicks.',
     rows:rows.sort((a,b) => a.market.localeCompare(b.market,'en')),
   }]
 }
