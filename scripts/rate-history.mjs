@@ -112,6 +112,18 @@ export function validateRateHistory(history) {
       'Empty price history for ' + key,
     )
     const order = revisions.get(series.feed)
+    if (series.inventory) {
+      assert.ok(series.feed === 'adsux' && Array.isArray(series.inventory) && series.inventory.length,
+        'Unexpected inventory history')
+      let previous
+      for (const item of series.inventory) {
+        assert.ok(order.has(item.revision) && isoDate(item.checked) &&
+          item.checked <= history.feeds.adsux.checked && Number.isSafeInteger(item.clicks) && item.clicks > 0 &&
+          (!previous || (previous.checked <= item.checked && order.get(previous.revision) < order.get(item.revision))),
+          'Invalid ADSUX inventory observation')
+        previous = item
+      }
+    }
     let last
     for (const point of series.points) {
       assert.ok(
@@ -128,6 +140,10 @@ export function validateRateHistory(history) {
         )
       }
       verifySource(point.source)
+      if (point.reportUrl) {
+        verifySource(point.reportUrl)
+        assert.equal(new URL(point.reportUrl).origin, new URL(point.source).origin)
+      }
       if (point.kind === 'removed') {
         assert.ok(
           active(last) &&
@@ -171,7 +187,10 @@ function observations(groups) {
       rows.set(key, {
         label: select(row, dimensions),
         period: row.period,
+        clicks: row.clicks,
+        reviewRequired: item.reviewRequired,
         source: row.table ?? row.url,
+        reportUrl: row.countryChecked ? row.url : undefined,
         price: select(row, ['value', 'high', 'stat']),
       })
     }
@@ -210,11 +229,17 @@ export function recordFeedChanges(history, feed, previous, next) {
         old && samePrice(entry.points.at(-1), old.price),
         'History disagrees with saved rate for ' + key,
       )
+      if (entry.inventory) assert.equal(entry.inventory.at(-1).clicks, old.clicks, 'Inventory history mismatch')
       assert.deepEqual(
         select(entry, dimensions),
         old.label,
         'History disagrees with saved offer for ' + key,
       )
+      // On the first run after the inventory upgrade, the last validated
+      // source snapshot still provides a dated count for this offer.
+      if (feed === 'adsux' && !entry.inventory && Number.isSafeInteger(old.clicks)) {
+        entry.inventory = [{checked:checkpoint.checked, revision:checkpoint.revision, clicks:old.clicks}]
+      }
     }
     assert.ok(
       repo === current.repo && checked >= current.checked,
@@ -265,9 +290,19 @@ export function recordFeedChanges(history, feed, previous, next) {
           : null
     if (kind) {
       assert.ok(revision !== current?.revision, 'Rates changed without a new revision for ' + feed)
-      entry.points.push({ kind, checked, revision, source: offer.source, period: offer.period, ...offer.price })
+      entry.points.push({ kind, checked, revision, source: offer.source, period: offer.period, ...offer.price,
+        ...(offer.reportUrl && { reportUrl: offer.reportUrl }) })
     }
     entry.period = offer.period
+    // Inventory can cross the low-volume threshold without a price change.
+    // Preserve distinct observations, never sum overlapping rolling windows.
+    if (feed === 'adsux') {
+      entry.inventory ??= []
+      if (kind === 'relisted' || entry.inventory.at(-1)?.clicks !== offer.clicks)
+        entry.inventory.push({ checked, revision, clicks: offer.clicks })
+    }
+    if (offer.reviewRequired) entry.reviewRequired = offer.reviewRequired
+    else delete entry.reviewRequired
     history.series[key] = entry
   }
   for (const group of next.groups) history.datasets[group.id] = select(group, sourceFields)

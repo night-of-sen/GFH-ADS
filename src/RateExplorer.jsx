@@ -15,8 +15,10 @@ import { trendFor, trendPath } from './trends.js'
 import { feedNames, sourcePath, verificationLabel } from './rateStatus.js'
 import ReviewNotes from './ReviewNotes.jsx'
 import { useQuery } from './useCampaigns'
+import { coverageSummary, lowVolume, referenceOnly } from './volume.js'
 import {
   blank,
+  coverage,
   facetOptions,
   filterRates,
   marketName,
@@ -55,6 +57,7 @@ const any = {
   format: 'All formats',
 }
 const pageSize = 10
+const sample = coverageSummary(coverage)
 const counts = new Map(types.map((k) => [k, rates.filter((r) => r.category === k).length]))
 const localCount = (list) => new Set(list.map((r) => r.market).filter(singleMarket)).size
 const number = (n) => n.toLocaleString('en-US')
@@ -103,11 +106,22 @@ function Filters({ filters, change }) {
           />
         </label>
       </div>
-      <label className="wk-check">
-        <input type="checkbox" checked={filters.hideLowVolume === '1'}
-          onChange={e => change({ ...filters, hideLowVolume: e.target.checked ? '1' : '' })} />
-        Hide ADSUX markets with fewer than 30 listed clicks
-      </label>
+      <div className="wk-row">
+        <label className="wk-check">
+          <input type="checkbox" checked={filters.hideLowVolume === '1'}
+            onChange={e => change({ ...filters, hideLowVolume: e.target.checked ? '1' : '' })} />
+          Hide ADSUX markets with fewer than 30 listed clicks
+        </label>
+        {sample.total > 0 && <a className="text-button" href="/tools/rates/low-volume.csv" download>
+          Small-sample markets · {sample.total} (CSV)
+        </a>}
+      </div>
+      {sample.total > 0 && filters.channel === 'ADSUX' && (
+        <p className="wk-note">
+          Across all {sample.total} small samples, {sample.cpc} have a CPC from another source, {sample.onlyCpm} have
+          only CPM and {sample.missing} have neither. This includes small advertiser samples. Select a price for details.
+        </p>
+      )}
       <div className="wk-row">
         <p className="wk-note">
           Choose “Observed ad costs” for campaign data. Country filters exclude regional and global totals.
@@ -124,7 +138,7 @@ function PriceCalculator({ row }) {
   const share = row.metric === 'Commission'
   const earning = row.category === 'Affiliates'
   const publisher = row.category === 'Publisher earnings'
-  const historical = row.stat === 'Historical rate'
+  const historical = row.stat === 'Historical rate' || row.feed?.startsWith('tiktok-') || row.archived
   const [qty, edit] = useState(
     share || publisher || row.metric === 'CPM'
       ? '1000'
@@ -218,11 +232,67 @@ function PriceCalculator({ row }) {
   )
 }
 
-function Detail({ row }) {
+function NetworkContext({ row, choose }) {
+  const alternatives = coverage.get(row.market)
+  return (
+    <section className="network-context" aria-label="Other network prices">
+      <p className="wk-warning">
+        Below 30 listed clicks. We exclude this rate from estimates and country comparisons.
+        The inventory and price windows may differ.
+      </p>
+      <h3>Other placements in {marketName(row.market)}</h3>
+      {!alternatives.CPC.length && !alternatives.platforms.some(r => r.metric === 'CPC') &&
+        <p>No separate CPC in the latest reports for this market.</p>}
+      {alternatives.historical.map(r => (
+        <button key={r.key} onClick={() => choose(r)}>
+          <span>Archived · {r.channel} · {rateLabel(r)} CPC <ArrowRight size={14} /></span>
+          <small>{r.period} · {r.accountSample} advertisers · Reference only</small>
+        </button>
+      ))}
+      {alternatives.platforms.length > 0 && (
+        <div>
+          <p className="wk-note">Monthly advertiser medians · AdKit</p>
+          {alternatives.platforms.map(r => (
+            <button key={r.key} onClick={() => choose(r)}>
+              <span>{r.channel} · {rateLabel(r)} {r.metric} <ArrowRight size={14} /></span>
+              <small>{r.period} · {r.accountSample} advertisers{r.early && ' · Reference only'}</small>
+            </button>
+          ))}
+        </div>
+      )}
+      {['CPC', 'CPM'].map(unit => alternatives[unit].length > 0 && (
+        <div key={unit}>
+          <p className="wk-note">{units[unit][0]} · DAO.AD</p>
+          {alternatives[unit].map(r => (
+            <button key={r.key} onClick={() => choose(r)}>
+              <span>{r.format} · {rateLabel(r)} {unit} <ArrowRight size={14} /></span>
+              <small>{number(r.sample.impressions)} impressions · {r.reportAt.slice(0, 10)} UTC</small>
+            </button>
+          ))}
+        </div>
+      ))}
+      {(alternatives.CPC.length + alternatives.CPM.length > 0) && (
+        <p className="wk-note">
+          Separate 24-hour samples. DAO.AD reports impressions, with no click count. We never
+          combine these samples with ADSUX or convert CPM to CPC.
+        </p>
+      )}
+    </section>
+  )
+}
+
+function Detail({ row, choose }) {
   const profile = byId.get(row.platform)
   const trend = row.benchmark && trendFor(row)
+  const origin = coverage.get(row.market)
+  const alternate = origin && [...origin.CPC, ...origin.CPM, ...origin.platforms, ...origin.historical].includes(row)
   return (
     <>
+      {alternate && (
+        <button className="text-button" onClick={() => choose(origin.row)}>
+          <ChevronLeft size={15} /> ADSUX and other prices in {marketName(row.market)}
+        </button>
+      )}
       <div className="wk-row">
         <span className="rate-kicker">{tag(row.category)}{row.category === 'Paid ads' || row.category === 'App acquisition' || row.category === 'Niche' || row.category === 'Native' ? ' · ' + row.priceType : ''}</span>
         <span className="wk-note">{row.period}</span>
@@ -239,7 +309,8 @@ function Detail({ row }) {
           {units[row.metric][0]} · {row.stat}
         </div>
       </div>
-      {row.detail && <p>{row.detail}</p>}
+      {row.detail && !lowVolume(row) && <p>{row.detail}</p>}
+      {lowVolume(row) && <p>{number(row.clicks)} {row.clicks === 1 ? 'click' : 'clicks'} listed by ADSUX.</p>}
       {row.category === 'Affiliates' && trackingTerm(row) && (
         <p className="wk-note">Tracking window · {trackingTerm(row)}</p>
       )}
@@ -251,7 +322,8 @@ function Detail({ row }) {
         </p>
       )}
       <ReviewNotes row={row} />
-      <PriceCalculator key={row.key} row={row} />
+      {lowVolume(row) ? <NetworkContext row={row} choose={choose} />
+        : !referenceOnly(row) && <PriceCalculator key={row.key} row={row} />}
       {row.category === 'Affiliates' && (
         <a className="outline" href={'/tools/commissions/?rate=' + encodeURIComponent(row.key)}>
           Compare earnings <ArrowRight size={15} />
@@ -274,11 +346,12 @@ function Detail({ row }) {
           <External href={row.url}>Source</External>
           {row.ceilingConflict && <External href={row.ceilingConflict.network.url}>Network terms</External>}
           {row.alternateSource && <External href={row.alternateSource}>Publisher JSON</External>}
-          {row.table && <External href={row.table}>Data reference</External>}
+          {row.table && row.table !== row.url && <External href={row.table}>Data reference</External>}
           {row.corroboration && <External href={row.corroboration}>Matching transcription · {row.corroboratedOn}</External>}
           {row.extra && <External href={row.extra}>Additional table</External>}
         </div>
         <p className="wk-note">{verificationLabel(row)}</p>
+        {row.countryChecked && <p className="wk-note">Country table verified {row.countryChecked}</p>}
         <p className="wk-note">Feed checked {row.checked} · {row.revision?.length === 64 ? 'SHA-256' : 'Git'}{' '}
           <code title={row.revision}>{row.revision?.slice(0, 12)}</code>
         </p>
@@ -322,8 +395,9 @@ function Method() {
       <p>
         {number(rates.length)} individual prices across {channelCount} channel and program names.{' '}
         {marketCount} countries or territories have at least one local price. Coverage differs by
-        category. A market may refer to an ad audience or to a program’s qualifying referral
-        location.
+        category. Check whether the country refers to delivery, the advertiser’s location, a
+        store’s market or a qualifying referral. ADSUX prices below 30 listed clicks are for
+        reference only. Overlapping inventory windows are never added together.
       </p>
       <div className="wk-scroll" tabIndex={0} role="region" aria-label="Coverage by price category">
         <table>
@@ -412,9 +486,9 @@ function Explorer({ query }) {
     change(filters, matches[n * pageSize].key)
     top.current.scrollIntoView({ block: 'start' })
   }
-  function show(r) {
-    change(filters, r.key)
-    if (matchMedia('(max-width: 900px)').matches)
+  function show(r, next = filters) {
+    change(next, r.key)
+    if (next !== filters || matchMedia('(max-width: 900px)').matches)
       requestAnimationFrame(() => {
         card.current.focus({ preventScroll: true })
         card.current.scrollIntoView({ block: 'start' })
@@ -497,6 +571,10 @@ function Explorer({ query }) {
                       <small>
                         {r.metric} · {r.stat}
                       </small>
+                      {lowVolume(r) && <small className="sample-flag">
+                        {r.clicks} {r.clicks === 1 ? 'click' : 'clicks'} · Reference only
+                      </small>}
+                      {r.early && <small className="sample-flag">Under 20 advertisers · Reference only</small>}
                     </td>
                   </tr>
                 ))}
@@ -524,7 +602,7 @@ function Explorer({ query }) {
             ref={card}
             aria-label="Selected rate"
           >
-            <Detail row={row} />
+            <Detail row={row} choose={r => show(r, { ...blank, market: r.market, channel: r.channel })} />
             <button className="text-button rate-back" onClick={() => top.current.scrollIntoView()}>
               Back to results
             </button>

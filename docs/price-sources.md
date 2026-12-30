@@ -4,6 +4,8 @@ The [rates explorer](https://ads.globalfacthub.com/tools/rates/) separates the o
 
 ## What the importers read
 
+The [country cost guide](country-costs.md) covers DAO.AD, AdKit, GIET, the additional Google and TikTok studies, country selector verification and the low-volume CSV.
+
 | Source | Published scope | Limits |
 | --- | --- | --- |
 | [Lebesgue](https://lebesgue.io/facebook-ads/facebook-cpm-by-country) | Facebook ecommerce CPM by country | 2026 table only. Page metadata and summary rankings are excluded. |
@@ -22,7 +24,7 @@ The [rates explorer](https://ads.globalfacthub.com/tools/rates/) separates the o
 | US benchmarks, Ivitskiy, Triple Whale and Amazon Ads datasets | Historical prices and industry panels | Archived publisher tables and attributed CSV compilations. Corrections also update corresponding monetary cells in the original industry explorer. |
 | Other versioned sources | Japan and Brazil affiliate references, media kits, bids and regional industry research | Sources include third-party transcriptions. Follow the data reference to the actual file and the publisher link to check context. The WeChat card is a February 2022 archive. |
 
-Choose **Observed ad costs** to restrict the table to reported campaign measurements. Bid floors, rate cards, affiliate payments and publisher earnings have separate classifications. Report dates and the details of each sample matter. A country with a single documented click is a recorded observation with little evidence for planning. The optional ADSUX filter removes markets with fewer than 30 listed clicks. This cutoff is a display choice and does not certify statistical significance.
+Choose **Observed ad costs** to restrict the table to reported campaign measurements. Bid floors, rate cards, affiliate payments and publisher earnings have separate classifications. Report dates and the details of each sample matter. The optional ADSUX filter hides markets with fewer than 30 listed clicks. These prices remain in the historical record and are always excluded from estimates and country comparisons. The cutoff does not certify statistical significance.
 
 The Lebesgue importer tries the original article and its [publisher-provided JSON](https://lebesgue.io/wp-json/wp/v2/posts/305). It verifies the article ID, publication state, edition and table. It also compares all 52 markets against two separately maintained transcriptions at [Stackranked](https://marketingtoolsranked.com/benchmarks/facebook-cpm-by-country-2026.html) and [ADS Beast](https://adsbeast.pro/benchmarks). Both reproduce the same underlying study. If coverage is incomplete, three pinned GitHub references can check 30 of the markets. A conflict removes that market's corroboration and displays a review note.
 

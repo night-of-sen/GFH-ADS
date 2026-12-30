@@ -4,6 +4,7 @@ import ethicalads from '../rates/ethicalads.json' with { type: 'json' }
 import spots from '../rates/spots.json' with { type: 'json' }
 import checks from '../rates/checks.json' with { type: 'json' }
 import { rateKey } from './rateKey.js'
+import { lowVolume, referenceOnly, networkCoverage } from './volume.js'
 import { marketName, singleMarket, trackingTerm, units, monthlyRate, priceType } from './rateDisplay.js'
 import { normalize, sortedUnique } from './catalog.js'
 import collected from '../rates/collected.json' with { type: 'json' }
@@ -89,6 +90,7 @@ const records = datasets.flatMap(({ rows, ...group }) =>
 // Start the unfiltered list with one example of each kind of price.
 const first = types.map((kind) => records.find((r) => r.category === kind)).filter(Boolean)
 export const rates = [...first, ...records.filter((r) => !first.includes(r))]
+export const coverage = networkCoverage(rates)
 const markets = new Set(rates.map((r) => r.market).filter(singleMarket))
 export const marketCount = markets.size
 const marketTerms = new Map([
@@ -123,16 +125,16 @@ export function filterRates(list, filters, skip) {
     return (r) => r.keywords.includes(word)
   })
   return list.filter((r) =>
-    !(filters.hideLowVolume === '1' && r.feed === 'adsux' && r.clicks < 30) &&
+    !(filters.hideLowVolume === '1' && lowVolume(r)) &&
     active.every(([k, v]) => r[k] === v) && tests.every((test) => test(r)))
 }
 export function marketPeers(row) {
-  if (!singleMarket(row.market) || row.category === 'Affiliates') return []
+  if (referenceOnly(row) || !singleMarket(row.market) || row.category === 'Affiliates') return []
   const dimensions = ['id', 'channel', 'industry', 'format', 'metric', 'currency', 'period', 'stat']
   return rates
     .filter(
       (r) =>
-        singleMarket(r.market) &&
+        singleMarket(r.market) && !referenceOnly(r) &&
         r.market !== row.market &&
         dimensions.every((key) => r[key] === row[key]),
     )
@@ -151,6 +153,7 @@ export function facetOptions(filters, key) {
   return values
 }
 export function quote(r, input) {
+  if (referenceOnly(r)) return null
   const n = Number(input)
   if (!(n > 0 && n <= 1e12) || (r.metric !== 'Commission' && !Number.isInteger(n))) return null
   const factor = r.metric === 'Commission' ? 100 : ['CPM', 'eCPM'].includes(r.metric) ? 1000 : 1
@@ -180,8 +183,16 @@ export function rateRows(list = rates) {
     basis: units[r.metric][0],
     statistic: r.stat,
     listed_clicks: r.clicks ?? '',
+    sample_status: lowVolume(r) ? 'Below 30 listed clicks' : r.feed === 'adsux' ? 'At least 30 listed clicks' : '',
+    reference_only: referenceOnly(r) ? 'yes' : '',
+    archived: r.archived ? 'yes' : '',
+    sample_accounts: r.accountSample ?? '',
+    country_checked: r.countryChecked ?? '',
+    p25: r.p25 ?? '',
+    p75: r.p75 ?? '',
     sample_ads: r.sample?.ads ?? '',
     sample_spend: r.sample?.spend ?? '',
+    sample_clicks: r.sample?.clicks ?? '',
     sample_impressions: r.sample?.impressions ?? '',
     value: r.value,
     range_high: r.high ?? '',

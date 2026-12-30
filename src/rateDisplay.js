@@ -18,7 +18,9 @@ export const units = {
 }
 export const singleMarket = (m) => /^[A-Z]{2}$/.test(m)
 // ICU versions used by the server and browser disagree on these labels.
-const fixedNames = new Map([['MO', 'Macao'], ['PS', 'Palestinian Territories']])
+const fixedNames = new Map([
+  ['MO', 'Macao'], ['PS', 'Palestinian Territories'], ['FK', 'Falkland Islands'],
+])
 export const marketName = (m) =>
   singleMarket(m) ? fixedNames.get(m) ?? country(m) : m === 'Unspecified' ? 'Market unspecified' : m
 
@@ -42,6 +44,13 @@ const observed = new Set([
   'quote-market-mirror', 'quote-studio-kit', 'adsux', 'apptweak-apple',
   'agency-google', 'gupta-social', 'ppcmate', 'kiin', 'kiin-cpl',
   'snap-2025', 'snap-2026',
+  'adkit-markets',
+  'dao-push', 'dao-pops', 'dao-inpage', 'dao-video',
+  'google-adkit', 'google-scaley', 'google-br', 'google-pl',
+  'google-pl2', 'google-pl3', 'google-sk', 'google-sk2',
+  'google-es', 'google-hu', 'google-cl', 'google-fr',
+  'adkit-meta', 'adkit-monthly', 'giet-ghana', 'tiktok-metricool',
+  'tiktok-methods-bites',
 ])
 export function priceType(feed, category) {
   if (category === 'Affiliates') return 'Affiliate rewards'

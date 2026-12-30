@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises'
 import { chromium } from 'playwright'
 import { preview } from 'vite'
 import { paths } from '../node_modules/.ssr/render.js'
-import { rates, marketPeers, rateLabel, quote } from '../src/rates.js'
+import { coverage, rates, marketPeers, rateLabel, quote } from '../src/rates.js'
 
 const server = await preview({
   preview: { host: '127.0.0.1', port: 0, open: false },
@@ -230,6 +230,22 @@ try {
       assert.ok((await page.locator('.rate-list-top h2').innerText()).startsWith(count + ' rates'))
       await page.reload(settle)
       assert.ok(await lowVolume.isChecked())
+      const sample = [...coverage.values()].find(r => r.CPC.length || r.CPM.length)
+      if (sample) {
+        await page.goto('/tools/rates/?rate=' + sample.row.key, settle)
+        assert.equal(await card.locator('.rate-math').count(), 0)
+        const links = card.locator('.network-context button')
+        assert.equal(await links.count(), sample.historical.length + sample.platforms.length + sample.CPC.length + sample.CPM.length)
+        assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth))
+        await links.first().click()
+        const target = sample.historical[0] || sample.platforms[0] || sample.CPC[0] || sample.CPM[0]
+        await card.getByRole('heading', { name: target.channel, level: 2, exact: true }).waitFor()
+        assert.equal(new URL(page.url()).searchParams.get('rate'), target.key)
+        assert.equal(await card.locator('.rate-big strong').innerText(), rateLabel(target))
+        await card.getByRole('button', { name: /ADSUX and other prices/ }).click()
+        await card.locator('.network-context').waitFor()
+        assert.equal(new URL(page.url()).searchParams.get('rate'), sample.row.key)
+      }
       const tier = rates.find(r => r.monthlyTiers)
       await page.goto('/tools/rates/?rate=' + tier.key, settle)
       await card.getByLabel('Total eligible sales this month (EUR)').fill('500.01')

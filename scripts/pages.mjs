@@ -1,4 +1,5 @@
-import { datasets, rateRows, updates } from '../src/rates.js'
+import { coverage, datasets, rateRows, updates } from '../src/rates.js'
+import { coverageRows } from '../src/volume.js'
 import { validateRates } from './rate-validation.mjs'
 import Papa from 'papaparse'
 import { readFile, writeFile, mkdir, copyFile } from 'node:fs/promises'
@@ -37,6 +38,10 @@ await writeFile('dist/tools/rates/index.json', JSON.stringify({ updates, dataset
 await writeFile(
   'dist/tools/rates/rates.csv',
   '\ufeff' + Papa.unparse(rateRows(), { escapeFormulae: /^[\s\uFEFF]*[=+@＝＋－＠-]/ }),
+)
+if (coverage.size) await writeFile(
+  'dist/tools/rates/low-volume.csv',
+  '\ufeff' + Papa.unparse(coverageRows(coverage), { escapeFormulae: /^[\s\uFEFF]*[=+@＝＋－＠-]/ }),
 )
 const urls = paths
   .filter((path) => path !== '/saved/')

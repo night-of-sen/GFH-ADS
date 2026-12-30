@@ -249,11 +249,11 @@
     "rows": 586
   },
   "adsux": {
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "repo": "https://www.adsux.com/traffic-inventory",
     "url": "https://www.adsux.com/traffic-inventory",
-    "parent": "",
-    "revision": "79134187e038766664c83719186e47d94dc7311144b70c36d9476dbbfc482c77",
+    "parent": "79134187e038766664c83719186e47d94dc7311144b70c36d9476dbbfc482c77",
+    "revision": "e6dbdcccfdc7f1ef7ca80f75fe9e88ca0b519154f9e272e29957fd8164a416fb",
     "rows": 185
   },
   "apptweak-apple": {
@@ -319,5 +319,181 @@
     "parent": "",
     "revision": "a2fbec65b6cd2fca7d4e09375c0ec60cbb7fd84db13dd245a589e58454ef9be5",
     "rows": 44
+  },
+  "dao-push": {
+    "checked": "2026-12-30",
+    "repo": "https://dao.ad/traffic-volumes/",
+    "url": "https://dao.ad/traffic-volumes/",
+    "parent": "",
+    "revision": "ebfcb108f6c62a4adcbf2c640c1fadb7a741ef7c02bea99fd9955a3d68038a7b",
+    "rows": 184
+  },
+  "dao-pops": {
+    "checked": "2026-12-30",
+    "repo": "https://dao.ad/traffic-volumes/?adFormat=pops",
+    "url": "https://dao.ad/traffic-volumes/?adFormat=pops",
+    "parent": "",
+    "revision": "5d79a47d991806f9b7d59c0794ef504b2d15be4ad0a437475b0ceb3893a80b12",
+    "rows": 231
+  },
+  "dao-inpage": {
+    "checked": "2026-12-30",
+    "repo": "https://dao.ad/traffic-volumes/?adFormat=inpage",
+    "url": "https://dao.ad/traffic-volumes/?adFormat=inpage",
+    "parent": "",
+    "revision": "f37f83afe3f5bfd07ab6907cfa323e694eda33b64574d51c1d978d061c2ba837",
+    "rows": 143
+  },
+  "dao-video": {
+    "checked": "2026-12-30",
+    "repo": "https://dao.ad/traffic-volumes/?adFormat=video",
+    "url": "https://dao.ad/traffic-volumes/?adFormat=video",
+    "parent": "",
+    "revision": "b8067b097df3740fe35962feab8b379fd3b6f078cd879d659df41a8962c16370",
+    "rows": 230
+  },
+  "google-adkit": {
+    "checked": "2026-12-30",
+    "repo": "https://adkit.so/resources/how-much-do-google-ads-cost",
+    "url": "https://adkit.so/resources/how-much-do-google-ads-cost",
+    "parent": "",
+    "revision": "092833cf0cd9dc2c19b62e2d0bca92b7bd6e99c6518b1da3f878a00371d6ab32",
+    "rows": 16
+  },
+  "google-scaley": {
+    "checked": "2026-12-30",
+    "repo": "https://scaleyai.com/google-ads-benchmarks",
+    "url": "https://scaleyai.com/google-ads-benchmarks",
+    "parent": "",
+    "revision": "a60f256cf1d53714fdcb18eef8e86142ac0119b9678d836b08bc6434b63c6668",
+    "rows": 14
+  },
+  "google-br": {
+    "checked": "2026-12-30",
+    "repo": "https://www.marktech.tech/blog/benchmark-google-ads-brasil/",
+    "url": "https://www.marktech.tech/blog/benchmark-google-ads-brasil/",
+    "parent": "",
+    "revision": "d61d2a2d3730c0bac28f8ddedd92de11a5e53f85e7c11b48242f27bbaed1aa9f",
+    "rows": 6
+  },
+  "google-pl": {
+    "checked": "2026-12-30",
+    "repo": "https://1stplace.pl/raporty/benchmark-google-ads/",
+    "url": "https://1stplace.pl/raporty/benchmark-google-ads/",
+    "parent": "",
+    "revision": "a95b78ace4f34002f0206200c3a5908cc665ad842901f5611dea5bfb124bb208",
+    "rows": 7
+  },
+  "google-pl2": {
+    "checked": "2026-12-30",
+    "repo": "https://premiumads.pl/premiumblog/benchmark-koszt-konwersji-google-ads-polska/",
+    "url": "https://premiumads.pl/premiumblog/benchmark-koszt-konwersji-google-ads-polska/",
+    "parent": "",
+    "revision": "a8780d5e0f4e6a2f19f32a9e0dd0c08e644b3329e53ba82bbd98f07bc91fc7dc",
+    "rows": 10
+  },
+  "google-pl3": {
+    "checked": "2026-12-30",
+    "repo": "https://www.piotrozog.pl/blog/ile-kosztuje-reklama-w-google/",
+    "url": "https://www.piotrozog.pl/blog/ile-kosztuje-reklama-w-google/",
+    "parent": "",
+    "revision": "e1eacdf29348fd8835eac64b94bc2dddb2eb4c7114ddd54b8713ad6b1651257e",
+    "rows": 10
+  },
+  "google-sk": {
+    "checked": "2026-12-30",
+    "repo": "https://prezart.sk/google-ads-benchmark-slovensko-2026/",
+    "url": "https://prezart.sk/google-ads-benchmark-slovensko-2026/",
+    "parent": "",
+    "revision": "dbcee3fb3411692b71081c7297b3ee781ac8511e401b4fc8056c2e73a245bf9a",
+    "rows": 6
+  },
+  "google-sk2": {
+    "checked": "2026-12-30",
+    "repo": "https://peterkocur.sk/kolko-stoji-reklama-na-google/",
+    "url": "https://peterkocur.sk/kolko-stoji-reklama-na-google/",
+    "parent": "",
+    "revision": "6b9c38345b2c07d051908509ab9d3b7082bab64e847e37e3b06a3cde18e1f906",
+    "rows": 6
+  },
+  "google-es": {
+    "checked": "2026-12-30",
+    "repo": "https://semmanager.es/cpc-coste-por-lead-google-ads-por-sector/",
+    "url": "https://semmanager.es/cpc-coste-por-lead-google-ads-por-sector/",
+    "parent": "",
+    "revision": "f756e2162237c00ff2bd2571e879ac0e9008fc563d82ef2bc983e115449af4db",
+    "rows": 16
+  },
+  "google-hu": {
+    "checked": "2026-12-30",
+    "repo": "https://csabaionlinemarketing.hu/google-ads-benchmark/",
+    "url": "https://csabaionlinemarketing.hu/google-ads-benchmark/",
+    "parent": "",
+    "revision": "1d14b317586b4c0cb05a7357984fa39e800446d5edbc3416af59c23fe81aa8bd",
+    "rows": 2
+  },
+  "google-cl": {
+    "checked": "2026-12-30",
+    "repo": "https://agencia.mulleryperez.cl/investigacion/estudio-performance-marketing-chile-2026",
+    "url": "https://agencia.mulleryperez.cl/investigacion/estudio-performance-marketing-chile-2026",
+    "parent": "",
+    "revision": "d47b41122bcba680cf888dc546fbf16575fb0d7a694872d0e4ba734605c88dbf",
+    "rows": 30
+  },
+  "google-fr": {
+    "checked": "2026-12-30",
+    "repo": "https://www.talyco.io/blog/media/observatoire-cout-google-ads-france-2026/",
+    "url": "https://www.talyco.io/blog/media/observatoire-cout-google-ads-france-2026/",
+    "parent": "",
+    "revision": "42615ce0031dce00b243d6bfa685796d6afa8f7c8f46aca25779643aca4706b7",
+    "rows": 22
+  },
+  "adkit-meta": {
+    "checked": "2026-12-30",
+    "repo": "https://adkit.so/resources/how-much-do-facebook-ads-cost",
+    "url": "https://adkit.so/resources/how-much-do-facebook-ads-cost",
+    "parent": "",
+    "revision": "96e07b4e73c28d90a0fe094fceefeb6ed9cbbfb6ed4dc75fa966f5b60833abc2",
+    "rows": 114
+  },
+  "adkit-monthly": {
+    "checked": "2026-12-30",
+    "repo": "https://adkit.so/benchmarks",
+    "url": "https://adkit.so/benchmarks",
+    "parent": "",
+    "revision": "3894dab586ef97d60b8d6d44d50d9de77fda4739dba65b618e512d0200e9e9ac",
+    "rows": 168
+  },
+  "giet-ghana": {
+    "checked": "2026-12-30",
+    "repo": "https://gietworldwide.com/ghana-facebook-instagram-ads-benchmarks-2026/",
+    "url": "https://gietworldwide.com/ghana-facebook-instagram-ads-benchmarks-2026/",
+    "parent": "",
+    "revision": "1b57d26872e862eeb59738a96eaa7f963e849efe62b1ad30d0261368fff4fec9",
+    "rows": 2
+  },
+  "tiktok-metricool": {
+    "checked": "2026-12-30",
+    "repo": "https://www.marketingnews.es/siteresources/files/1709/35.pdf",
+    "url": "https://www.marketingnews.es/siteresources/files/1709/35.pdf",
+    "parent": "",
+    "revision": "ebf9a85cf5ce48a541aea09e092f86ee1c8541bf39e8859cce9de1c12f1ab7ff",
+    "rows": 35
+  },
+  "tiktok-methods-bites": {
+    "checked": "2026-12-30",
+    "repo": "https://socialsciencedatalab.mzes.uni-mannheim.de/article/tiktok/table2_new/index.html",
+    "url": "https://socialsciencedatalab.mzes.uni-mannheim.de/article/tiktok/table2_new/index.html",
+    "parent": "",
+    "revision": "dcf4175aa68adb08b510d917de5a38fef2e12797ab11a591a42fb31e170fdaa5",
+    "rows": 4
+  },
+  "adkit-markets": {
+    "checked": "2026-12-30",
+    "repo": "https://adkit.so/benchmarks",
+    "url": "https://adkit.so/benchmarks",
+    "parent": "f84890d209db5a6ecd8660003fad148e70fea3adb29a349375f04218e5a238f3",
+    "revision": "ef052efbd6ae462b55c21e7db61e9df5e32a3adad3544a5e7414952106fabc60",
+    "rows": 624
   }
 }

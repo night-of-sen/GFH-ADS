@@ -3,7 +3,8 @@ import { readFileSync, statSync } from 'node:fs'
 import Papa from 'papaparse'
 import { paths, site } from '../node_modules/.ssr/render.js'
 import { validateRateHistory } from './rate-history.mjs'
-import { rates, rateRows, updates } from '../src/rates.js'
+import { coverage, rates, rateRows, updates } from '../src/rates.js'
+import { coverageRows } from '../src/volume.js'
 
 const read = (path) => readFileSync('dist' + path, 'utf8')
 const routes = new Set(paths)
@@ -59,6 +60,13 @@ assert.ok(
   'The static site must work without a reporting service',
 )
 
+if (coverage.size) {
+  const csv = Papa.parse(read('/tools/rates/low-volume.csv'), { header: true })
+  assert.deepEqual(csv.errors, [])
+  assert.equal(csv.data.length, coverage.size)
+  for (const [i, row] of coverageRows(coverage).entries())
+    for (const [key, value] of Object.entries(row)) assert.equal(csv.data[i][key], String(value))
+}
 const { data, errors } = Papa.parse(read('/tools/rates/rates.csv'), { header: true })
 assert.deepEqual(errors, [])
 assert.equal(data.length, rates.length)
@@ -68,7 +76,8 @@ for (const [index, row] of rateRows().entries()) {
     'rate_id', 'value', 'unit', 'period', 'source', 'publisher', 'license',
     'feed_revision', 'feed_checked', 'verification', 'evidence', 'failed_check',
     'review_required', 'corroborated_on', 'corroborating_source', 'price_type',
-    'sample_ads', 'sample_spend', 'sample_impressions', 'listed_clicks',
+    'sample_ads', 'sample_spend', 'sample_impressions', 'sample_clicks', 'listed_clicks',
+    'sample_status', 'reference_only', 'archived', 'sample_accounts', 'country_checked', 'p25', 'p75',
     'commission_cap', 'cap_currency', 'cap_unit', 'monthly_tiers',
     'brand_ceiling', 'network_ceiling', 'network_terms',
   ]) {
@@ -83,6 +92,7 @@ for (const [feed, check] of Object.entries(updates)) {
 }
 for (const rate of rates.filter((r) => r.feed)) {
   const series = archive.series[rate.key]
+  if (rate.feed === 'adsux') assert.equal(series.inventory?.at(-1)?.clicks, rate.clicks)
   assert.ok(
     series && series.feed === rate.feed && series.period === rate.period,
     'Missing history for ' + rate.key,

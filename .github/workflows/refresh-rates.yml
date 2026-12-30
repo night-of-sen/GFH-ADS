@@ -16,7 +16,7 @@ jobs:
   refresh:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,12 +26,12 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - run: npx playwright install --with-deps --only-shell chromium
       - run: npm run rates:refresh -- --keep-last-good
         env:
           RATES_GITHUB_TOKEN: ${{ github.token }}
       - run: npm test
       - run: npm run build
-      - run: npx playwright install --with-deps --only-shell chromium
       - run: npm run test:browser
       - name: Commit only checked public data
         env:

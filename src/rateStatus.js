@@ -36,6 +36,28 @@ export const feedNames = {
   'kiin-cpl': 'Kiin · LinkedIn lead costs',
   'snap-2025': 'Snap · advocacy archive 2025',
   'snap-2026': 'Snap · advocacy archive 2026',
+  'dao-push': 'DAO.AD · Push',
+  'dao-pops': 'DAO.AD · Popunder',
+  'dao-inpage': 'DAO.AD · In Page',
+  'dao-video': 'DAO.AD · Video',
+  'google-adkit': 'AdKit · Google Search',
+  'google-scaley': 'Scaley AI · Google product ads',
+  'google-br': 'Marktech · Brazilian accounts',
+  'google-pl': '1stplace.pl · Poland',
+  'google-pl2': 'PremiumAds · Poland',
+  'google-pl3': 'Piotr Ożóg · Poland',
+  'google-sk': 'Prezart · Slovakia',
+  'google-sk2': 'Peter Kocúr · Slovakia',
+  'google-es': 'SEM Manager · Spain',
+  'google-hu': 'Csabai · Hungarian accounts',
+  'google-cl': 'Muller y Pérez · Chile',
+  'google-fr': 'Talyco · French accounts',
+  'adkit-meta': 'AdKit · Meta by country',
+  'adkit-monthly': 'AdKit · monthly reports',
+  'adkit-markets': 'AdKit · monthly country reports',
+  'giet-ghana': 'GIET · Ghanaian accounts',
+  'tiktok-metricool': 'Metricool · TikTok Ads',
+  'tiktok-methods-bites': 'Methods Bites · TikTok recruitment',
 }
 
 export function verificationLabel(row) {
@@ -54,6 +76,8 @@ export function daysSince(day, today) {
 export function reviewNotes(row, today) {
   const notes = []
   if (row.reviewRequired) notes.push(row.reviewRequired)
+  if (row.archived) notes.push('Archived observation. Check the original reporting period before using this price.')
+  if (row.early) notes.push('Small advertiser sample. Use this median as a historical reference only.')
   if (row.ceilingConflict)
     notes.push('The brand and network use different payout events. Confirm which agreement applies before forecasting earnings.')
   if (row.lastFailure) notes.push('The check on ' + row.lastFailure + ' failed. Showing the last successful snapshot.')

@@ -56,7 +56,7 @@ function EventLog({ item }) {
     high: p.high ?? '',
     statistic: p.stat || '',
     publisher,
-    source: p.source,
+    source: p.reportUrl || p.source,
     revision: p.revision,
     credit: credit || '',
     credit_url: creditUrl || '',
@@ -88,6 +88,21 @@ function EventLog({ item }) {
         <p className="wk-note">{verificationLabel({ verification: archive.feeds[feed].url ? 'publisher' : 'extracted', ...archive.datasets[id] })}</p>
         <ReviewNotes row={{ ...item, checked, lastFailure, ...archive.datasets[id], ...(feed === 'affiliate-feed' && { category: 'Affiliates' }) }} />
       </div>
+      {item.inventory && (
+        <details>
+          <summary>Listed clicks · {item.inventory.at(-1).clicks.toLocaleString('en-US')} at last observation</summary>
+          <p className="wk-note">
+            Changes in listed inventory are tracked separately from CPC. Windows may overlap.
+            The network does not confirm the click count behind the winning bids.
+          </p>
+          <ol>
+            {[...item.inventory].reverse().map(v => (
+              <li key={v.revision}>{v.checked} · {v.clicks.toLocaleString('en-US')} clicks
+                {v.clicks < 30 && ' · Reference only'} · <code>{v.revision.slice(0, 12)}</code></li>
+            ))}
+          </ol>
+        </details>
+      )}
       {points.length === 1 && (
         <p>
           One recorded price so far. A new entry appears when the price, range, pricing basis or
@@ -113,7 +128,7 @@ function EventLog({ item }) {
                 <td>{p.kind === 'removed' ? '—' : rateLabel({ ...item, ...p })}</td>
                 <td>{p.stat || '—'}</td>
                 <td>
-                  <External href={p.source}>Source</External>{' '}
+                  <External href={p.reportUrl || p.source}>Source</External>{' '}
                   <code title={p.revision}>{p.revision.slice(0, 10)}</code>
                 </td>
               </tr>

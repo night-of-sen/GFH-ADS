@@ -25,11 +25,19 @@ import { openAffiliateFeed } from './openaffiliate.mjs'
 import { amazonBrazilFeed } from './amazon-brazil.mjs'
 import { yandexFeed } from './yandex-direct.mjs'
 import { ezmobFeed } from './ezmob.mjs'
+import { daoFeeds } from './dao-country.mjs'
+import { googleCountryFeeds } from './google-country.mjs'
+import { metaCountryFeeds } from './meta-country.mjs'
+import { tiktokCountryFeeds } from './tiktok-country.mjs'
+import { marketReportFeed } from './adkit-markets.mjs'
+import { networkCoverage, coverageSummary } from '../src/volume.js'
+import { priceType } from '../src/rateDisplay.js'
 
 const additional = [
   ...marketFeeds, yandexFeed, ezmobFeed, ...appMarketFeeds, ...benchmarkFeeds,
   ...trafficFeeds, ...quoteFeeds, amazonBrazilFeed, openAffiliateFeed,
   adsuxFeed, ...buyerFeeds, ...networkFeeds, ...snapFeeds,
+  ...daoFeeds, ...googleCountryFeeds, ...metaCountryFeeds, ...tiktokCountryFeeds, marketReportFeed,
 ]
 export const feeds = [
   {
@@ -312,8 +320,8 @@ export async function refresh({
     combined.push(...groups)
     const next = { checked: day, ...identity, rows: countRows(groups) }
     if (input.file === 'lebesgue') next.references = await checkReferences(groups, get, day)
-    const pending = groups.filter(g => g.reviewRequired)
-    if (pending.length) console.warn('::warning::' + input.file + ' requires review for ' + countRows(pending) + ' rows')
+    const pending = groups.flatMap(g => g.rows.filter(r => g.reviewRequired || r.reviewRequired))
+    if (pending.length) console.warn('::warning::' + input.file + ' requires review for ' + pending.length + ' rows')
     if (tracked.has(input.file)) {
       recordFeedChanges(
         history.value,
@@ -347,7 +355,25 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const status = await refresh({keepLastGood: process.argv.includes('--keep-last-good')})
   if (process.env.GITHUB_STEP_SUMMARY) {
     const data = JSON.parse(await readFile('rates/collected.json', 'utf8'))
+    const observations = Object.entries(data).flatMap(([feed,groups]) => groups.flatMap(
+      ({rows,...group}) => rows.map(row => ({...group,...row,feed,priceType:priceType(feed,group.category),
+        lastFailure:status[feed].lastFailure}))))
+    const small = coverageSummary(networkCoverage(observations))
+    const monthly = observations.filter(r => r.feed === 'adkit-markets' && !r.archived &&
+      !r.lastFailure && r.countryChecked === status['adkit-markets'].checked)
     const summary = [
+      '## Inventory and country checks',
+      '',
+      'ADSUX markets below 30 listed clicks: ' + small.total + '. Other sources with CPC: ' +
+        small.cpc + '. CPM only: ' + small.onlyCpm + '. No alternative: ' + small.missing + '.',
+      'Counts include early advertiser medians. No other network contributes clicks to ADSUX.',
+      '',
+      ...['Google Ads', 'Meta Ads', 'TikTok Ads', 'LinkedIn Ads'].map(name => {
+        const list = monthly.filter(r => r.channel === name)
+        return '- ' + name + ' · AdKit monthly data verified for ' + new Set(list.map(r => r.market)).size +
+          ' markets (' + list.filter(r => r.early).length + ' early observations).'
+      }),
+      '',
       '## Source checks',
       '',
       '| Feed | Prices | Evidence only | Needs review | Last success | Failed attempt | Revision |',
@@ -357,7 +383,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       const {rows, checked, lastFailure, revision} = status[file]
       const groups = data[file] ?? []
       const evidence = countRows(groups.filter(g => g.verification === 'evidence'))
-      const review = countRows(groups.filter(g => g.reviewRequired))
+      const review = groups.flatMap(g => g.rows.filter(r => g.reviewRequired || r.reviewRequired)).length
       summary.push('| ' + [file, rows, evidence, review, checked, lastFailure || '—', revision.slice(0,12)].join(' | ') + ' |')
     }
     await appendFile(process.env.GITHUB_STEP_SUMMARY, summary.join('\n') + '\n')

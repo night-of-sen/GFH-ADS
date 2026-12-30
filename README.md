@@ -83,10 +83,13 @@ Selecting a row adds its `rate_id` to the address as `?rate=...`. The link follo
 
 ### Refresh and release
 
+Read the [country cost and small-sample guide](docs/country-costs.md) for the public advertiser sources, survey periods, exclusion rules and CSV fields. The monthly country selector runs in an isolated Chromium session. Set `CHROMIUM_PATH` to use an installed browser or install the Playwright browser below.
+
 Run these commands in the repository root using Node 24.5 or later.
 
 ```sh
 npm ci
+npx playwright install --only-shell chromium
 npm run rates:refresh
 npm test
 npm run build
