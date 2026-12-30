@@ -603,7 +603,8 @@
       "rows": 2,
       "revisions": [
         "1d14b317586b4c0cb05a7357984fa39e800446d5edbc3416af59c23fe81aa8bd"
-      ]
+      ],
+      "lastFailure": "2026-12-30"
     },
     "google-cl": {
       "checked": "2026-12-30",
@@ -658,7 +659,8 @@
       "rows": 2,
       "revisions": [
         "1b57d26872e862eeb59738a96eaa7f963e849efe62b1ad30d0261368fff4fec9"
-      ]
+      ],
+      "lastFailure": "2026-12-30"
     },
     "tiktok-metricool": {
       "checked": "2026-12-30",
@@ -686,8 +688,8 @@
       "checked": "2026-12-30",
       "repo": "https://adkit.so/benchmarks",
       "url": "https://adkit.so/benchmarks",
-      "parent": "9a9aaab79777ca6b6ecbf19b66ccf0929e9018deb9b46e75103f23313f55a7fa",
-      "revision": "4c50718f8ba79cca68094700a1a4f05fca5fde2979938eeace15736f978d52e2",
+      "parent": "4c50718f8ba79cca68094700a1a4f05fca5fde2979938eeace15736f978d52e2",
+      "revision": "b9cc0c39f3f18f9ef5c7ab48e66c7a17c3703abe1d58991544f81efeda34e015",
       "rows": 1061,
       "revisions": [
         "f84890d209db5a6ecd8660003fad148e70fea3adb29a349375f04218e5a238f3",
@@ -698,7 +700,8 @@
         "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
         "1ecba3553b91059c72b7c6247309b3da1657062e969075a181c05406e77c7f89",
         "9a9aaab79777ca6b6ecbf19b66ccf0929e9018deb9b46e75103f23313f55a7fa",
-        "4c50718f8ba79cca68094700a1a4f05fca5fde2979938eeace15736f978d52e2"
+        "4c50718f8ba79cca68094700a1a4f05fca5fde2979938eeace15736f978d52e2",
+        "b9cc0c39f3f18f9ef5c7ab48e66c7a17c3703abe1d58991544f81efeda34e015"
       ]
     },
     "kiin-country": {
@@ -734,7 +737,8 @@
       "rows": 4,
       "revisions": [
         "78211c6f017caf804beb1dc14ed248c245a105116261a300236ad25ccc92717a"
-      ]
+      ],
+      "lastFailure": "2026-12-30"
     },
     "tiktok-brazil-health": {
       "checked": "2026-12-30",

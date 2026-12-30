@@ -433,7 +433,8 @@
     "url": "https://csabaionlinemarketing.hu/google-ads-benchmark/",
     "parent": "",
     "revision": "1d14b317586b4c0cb05a7357984fa39e800446d5edbc3416af59c23fe81aa8bd",
-    "rows": 2
+    "rows": 2,
+    "lastFailure": "2026-12-30"
   },
   "google-cl": {
     "checked": "2026-12-30",
@@ -473,7 +474,8 @@
     "url": "https://gietworldwide.com/ghana-facebook-instagram-ads-benchmarks-2026/",
     "parent": "",
     "revision": "1b57d26872e862eeb59738a96eaa7f963e849efe62b1ad30d0261368fff4fec9",
-    "rows": 2
+    "rows": 2,
+    "lastFailure": "2026-12-30"
   },
   "tiktok-metricool": {
     "checked": "2026-12-30",
@@ -495,8 +497,8 @@
     "checked": "2026-12-30",
     "repo": "https://adkit.so/benchmarks",
     "url": "https://adkit.so/benchmarks",
-    "parent": "9a9aaab79777ca6b6ecbf19b66ccf0929e9018deb9b46e75103f23313f55a7fa",
-    "revision": "4c50718f8ba79cca68094700a1a4f05fca5fde2979938eeace15736f978d52e2",
+    "parent": "4c50718f8ba79cca68094700a1a4f05fca5fde2979938eeace15736f978d52e2",
+    "revision": "b9cc0c39f3f18f9ef5c7ab48e66c7a17c3703abe1d58991544f81efeda34e015",
     "rows": 1061
   },
   "kiin-country": {
@@ -521,7 +523,8 @@
     "url": "https://palmerston.nt.gov.au/system/files/uploads/meetings/2025-08/20250819%20-%20ORDINARY%20Council%20Agenda%20-%2019%20August%202025.pdf",
     "parent": "",
     "revision": "78211c6f017caf804beb1dc14ed248c245a105116261a300236ad25ccc92717a",
-    "rows": 4
+    "rows": 4,
+    "lastFailure": "2026-12-30"
   },
   "tiktok-brazil-health": {
     "checked": "2026-12-30",
