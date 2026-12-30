@@ -33670,13 +33670,13 @@
           "market": "GB",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 3.29938983,
+          "value": 3.2994018,
           "sample": {
             "ads": 299,
-            "spend": 601042,
-            "impressions": 182167622
+            "spend": 601050,
+            "impressions": 182169386
           },
-          "detail": "299 ads with 182,167,622 impressions and GBP 601,042 total spend."
+          "detail": "299 ads with 182,169,386 impressions and GBP 601,050 total spend."
         },
         {
           "market": "QA",
@@ -33750,13 +33750,13 @@
           "market": "NO",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 28.75723339,
+          "value": 28.757184,
           "sample": {
             "ads": 1253,
-            "spend": 8705212,
-            "impressions": 302713821
+            "spend": 8705216,
+            "impressions": 302714480
           },
-          "detail": "1,253 ads with 302,713,821 impressions and NOK 8,705,212 total spend."
+          "detail": "1,253 ads with 302,714,480 impressions and NOK 8,705,216 total spend."
         }
       ]
     },
@@ -33950,13 +33950,13 @@
           "market": "US",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 8.89865773,
+          "value": 8.89865734,
           "sample": {
             "ads": 5119,
-            "spend": 3693775,
-            "impressions": 415093502
+            "spend": 3693777,
+            "impressions": 415093745
           },
-          "detail": "5,119 ads with 415,093,502 impressions and USD 3,693,775 total spend."
+          "detail": "5,119 ads with 415,093,745 impressions and USD 3,693,777 total spend."
         }
       ]
     }
@@ -34132,13 +34132,13 @@
           "market": "FR",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 2.34448508,
+          "value": 2.3444648,
           "sample": {
             "ads": 55,
-            "spend": 344151,
-            "impressions": 146791721
+            "spend": 344160,
+            "impressions": 146796830
           },
-          "detail": "55 ads with 146,791,721 impressions and EUR 344,151 total spend."
+          "detail": "55 ads with 146,796,830 impressions and EUR 344,160 total spend."
         },
         {
           "market": "GB",
@@ -34340,37 +34340,37 @@
           "market": "AE",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 2.90559693,
+          "value": 2.90558895,
           "sample": {
             "ads": 325,
             "spend": 9525,
-            "impressions": 3278156
+            "impressions": 3278165
           },
-          "detail": "325 ads with 3,278,156 impressions and GBP 9,525 total spend."
+          "detail": "325 ads with 3,278,165 impressions and GBP 9,525 total spend."
         },
         {
           "market": "GB",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 2.41104896,
+          "value": 2.41106561,
           "sample": {
             "ads": 538,
-            "spend": 489207,
-            "impressions": 202902143
+            "spend": 489214,
+            "impressions": 202903645
           },
-          "detail": "538 ads with 202,902,143 impressions and GBP 489,207 total spend."
+          "detail": "538 ads with 202,903,645 impressions and GBP 489,214 total spend."
         },
         {
           "market": "QA",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 2.49468166,
+          "value": 2.49468039,
           "sample": {
             "ads": 308,
             "spend": 4876,
-            "impressions": 1954558
+            "impressions": 1954559
           },
-          "detail": "308 ads with 1,954,558 impressions and GBP 4,876 total spend."
+          "detail": "308 ads with 1,954,559 impressions and GBP 4,876 total spend."
         },
         {
           "market": "US",
@@ -34404,13 +34404,13 @@
           "market": "NO",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 51.12132213,
+          "value": 51.12084169,
           "sample": {
             "ads": 89,
-            "spend": 165570,
-            "impressions": 3238766
+            "spend": 165571,
+            "impressions": 3238816
           },
-          "detail": "89 ads with 3,238,766 impressions and NOK 165,570 total spend."
+          "detail": "89 ads with 3,238,816 impressions and NOK 165,571 total spend."
         }
       ]
     },
@@ -34460,13 +34460,13 @@
           "market": "SE",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 33.97550319,
+          "value": 33.97454895,
           "sample": {
             "ads": 68,
-            "spend": 371757,
-            "impressions": 10941913
+            "spend": 371777,
+            "impressions": 10942809
           },
-          "detail": "68 ads with 10,941,913 impressions and SEK 371,757 total spend."
+          "detail": "68 ads with 10,942,809 impressions and SEK 371,777 total spend."
         }
       ]
     },
@@ -34488,13 +34488,13 @@
           "market": "CA",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 4.83181623,
+          "value": 4.8267052,
           "sample": {
             "ads": 41,
-            "spend": 12368,
-            "impressions": 2559700
+            "spend": 12393,
+            "impressions": 2567590
           },
-          "detail": "41 ads with 2,559,700 impressions and USD 12,368 total spend."
+          "detail": "41 ads with 2,567,590 impressions and USD 12,393 total spend."
         },
         {
           "market": "DE",
@@ -34608,13 +34608,13 @@
           "market": "US",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 8.95455676,
+          "value": 8.95456187,
           "sample": {
             "ads": 8591,
-            "spend": 18085836,
-            "impressions": 2019735480
+            "spend": 18085940,
+            "impressions": 2019745941
           },
-          "detail": "8,591 ads with 2,019,735,480 impressions and USD 18,085,836 total spend."
+          "detail": "8,591 ads with 2,019,745,941 impressions and USD 18,085,940 total spend."
         }
       ]
     }
@@ -54426,6 +54426,120 @@
           "countryChecked": "2026-12-30"
         },
         {
+          "market": "GL",
+          "metric": "CPC",
+          "value": 0.07,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GL",
+          "accountSample": "10–19",
+          "p25": 0.05,
+          "p75": 0.18,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.05–$0.18.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "GL",
+          "metric": "CPM",
+          "value": 1.58,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GL",
+          "accountSample": "10–19",
+          "p25": 0.75,
+          "p75": 2.52,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.75–$2.52.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "GM",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GM",
+          "accountSample": "10–19",
+          "p25": 0,
+          "p75": 0.04,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.00–$0.04.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "GM",
+          "metric": "CPM",
+          "value": 0.42,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GM",
+          "accountSample": "20+",
+          "p25": 0.24,
+          "p75": 0.92,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.24–$0.92.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "GN",
+          "metric": "CPM",
+          "value": 0.53,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GN",
+          "accountSample": "20+",
+          "p25": 0.25,
+          "p75": 1.64,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.25–$1.64.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "GP",
+          "metric": "CPC",
+          "value": 0.18,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GP",
+          "accountSample": "10–19",
+          "p25": 0.13,
+          "p75": 0.3,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.13–$0.30.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "GP",
+          "metric": "CPM",
+          "value": 3.3,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GP",
+          "accountSample": "20+",
+          "p25": 2.31,
+          "p75": 6.45,
+          "detail": "20+ advertisers · Middle 50% of accounts $2.31–$6.45.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "GQ",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GQ",
+          "accountSample": "10–19",
+          "p25": 0.01,
+          "p75": 0.03,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.01–$0.03.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "GQ",
+          "metric": "CPM",
+          "value": 0.52,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GQ",
+          "accountSample": "10–19",
+          "p25": 0.1,
+          "p75": 1.28,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.10–$1.28.",
+          "countryChecked": "2026-12-30"
+        },
+        {
           "market": "GR",
           "metric": "CPC",
           "value": 0.2,
@@ -54471,6 +54585,70 @@
           "p25": 1.71,
           "p75": 5.5,
           "detail": "30+ advertisers · Middle 50% of accounts $1.71–$5.50.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "GU",
+          "metric": "CPM",
+          "value": 1.57,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GU",
+          "accountSample": "10–19",
+          "p25": 0.81,
+          "p75": 5.19,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.81–$5.19.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "GW",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GW",
+          "accountSample": "10–19",
+          "p25": 0,
+          "p75": 0.02,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.00–$0.02.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "GW",
+          "metric": "CPM",
+          "value": 0.36,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GW",
+          "accountSample": "10–19",
+          "p25": 0.22,
+          "p75": 0.85,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.22–$0.85.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "GY",
+          "metric": "CPC",
+          "value": 0.08,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GY",
+          "accountSample": "10–19",
+          "p25": 0.04,
+          "p75": 0.17,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.04–$0.17.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "GY",
+          "metric": "CPM",
+          "value": 1.64,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GY",
+          "accountSample": "20+",
+          "p25": 1.05,
+          "p75": 2.18,
+          "detail": "20+ advertisers · Middle 50% of accounts $1.05–$2.18.",
           "countryChecked": "2026-12-30"
         },
         {
@@ -54543,6 +54721,30 @@
           "p25": 2.53,
           "p75": 8.52,
           "detail": "80+ advertisers · Middle 50% of accounts $2.53–$8.52.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "HT",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=HT",
+          "accountSample": "20+",
+          "p25": 0,
+          "p75": 0.04,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.00–$0.04.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "HT",
+          "metric": "CPM",
+          "value": 0.52,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=HT",
+          "accountSample": "20+",
+          "p25": 0.26,
+          "p75": 0.92,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.26–$0.92.",
           "countryChecked": "2026-12-30"
         },
         {
@@ -54642,6 +54844,30 @@
           "countryChecked": "2026-12-30"
         },
         {
+          "market": "IM",
+          "metric": "CPC",
+          "value": 0.09,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=IM",
+          "accountSample": "20+",
+          "p25": 0.04,
+          "p75": 0.26,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.04–$0.26.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "IM",
+          "metric": "CPM",
+          "value": 2.6,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=IM",
+          "accountSample": "30+",
+          "p25": 1.3,
+          "p75": 3.56,
+          "detail": "30+ advertisers · Middle 50% of accounts $1.30–$3.56.",
+          "countryChecked": "2026-12-30"
+        },
+        {
           "market": "IN",
           "metric": "CPC",
           "value": 0.06,
@@ -54711,6 +54937,30 @@
           "p25": 3.99,
           "p75": 18.44,
           "detail": "230+ advertisers · Middle 50% of accounts $3.99–$18.44.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "JE",
+          "metric": "CPC",
+          "value": 0.19,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=JE",
+          "accountSample": "20+",
+          "p25": 0.09,
+          "p75": 0.37,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.09–$0.37.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "JE",
+          "metric": "CPM",
+          "value": 3.52,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=JE",
+          "accountSample": "30+",
+          "p25": 2.5,
+          "p75": 5.66,
+          "detail": "30+ advertisers · Middle 50% of accounts $2.50–$5.66.",
           "countryChecked": "2026-12-30"
         },
         {
@@ -54872,6 +55122,45 @@
           "countryChecked": "2026-12-30"
         },
         {
+          "market": "KM",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=KM",
+          "accountSample": "10–19",
+          "p25": 0,
+          "p75": 0.04,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.00–$0.04.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "KM",
+          "metric": "CPM",
+          "value": 0.41,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=KM",
+          "accountSample": "10–19",
+          "p25": 0.26,
+          "p75": 0.82,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.26–$0.82.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "KN",
+          "metric": "CPM",
+          "value": 1.11,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=KN",
+          "accountSample": "10–19",
+          "p25": 0.75,
+          "p75": 1.85,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.75–$1.85.",
+          "countryChecked": "2026-12-30"
+        },
+        {
           "market": "KR",
           "metric": "CPC",
           "value": 0.28,
@@ -54994,6 +55283,32 @@
           "countryChecked": "2026-12-30"
         },
         {
+          "market": "LC",
+          "metric": "CPC",
+          "value": 0.05,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=LC",
+          "accountSample": "10–19",
+          "p25": 0.03,
+          "p75": 0.11,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.03–$0.11.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "LC",
+          "metric": "CPM",
+          "value": 1.52,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=LC",
+          "accountSample": "10–19",
+          "p25": 1.18,
+          "p75": 2.56,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $1.18–$2.56.",
+          "countryChecked": "2026-12-30"
+        },
+        {
           "market": "LI",
           "metric": "CPC",
           "value": 0.25,
@@ -55040,6 +55355,55 @@
           "p25": 0.65,
           "p75": 2.27,
           "detail": "30+ advertisers · Middle 50% of accounts $0.65–$2.27.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "LR",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=LR",
+          "accountSample": "20+",
+          "p25": 0,
+          "p75": 0.03,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.00–$0.03.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "LR",
+          "metric": "CPM",
+          "value": 0.64,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=LR",
+          "accountSample": "20+",
+          "p25": 0.29,
+          "p75": 1.63,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.29–$1.63.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "LS",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=LS",
+          "accountSample": "10–19",
+          "p25": 0.01,
+          "p75": 0.02,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.01–$0.02.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "LS",
+          "metric": "CPM",
+          "value": 0.59,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=LS",
+          "accountSample": "20+",
+          "p25": 0.18,
+          "p75": 1.44,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.18–$1.44.",
           "countryChecked": "2026-12-30"
         },
         {
@@ -55187,6 +55551,30 @@
           "countryChecked": "2026-12-30"
         },
         {
+          "market": "ME",
+          "metric": "CPC",
+          "value": 0.13,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=ME",
+          "accountSample": "30+",
+          "p25": 0.06,
+          "p75": 0.22,
+          "detail": "30+ advertisers · Middle 50% of accounts $0.06–$0.22.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "ME",
+          "metric": "CPM",
+          "value": 2.63,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=ME",
+          "accountSample": "40+",
+          "p25": 1.73,
+          "p75": 3.89,
+          "detail": "40+ advertisers · Middle 50% of accounts $1.73–$3.89.",
+          "countryChecked": "2026-12-30"
+        },
+        {
           "market": "MF",
           "metric": "CPM",
           "value": 3.31,
@@ -55248,6 +55636,31 @@
           "countryChecked": "2026-12-30"
         },
         {
+          "market": "ML",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=ML",
+          "accountSample": "10–19",
+          "p25": 0,
+          "p75": 0.02,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.00–$0.02.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "ML",
+          "metric": "CPM",
+          "value": 0.7,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=ML",
+          "accountSample": "20+",
+          "p25": 0.35,
+          "p75": 1.35,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.35–$1.35.",
+          "countryChecked": "2026-12-30"
+        },
+        {
           "market": "MN",
           "metric": "CPC",
           "value": 0.04,
@@ -55272,6 +55685,32 @@
           "countryChecked": "2026-12-30"
         },
         {
+          "market": "MO",
+          "metric": "CPC",
+          "value": 0.08,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MO",
+          "accountSample": "10–19",
+          "p25": 0.05,
+          "p75": 0.21,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.05–$0.21.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "MO",
+          "metric": "CPM",
+          "value": 2.35,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MO",
+          "accountSample": "10–19",
+          "p25": 1.63,
+          "p75": 3.87,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $1.63–$3.87.",
+          "countryChecked": "2026-12-30"
+        },
+        {
           "market": "MP",
           "metric": "CPM",
           "value": 1.4,
@@ -55282,6 +55721,56 @@
           "p75": 3.95,
           "early": true,
           "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.85–$3.95.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "MQ",
+          "metric": "CPC",
+          "value": 0.11,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MQ",
+          "accountSample": "10–19",
+          "p25": 0.04,
+          "p75": 0.19,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.04–$0.19.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "MQ",
+          "metric": "CPM",
+          "value": 2.62,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MQ",
+          "accountSample": "10–19",
+          "p25": 1.54,
+          "p75": 3.98,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $1.54–$3.98.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "MR",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MR",
+          "accountSample": "20+",
+          "p25": 0,
+          "p75": 0.03,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.00–$0.03.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "MR",
+          "metric": "CPM",
+          "value": 0.49,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MR",
+          "accountSample": "20+",
+          "p25": 0.28,
+          "p75": 0.83,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.28–$0.83.",
           "countryChecked": "2026-12-30"
         },
         {
@@ -55330,6 +55819,55 @@
           "p25": 1.28,
           "p75": 2.78,
           "detail": "20+ advertisers · Middle 50% of accounts $1.28–$2.78.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "MV",
+          "metric": "CPC",
+          "value": 0.06,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MV",
+          "accountSample": "10–19",
+          "p25": 0.03,
+          "p75": 0.11,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.03–$0.11.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "MV",
+          "metric": "CPM",
+          "value": 1.26,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MV",
+          "accountSample": "20+",
+          "p25": 0.7,
+          "p75": 1.85,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.70–$1.85.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "MW",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MW",
+          "accountSample": "30+",
+          "p25": 0,
+          "p75": 0.02,
+          "detail": "30+ advertisers · Middle 50% of accounts $0.00–$0.02.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "MW",
+          "metric": "CPM",
+          "value": 0.42,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MW",
+          "accountSample": "30+",
+          "p25": 0.21,
+          "p75": 0.94,
+          "detail": "30+ advertisers · Middle 50% of accounts $0.21–$0.94.",
           "countryChecked": "2026-12-30"
         },
         {
@@ -55402,6 +55940,69 @@
           "p25": 0.24,
           "p75": 0.82,
           "detail": "30+ advertisers · Middle 50% of accounts $0.24–$0.82.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "NA",
+          "metric": "CPC",
+          "value": 0.04,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=NA",
+          "accountSample": "20+",
+          "p25": 0.02,
+          "p75": 0.12,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.02–$0.12.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "NA",
+          "metric": "CPM",
+          "value": 0.93,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=NA",
+          "accountSample": "30+",
+          "p25": 0.63,
+          "p75": 1.25,
+          "detail": "30+ advertisers · Middle 50% of accounts $0.63–$1.25.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "NC",
+          "metric": "CPM",
+          "value": 2.2,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=NC",
+          "accountSample": "10–19",
+          "p25": 1.48,
+          "p75": 2.86,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $1.48–$2.86.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "NE",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=NE",
+          "accountSample": "10–19",
+          "p25": 0.01,
+          "p75": 0.04,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.01–$0.04.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "NE",
+          "metric": "CPM",
+          "value": 0.71,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=NE",
+          "accountSample": "10–19",
+          "p25": 0.23,
+          "p75": 1.41,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.23–$1.41.",
           "countryChecked": "2026-12-30"
         },
         {
@@ -55618,6 +56219,31 @@
           "p25": 1.48,
           "p75": 4.72,
           "detail": "80+ advertisers · Middle 50% of accounts $1.48–$4.72.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "PF",
+          "metric": "CPC",
+          "value": 0.13,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=PF",
+          "accountSample": "10–19",
+          "p25": 0.04,
+          "p75": 0.2,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.04–$0.20.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "PF",
+          "metric": "CPM",
+          "value": 1.67,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=PF",
+          "accountSample": "20+",
+          "p25": 1.42,
+          "p75": 3.75,
+          "detail": "20+ advertisers · Middle 50% of accounts $1.42–$3.75.",
           "countryChecked": "2026-12-30"
         },
         {
@@ -55937,6 +56563,31 @@
           "countryChecked": "2026-12-30"
         },
         {
+          "market": "SB",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SB",
+          "accountSample": "10–19",
+          "p25": 0.01,
+          "p75": 0.01,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.01–$0.01.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "SB",
+          "metric": "CPM",
+          "value": 0.34,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SB",
+          "accountSample": "20+",
+          "p25": 0.19,
+          "p75": 0.83,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.19–$0.83.",
+          "countryChecked": "2026-12-30"
+        },
+        {
           "market": "SC",
           "metric": "CPC",
           "value": 0.07,
@@ -56058,6 +56709,30 @@
           "countryChecked": "2026-12-30"
         },
         {
+          "market": "SL",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SL",
+          "accountSample": "20+",
+          "p25": 0,
+          "p75": 0.03,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.00–$0.03.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "SL",
+          "metric": "CPM",
+          "value": 0.64,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SL",
+          "accountSample": "20+",
+          "p25": 0.34,
+          "p75": 1.2,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.34–$1.20.",
+          "countryChecked": "2026-12-30"
+        },
+        {
           "market": "SM",
           "metric": "CPM",
           "value": 3.01,
@@ -56091,6 +56766,31 @@
           "p25": 0.55,
           "p75": 2.3,
           "detail": "30+ advertisers · Middle 50% of accounts $0.55–$2.30.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "SR",
+          "metric": "CPC",
+          "value": 0.04,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SR",
+          "accountSample": "10–19",
+          "p25": 0.03,
+          "p75": 0.05,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.03–$0.05.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "SR",
+          "metric": "CPM",
+          "value": 1.24,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SR",
+          "accountSample": "20+",
+          "p25": 0.83,
+          "p75": 2.01,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.83–$2.01.",
           "countryChecked": "2026-12-30"
         },
         {
@@ -56128,6 +56828,108 @@
           "p75": 2.07,
           "early": true,
           "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $1.13–$2.07.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "SZ",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SZ",
+          "accountSample": "10–19",
+          "p25": 0.01,
+          "p75": 0.04,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.01–$0.04.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "SZ",
+          "metric": "CPM",
+          "value": 0.45,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SZ",
+          "accountSample": "10–19",
+          "p25": 0.23,
+          "p75": 0.79,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.23–$0.79.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "TC",
+          "metric": "CPC",
+          "value": 0.09,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TC",
+          "accountSample": "10–19",
+          "p25": 0.03,
+          "p75": 0.14,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.03–$0.14.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "TC",
+          "metric": "CPM",
+          "value": 1.11,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TC",
+          "accountSample": "10–19",
+          "p25": 0.79,
+          "p75": 3.33,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.79–$3.33.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "TD",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TD",
+          "accountSample": "10–19",
+          "p25": 0,
+          "p75": 0.04,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.00–$0.04.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "TD",
+          "metric": "CPM",
+          "value": 0.54,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TD",
+          "accountSample": "10–19",
+          "p25": 0.29,
+          "p75": 0.93,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.29–$0.93.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "TG",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TG",
+          "accountSample": "20+",
+          "p25": 0.01,
+          "p75": 0.03,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.01–$0.03.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "TG",
+          "metric": "CPM",
+          "value": 0.74,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TG",
+          "accountSample": "20+",
+          "p25": 0.28,
+          "p75": 1.27,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.28–$1.27.",
           "countryChecked": "2026-12-30"
         },
         {
@@ -56179,6 +56981,30 @@
           "countryChecked": "2026-12-30"
         },
         {
+          "market": "TL",
+          "metric": "CPC",
+          "value": 0.01,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TL",
+          "accountSample": "20+",
+          "p25": 0,
+          "p75": 0.02,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.00–$0.02.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "TL",
+          "metric": "CPM",
+          "value": 0.32,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TL",
+          "accountSample": "20+",
+          "p25": 0.19,
+          "p75": 0.66,
+          "detail": "20+ advertisers · Middle 50% of accounts $0.19–$0.66.",
+          "countryChecked": "2026-12-30"
+        },
+        {
           "market": "TM",
           "metric": "CPC",
           "value": 0.04,
@@ -56226,6 +57052,32 @@
           "p25": 0.5,
           "p75": 1.24,
           "detail": "50+ advertisers · Middle 50% of accounts $0.50–$1.24.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "TO",
+          "metric": "CPC",
+          "value": 0.02,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TO",
+          "accountSample": "10–19",
+          "p25": 0.01,
+          "p75": 0.03,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.01–$0.03.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "TO",
+          "metric": "CPM",
+          "value": 0.55,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TO",
+          "accountSample": "10–19",
+          "p25": 0.24,
+          "p75": 0.95,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.24–$0.95.",
           "countryChecked": "2026-12-30"
         },
         {
@@ -56445,6 +57297,71 @@
           "countryChecked": "2026-12-30"
         },
         {
+          "market": "VC",
+          "metric": "CPC",
+          "value": 0.06,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VC",
+          "accountSample": "10–19",
+          "p25": 0.03,
+          "p75": 0.07,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.03–$0.07.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "VC",
+          "metric": "CPM",
+          "value": 1.07,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VC",
+          "accountSample": "10–19",
+          "p25": 0.34,
+          "p75": 2.03,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.34–$2.03.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "VG",
+          "metric": "CPM",
+          "value": 1.58,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VG",
+          "accountSample": "10–19",
+          "p25": 0.68,
+          "p75": 3.31,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.68–$3.31.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "VI",
+          "metric": "CPC",
+          "value": 0.2,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VI",
+          "accountSample": "10–19",
+          "p25": 0.08,
+          "p75": 0.24,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.08–$0.24.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "VI",
+          "metric": "CPM",
+          "value": 5.33,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VI",
+          "accountSample": "10–19",
+          "p25": 3.51,
+          "p75": 7.93,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $3.51–$7.93.",
+          "countryChecked": "2026-12-30"
+        },
+        {
           "market": "VN",
           "metric": "CPC",
           "value": 0.09,
@@ -56466,6 +57383,32 @@
           "p25": 1.52,
           "p75": 4.2,
           "detail": "90+ advertisers · Middle 50% of accounts $1.52–$4.20.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "VU",
+          "metric": "CPC",
+          "value": 0.02,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VU",
+          "accountSample": "10–19",
+          "p25": 0.01,
+          "p75": 0.08,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.01–$0.08.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "VU",
+          "metric": "CPM",
+          "value": 0.51,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VU",
+          "accountSample": "10–19",
+          "p25": 0.34,
+          "p75": 1.26,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.34–$1.26.",
           "countryChecked": "2026-12-30"
         },
         {
@@ -56492,6 +57435,19 @@
           "p75": 0.95,
           "early": true,
           "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.16–$0.95.",
+          "countryChecked": "2026-12-30"
+        },
+        {
+          "market": "YT",
+          "metric": "CPM",
+          "value": 1.04,
+          "industry": "All industries",
+          "url": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=YT",
+          "accountSample": "10–19",
+          "p25": 0.44,
+          "p75": 1.82,
+          "early": true,
+          "detail": "Early sample of 10–19 advertisers · Middle 50% of accounts $0.44–$1.82.",
           "countryChecked": "2026-12-30"
         },
         {

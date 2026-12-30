@@ -422,24 +422,26 @@
       "checked": "2026-12-30",
       "repo": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
       "url": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
-      "parent": "5c1b72634498fc41c2b7004977639fa3fa544950a68f1d023f45cc244167fc37",
-      "revision": "67634b68a509a9e8c4877009ef4038d24e09669b1b1deff8d1048884eba99ad4",
+      "parent": "67634b68a509a9e8c4877009ef4038d24e09669b1b1deff8d1048884eba99ad4",
+      "revision": "ba55eda18cc17a635d6bd8f79a9ceb133a461ff4aa3e7ef2cfee7e09a4df4427",
       "rows": 40,
       "revisions": [
         "5c1b72634498fc41c2b7004977639fa3fa544950a68f1d023f45cc244167fc37",
-        "67634b68a509a9e8c4877009ef4038d24e09669b1b1deff8d1048884eba99ad4"
+        "67634b68a509a9e8c4877009ef4038d24e09669b1b1deff8d1048884eba99ad4",
+        "ba55eda18cc17a635d6bd8f79a9ceb133a461ff4aa3e7ef2cfee7e09a4df4427"
       ]
     },
     "snap-2026": {
       "checked": "2026-12-30",
       "repo": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
       "url": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
-      "parent": "a2fbec65b6cd2fca7d4e09375c0ec60cbb7fd84db13dd245a589e58454ef9be5",
-      "revision": "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
+      "parent": "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
+      "revision": "e362726b337b9ca45788a5fbbff4ae97b2d9f88bb8daeee12df1c2241a0c90b8",
       "rows": 44,
       "revisions": [
         "a2fbec65b6cd2fca7d4e09375c0ec60cbb7fd84db13dd245a589e58454ef9be5",
-        "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4"
+        "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
+        "e362726b337b9ca45788a5fbbff4ae97b2d9f88bb8daeee12df1c2241a0c90b8"
       ]
     },
     "dao-push": {
@@ -681,15 +683,16 @@
       "checked": "2026-12-30",
       "repo": "https://adkit.so/benchmarks",
       "url": "https://adkit.so/benchmarks",
-      "parent": "f1e26ee2838597a40fb8ed4ea970a1384975e7a7f4bc9d38db81b27dc80195ec",
-      "revision": "b8a61632cc8c003f326ec41122ed8a7a63e550c4390e50ba2085ae593406058b",
-      "rows": 782,
+      "parent": "b8a61632cc8c003f326ec41122ed8a7a63e550c4390e50ba2085ae593406058b",
+      "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+      "rows": 858,
       "revisions": [
         "f84890d209db5a6ecd8660003fad148e70fea3adb29a349375f04218e5a238f3",
         "ef052efbd6ae462b55c21e7db61e9df5e32a3adad3544a5e7414952106fabc60",
         "0cd0adabeda950eb862f91b91e9be261ef8c71be61e5d55a1a7743e3397a75bb",
         "f1e26ee2838597a40fb8ed4ea970a1384975e7a7f4bc9d38db81b27dc80195ec",
-        "b8a61632cc8c003f326ec41122ed8a7a63e550c4390e50ba2085ae593406058b"
+        "b8a61632cc8c003f326ec41122ed8a7a63e550c4390e50ba2085ae593406058b",
+        "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e"
       ]
     },
     "kiin-country": {
@@ -80673,6 +80676,15 @@
           "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery",
           "value": 3.29938983,
           "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "ba55eda18cc17a635d6bd8f79a9ceb133a461ff4aa3e7ef2cfee7e09a4df4427",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
+          "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery",
+          "value": 3.2994018,
+          "stat": "Impression-weighted CPM"
         }
       ],
       "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery"
@@ -80769,6 +80781,15 @@
           "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
           "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery",
           "value": 28.75723339,
+          "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "ba55eda18cc17a635d6bd8f79a9ceb133a461ff4aa3e7ef2cfee7e09a4df4427",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
+          "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery",
+          "value": 28.757184,
           "stat": "Impression-weighted CPM"
         }
       ],
@@ -81087,6 +81108,15 @@
           "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery",
           "value": 8.89865773,
           "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "ba55eda18cc17a635d6bd8f79a9ceb133a461ff4aa3e7ef2cfee7e09a4df4427",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
+          "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery",
+          "value": 8.89865734,
+          "stat": "Impression-weighted CPM"
         }
       ],
       "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery"
@@ -81337,6 +81367,15 @@
           "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 2.34448508,
+          "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "e362726b337b9ca45788a5fbbff4ae97b2d9f88bb8daeee12df1c2241a0c90b8",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 2.3444648,
           "stat": "Impression-weighted CPM"
         }
       ],
@@ -81699,6 +81738,15 @@
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 2.90559693,
           "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "e362726b337b9ca45788a5fbbff4ae97b2d9f88bb8daeee12df1c2241a0c90b8",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 2.90558895,
+          "stat": "Impression-weighted CPM"
         }
       ],
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery"
@@ -81730,6 +81778,15 @@
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 2.41104896,
           "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "e362726b337b9ca45788a5fbbff4ae97b2d9f88bb8daeee12df1c2241a0c90b8",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 2.41106561,
+          "stat": "Impression-weighted CPM"
         }
       ],
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery"
@@ -81760,6 +81817,15 @@
           "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 2.49468166,
+          "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "e362726b337b9ca45788a5fbbff4ae97b2d9f88bb8daeee12df1c2241a0c90b8",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 2.49468039,
           "stat": "Impression-weighted CPM"
         }
       ],
@@ -81814,6 +81880,15 @@
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 51.12132213,
           "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "e362726b337b9ca45788a5fbbff4ae97b2d9f88bb8daeee12df1c2241a0c90b8",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 51.12084169,
+          "stat": "Impression-weighted CPM"
         }
       ],
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery"
@@ -81867,6 +81942,15 @@
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 33.97550319,
           "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "e362726b337b9ca45788a5fbbff4ae97b2d9f88bb8daeee12df1c2241a0c90b8",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 33.97454895,
+          "stat": "Impression-weighted CPM"
         }
       ],
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery"
@@ -81897,6 +81981,15 @@
           "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 4.83181623,
+          "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "e362726b337b9ca45788a5fbbff4ae97b2d9f88bb8daeee12df1c2241a0c90b8",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 4.8267052,
           "stat": "Impression-weighted CPM"
         }
       ],
@@ -82126,6 +82219,15 @@
           "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 8.95455676,
+          "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "e362726b337b9ca45788a5fbbff4ae97b2d9f88bb8daeee12df1c2241a0c90b8",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 8.95456187,
           "stat": "Impression-weighted CPM"
         }
       ],
@@ -132462,6 +132564,1754 @@
           "value": 1.2,
           "stat": "Median advertiser account",
           "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=ZW"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gl-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GL",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.07,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GL"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gl-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GL",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 1.58,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GL"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gm-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GM",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GM"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gm-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GM",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.42,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GM"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gn-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GN",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.53,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GN"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gp-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GP",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.18,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GP"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gp-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GP",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 3.3,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GP"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gq-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GQ",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GQ"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gq-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GQ",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.52,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GQ"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gu-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GU",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 1.57,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GU"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gw-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GW",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GW"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gw-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GW",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.36,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GW"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gy-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GY",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.08,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GY"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-gy-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "GY",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 1.64,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=GY"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-ht-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "HT",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=HT"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-ht-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "HT",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.52,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=HT"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-im-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "IM",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.09,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=IM"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-im-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "IM",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 2.6,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=IM"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-je-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "JE",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.19,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=JE"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-je-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "JE",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 3.52,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=JE"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-km-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "KM",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=KM"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-km-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "KM",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.41,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=KM"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-kn-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "KN",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 1.11,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=KN"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-lc-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "LC",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.05,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=LC"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-lc-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "LC",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 1.52,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=LC"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-lr-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "LR",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=LR"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-lr-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "LR",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.64,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=LR"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-ls-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "LS",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=LS"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-ls-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "LS",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.59,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=LS"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-me-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "ME",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.13,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=ME"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-me-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "ME",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 2.63,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=ME"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-ml-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "ML",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=ML"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-ml-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "ML",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.7,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=ML"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-mo-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "MO",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.08,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MO"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-mo-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "MO",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 2.35,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MO"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-mq-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "MQ",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.11,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MQ"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-mq-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "MQ",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 2.62,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MQ"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-mr-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "MR",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MR"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-mr-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "MR",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.49,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MR"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-mv-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "MV",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.06,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MV"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-mv-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "MV",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 1.26,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MV"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-mw-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "MW",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MW"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-mw-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "MW",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.42,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=MW"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-na-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "NA",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.04,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=NA"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-na-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "NA",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.93,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=NA"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-nc-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "NC",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 2.2,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=NC"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-ne-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "NE",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=NE"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-ne-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "NE",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.71,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=NE"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-pf-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "PF",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.13,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=PF"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-pf-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "PF",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 1.67,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=PF"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-sb-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "SB",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SB"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-sb-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "SB",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.34,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SB"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-sl-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "SL",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SL"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-sl-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "SL",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.64,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SL"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-sr-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "SR",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.04,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SR"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-sr-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "SR",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 1.24,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SR"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-sz-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "SZ",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SZ"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-sz-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "SZ",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.45,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=SZ"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-tc-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "TC",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.09,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TC"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-tc-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "TC",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 1.11,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TC"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-td-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "TD",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TD"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-td-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "TD",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.54,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TD"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-tg-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "TG",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TG"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-tg-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "TG",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.74,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TG"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-tl-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "TL",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.01,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TL"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-tl-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "TL",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.32,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TL"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-to-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "TO",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.02,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TO"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-to-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "TO",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.55,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=TO"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-vc-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "VC",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.06,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VC"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-vc-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "VC",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 1.07,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VC"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-vg-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "VG",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 1.58,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VG"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-vi-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "VI",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.2,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VI"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-vi-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "VI",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 5.33,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VI"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-vu-all-industries-cpc-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "VU",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPC",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.02,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VU"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-vu-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "VU",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 0.51,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=VU"
+        }
+      ],
+      "period": "November 2026"
+    },
+    "adkit-market-meta-2026-11-yt-all-industries-cpm-all-placements-monthly-by-country-usd": {
+      "id": "adkit-market-meta-2026-11",
+      "market": "YT",
+      "industry": "All industries",
+      "channel": "Meta Ads",
+      "metric": "CPM",
+      "format": "All placements · Monthly by country",
+      "currency": "USD",
+      "feed": "adkit-markets",
+      "points": [
+        {
+          "kind": "listed",
+          "checked": "2026-12-30",
+          "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+          "source": "https://adkit.so/benchmarks",
+          "period": "November 2026",
+          "value": 1.04,
+          "stat": "Median advertiser account",
+          "reportUrl": "https://adkit.so/benchmarks?period=2026-11&platform=meta&country=YT"
         }
       ],
       "period": "November 2026"

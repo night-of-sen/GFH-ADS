@@ -308,16 +308,16 @@
     "checked": "2026-12-30",
     "repo": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
     "url": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
-    "parent": "5c1b72634498fc41c2b7004977639fa3fa544950a68f1d023f45cc244167fc37",
-    "revision": "67634b68a509a9e8c4877009ef4038d24e09669b1b1deff8d1048884eba99ad4",
+    "parent": "67634b68a509a9e8c4877009ef4038d24e09669b1b1deff8d1048884eba99ad4",
+    "revision": "ba55eda18cc17a635d6bd8f79a9ceb133a461ff4aa3e7ef2cfee7e09a4df4427",
     "rows": 40
   },
   "snap-2026": {
     "checked": "2026-12-30",
     "repo": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
     "url": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
-    "parent": "a2fbec65b6cd2fca7d4e09375c0ec60cbb7fd84db13dd245a589e58454ef9be5",
-    "revision": "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
+    "parent": "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
+    "revision": "e362726b337b9ca45788a5fbbff4ae97b2d9f88bb8daeee12df1c2241a0c90b8",
     "rows": 44
   },
   "dao-push": {
@@ -492,9 +492,9 @@
     "checked": "2026-12-30",
     "repo": "https://adkit.so/benchmarks",
     "url": "https://adkit.so/benchmarks",
-    "parent": "f1e26ee2838597a40fb8ed4ea970a1384975e7a7f4bc9d38db81b27dc80195ec",
-    "revision": "b8a61632cc8c003f326ec41122ed8a7a63e550c4390e50ba2085ae593406058b",
-    "rows": 782
+    "parent": "b8a61632cc8c003f326ec41122ed8a7a63e550c4390e50ba2085ae593406058b",
+    "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
+    "rows": 858
   },
   "kiin-country": {
     "checked": "2026-12-30",
