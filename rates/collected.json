@@ -372,7 +372,7 @@
       "stat": "Network-reported CPM",
       "url": "https://remoby.com/traffic-chart/",
       "table": "https://remoby.com/traffic-chart/",
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29",
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30",
       "notes": "Public portion of the Remoby auction table. This network reports a rolling sample. The exact cutoff time and format mix are unspecified. Use as a planning reference only.",
       "rows": [
         {
@@ -599,7 +599,7 @@
       "stat": "Listed publisher payout",
       "url": "https://adflex.network/pricing",
       "table": "https://adflex.network/pricing",
-      "period": "Rate card retrieved 2026-12-29",
+      "period": "Rate card retrieved 2026-12-30",
       "notes": "AdFlex publishes earnings per 1,000 confirmed views by visitor location. A listed rate does not establish available traffic, actual revenue or advertiser cost.",
       "rows": [
         {
@@ -33670,13 +33670,13 @@
           "market": "GB",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 3.2992516,
+          "value": 3.29938983,
           "sample": {
             "ads": 299,
-            "spend": 600978,
-            "impressions": 182155856
+            "spend": 601042,
+            "impressions": 182167622
           },
-          "detail": "299 ads with 182,155,856 impressions and GBP 600,978 total spend."
+          "detail": "299 ads with 182,167,622 impressions and GBP 601,042 total spend."
         },
         {
           "market": "QA",
@@ -33750,13 +33750,13 @@
           "market": "NO",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 28.75914392,
+          "value": 28.75723339,
           "sample": {
             "ads": 1253,
-            "spend": 8705046,
-            "impressions": 302687939
+            "spend": 8705212,
+            "impressions": 302713821
           },
-          "detail": "1,253 ads with 302,687,939 impressions and NOK 8,705,046 total spend."
+          "detail": "1,253 ads with 302,713,821 impressions and NOK 8,705,212 total spend."
         }
       ]
     },
@@ -33950,13 +33950,13 @@
           "market": "US",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 8.89865374,
+          "value": 8.89865773,
           "sample": {
             "ads": 5119,
-            "spend": 3693754,
-            "impressions": 415091328
+            "spend": 3693775,
+            "impressions": 415093502
           },
-          "detail": "5,119 ads with 415,091,328 impressions and USD 3,693,754 total spend."
+          "detail": "5,119 ads with 415,093,502 impressions and USD 3,693,775 total spend."
         }
       ]
     }
@@ -33974,7 +33974,7 @@
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
       "url": "https://www.snap.com/political-ads",
       "table": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
-      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,327 records. 11,201 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
+      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,328 records. 11,202 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
       "rows": [
         {
           "market": "AU",
@@ -34002,7 +34002,7 @@
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
       "url": "https://www.snap.com/political-ads",
       "table": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
-      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,327 records. 11,201 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
+      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,328 records. 11,202 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
       "rows": [
         {
           "market": "CA",
@@ -34030,7 +34030,7 @@
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
       "url": "https://www.snap.com/political-ads",
       "table": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
-      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,327 records. 11,201 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
+      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,328 records. 11,202 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
       "rows": [
         {
           "market": "AT",
@@ -34132,13 +34132,13 @@
           "market": "FR",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 2.34471659,
+          "value": 2.34448508,
           "sample": {
             "ads": 55,
-            "spend": 343930,
-            "impressions": 146682973
+            "spend": 344151,
+            "impressions": 146791721
           },
-          "detail": "55 ads with 146,682,973 impressions and EUR 343,930 total spend."
+          "detail": "55 ads with 146,791,721 impressions and EUR 344,151 total spend."
         },
         {
           "market": "GB",
@@ -34334,43 +34334,43 @@
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
       "url": "https://www.snap.com/political-ads",
       "table": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
-      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,327 records. 11,201 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
+      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,328 records. 11,202 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
       "rows": [
         {
           "market": "AE",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 2.90382443,
+          "value": 2.90559693,
           "sample": {
             "ads": 325,
-            "spend": 9517,
-            "impressions": 3277402
+            "spend": 9525,
+            "impressions": 3278156
           },
-          "detail": "325 ads with 3,277,402 impressions and GBP 9,517 total spend."
+          "detail": "325 ads with 3,278,156 impressions and GBP 9,525 total spend."
         },
         {
           "market": "GB",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 2.41088769,
+          "value": 2.41104896,
           "sample": {
             "ads": 538,
-            "spend": 489105,
-            "impressions": 202873407
+            "spend": 489207,
+            "impressions": 202902143
           },
-          "detail": "538 ads with 202,873,407 impressions and GBP 489,105 total spend."
+          "detail": "538 ads with 202,902,143 impressions and GBP 489,207 total spend."
         },
         {
           "market": "QA",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 2.49473527,
+          "value": 2.49468166,
           "sample": {
             "ads": 308,
             "spend": 4876,
-            "impressions": 1954516
+            "impressions": 1954558
           },
-          "detail": "308 ads with 1,954,516 impressions and GBP 4,876 total spend."
+          "detail": "308 ads with 1,954,558 impressions and GBP 4,876 total spend."
         },
         {
           "market": "US",
@@ -34398,19 +34398,19 @@
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
       "url": "https://www.snap.com/political-ads",
       "table": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
-      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,327 records. 11,201 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
+      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,328 records. 11,202 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
       "rows": [
         {
           "market": "NO",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 51.08155063,
+          "value": 51.12132213,
           "sample": {
             "ads": 89,
-            "spend": 165300,
-            "impressions": 3236002
+            "spend": 165570,
+            "impressions": 3238766
           },
-          "detail": "89 ads with 3,236,002 impressions and NOK 165,300 total spend."
+          "detail": "89 ads with 3,238,766 impressions and NOK 165,570 total spend."
         }
       ]
     },
@@ -34426,7 +34426,7 @@
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
       "url": "https://www.snap.com/political-ads",
       "table": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
-      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,327 records. 11,201 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
+      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,328 records. 11,202 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
       "rows": [
         {
           "market": "NZ",
@@ -34454,19 +34454,19 @@
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
       "url": "https://www.snap.com/political-ads",
       "table": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
-      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,327 records. 11,201 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
+      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,328 records. 11,202 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
       "rows": [
         {
           "market": "SE",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 33.9976783,
+          "value": 33.97550319,
           "sample": {
             "ads": 68,
-            "spend": 369630,
-            "impressions": 10872213
+            "spend": 371757,
+            "impressions": 10941913
           },
-          "detail": "68 ads with 10,872,213 impressions and SEK 369,630 total spend."
+          "detail": "68 ads with 10,941,913 impressions and SEK 371,757 total spend."
         }
       ]
     },
@@ -34482,19 +34482,19 @@
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
       "url": "https://www.snap.com/political-ads",
       "table": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
-      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,327 records. 11,201 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
+      "notes": "Snap reports cumulative spend and impressions per ad. This sample covers political and advocacy ads only. CPM equals 1,000 times total spend divided by total impressions for one target country and account currency. No currency conversion. The archive included 12,328 records. 11,202 qualified across all published countries and currencies. Exclusions cover other start years, invalid dates, missing or repeated IDs, unclear markets or currencies, missing or nonpositive spend or impressions, and groups with fewer than two ads.",
       "rows": [
         {
           "market": "CA",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 4.8437089,
+          "value": 4.83181623,
           "sample": {
-            "ads": 40,
-            "spend": 12319,
-            "impressions": 2543299
+            "ads": 41,
+            "spend": 12368,
+            "impressions": 2559700
           },
-          "detail": "40 ads with 2,543,299 impressions and USD 12,319 total spend."
+          "detail": "41 ads with 2,559,700 impressions and USD 12,368 total spend."
         },
         {
           "market": "DE",
@@ -34608,13 +34608,13 @@
           "market": "US",
           "industry": "Politics and advocacy",
           "metric": "CPM",
-          "value": 8.95452708,
+          "value": 8.95455676,
           "sample": {
             "ads": 8591,
-            "spend": 18085026,
-            "impressions": 2019651717
+            "spend": 18085836,
+            "impressions": 2019735480
           },
-          "detail": "8,591 ads with 2,019,651,717 impressions and USD 18,085,026 total spend."
+          "detail": "8,591 ads with 2,019,735,480 impressions and USD 18,085,836 total spend."
         }
       ]
     }

@@ -2,7 +2,7 @@
   "version": 1,
   "feeds": {
     "ethicalads": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "readthedocs/ethicalads.io",
       "revision": "a1db4c7c9cc1ab650a56fd570ebd54ecc5afc427",
       "rows": 42,
@@ -11,7 +11,7 @@
       ]
     },
     "adapty": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "adaptyteam/apple-ads-benchmarks",
       "revision": "929baebff0f70c30b818ec5a9c47ed94c32b3b4c",
       "rows": 342,
@@ -20,7 +20,7 @@
       ]
     },
     "affiliate-feed": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "adtoolbench/ai-ad-tools-dataset",
       "revision": "b75301314d00e33ae457d2c0de5ef31cf143b603",
       "rows": 70,
@@ -29,7 +29,7 @@
       ]
     },
     "spots": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "atharvtathe/awesome-ad-spots",
       "revision": "75d1b8c1183f6944d05475bb2999ca2f972cbe39",
       "rows": 18,
@@ -38,7 +38,7 @@
       ]
     },
     "lebesgue": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://lebesgue.io/facebook-ads/facebook-cpm-by-country",
       "url": "https://lebesgue.io/facebook-ads/facebook-cpm-by-country",
       "parent": "",
@@ -111,36 +111,38 @@
             "matches": 52
           }
         ],
-        "checked": "2026-12-29"
+        "checked": "2026-12-30"
       },
       "revisions": [
         "4d9fb83d3cb76c83b83b07079ccf3b2e0e7fe11b52857543972f91ac4a1abbd5"
       ]
     },
     "remoby": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://remoby.com/traffic-chart/",
       "url": "https://remoby.com/traffic-chart/",
-      "parent": "",
-      "revision": "0e9f08c617428a87c761aaa0c399e56a2db7e7903781aa67959e1f6e3053ba1b",
+      "parent": "0e9f08c617428a87c761aaa0c399e56a2db7e7903781aa67959e1f6e3053ba1b",
+      "revision": "f995c9df7ffab6e5049224fa444e527550176d685436cd7f395096ce5a697783",
       "rows": 30,
       "revisions": [
-        "0e9f08c617428a87c761aaa0c399e56a2db7e7903781aa67959e1f6e3053ba1b"
+        "0e9f08c617428a87c761aaa0c399e56a2db7e7903781aa67959e1f6e3053ba1b",
+        "f995c9df7ffab6e5049224fa444e527550176d685436cd7f395096ce5a697783"
       ]
     },
     "adflex": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://adflex.network/pricing",
       "url": "https://adflex.network/pricing",
-      "parent": "",
-      "revision": "7ce6983c6b6d2bf2d0448200dbc3d2fe2087248443858a8c05d30e55500a968e",
+      "parent": "7ce6983c6b6d2bf2d0448200dbc3d2fe2087248443858a8c05d30e55500a968e",
+      "revision": "b1cd9e9eba58bb01a58e8ce3c313191935a904e341be9bbb9baddc9d4cc72081",
       "rows": 225,
       "revisions": [
-        "7ce6983c6b6d2bf2d0448200dbc3d2fe2087248443858a8c05d30e55500a968e"
+        "7ce6983c6b6d2bf2d0448200dbc3d2fe2087248443858a8c05d30e55500a968e",
+        "b1cd9e9eba58bb01a58e8ce3c313191935a904e341be9bbb9baddc9d4cc72081"
       ]
     },
     "yandex-direct": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://yandex.com/support/direct/en/products-cpm-campaign-frontpage/min-bid",
       "url": "https://yandex.com/support/direct/en/products-cpm-campaign-frontpage/min-bid",
       "parent": "",
@@ -151,7 +153,7 @@
       ]
     },
     "ezmob": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://helpdesk.ezmob.com/en/article/how-high-or-low-should-i-bid-1llkllw/",
       "url": "https://helpdesk.ezmob.com/en/article/how-high-or-low-should-i-bid-1llkllw/",
       "parent": "",
@@ -162,7 +164,7 @@
       ]
     },
     "appsflyer-gaming": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "best-trading-indicator-tools/mobile-apps-chat",
       "revision": "d3b7d0683770ac21bab32a9467c15db5158bd794",
       "rows": 176,
@@ -171,7 +173,7 @@
       ]
     },
     "adapty-meta": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "best-trading-indicator-tools/mobile-apps-chat",
       "revision": "695831aabc9c940fe5f91aaa48e8822bd3120fc6",
       "rows": 54,
@@ -180,7 +182,7 @@
       ]
     },
     "bench-us": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "CatoXP/torre-del-caribe-unrc-2026",
       "revision": "aa371fffe707ab556c78d56db31862cba5f85596",
       "rows": 203,
@@ -189,7 +191,7 @@
       ]
     },
     "bench-ivitskiy": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "ivitskiy/google-ads-benchmark-2026",
       "revision": "8f964a5b2695c891f939d7d3d172f27f27706571",
       "rows": 115,
@@ -198,7 +200,7 @@
       ]
     },
     "bench-sales": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "sminju98/sales-copilot",
       "revision": "e4a488de6773e5fdc297be30fd2404207dc0f40e",
       "rows": 46,
@@ -207,7 +209,7 @@
       ]
     },
     "bench-amazon": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "LuckeeAI/amazon-ppc-benchmarks",
       "revision": "8a5fff4708d6df3f3ccd76682aaf64e91b311f21",
       "rows": 30,
@@ -216,7 +218,7 @@
       ]
     },
     "mandeta": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "Mandeta-Media/mandeta-advertiser-kit",
       "revision": "20242945c313350224dec3aca9a46468dc31b923",
       "rows": 2,
@@ -225,7 +227,7 @@
       ]
     },
     "carbon-ads": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "mrpmohiburrahman/rnui.dev",
       "revision": "d4726f24a31c524b23be04503ade491fc06c5ee7",
       "rows": 2,
@@ -234,7 +236,7 @@
       ]
     },
     "kakao-ads": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "svy04/rutter",
       "revision": "d7923c8fce633423ca45e25034e600b9136011fb",
       "rows": 3,
@@ -243,7 +245,7 @@
       ]
     },
     "naver-ads": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "svy04/rutter",
       "revision": "5cd7d55d0e8416826807fdcb65bf24ba2cc3c18b",
       "rows": 1,
@@ -252,7 +254,7 @@
       ]
     },
     "crypto-ads": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "mbuy3447/bitmedia-alternatives-deposit-thresholds",
       "revision": "c98075dfc73b3e1f2fb18b2e418457b9f2381dd6",
       "rows": 6,
@@ -261,7 +263,7 @@
       ]
     },
     "cointraffic": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "csdo20/mintfunnel-cointraffic-cpm-refunds",
       "revision": "6face33253a4d9a0e8869c41a0e8c3e27fc05358",
       "rows": 3,
@@ -270,7 +272,7 @@
       ]
     },
     "wechat-archive": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "tianrking/dont_ban_me",
       "revision": "fc1563b9dc9f784ece4ed51419bcc1529ae294aa",
       "rows": 27,
@@ -279,7 +281,7 @@
       ]
     },
     "quote-market-mirror": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "DarkWorldCoder/market-mirror",
       "revision": "f2424f97c6213217cce61c578724c14e83bf16ea",
       "rows": 4,
@@ -288,7 +290,7 @@
       ]
     },
     "quote-studio-kit": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "10210STUDIO/studio-kit",
       "revision": "1707d529fcf664ca359da37a52135399dd7d5739",
       "rows": 10,
@@ -297,7 +299,7 @@
       ]
     },
     "quote-japan": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "suuchigakari/suuchigakari.github.io",
       "revision": "227cfa2197c10335db410d7ead45e50ee94d27e4",
       "rows": 14,
@@ -306,7 +308,7 @@
       ]
     },
     "quote-brazil": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "brenoverdi/achadoradar",
       "revision": "d1f83840e604d0752d6a48f061eb37a8a47e4142",
       "rows": 1,
@@ -315,7 +317,7 @@
       ]
     },
     "amazon-brazil": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://associados.amazon.com.br/help/node/topic/GRXPHT8U84RAYDXZ",
       "url": "https://associados.amazon.com.br/help/node/topic/GRXPHT8U84RAYDXZ",
       "parent": "",
@@ -351,7 +353,7 @@
       ]
     },
     "apptweak-apple": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://www.apptweak.com/en/aso-blog/apple-ads-benchmarks",
       "url": "https://www.apptweak.com/en/aso-blog/apple-ads-benchmarks",
       "parent": "",
@@ -362,7 +364,7 @@
       ]
     },
     "agency-google": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://agencyanalytics.com/blog/google-ads-cost",
       "url": "https://agencyanalytics.com/blog/google-ads-cost",
       "parent": "",
@@ -373,7 +375,7 @@
       ]
     },
     "gupta-social": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://www.guptamedia.com/insights/social-media-ads-cost",
       "url": "https://www.guptamedia.com/insights/social-media-ads-cost",
       "parent": "",
@@ -384,7 +386,7 @@
       ]
     },
     "ppcmate": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://ppcmate.com/pop-push-cpm-benchmarks-by-country/",
       "url": "https://ppcmate.com/pop-push-cpm-benchmarks-by-country/",
       "parent": "",
@@ -395,7 +397,7 @@
       ]
     },
     "kiin": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://kiin.co/linkedin-ads-benchmarks",
       "url": "https://kiin.co/linkedin-ads-benchmarks",
       "parent": "",
@@ -406,7 +408,7 @@
       ]
     },
     "kiin-cpl": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://kiin.co/research/linkedin-cost-per-lead-by-industry",
       "url": "https://kiin.co/research/linkedin-cost-per-lead-by-industry",
       "parent": "",
@@ -417,25 +419,27 @@
       ]
     },
     "snap-2025": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
       "url": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
-      "parent": "",
-      "revision": "5c1b72634498fc41c2b7004977639fa3fa544950a68f1d023f45cc244167fc37",
+      "parent": "5c1b72634498fc41c2b7004977639fa3fa544950a68f1d023f45cc244167fc37",
+      "revision": "67634b68a509a9e8c4877009ef4038d24e09669b1b1deff8d1048884eba99ad4",
       "rows": 40,
       "revisions": [
-        "5c1b72634498fc41c2b7004977639fa3fa544950a68f1d023f45cc244167fc37"
+        "5c1b72634498fc41c2b7004977639fa3fa544950a68f1d023f45cc244167fc37",
+        "67634b68a509a9e8c4877009ef4038d24e09669b1b1deff8d1048884eba99ad4"
       ]
     },
     "snap-2026": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "repo": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
       "url": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
-      "parent": "",
-      "revision": "a2fbec65b6cd2fca7d4e09375c0ec60cbb7fd84db13dd245a589e58454ef9be5",
+      "parent": "a2fbec65b6cd2fca7d4e09375c0ec60cbb7fd84db13dd245a589e58454ef9be5",
+      "revision": "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
       "rows": 44,
       "revisions": [
-        "a2fbec65b6cd2fca7d4e09375c0ec60cbb7fd84db13dd245a589e58454ef9be5"
+        "a2fbec65b6cd2fca7d4e09375c0ec60cbb7fd84db13dd245a589e58454ef9be5",
+        "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4"
       ]
     },
     "dao-push": {
@@ -6951,7 +6955,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-us-canada-uk-australia-new-zealand-ireland-custom-niche-targeting-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -6972,7 +6976,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-us-canada-uk-australia-new-zealand-custom-niche-targeting-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -6993,7 +6997,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-custom-niche-targeting-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7014,7 +7018,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-eastern-eu-asia-pacific-custom-niche-targeting-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7035,7 +7039,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-global-custom-niche-targeting-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7056,7 +7060,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-run-of-network-security-privacy-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7077,7 +7081,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-us-canada-uk-australia-new-zealand-ireland-security-privacy-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7098,7 +7102,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-us-canada-uk-australia-new-zealand-security-privacy-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7119,7 +7123,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-security-privacy-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7140,7 +7144,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-eastern-eu-asia-pacific-security-privacy-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7161,7 +7165,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-global-security-privacy-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7182,7 +7186,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-run-of-network-ai-machine-learning-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7203,7 +7207,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-us-canada-uk-australia-new-zealand-ireland-ai-machine-learning-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7224,7 +7228,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-us-canada-uk-australia-new-zealand-ai-machine-learning-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7245,7 +7249,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-ai-machine-learning-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7266,7 +7270,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-eastern-eu-asia-pacific-ai-machine-learning-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7287,7 +7291,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-global-ai-machine-learning-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7308,7 +7312,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-run-of-network-devops-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7329,7 +7333,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-us-canada-uk-australia-new-zealand-ireland-devops-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7350,7 +7354,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-us-canada-uk-australia-new-zealand-devops-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7371,7 +7375,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-devops-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7392,7 +7396,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-eastern-eu-asia-pacific-devops-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7413,7 +7417,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-global-devops-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7434,7 +7438,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-run-of-network-frontend-web-development-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7455,7 +7459,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-us-canada-uk-australia-new-zealand-ireland-frontend-web-development-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7476,7 +7480,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-us-canada-uk-australia-new-zealand-frontend-web-development-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7497,7 +7501,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-frontend-web-development-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7518,7 +7522,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-eastern-eu-asia-pacific-frontend-web-development-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7539,7 +7543,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-global-frontend-web-development-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7560,7 +7564,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-run-of-network-backend-web-development-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7581,7 +7585,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-us-canada-uk-australia-new-zealand-ireland-backend-web-development-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7602,7 +7606,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-us-canada-uk-australia-new-zealand-backend-web-development-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7623,7 +7627,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-backend-web-development-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7644,7 +7648,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-eastern-eu-asia-pacific-backend-web-development-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7665,7 +7669,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-global-backend-web-development-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7686,7 +7690,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-run-of-network-all-developers-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7707,7 +7711,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-us-canada-uk-australia-new-zealand-ireland-all-developers-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7728,7 +7732,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-us-canada-uk-australia-new-zealand-all-developers-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7749,7 +7753,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-western-europe-all-developers-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7770,7 +7774,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-eastern-eu-asia-pacific-all-developers-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7791,7 +7795,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "ethicalads-developer-cpm-global-all-developers-cpm-developer-audience-usd": {
       "id": "ethicalads-developer-cpm",
@@ -7812,7 +7816,7 @@
           "stat": "Published base rate"
         }
       ],
-      "period": "Rate card checked 2026-12-29"
+      "period": "Rate card checked 2026-12-30"
     },
     "adapty-apple-ads-2026-ro-all-industries-cpt-subscription-apps-usd": {
       "id": "adapty-apple-ads-2026",
@@ -17940,7 +17944,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-id-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -17962,7 +17966,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-us-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -17984,7 +17988,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-eg-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18006,7 +18010,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-br-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18028,7 +18032,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-bd-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18050,7 +18054,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-ph-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18072,7 +18076,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-jp-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18094,7 +18098,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-fr-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18116,7 +18120,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-de-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18138,7 +18142,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-ng-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18160,7 +18164,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-gb-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18182,7 +18186,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-it-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18204,7 +18208,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-tr-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18226,7 +18230,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-my-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18248,7 +18252,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-mx-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18270,7 +18274,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-dz-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18292,7 +18296,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-vn-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18314,7 +18318,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-th-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18336,7 +18340,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-pk-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18358,7 +18362,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-ca-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18380,7 +18384,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-za-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18402,7 +18406,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-es-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18424,7 +18428,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-kr-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18446,7 +18450,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-pl-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18468,7 +18472,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-ma-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18490,7 +18494,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-sa-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18512,7 +18516,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-au-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18534,7 +18538,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-ar-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18556,7 +18560,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "remoby-network-np-all-industries-cpm-network-traffic-usd": {
       "id": "remoby-network",
@@ -18578,7 +18582,7 @@
           "stat": "Network-reported CPM"
         }
       ],
-      "period": "Previous 24 hours as reported · retrieved 2026-12-29"
+      "period": "Previous 24 hours as reported · retrieved 2026-12-30"
     },
     "adflex-publisher-gb-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18600,7 +18604,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ca-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18622,7 +18626,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-au-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18644,7 +18648,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-de-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18666,7 +18670,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-il-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18688,7 +18692,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-nz-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18710,7 +18714,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ie-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18732,7 +18736,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-lu-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18754,7 +18758,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ch-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18776,7 +18780,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ae-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18798,7 +18802,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-fr-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18820,7 +18824,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-jp-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18842,7 +18846,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-nl-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18864,7 +18868,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-sg-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18886,7 +18890,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-at-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18908,7 +18912,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-be-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18930,7 +18934,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-dk-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18952,7 +18956,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-kw-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18974,7 +18978,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-no-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -18996,7 +19000,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-qa-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19018,7 +19022,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-sa-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19040,7 +19044,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-se-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19062,7 +19066,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ad-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19084,7 +19088,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-fo-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19106,7 +19110,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-fi-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19128,7 +19132,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-gi-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19150,7 +19154,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-gg-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19172,7 +19176,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-hk-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19194,7 +19198,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-im-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19216,7 +19220,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-je-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19238,7 +19242,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-li-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19260,7 +19264,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mc-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19282,7 +19286,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-sm-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19304,7 +19308,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-kr-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19326,7 +19330,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-va-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19348,7 +19352,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bh-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19370,7 +19374,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bm-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19392,7 +19396,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ky-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19414,7 +19418,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-is-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19436,7 +19440,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-it-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19458,7 +19462,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-tw-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19480,7 +19484,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-aw-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19502,7 +19506,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bs-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19524,7 +19528,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bn-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19546,7 +19550,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mo-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19568,7 +19572,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-om-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19590,7 +19594,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-es-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19612,7 +19616,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-us-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19634,7 +19638,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-cy-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19656,7 +19660,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mt-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19678,7 +19682,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-gr-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19700,7 +19704,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-pt-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19722,7 +19726,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-cz-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19744,7 +19748,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-pl-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19766,7 +19770,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-si-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19788,7 +19792,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-hr-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19810,7 +19814,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ee-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19832,7 +19836,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-hu-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19854,7 +19858,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-lv-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19876,7 +19880,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-lt-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19898,7 +19902,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-pr-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19920,7 +19924,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ru-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19942,7 +19946,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-sk-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19964,7 +19968,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-tc-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -19986,7 +19990,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-vi-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20008,7 +20012,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mx-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20030,7 +20034,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-tr-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20052,7 +20056,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bb-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20074,7 +20078,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-br-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20096,7 +20100,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bg-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20118,7 +20122,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-gu-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20140,7 +20144,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ro-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20162,7 +20166,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-za-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20184,7 +20188,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ag-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20206,7 +20210,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ar-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20228,7 +20232,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-cl-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20250,7 +20254,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-my-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20272,7 +20276,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-uy-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20294,7 +20298,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ba-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20316,7 +20320,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-cn-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20338,7 +20342,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-co-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20360,7 +20364,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-cr-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20382,7 +20386,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-jm-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20404,7 +20408,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-pa-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20426,7 +20430,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-rs-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20448,7 +20452,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-tt-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20470,7 +20474,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ua-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20492,7 +20496,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-al-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20514,7 +20518,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-do-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20536,7 +20540,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-xk-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20558,7 +20562,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-me-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20580,7 +20584,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mk-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20602,7 +20606,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-pe-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20624,7 +20628,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-sc-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20646,7 +20650,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-dz-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20668,7 +20672,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-as-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20690,7 +20694,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bz-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20712,7 +20716,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bw-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20734,7 +20738,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-dm-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20756,7 +20760,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-sv-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20778,7 +20782,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-pf-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20800,7 +20804,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-gd-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20822,7 +20826,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-gp-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20844,7 +20848,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-gt-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20866,7 +20870,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-hn-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20888,7 +20892,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-jo-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20910,7 +20914,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-lb-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20932,7 +20936,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mq-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20954,7 +20958,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mu-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20976,7 +20980,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-md-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -20998,7 +21002,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ma-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21020,7 +21024,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-na-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21042,7 +21046,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-nc-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21064,7 +21068,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mp-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21086,7 +21090,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-re-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21108,7 +21112,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-kn-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21130,7 +21134,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-lc-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21152,7 +21156,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-vc-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21174,7 +21178,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-tn-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21196,7 +21200,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ni-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21218,7 +21222,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-am-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21240,7 +21244,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-az-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21262,7 +21266,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-by-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21284,7 +21288,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bo-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21306,7 +21310,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ec-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21328,7 +21332,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ge-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21350,7 +21354,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-py-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21372,7 +21376,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-iq-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21394,7 +21398,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ly-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21416,7 +21420,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ve-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21438,7 +21442,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-cu-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21460,7 +21464,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ht-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21482,7 +21486,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-th-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21504,7 +21508,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ph-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21526,7 +21530,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-vn-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21548,7 +21552,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-id-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21570,7 +21574,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-in-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21592,7 +21596,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-kz-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21614,7 +21618,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-eg-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21636,7 +21640,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mn-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21658,7 +21662,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-lk-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21680,7 +21684,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bd-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21702,7 +21706,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ke-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21724,7 +21728,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ng-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21746,7 +21750,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-pk-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21768,7 +21772,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-uz-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21790,7 +21794,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-cv-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21812,7 +21816,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ck-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21834,7 +21838,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-fj-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21856,7 +21860,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-gh-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21878,7 +21882,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ir-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21900,7 +21904,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-kg-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21922,7 +21926,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mh-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21944,7 +21948,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ps-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21966,7 +21970,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-pg-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -21988,7 +21992,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ao-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22010,7 +22014,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-cm-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22032,7 +22036,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ci-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22054,7 +22058,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-gq-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22076,7 +22080,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-sz-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22098,7 +22102,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ga-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22120,7 +22124,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ls-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22142,7 +22146,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-fm-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22164,7 +22168,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-np-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22186,7 +22190,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-pw-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22208,7 +22212,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ws-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22230,7 +22234,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-sn-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22252,7 +22256,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-sb-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22274,7 +22278,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-tj-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22296,7 +22300,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-tz-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22318,7 +22322,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-to-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22340,7 +22344,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-tm-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22362,7 +22366,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ug-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22384,7 +22388,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-vu-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22406,7 +22410,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-af-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22428,7 +22432,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-aq-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22450,7 +22454,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bj-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22472,7 +22476,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bt-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22494,7 +22498,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bv-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22516,7 +22520,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-io-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22538,7 +22542,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bf-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22560,7 +22564,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-bi-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22582,7 +22586,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-cf-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22604,7 +22608,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-td-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22626,7 +22630,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-cx-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22648,7 +22652,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-cc-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22670,7 +22674,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-km-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22692,7 +22696,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-cg-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22714,7 +22718,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-dj-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22736,7 +22740,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-cd-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22758,7 +22762,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-et-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22780,7 +22784,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-tf-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22802,7 +22806,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-gn-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22824,7 +22828,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-gw-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22846,7 +22850,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-hm-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22868,7 +22872,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ki-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22890,7 +22894,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-lr-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22912,7 +22916,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mg-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22934,7 +22938,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mw-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22956,7 +22960,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ml-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -22978,7 +22982,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mr-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23000,7 +23004,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-yt-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23022,7 +23026,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-mz-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23044,7 +23048,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-nr-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23066,7 +23070,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ne-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23088,7 +23092,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-nu-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23110,7 +23114,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-nf-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23132,7 +23136,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-kp-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23154,7 +23158,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-rw-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23176,7 +23180,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-st-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23198,7 +23202,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-sl-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23220,7 +23224,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-so-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23242,7 +23246,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-gs-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23264,7 +23268,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ss-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23286,7 +23290,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-sd-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23308,7 +23312,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-sy-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23330,7 +23334,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-tg-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23352,7 +23356,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-tk-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23374,7 +23378,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-tv-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23396,7 +23400,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-um-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23418,7 +23422,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-wf-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23440,7 +23444,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-eh-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23462,7 +23466,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-ye-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23484,7 +23488,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-zm-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23506,7 +23510,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "adflex-publisher-zw-all-industries-ecpm-confirmed-website-views-usd": {
       "id": "adflex-publisher",
@@ -23528,7 +23532,7 @@
           "stat": "Listed publisher payout"
         }
       ],
-      "period": "Rate card retrieved 2026-12-29"
+      "period": "Rate card retrieved 2026-12-30"
     },
     "yandex-direct-browser-kzt-ru-all-industries-cpm-yandex-browser-new-tab-moscow-and-moscow-region-kzt": {
       "id": "yandex-direct-browser-kzt",
@@ -80407,6 +80411,15 @@
           "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery",
           "value": 3.2992516,
           "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "67634b68a509a9e8c4877009ef4038d24e09669b1b1deff8d1048884eba99ad4",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
+          "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery",
+          "value": 3.29938983,
+          "stat": "Impression-weighted CPM"
         }
       ],
       "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery"
@@ -80494,6 +80507,15 @@
           "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
           "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery",
           "value": 28.75914392,
+          "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "67634b68a509a9e8c4877009ef4038d24e09669b1b1deff8d1048884eba99ad4",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
+          "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery",
+          "value": 28.75723339,
           "stat": "Impression-weighted CPM"
         }
       ],
@@ -80803,6 +80825,15 @@
           "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery",
           "value": 8.89865374,
           "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "67634b68a509a9e8c4877009ef4038d24e09669b1b1deff8d1048884eba99ad4",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2025/PoliticalAds.zip",
+          "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery",
+          "value": 8.89865773,
+          "stat": "Impression-weighted CPM"
         }
       ],
       "period": "2025 archive · ads starting in 2025 (UTC) · cumulative delivery"
@@ -81044,6 +81075,15 @@
           "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 2.34471659,
+          "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 2.34448508,
           "stat": "Impression-weighted CPM"
         }
       ],
@@ -81397,6 +81437,15 @@
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 2.90382443,
           "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 2.90559693,
+          "stat": "Impression-weighted CPM"
         }
       ],
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery"
@@ -81419,6 +81468,15 @@
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 2.41088769,
           "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 2.41104896,
+          "stat": "Impression-weighted CPM"
         }
       ],
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery"
@@ -81440,6 +81498,15 @@
           "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 2.49473527,
+          "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 2.49468166,
           "stat": "Impression-weighted CPM"
         }
       ],
@@ -81485,6 +81552,15 @@
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 51.08155063,
           "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 51.12132213,
+          "stat": "Impression-weighted CPM"
         }
       ],
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery"
@@ -81529,6 +81605,15 @@
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 33.9976783,
           "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 33.97550319,
+          "stat": "Impression-weighted CPM"
         }
       ],
       "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery"
@@ -81550,6 +81635,15 @@
           "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 4.8437089,
+          "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 4.83181623,
           "stat": "Impression-weighted CPM"
         }
       ],
@@ -81770,6 +81864,15 @@
           "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
           "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
           "value": 8.95452708,
+          "stat": "Impression-weighted CPM"
+        },
+        {
+          "kind": "changed",
+          "checked": "2026-12-30",
+          "revision": "d8b4e9df6ecba0c4dcfdcc007b547aeae8662edb8f4fe8db8ae2be61e33755e4",
+          "source": "https://storage.googleapis.com/ad-manager-political-ads-dump/political/2026/PoliticalAds.zip",
+          "period": "2026 archive · ads starting in 2026 (UTC) · cumulative delivery",
+          "value": 8.95455676,
           "stat": "Impression-weighted CPM"
         }
       ],
