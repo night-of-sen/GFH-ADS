@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { parseMarket, reportMonth } from './adkit-markets.mjs'
+import { watchedMarkets } from '../src/cpcWatch.js'
 
 const dashboard = 'https://adkit.so/benchmarks'
 const names = { google:'Google', meta:'Meta', linkedin:'LinkedIn', tiktok:'TikTok' }
@@ -69,7 +70,7 @@ export function currentGroups(records, period, day, previous = []) {
 export function provisionalFeed() {
   return {
     file:'adkit-mtd', url:dashboard,
-    async load(read, sha, day, previous) {
+    async load(read, sha, day, previous, gaps = []) {
       reportMonth(await read(), day)
       const period = day.slice(0,7)
       const active = previous.filter(g => !g.archived && g.edition === period)
@@ -77,9 +78,10 @@ export function provisionalFeed() {
       if (active.length && active.every(row => row.countryChecked === day)) return previous
       const {renderMarkets} = await import('./adkit-browser.mjs')
       const records = []
+      const focus = [...new Set([...watchedMarkets, ...gaps])]
       await renderMarkets(period, async record => { records.push(record) }, {
-        partial:true, platforms:['google','meta','tiktok','linkedin'], deadline:Date.now()+7*60000,
-        codesByPlatform:{google:['AI','MF'],meta:['AI','MF']},
+        partial:true, platforms:['google','meta','tiktok','linkedin'], deadline:Date.now()+9*60000,
+        codesByPlatform:{google:focus,meta:focus},
       })
       const groups = currentGroups(records, period, day, previous)
       const fresh = groups.filter(g => !g.archived).flatMap(g => g.rows.filter(r => !r.archived))

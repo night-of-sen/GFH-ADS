@@ -34,7 +34,10 @@ import { provisionalFeed } from './adkit-current.mjs'
 import { socialEvidenceFeeds } from './social-evidence.mjs'
 import { metaSurveyFeed } from './meta-survey.mjs'
 import { tiktokEvidenceFeeds } from './tiktok-evidence.mjs'
-import { networkCoverage, coverageSummary } from '../src/volume.js'
+import { linkedinMoreFeeds } from './linkedin-more.mjs'
+import { tiktokMoreFeeds } from './tiktok-more.mjs'
+import { networkCoverage, coverageSummary, referenceOnlyCpc } from '../src/volume.js'
+import { inventoryFeeds, watchedMarkets } from '../src/cpcWatch.js'
 import { priceType } from '../src/rateDisplay.js'
 
 const additional = [
@@ -44,6 +47,7 @@ const additional = [
   ...daoFeeds, ...googleCountryFeeds, ...metaCountryFeeds, ...tiktokCountryFeeds,
   provisionalFeed(), marketReportFeed,
   ...socialEvidenceFeeds, ...tiktokEvidenceFeeds, metaSurveyFeed,
+  ...linkedinMoreFeeds, ...tiktokMoreFeeds,
 ]
 export const feeds = [
   {
@@ -166,12 +170,18 @@ async function saveBatch(dir, updates) {
   }
 }
 
-async function collect(input, get, day, previous, other, checkpoint) {
+async function collect(input, get, day, previous, other, checkpoint, gaps) {
   if (input.url) {
-    let groups, via
+    let groups, via, tableDigest
     try {
       const data = await get(input.url, Boolean(input.binary))
-      groups = await input.load(async () => data, null, day, previous)
+      groups = await input.load(async () => data, null, day, previous, gaps)
+      if (inventoryFeeds.includes(input.file)) {
+        const bodies = [...data.matchAll(/<tbody\b[^>]*>([\s\S]*?)<\/tbody>/gi)]
+        assert.equal(bodies.length,1,'Expected one inventory table')
+        tableDigest = createHash('sha256').update(bodies[0][1].replace(/<[^>]*>/g,' ')
+          .replace(/\s+/g,' ').trim()).digest('hex')
+      }
     } catch (err) {
       if (input.file !== 'lebesgue') throw err
       // Use the public alternate representation linked by the publisher.
@@ -187,7 +197,8 @@ async function collect(input, get, day, previous, other, checkpoint) {
     const unchanged = checkpoint && JSON.stringify(groups) === JSON.stringify(previous)
     const parent = unchanged ? checkpoint.parent : checkpoint?.revision ?? ''
     const revision = createHash('sha256').update(JSON.stringify([parent, groups])).digest('hex')
-    return { groups, identity: { repo:input.url, url:input.url, parent, revision, ...(via && {via}) } }
+    return { groups, identity: { repo:input.url, url:input.url, parent, revision,
+      ...(via && {via}), ...(tableDigest && {tableDigest}) } }
   }
   const {raw, sha} = await resolveGit(input, get)
   const groups = await input.load(raw, sha, day, previous, other, get)
@@ -234,6 +245,18 @@ async function checkReferences(groups, get, day) {
   if (conflicts.length) console.warn('::warning::Review discrepancies in ' + conflicts.join(', '))
   if (Object.keys(matched).length < countRows(groups)) console.warn('::warning::Incomplete secondary coverage for Lebesgue')
   return { ...references, checked:day }
+}
+
+function evidenceRows(data, status) {
+  return Object.entries(data).flatMap(([feed,groups]) => groups.flatMap(
+    ({rows,...group}) => rows.map(row => ({...group,...row,feed,priceType:priceType(feed,group.category),
+      checked:status[feed]?.checked, lastFailure:status[feed]?.lastFailure}))))
+}
+
+export function pendingMarkets(data, status) {
+  const coverage = networkCoverage(evidenceRows(data,status))
+  return [...coverage].filter(([,item]) => referenceOnlyCpc(item) ||
+    (!item.CPC.length && !item.platforms.some(r => r.metric === 'CPC'))).map(([code]) => code)
 }
 
 export async function refresh({
@@ -305,7 +328,8 @@ export async function refresh({
     let groups, identity
     try {
       const other = updates.find(u => u.name === 'affiliate-feed')?.value
-      const result = await collect(input, get, day, previous.value, other, checkpoint)
+      const gaps = input.file === 'adkit-mtd' ? pendingMarkets(collected.value,status) : undefined
+      const result = await collect(input, get, day, previous.value, other, checkpoint, gaps)
       groups = result.groups
       identity = result.identity
       // The registry parser keeps missing programs for review. Only the
@@ -362,31 +386,35 @@ export async function refresh({
   return status
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const status = await refresh({keepLastGood: process.argv.includes('--keep-last-good')})
+  const daily = process.argv.includes('--inventory')
+  const inputs = daily ? feeds.filter(f => inventoryFeeds.includes(f.file)) : feeds
+  const status = await refresh({inputs, keepLastGood: process.argv.includes('--keep-last-good')})
   if (process.env.GITHUB_STEP_SUMMARY) {
     const data = JSON.parse(await readFile('rates/collected.json', 'utf8'))
-    const observations = Object.entries(data).flatMap(([feed,groups]) => groups.flatMap(
-      ({rows,...group}) => rows.map(row => ({...group,...row,feed,priceType:priceType(feed,group.category),
-        lastFailure:status[feed].lastFailure}))))
+    const observations = evidenceRows(data,status)
     const coverage = networkCoverage(observations)
     const small = coverageSummary(coverage)
     const monthly = observations.filter(r => r.feed === 'adkit-markets' && !r.archived &&
       !r.lastFailure && r.countryChecked === status['adkit-markets'].checked)
     const summary = [
-      '## Inventory and country checks',
+      daily ? '## Daily inventory check · other reports retain their own dates' : '## Weekly inventory and country checks',
       '',
       'ADSUX markets below 30 listed clicks: ' + small.total + '. Other sources with CPC: ' +
         small.cpc + '. CPM only: ' + small.onlyCpm + '. No alternative: ' + small.missing + '.',
       'Counts include early and provisional medians. No other network contributes clicks to ADSUX.',
       '',
-      ...['MF','AI'].map(code => {
+      ...[...new Set([...watchedMarkets, ...pendingMarkets(data,status)])].map(code => {
         const c = coverage.get(code)
-        if (!c) return '- ' + code + ' · outside the ADSUX low-volume list.'
+        if (!c) {
+          const inventory = observations.find(r => r.feed === 'adsux' && r.market === code)
+          return '- ' + code + ' · ' + (inventory ? inventory.clicks + ' listed ADSUX clicks.' : 'No ADSUX row.')
+        }
         const prices = [...c.CPC,...c.platforms.filter(r => r.metric === 'CPC')]
         const lines = prices.map(r => r.channel + ' USD ' + r.value + ' (' + r.period +
           (r.accountSample ? ', ' + r.accountSample + ' advertisers' : ', click count unavailable') + ')')
         return '- ' + code + ' · ' + c.row.clicks + ' listed clicks. ' +
-          (lines.length ? 'Separate CPC: ' + lines.join(', ') : 'No separate current CPC verified.')
+          (lines.length ? 'Separate CPC: ' + lines.join(', ') : 'No separate current CPC verified.') +
+          c.prior.map(r => ' Archive only: ' + r.channel + ' ' + r.period + ', ' + r.accountSample + ' advertisers.').join('')
       }),
       '',
       ...['Google Ads', 'Meta Ads', 'TikTok Ads', 'LinkedIn Ads'].map(name => {
@@ -403,7 +431,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       '| Feed | Prices | Evidence only | Needs review | Last success | Failed attempt | Revision |',
       '| --- | ---: | ---: | ---: | --- | --- | --- |',
     ]
-    for (const {file} of feeds) {
+    for (const {file} of inputs) {
       const {rows, checked, lastFailure, revision} = status[file]
       const groups = data[file] ?? []
       const evidence = countRows(groups.filter(g => g.verification === 'evidence'))

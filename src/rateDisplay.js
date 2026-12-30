@@ -48,6 +48,8 @@ const observed = new Set([
   'adkit-markets', 'adkit-mtd', 'meta-survey', 'kiin-country', 'zenabm-country',
   'tiktok-palmerston', 'tiktok-brazil-health', 'tiktok-elrow', 'tiktok-lavera',
   'tiktok-nonstop', 'tiktok-ninja', 'tiktok-itforce', 'tiktok-maskun',
+  'linkedin-jp', 'linkedin-cz', 'chatgpt-synter', 'chatgpt-zoopa',
+  'tiktok-mega-image', 'tiktok-profesia', 'tiktok-bite', 'tiktok-wear-balaj',
   'dao-push', 'dao-pops', 'dao-inpage', 'dao-video',
   'google-adkit', 'google-scaley', 'google-br', 'google-pl',
   'google-pl2', 'google-pl3', 'google-sk', 'google-sk2',

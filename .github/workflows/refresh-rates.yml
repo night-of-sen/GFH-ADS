@@ -3,7 +3,13 @@ name: Refresh public ad rates
 on:
   schedule:
     - cron: '27 4 * * 1'
+    - cron: '27 4 * * 0,2-6'
   workflow_dispatch:
+    inputs:
+      inventory_only:
+        description: 'Check ADSUX and the two DAO.AD CPC placements only'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -28,8 +34,11 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps --only-shell chromium
       - run: npm run rates:refresh -- --keep-last-good
+        if: github.event.schedule != '27 4 * * 0,2-6' && !inputs.inventory_only
         env:
           RATES_GITHUB_TOKEN: ${{ github.token }}
+      - run: npm run rates:refresh -- --keep-last-good --inventory
+        if: github.event.schedule == '27 4 * * 0,2-6' || inputs.inventory_only
       - run: npm test
       - run: npm run build
       - run: npm run test:browser

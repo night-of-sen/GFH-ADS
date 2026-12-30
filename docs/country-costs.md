@@ -24,7 +24,17 @@ The importer checks the placement, headers, country identity, UTC timestamp, uni
 
 ## Public platform reports
 
-The weekly job separately checks [French Saint Martin](https://adkit.so/benchmarks?period=2026-12&platform=google&country=MF) and [Anguilla](https://adkit.so/benchmarks?period=2026-12&platform=google&country=AI) on Google and Meta, plus the current TikTok and LinkedIn country menus. MF denotes the French territory. SX identifies Dutch Sint Maarten. These territories have separate records. The job summary reports gaps in MF and AI individually.
+The weekly job checks Google and Meta for 14 priority markets and adds new markets with limited CPC evidence. It checks TikTok and LinkedIn across their available country menus. [French Saint Martin](https://adkit.so/benchmarks?period=2026-12&platform=google&country=MF) uses MF. Dutch Sint Maarten uses SX. [Anguilla](https://adkit.so/benchmarks?period=2026-12&platform=google&country=AI) uses AI. Locations and campaign periods remain distinct.
+
+### CPC evidence for small markets
+
+The [CPC evidence CSV](https://ads.globalfacthub.com/tools/rates/cpc-watch.csv) follows AG, AI, BM, GF, KN, LC, MF, SC, SX, TC, VC, VI, WS and YT even when their inventory changes. The other six days of the week check ADSUX and both DAO.AD CPC placements so a short-lived price can enter the history before the next full sweep. The ADSUX count remains a single observation. Missing rows, held prices and suppressed CPC cells have blank prices in this export. A dash in the country timeline means the table was unavailable or unverified. A “No CPC” link points to a country report where CPM was available but CPC could not be verified.
+
+For a market with no eligible separate CPC, the explorer can show one earlier completed month per platform from the last six full calendar months. The code requires a published sample of at least 20 advertisers, keeps the original quartiles, and favors the newest eligible month. The six-month limit is a display rule. These references stay archived, never contribute to current coverage and cannot be used in the calculator. Months can contain the same advertisers. There is no combined mean, click count or inferred unique account count.
+
+The initial archive checks earlier months in descending order and prioritizes markets without a qualifying month. The regular monthly refresh preserves old editions. Source checks remain separate from delivery periods. The daily inventory job leaves all other verification dates alone.
+
+The CSV exposes the feed revision and, where available, a separate SHA-256 evidence digest. For AdKit countries the latter hashes the normalized rendered table text. For daily inventory it hashes the text of the public table body after removing tags and collapsing whitespace. For a pinned PDF it hashes the entire file. The digest supports a comparison to the same snapshot. The source can publish new data at the same URL.
 
 The month-to-date feed uses the selected platform's visible USD date range. It requires the first day of the current month, a cutoff within the last seven days, and matching country, platform and period throughout the table. Each platform can report through a different day. All provisional observations are for reference only. Neither the calculator nor cross-country comparisons use them. Empty or suppressed cells stay empty. A later missing cell retains the last verified date in the archive.
 
@@ -35,6 +45,8 @@ The complete CSV exports `reporting_window`, `reported_through`, `provisional` a
 - [LinkedIn studies](social-evidence.md) report single-country targeting. Each metric uses its own eligible account count and spend base.
 - [TikTok and government campaign reports](tiktok-evidence.md) include individual campaigns and retain original currencies.
 - [Facebook recruitment campaigns](meta-survey.md) report the costs of a 2022 survey. These archived observations have no budget calculator.
+- [Additional TikTok campaigns](tiktok-more.md) distinguish link clicks, destination clicks and attributed orders.
+- [LinkedIn and ChatGPT Ads campaigns](linkedin-more.md) include approximate costs and small samples. Their individual campaign results are reference only.
 
 ### Collection and source checks
 

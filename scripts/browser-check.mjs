@@ -4,6 +4,7 @@ import { chromium } from 'playwright'
 import { preview } from 'vite'
 import { paths } from '../node_modules/.ssr/render.js'
 import { coverage, rates, marketPeers, rateLabel, quote } from '../src/rates.js'
+import { countryTimeline } from '../src/cpcWatch.js'
 
 const server = await preview({
   preview: { host: '127.0.0.1', port: 0, open: false },
@@ -235,11 +236,12 @@ try {
         await page.goto('/tools/rates/?rate=' + sample.row.key, settle)
         assert.equal(await card.locator('.rate-math').count(), 0)
         const links = card.locator('.network-context button')
-        assert.equal(await links.count(), sample.historical.length + sample.campaigns.length +
+        assert.equal(await links.count(), sample.historical.length + sample.campaigns.length + sample.prior.length +
           sample.platforms.length + sample.CPC.length + sample.CPM.length)
         assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth))
         await links.first().click()
-        const target = sample.historical[0] || sample.platforms[0] || sample.CPC[0] || sample.CPM[0] || sample.campaigns[0]
+        const target = sample.historical[0] || sample.platforms[0] || sample.CPC[0] || sample.CPM[0] ||
+          sample.prior[0] || sample.campaigns[0]
         await card.getByRole('heading', { name: target.channel, level: 2, exact: true }).waitFor()
         assert.equal(new URL(page.url()).searchParams.get('rate'), target.key)
         assert.equal(await card.locator('.rate-big strong').innerText(), rateLabel(target))
@@ -247,9 +249,30 @@ try {
         await card.locator('.network-context').waitFor()
         assert.equal(new URL(page.url()).searchParams.get('rate'), sample.row.key)
       }
+      assert.equal(await page.locator('a[href="/tools/rates/cpc-watch.csv"]').count(),1)
+      const prior = [...coverage.values()].find(c => c.prior.length)
+      if (prior) {
+        const ref = prior.prior[0]
+        await page.goto('/tools/rates/?rate=' + prior.row.key, settle)
+        await card.locator('.network-context button').filter({hasText:ref.period})
+          .filter({hasText:ref.channel}).filter({hasText:' CPC'}).first().click()
+        await page.waitForURL(url => url.searchParams.get('rate') === ref.key)
+        assert.equal(await card.locator('.rate-math').count(),0)
+        assert.ok((await card.locator('.rate-source a').evaluateAll(list => list.map(a => a.href))).includes(ref.url))
+      }
       for (const market of ['MF','AI']) {
         const item = coverage.get(market)
         if (!item) continue
+        const months = countryTimeline(rates,market,item.row.checked)
+        if (months.length) {
+          await page.goto('/tools/rates/?market=' + market + '&channel=ADSUX', settle)
+          const table = card.locator('.cpc-history table')
+          assert.equal(await table.locator('tbody tr').count(),months.length)
+          const sources = await table.locator('a').evaluateAll(links => links.map(a => a.href))
+          const expected = months.flatMap(m => [m.google,m.meta].filter(Boolean).map(r => r.url))
+          assert.deepEqual(sources,expected)
+          assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth))
+        }
         const refs = [...item.campaigns, ...item.platforms.filter(r => r.provisional && r.metric === 'CPC')]
         for (const ref of refs) {
           await page.goto('/tools/rates/?rate=' + item.row.key, settle)

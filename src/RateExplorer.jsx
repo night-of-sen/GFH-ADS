@@ -16,6 +16,7 @@ import { feedNames, sourcePath, verificationLabel } from './rateStatus.js'
 import ReviewNotes from './ReviewNotes.jsx'
 import { useQuery } from './useCampaigns'
 import { coverageSummary, lowVolume, referenceOnly, referenceOnlyCpc } from './volume.js'
+import { countryTimeline, watchedMarkets } from './cpcWatch.js'
 import {
   blank,
   coverage,
@@ -59,6 +60,7 @@ const any = {
 const pageSize = 10
 const sample = coverageSummary(coverage)
 const limitedCpc = [...coverage.values()].filter(referenceOnlyCpc).length
+const pastCpc = [...coverage.values()].filter(c => c.prior.length).length
 const counts = new Map(types.map((k) => [k, rates.filter((r) => r.category === k).length]))
 const localCount = (list) => new Set(list.map((r) => r.market).filter(singleMarket)).size
 const number = (n) => n.toLocaleString('en-US')
@@ -116,11 +118,15 @@ function Filters({ filters, change }) {
         {sample.total > 0 && <a className="text-button" href="/tools/rates/low-volume.csv" download>
           Small-sample markets · {sample.total} (CSV)
         </a>}
+        <a className="text-button" href="/tools/rates/cpc-watch.csv" download>
+          CPC evidence by month · {watchedMarkets.length} markets (CSV)
+        </a>
       </div>
       {sample.total > 0 && filters.channel === 'ADSUX' && (
         <p className="wk-note">
           Of {sample.total} small-sample markets, {sample.cpc} have a separate CPC. In {limitedCpc} of those markets,
           only early or provisional observations are available. {sample.onlyCpm} have only CPM and {sample.missing} have neither.
+          {pastCpc > 0 && ' In ' + pastCpc + ' markets with limited data, an earlier month has at least 20 advertisers.'}
         </p>
       )}
       <div className="wk-row">
@@ -233,6 +239,41 @@ function PriceCalculator({ row }) {
   )
 }
 
+function MonthlyCpc({ row }) {
+  const months = countryTimeline(rates,row.market,row.checked)
+  if (!months.length) return null
+  return (
+    <div className="cpc-history">
+      <h3>Monthly CPC · AdKit</h3>
+      <p className="wk-note">USD medians by advertiser. Select a cell to see the country report.</p>
+      <table aria-label={'Monthly CPC in ' + marketName(row.market)}>
+        <thead><tr><th>Month</th><th>Google</th><th>Meta</th></tr></thead>
+        <tbody>
+          {months.map(m => (
+            <tr key={m.period}>
+              <th scope="row">{new Date(m.period+'-01').toLocaleString('en-US',
+                {month:'short',year:'numeric',timeZone:'UTC'})}{m.partial && <small>Partial</small>}</th>
+              {['google','meta'].map(platform => {
+                const r = m[platform]
+                return <td key={platform}>{!r ? '—' : (
+                  <a href={r.url} target="_blank" rel="noopener noreferrer"
+                    aria-label={r.channel + ' · ' + r.period + ' · ' + (r.metric === 'CPC' ? rateLabel(r) + ' CPC' : 'No verified CPC')}>
+                    {r.metric === 'CPC' ? <>{'$'+r.value.toFixed(2)}<small>{r.accountSample} advertisers</small></> : 'No CPC'}
+                    {r.provisional && <small>through {new Date(r.reportedThrough).toLocaleString('en-US',
+                      {month:'short',day:'numeric',timeZone:'UTC'})}</small>}
+                  </a>
+                )}</td>
+              })}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p className="wk-note">“No CPC” means the report has no verified click price. A dash means no verified table.
+        Partial months and samples below 20 advertisers are for reference only.</p>
+    </div>
+  )
+}
+
 function NetworkContext({ row, choose }) {
   const alternatives = coverage.get(row.market)
   return (
@@ -244,6 +285,7 @@ function NetworkContext({ row, choose }) {
       <h3>Other placements in {marketName(row.market)}</h3>
       {!alternatives.CPC.length && !alternatives.platforms.some(r => r.metric === 'CPC') &&
         <p>No separate CPC in the latest reports for this market.</p>}
+      <MonthlyCpc row={row} />
       {alternatives.historical.map(r => (
         <button key={r.key} onClick={() => choose(r)}>
           <span>Archived · {r.channel} · {rateLabel(r)} CPC <ArrowRight size={14} /></span>
@@ -272,6 +314,18 @@ function NetworkContext({ row, choose }) {
           ))}
         </div>
       ))}
+      {alternatives.prior.length > 0 && (
+        <div>
+          <p className="wk-note">Earlier complete months · 20+ advertisers</p>
+          <p className="wk-note">Latest qualifying month per platform in the past six full months. These prices are historical references.</p>
+          {alternatives.prior.map(r => (
+            <button key={r.key} onClick={() => choose(r)}>
+              <span>{r.channel} · {rateLabel(r)} CPC <ArrowRight size={14} /></span>
+              <small>{r.period} · {r.accountSample} advertisers · Reference only</small>
+            </button>
+          ))}
+        </div>
+      )}
       {alternatives.campaigns.map(r => (
         <button key={r.key} onClick={() => choose(r)}>
           <span>Archived · Facebook survey · {rateLabel(r)} CPC <ArrowRight size={14} /></span>
@@ -292,7 +346,8 @@ function Detail({ row, choose }) {
   const profile = byId.get(row.platform)
   const trend = row.benchmark && trendFor(row)
   const origin = coverage.get(row.market)
-  const alternate = origin && [...origin.CPC, ...origin.CPM, ...origin.platforms, ...origin.historical, ...origin.campaigns].includes(row)
+  const alternate = origin && [...origin.CPC, ...origin.CPM, ...origin.platforms,
+    ...origin.historical, ...origin.prior, ...origin.campaigns].includes(row)
   return (
     <>
       {alternate && (
@@ -359,6 +414,11 @@ function Detail({ row, choose }) {
         </div>
         <p className="wk-note">{verificationLabel(row)}</p>
         {row.countryChecked && <p className="wk-note">Country table verified {row.countryChecked}</p>}
+        {!row.pending && (row.tableDigest || row.sourceSha256) && (
+          <p className="wk-note">{row.tableDigest ? 'Table' : 'Report'} SHA-256{' '}
+            <code title={row.tableDigest || row.sourceSha256}>{(row.tableDigest || row.sourceSha256).slice(0,12)}</code>
+          </p>
+        )}
         <p className="wk-note">Feed checked {row.checked} · {row.revision?.length === 64 ? 'SHA-256' : 'Git'}{' '}
           <code title={row.revision}>{row.revision?.slice(0, 12)}</code>
         </p>

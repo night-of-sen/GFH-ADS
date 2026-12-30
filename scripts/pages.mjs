@@ -1,4 +1,5 @@
-import { coverage, datasets, rateRows, updates } from '../src/rates.js'
+import { coverage, datasets, rates, rateRows, updates } from '../src/rates.js'
+import { watchRows } from '../src/cpcWatch.js'
 import { coverageRows } from '../src/volume.js'
 import { validateRates } from './rate-validation.mjs'
 import Papa from 'papaparse'
@@ -42,6 +43,10 @@ await writeFile(
 if (coverage.size) await writeFile(
   'dist/tools/rates/low-volume.csv',
   '\ufeff' + Papa.unparse(coverageRows(coverage), { escapeFormulae: /^[\s\uFEFF]*[=+@＝＋－＠-]/ }),
+)
+await writeFile(
+  'dist/tools/rates/cpc-watch.csv',
+  '\ufeff' + Papa.unparse(watchRows(rates,updates), { escapeFormulae: /^[\s\uFEFF]*[=+@＝＋－＠-]/ }),
 )
 const urls = paths
   .filter((path) => path !== '/saved/')

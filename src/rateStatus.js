@@ -67,6 +67,14 @@ export const feedNames = {
   'tiktok-ninja': 'TikTok · Ninja',
   'tiktok-itforce': 'ITForce · TikTok',
   'tiktok-maskun': 'TikTok · Maskun',
+  'linkedin-jp': 'IT Communications · LinkedIn Japan',
+  'linkedin-cz': 'Effie · LinkedIn Czechia',
+  'chatgpt-synter': 'Synter · ChatGPT Ads',
+  'chatgpt-zoopa': 'Zoopa · ChatGPT Ads in Spain',
+  'tiktok-mega-image': 'TikTok · Mega Image Romania',
+  'tiktok-profesia': 'TikTok · Profesia Slovakia',
+  'tiktok-bite': 'TikTok · Bite Latvia',
+  'tiktok-wear-balaj': 'Adil Mumtaz · TikTok Pakistan',
   'giet-ghana': 'GIET · Ghanaian accounts',
   'tiktok-metricool': 'Metricool · TikTok Ads',
   'tiktok-methods-bites': 'Methods Bites · TikTok recruitment',
@@ -74,6 +82,8 @@ export const feedNames = {
 
 export function verificationLabel(row) {
   if (row.reviewRequired) return 'Prior evidence retained · review required'
+  if (row.verification === 'evidence' && row.sourceSha256)
+    return 'Manually read from the published report · file digest verified on refresh'
   if (row.verification === 'evidence') return 'Source file checked · manual interpretation of terms'
   if (row.verification === 'publisher') return 'Extracted from the publisher’s table'
   return 'Extracted from a versioned source file'

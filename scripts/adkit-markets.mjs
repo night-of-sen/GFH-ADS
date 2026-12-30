@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
+import { watchedMarkets } from '../src/cpcWatch.js'
 
 const dashboard = 'https://adkit.so/benchmarks'
 const titles = { google:'Google', meta:'Meta', tiktok:'TikTok', linkedin:'LinkedIn' }
@@ -29,6 +31,7 @@ export function parseMarket({code, label, platform, caption, text, url:observedU
   const expected = short + ', ' + period + ', ' + label + ': 25th percentile, median and 75th percentile per metric'
   assert.equal(clean(caption), expected, 'Stale or global AdKit caption')
   const table = clean(text)
+  const tableDigest = createHash('sha256').update(table).digest('hex')
   assert.ok(table.includes('Metric 25th percentile Median 75th percentile Spread'), 'AdKit column order changed')
   const url = dashboard + '?period=' + month + '&platform=' + platform + '&country=' + code
   if (observedUrl) assert.equal(observedUrl, url, 'Unexpected country report link')
@@ -49,7 +52,7 @@ export function parseMarket({code, label, platform, caption, text, url:observedU
     assert.ok(early || Number(sample.split('+')[0].replaceAll(',','')) >= 20, 'Invalid advertiser count')
     rows.push({
       market:code, metric, value, industry:'All industries', url, accountSample:early ? '10–19' : sample.split(' ')[0],
-      p25, p75, ...(early && {early:true}),
+      p25, p75, tableDigest, ...(early && {early:true}),
       detail:(early ? 'Early sample of 10–19 advertisers' : sample) + ' · Middle 50% of accounts ' + low + '–' + high + '.',
     })
   }
@@ -96,6 +99,23 @@ export function marketGroups(records, month, day, previous = []) {
   return [...current.values()].sort((a,b)=>b.month.localeCompare(a.month) || a.id.localeCompare(b.id,'en'))
 }
 
+// A backfill can only add receipts to an earlier closed edition. Never
+// change the active edition or its verification date when importing it.
+export function addClosedReports(records, month, day, previous) {
+  const active = previous.find(g => !g.archived)
+  assert.ok(active && month < active.month && active.month < day.slice(0,7), 'Expected an earlier closed month')
+  const d = new Date(month + '-01T00:00:00Z')
+  const m = d.toLocaleString('en-US',{month:'short',timeZone:'UTC'})
+  const last = new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+1,0)).getUTCDate()
+  for (const record of records) {
+    assert.equal(record.range, m + ' 1 to ' + m + ' ' + last + ', ' + d.getUTCFullYear(), 'Incomplete historical month')
+    assert.ok(record.url, 'Missing historical report URL')
+  }
+  const earlier = marketGroups(records,month,day,previous.filter(g => g.month === month))
+  return [...previous.filter(g => g.month !== month), ...earlier.map(g => ({...g,archived:true}))]
+    .sort((a,b) => b.month.localeCompare(a.month) || a.id.localeCompare(b.id,'en'))
+}
+
 export const marketReportFeed = {
   file:'adkit-markets', url:dashboard,
   async load(read, sha, day, previous) {
@@ -106,7 +126,8 @@ export const marketReportFeed = {
     // A same-day rerun checks a live control and spends the remaining time
     // on missing platform/country pairs. Each weekly sweep starts afresh.
     const skipPairs = new Set(previous.filter(g => g.month === month && !g.archived)
-      .flatMap(g => g.rows.filter(r => !r.archived && r.countryChecked === day)
+      .flatMap(g => g.rows.filter(r => !r.archived && r.countryChecked === day &&
+        (!watchedMarkets.includes(r.market) || r.tableDigest))
         .map(r => g.platform + '-' + r.market)))
     const replay = skipPairs.size && old.every(r => r.archived || r.countryChecked === day)
     skipPairs.delete('google-FR')

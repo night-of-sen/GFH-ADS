@@ -254,6 +254,7 @@
     "url": "https://www.adsux.com/traffic-inventory",
     "parent": "79134187e038766664c83719186e47d94dc7311144b70c36d9476dbbfc482c77",
     "revision": "e6dbdcccfdc7f1ef7ca80f75fe9e88ca0b519154f9e272e29957fd8164a416fb",
+    "tableDigest": "db80bde5059d24e468027c6abd08c440dd3d0ad8a31aa1e4abd5026559f078a6",
     "rows": 185
   },
   "apptweak-apple": {
@@ -326,6 +327,7 @@
     "url": "https://dao.ad/traffic-volumes/",
     "parent": "ebfcb108f6c62a4adcbf2c640c1fadb7a741ef7c02bea99fd9955a3d68038a7b",
     "revision": "235be4ff73dfc30adf2eb60f1f7845b9cf3e09d1c7f11d3a027c62e01292c263",
+    "tableDigest": "b76514503c1ea118f76f8c20ab96c5cd9bebd378bb9b11f55e884fd0d81c14b3",
     "rows": 184
   },
   "dao-pops": {
@@ -342,6 +344,7 @@
     "url": "https://dao.ad/traffic-volumes/?adFormat=inpage",
     "parent": "f37f83afe3f5bfd07ab6907cfa323e694eda33b64574d51c1d978d061c2ba837",
     "revision": "f9d183fd962c54901654f0b1b270452b150c851974cf01a3d16b04fe8f29c692",
+    "tableDigest": "3538abb34ac235e72a47e8411a5384d37a695d9e9a988168cfcd8443eb9cb026",
     "rows": 143
   },
   "dao-video": {
@@ -492,9 +495,9 @@
     "checked": "2026-12-30",
     "repo": "https://adkit.so/benchmarks",
     "url": "https://adkit.so/benchmarks",
-    "parent": "b8a61632cc8c003f326ec41122ed8a7a63e550c4390e50ba2085ae593406058b",
-    "revision": "3fd670f62540aac8f6989d3703170edc2f2f7003dfa053a30063269e94620f1e",
-    "rows": 858
+    "parent": "9a9aaab79777ca6b6ecbf19b66ccf0929e9018deb9b46e75103f23313f55a7fa",
+    "revision": "4c50718f8ba79cca68094700a1a4f05fca5fde2979938eeace15736f978d52e2",
+    "rows": 1061
   },
   "kiin-country": {
     "checked": "2026-12-30",
@@ -580,9 +583,9 @@
     "checked": "2026-12-30",
     "repo": "https://adkit.so/benchmarks",
     "url": "https://adkit.so/benchmarks",
-    "parent": "",
-    "revision": "63301e1028bce3c01003d77b228637225be54029e6a8c27806bcea517a46c89b",
-    "rows": 31
+    "parent": "63301e1028bce3c01003d77b228637225be54029e6a8c27806bcea517a46c89b",
+    "revision": "2ebdbd5df413d660f1d0a90d22c7dfad1bf2da93227af592606151253be2f330",
+    "rows": 66
   },
   "meta-survey": {
     "checked": "2026-12-30",
@@ -591,5 +594,69 @@
     "parent": "",
     "revision": "0be357196c0b72bdda44a415112cd1660c0cb68ed7c37fe6800c904eda344e27",
     "rows": 88
+  },
+  "linkedin-jp": {
+    "checked": "2026-12-30",
+    "repo": "https://www.it-comm.co.jp/case/202410201500",
+    "url": "https://www.it-comm.co.jp/case/202410201500",
+    "parent": "",
+    "revision": "9c77f8d8e21d8f7c457a080a0a98ad8da26f6bfe28208e0cd25707fbf9dba98a",
+    "rows": 1
+  },
+  "linkedin-cz": {
+    "checked": "2026-12-30",
+    "repo": "https://www.effie.cz/app/uploads/2022/11/siemensvyvojar.cz-reportkampanezabrezen-cerven2022.pdf",
+    "url": "https://www.effie.cz/app/uploads/2022/11/siemensvyvojar.cz-reportkampanezabrezen-cerven2022.pdf",
+    "parent": "",
+    "revision": "e2282ed29ba8bfbd5f2a40f464118fa6e945fe2f29487b7817ab4871f5c9ad2b",
+    "rows": 1
+  },
+  "chatgpt-zoopa": {
+    "checked": "2026-12-30",
+    "repo": "https://zoopa.es/en/geo-ai-visibility/chatgpt-ads-experiment-1124-euros/",
+    "url": "https://zoopa.es/en/geo-ai-visibility/chatgpt-ads-experiment-1124-euros/",
+    "parent": "",
+    "revision": "ebc527811835d734ff4b2c591bd011214da2ccc0495e1e8e7586c91767811314",
+    "rows": 2
+  },
+  "tiktok-mega-image": {
+    "checked": "2026-12-30",
+    "repo": "https://ads.tiktok.com/business/en-US/inspiration/mega-image-anniversary-case-study",
+    "url": "https://ads.tiktok.com/business/en-US/inspiration/mega-image-anniversary-case-study",
+    "parent": "",
+    "revision": "e1221d1fbe744c9bf399c829173133331778e57d330e2874f4580beca83e4cff",
+    "rows": 2
+  },
+  "tiktok-profesia": {
+    "checked": "2026-12-30",
+    "repo": "https://ads.tiktok.com/business/en-US/inspiration/profesia-carousel-video-ads-case-study",
+    "url": "https://ads.tiktok.com/business/en-US/inspiration/profesia-carousel-video-ads-case-study",
+    "parent": "",
+    "revision": "0c20edca98440ddbc5f316a5e0c9d12bd9ee04aec49eb194adc068a9c12cc698",
+    "rows": 2
+  },
+  "tiktok-bite": {
+    "checked": "2026-12-30",
+    "repo": "https://ads.tiktok.com/business/en-US/inspiration/bite-latvia-customer-acquisition-performance-tiktok-ads-case-study?redirected=1",
+    "url": "https://ads.tiktok.com/business/en-US/inspiration/bite-latvia-customer-acquisition-performance-tiktok-ads-case-study?redirected=1",
+    "parent": "",
+    "revision": "01aaa250749082791704e4eb563e565f9ebc2a5597a8f8f4051641774a2fb460",
+    "rows": 2
+  },
+  "chatgpt-synter": {
+    "checked": "2026-12-30",
+    "repo": "https://synterai.com/blog/chatgpt-ads-real-data",
+    "url": "https://synterai.com/blog/chatgpt-ads-real-data",
+    "parent": "",
+    "revision": "c4e32f3beb0f06d864261d361c74eb1a2f77422b33f59257a3659c8f611a0c98",
+    "rows": 10
+  },
+  "tiktok-wear-balaj": {
+    "checked": "2026-12-30",
+    "repo": "https://adilmumtaz.com/work/wear-balaj",
+    "url": "https://adilmumtaz.com/work/wear-balaj",
+    "parent": "",
+    "revision": "30897b3f519d018e21f5a8965d71239840facc1009bed1eaca09c38b7b9f2290",
+    "rows": 1
   }
 }

@@ -5,6 +5,7 @@ import { paths, site } from '../node_modules/.ssr/render.js'
 import { validateRateHistory } from './rate-history.mjs'
 import { coverage, rates, rateRows, updates } from '../src/rates.js'
 import { coverageRows } from '../src/volume.js'
+import { watchRows } from '../src/cpcWatch.js'
 
 const read = (path) => readFileSync('dist' + path, 'utf8')
 const routes = new Set(paths)
@@ -60,6 +61,12 @@ assert.ok(
   'The static site must work without a reporting service',
 )
 
+const watch = Papa.parse(read('/tools/rates/cpc-watch.csv'), { header: true })
+assert.deepEqual(watch.errors, [])
+const evidence = watchRows(rates,updates)
+assert.equal(watch.data.length,evidence.length)
+for (const [i,row] of evidence.entries())
+  for (const [key,value] of Object.entries(row)) assert.equal(watch.data[i][key],String(value))
 if (coverage.size) {
   const csv = Papa.parse(read('/tools/rates/low-volume.csv'), { header: true })
   assert.deepEqual(csv.errors, [])
@@ -79,6 +86,7 @@ for (const [index, row] of rateRows().entries()) {
     'sample_ads', 'sample_spend', 'sample_impressions', 'sample_clicks', 'listed_clicks',
     'sample_status', 'reference_only', 'archived', 'sample_accounts', 'country_checked', 'p25', 'p75',
     'reporting_window', 'reported_through', 'provisional', 'estimated_daily_impressions',
+      'evidence_sha256',
     'commission_cap', 'cap_currency', 'cap_unit', 'monthly_tiers',
     'brand_ceiling', 'network_ceiling', 'network_terms',
   ]) {

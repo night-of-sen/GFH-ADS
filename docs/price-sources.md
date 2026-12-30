@@ -39,7 +39,7 @@ The CSV records the matching transcription and date separately from the last suc
 
 ## Weekly operation
 
-The default branch runs the refresh workflow each Monday at 04:27 UTC. A manual dispatch runs the same pipeline. It uses no connected ad accounts. Run `npm run rates:refresh` for a strict local batch. Scheduled runs use `--keep-last-good` so a failed feed keeps its earlier successful date and evidence. A warning identifies the feed, and the next valid import clears the failure marker.
+The default branch checks all sources each Monday at 04:27 UTC. The other six days use a smaller check at the same time for ADSUX and both DAO.AD CPC placements. A manual dispatch can select either scope. It uses no connected ad accounts. Run `npm run rates:refresh` for a strict local batch. Scheduled runs use `--keep-last-good` so a failed feed keeps its earlier successful date and evidence. A warning identifies the feed, and the next valid import clears the failure marker.
 
 Unexpected schemas, currencies, implausible changes or missing records need investigation. Inspect the linked evidence before adjusting a parser. Use a new series for a changed definition. To restore a prior release, revert the associated code and data together, then run the full checks.
 
