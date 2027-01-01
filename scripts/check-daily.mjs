@@ -3,6 +3,8 @@
 import { readFile } from 'node:fs/promises'
 import { isDeepStrictEqual } from 'node:util'
 import { readArchive } from './daily-intake.mjs'
+import { reportVideos } from './daily-output.mjs'
+import { buildTopics,topicIndex } from '../src/dailyTopics.js'
 import { dailyRoot, reportPath, summary } from '../src/dailyFormat.js'
 
 const origin = 'https://ads.globalfacthub.com'
@@ -68,13 +70,24 @@ async function verify() {
   requireCheck(issue, 'No validated English reports in the local archive.')
   const latest = reportPath(issue)
   const url = origin + latest
-  for (const path of ['/', dailyRoot, latest, '/reports/', '/tools/']) {
+  const media=reportVideos()
+  const pages=new Set(['/', dailyRoot, latest, '/reports/', '/tools/',
+    ...issues.filter(i=>!live || media.has(i.issue_id)).map(reportPath)])
+  for (const path of pages) {
     const html = await get(path)
     const main = checkPage(path, html)
+    requireCheck(html.includes('/lumiere/gfh-switcher.js') && html.includes('/lumiere/manrope.woff2'),'Missing Lumière frame on '+path)
     if (path === '/' || path === dailyRoot) {
       requireCheck(hasLink(html, latest), path + ' missing the latest report link')
     }
-    if (path !== latest) continue
+    const article=issues.find(i=>reportPath(i)===path)
+    if (!article) continue
+    const issue=article
+    const graphs=[...html.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)].map(m=>JSON.parse(m[1]))
+    const schema=graphs.find(s=>s['@type']==='Article')
+    requireCheck(schema?.headline===issue.title && schema.mainEntityOfPage===origin+path &&
+      graphs.some(s=>s['@type']==='BreadcrumbList') && Boolean(schema.video)===media.has(issue.issue_id),
+      'Invalid article metadata on '+path)
     const headings = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)]
     requireCheck(headings.length === 1 && visible(headings[0][1]) === compact(issue.title),
       path + ' expected one H1 matching the reviewed title')
@@ -90,8 +103,8 @@ async function verify() {
       const escaped = escapeURL(finding.source_url)
       requireCheck(links.has(escaped), path + ' missing escaped source link for finding ' + (index + 1))
     }
-    if (issue.english_video.status === 'public') {
-      const video = escapeURL(issue.english_video.public_url)
+    if (media.has(issue.issue_id)) {
+      const video = escapeURL(media.get(issue.issue_id).public_url)
       requireCheck(links.has(video) || main.includes('src="' + video + '"'), path + ' missing public video link')
     }
   }
@@ -109,6 +122,21 @@ async function verify() {
     decode(first.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? '') === issue.title,
     'Latest issue missing or stale in the daily RSS feed')
   const sitemap = await get('/sitemap.xml')
+  const topics=buildTopics(issues)
+  const expected=topicIndex(topics).map(t=>({...t,url:origin+t.path}))
+  requireCheck(isDeepStrictEqual(JSON.parse(await get(dailyRoot+'topics.json')),expected),'Topic directory drift')
+  for(const t of topics) {
+    const html=await get(t.path)
+    const main=checkPage(t.path,html)
+    const schemas=[...html.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)].map(m=>JSON.parse(m[1]))
+    requireCheck(schemas.some(s=>s['@type']==='CollectionPage' && s.mainEntity.numberOfItems===t.items.length)
+      && schemas.some(s=>s['@type']==='BreadcrumbList') && sitemap.includes('<loc>'+origin+t.path+'</loc>'),
+      'Topic structured data or sitemap drift '+t.path)
+    requireCheck(t.items.every(row=>hasLink(main,reportPath(row.issue))),'Missing topic report link '+t.path)
+    const data=JSON.parse(html.match(/id="daily-data">([^<]+)<\/script>/)[1])
+    requireCheck(isDeepStrictEqual(data.topic.items.map(r=>r.findings),t.items.map(r=>r.findings)),'Mixed scope '+t.path)
+  }
+  console.log('Verified '+topics.length+' country and platform pages.')
   requireCheck(sitemap.includes('<loc>' + url + '</loc>') && sitemap.includes('<loc>' + origin + dailyRoot + '</loc>'),
     'Latest issue or archive missing from the sitemap')
   console.log('Verified ' + (live ? origin : 'dist') + ' · ' + issue.issue_id + ' · ' + issue.report_date +

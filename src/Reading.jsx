@@ -102,9 +102,10 @@ export function Collection({ section }) {
   const { entries, heading, name, subtitle } = collections[section]
   return (
     <>
-      <section className="hero compact">
+      <section className="hero compact reading-hero">
         <div className="wrap">
           <Globe />
+          <div className="library-label">{section === 'reports' ? 'Channel comparisons' : 'Campaign planning'}</div>
           <h1>
             {heading} <em>{name}</em>
           </h1>
@@ -148,48 +149,66 @@ export function Article({ section, entry }) {
   return (
     <main className="wrap reading">
       <Back href={'/' + section + '/'}>All {section}</Back>
-      <ArticleArt entry={entry} />
-      <h1>{entry.title}</h1>
-      <p className="intro">{entry.summary}</p>
-      {entry.sections.map(({ heading, body }) => (
-        <section key={heading}>
-          <h2>{heading}</h2>
-          {body.split('\n\n').map((p, i) => (
-            <p key={i}>{p}</p>
-          ))}
-        </section>
-      ))}
-      {!!entry.channels?.length && (
-        <section>
-          <h2>Channel profiles</h2>
-          {section === 'reports' && <CostLinks channels={entry.channels} />}
-          {entry.channels.map((id) => (
-            <a key={id} className="row-link" href={channelHref(byId.get(id))}>
-              {byId.get(id).name}
-              <ArrowRight size={17} />
-            </a>
-          ))}
-        </section>
-      )}
-      <section>
-        <h2>Official resources</h2>
-        {entry.sources.map((source) => (
-          <External key={source.url} href={source.url}>
-            {source.title}
-          </External>
+      <div className="reading-heading">
+        <ArticleArt entry={entry} />
+        <h1>{entry.title}</h1>
+        <p className="intro">{entry.summary}</p>
+      </div>
+      <nav className="reading-contents" aria-label="On this page">
+        <details open>
+          <summary>On this page</summary>
+          <ol>
+            {entry.sections.map(({ heading }, index) => (
+              <li key={heading}>
+                <a href={'#section-' + (index + 1)}>{heading}</a>
+              </li>
+            ))}
+            {entry.channels?.length > 0 && <li><a href="#profiles">Channel profiles</a></li>}
+            <li><a href="#resources">Official resources</a></li>
+          </ol>
+        </details>
+      </nav>
+      <article className="reading-copy">
+        {entry.sections.map(({ heading, body }, index) => (
+          <section key={heading} id={'section-' + (index + 1)}>
+            <h2>{heading}</h2>
+            {body.split('\n\n').map((p, i) => (
+              <p key={i}>{p}</p>
+            ))}
+          </section>
         ))}
-      </section>
-      <section>
-        {section === 'guides' &&
-          relatedTools[entry.id]?.map(([tool, label]) => (
-            <a className="row-link" href={'/tools/' + tool + '/'} key={tool}>
-              {label} <ArrowRight size={17} />
-            </a>
+        {!!entry.channels?.length && (
+          <section id="profiles">
+            <h2>Channel profiles</h2>
+            {section === 'reports' && <CostLinks channels={entry.channels} />}
+            {entry.channels.map((id) => (
+              <a key={id} className="row-link" href={channelHref(byId.get(id))}>
+                {byId.get(id).name}
+                <ArrowRight size={17} />
+              </a>
+            ))}
+          </section>
+        )}
+        <section id="resources">
+          <h2>Official resources</h2>
+          {entry.sources.map((source) => (
+            <External key={source.url} href={source.url}>
+              {source.title}
+            </External>
           ))}
-        <a className="outline" href="/tools/">
-          Explore ad tools <ArrowRight size={17} />
-        </a>
-      </section>
+        </section>
+        <section>
+          {section === 'guides' &&
+            relatedTools[entry.id]?.map(([tool, label]) => (
+              <a className="row-link" href={'/tools/' + tool + '/'} key={tool}>
+                {label} <ArrowRight size={17} />
+              </a>
+            ))}
+          <a className="outline" href="/tools/">
+            Explore ad tools <ArrowRight size={17} />
+          </a>
+        </section>
+      </article>
     </main>
   )
 }

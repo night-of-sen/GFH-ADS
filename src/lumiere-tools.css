@@ -1,0 +1,397 @@
+/* Lumière · Ads workspace. Preserve the feature sheets' data layouts and breakpoints. */
+.workshop {
+  --accent: #075ac6;
+  --soft: #eaf3ff;
+  --wk-edge: #dbe6f2;
+  --wk-wash: linear-gradient(115deg, #ebf4ff, #f2faff 70%, #effaf9);
+  --wk-surface: linear-gradient(135deg, #fffffffa, #f9fcfff2);
+  --wk-lift: 0 12px 34px -15px #1c477e25, 0 2px 6px #163c6906;
+  --wk-radius: 20px;
+  color: var(--ink);
+  padding-bottom: clamp(48px, 6vw, 84px);
+}
+.workshop .wk-head {
+  margin: 0 0 clamp(20px, 2.2vw, 32px);
+}
+.workshop .wk-head h1 {
+  font-size: clamp(32px, 3.55vw, 50px);
+  line-height: 1.12;
+  letter-spacing: -.055em;
+  font-weight: 720;
+  text-wrap: balance;
+}
+.workshop .wk-head p {
+  max-width: 72ch;
+  color: var(--muted);
+  line-height: 1.57;
+  font-size: clamp(15px, 1.17vw, 17px);
+  font-weight: 510;
+  margin-top: 10px;
+}
+.workshop > .wk-head:first-child {
+  position: relative;
+  isolation: isolate;
+  margin-block: 0 26px;
+  padding-block: clamp(16px, 2.5vw, 36px);
+}
+.workshop > .wk-head:first-child h1 {
+  font-size: clamp(44px, 5vw, 76px);
+}
+.workshop > .wk-head:first-child h1 em {
+  font: italic 400 1.14em/1 'Instrument', Georgia, serif;
+  letter-spacing: -.025em;
+  color: var(--accent);
+}
+@supports (background-clip: text) {
+  .workshop > .wk-head:first-child h1 em {
+    background: linear-gradient(118deg, #084db3, #0874d8 48%, #008577);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    padding-inline-end: .1em;
+  }
+}
+.workshop > .wk-head:first-child p {
+  font-size: clamp(16px, 1.3vw, 19px);
+  max-width: 52ch;
+}
+.workshop > .wk-head:first-child::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  top: 50%;
+  right: 7%;
+  width: clamp(168px, 21vw, 267px);
+  height: clamp(132px, 15vw, 188px);
+  transform: translateY(-50%);
+  background:
+    url('/lumiere/model-ads.png') center / auto 83% no-repeat,
+    radial-gradient(circle at 12% 24%, #2889ff 0, #0651bb 3px, transparent 4px),
+    radial-gradient(circle at 88% 76%, #fff5bf 0, #e2973a 4px, transparent 5px),
+    radial-gradient(ellipse 48% 46%, transparent 95%, #81bdec80 96%, transparent 97%),
+    radial-gradient(ellipse 49% 44%, transparent 91%, #89dada77 92%, transparent 93%),
+    radial-gradient(ellipse closest-side, #ffffffd9, #d9eeff61 75%, transparent);
+  filter: drop-shadow(0 10px 10px #1841891a);
+}
+@media (min-width: 760px) {
+  .workshop > .wk-head:first-child { padding-inline-end: 35%; }
+  .workshop > .wk-head:first-child::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: -12px 0 -14px 54%;
+    background: url('/lumiere/alpine.webp') center 60% / cover no-repeat;
+    mask-image: radial-gradient(ellipse closest-side, #000b, transparent);
+  }
+}
+.workshop .wk-nav {
+  padding: 7px;
+  background: #ffffffc9;
+  border: 1px solid var(--wk-edge);
+  box-shadow: var(--wk-lift), inset 0 1px 0 white;
+  border-radius: 18px;
+  gap: 3px;
+  font-size: 13px;
+  font-weight: 640;
+  margin-bottom: clamp(22px, 2.15vw, 31px);
+}
+.workshop .wk-nav a {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 35px;
+  padding: 6px 13px;
+  color: #344968;
+  border-radius: 11px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.workshop .wk-nav a:first-child { color: var(--accent); }
+.workshop .wk-nav a:hover { color: var(--accent); background: var(--soft); }
+.workshop .wk-nav a[aria-current] {
+  background: linear-gradient(130deg, #142d53, #091a34);
+  color: white;
+  box-shadow: 0 3px 6px #0b254522;
+}
+.workshop .wk-nav a:focus-visible { outline-offset: -3px; }
+
+/* Tool library */
+.workshop .panel {
+  border-radius: var(--wk-radius);
+  background: var(--wk-surface);
+  border: 1px solid var(--wk-edge);
+  box-shadow: var(--wk-lift);
+  min-width: 0;
+}
+.workshop :is(h2,h3) {
+  color: var(--ink);
+  font-weight: 710;
+  text-wrap: pretty;
+}
+.workshop :is(.wk-note,.wk-card p) {
+  line-height: 1.58;
+  font-weight: 480;
+}
+.workshop .rate-entries { gap: 16px; }
+.workshop .bench-entry {
+  align-items: flex-start;
+  gap: 16px;
+  background: radial-gradient(ellipse at 0 0, #e2efff85, transparent 68%), var(--wk-surface);
+}
+.workshop .bench-entry > div { min-width: 0; }
+.workshop .bench-entry h2 { font-size: clamp(18px, 1.5vw, 22px); margin-bottom: 7px; }
+.workshop .wk-group { margin-block: clamp(28px, 3.2vw, 44px); }
+.workshop .wk-group > h2 { font-size: clamp(21px, 1.8vw, 26px); }
+.workshop .wk-card h3 { margin-block: 19px 8px; }
+.workshop .wk-grid .wk-card { padding: clamp(18px, 1.6vw, 24px); }
+.workshop :is(.bench-entry, .wk-card) {
+  --tool-wash: linear-gradient(136deg, #e2f2ff, #e4ebff);
+  --tool-color: #0b60d9;
+  transition: box-shadow .25s, border-color .25s;
+}
+.workshop :is(.bench-entry, .wk-card):nth-child(2) {
+  --tool-wash: linear-gradient(136deg, #ddf9f4, #def0fb);
+  --tool-color: #037677;
+}
+.workshop :is(.bench-entry, .wk-card):nth-child(3) {
+  --tool-wash: linear-gradient(136deg, #e2eaff, #efe9ff);
+  --tool-color: #594cc8;
+}
+.workshop :is(.bench-entry, .wk-card):nth-child(4) {
+  --tool-wash: linear-gradient(136deg, #fff5de, #ffecdc);
+  --tool-color: #a75112;
+}
+.workshop :is(.bench-entry, .wk-card .wk-row) > svg:first-child {
+  box-sizing: content-box;
+  color: var(--tool-color);
+  background: var(--tool-wash);
+  padding: 10px;
+  border-radius: 14px;
+  width: 23px;
+  height: 23px;
+  box-shadow: inset 0 1px 1px #fff8;
+}
+.workshop :is(.bench-entry, .wk-card .wk-row) > svg:last-child {
+  color: #586e90;
+  align-self: center;
+  width: 18px;
+  height: 18px;
+}
+.workshop .bench-entry > svg:last-child { align-self: flex-start; margin-top: 5px; }
+.workshop :is(.bench-entry, .wk-card):is(:hover,:focus-visible) {
+  border-color: #9bbfe9;
+  box-shadow: 0 16px 36px -18px #1d55983d, 0 3px 9px #2964a209;
+}
+.workshop :is(.bench-entry, .wk-card):is(:hover,:focus-visible) svg:last-child {
+  color: var(--accent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .workshop :is(.bench-entry,.wk-card) svg:last-child { transition: transform .25s; }
+  .workshop :is(.bench-entry,.wk-card):hover svg:last-child { transform: translateX(3px); }
+}
+.workshop .wk-campaigns { background: var(--wk-wash); }
+.workshop .wk-campaign .actions { gap: 8px; }
+.workshop .wk-campaign .text-button { color: #a1352d; }
+
+/* Keep all tools’ native input, file upload and validation behavior. */
+.workshop :is(input,select,textarea,fieldset,form,button,label,details) {
+  min-width: 0;
+  max-width: 100%;
+}
+.workshop :is(input:not([type='checkbox'],[type='radio'],[type='file'],[type='range'],[hidden]), select, textarea),
+.planner :is(input,select,textarea) {
+  border-radius: 11px;
+  border-color: #c5d4e5;
+  box-shadow: inset 0 1px 2px #204a7307, 0 1px 2px #243f6205;
+}
+.workshop :is(input,select,textarea):is(:focus-visible,:focus),
+.planner :is(input,select,textarea):is(:focus-visible,:focus) {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px #0875f220;
+}
+.workshop :is(input,select,textarea)[aria-invalid='true'] { border-color: #b33427; }
+.workshop select, .planner select { text-overflow: ellipsis; }
+.workshop :is(.wk-pane,.account-control) h2 > svg,
+.workshop :is(.trends .trend-impact h2 svg, .rate-kicker, .trend-difference) { color: var(--accent); }
+.workshop :is(.rate-types,.policy-counts) button {
+  border-radius: 12px;
+  color: #354865;
+  background: #f1f6fc;
+}
+.workshop .rate-types button[aria-pressed='true'] {
+  background: #102343;
+  color: #fff;
+}
+.workshop .rate-types button[aria-pressed='true'] span { opacity: 1; }
+.workshop .rate-types button:not([aria-pressed='true']):hover,
+.workshop .policy-counts button:is(:hover,[aria-pressed='true']) {
+  color: var(--accent);
+  background: #e2f0ff;
+}
+.workshop .rate-table { padding: 0; }
+.workshop .account-platforms button.panel[aria-pressed='true'] {
+  background: var(--wk-wash);
+  border-color: var(--blue);
+  box-shadow: var(--wk-lift), inset 0 0 0 1px var(--blue);
+}
+.workshop .account-platforms button.panel:hover { border-color: var(--blue); }
+.workshop .account-platforms .mark { border-radius: 11px; }
+.workshop :is(.cr-library,.cr-card,.opt-channel,.opt-estimates,.opt-allocation li,.reconcile-input,
+  .network-context button,.rate-checks article,.bench-figures div,.aff-results,.cr-idea) {
+  border-radius: 14px;
+}
+.workshop :is(.wk-summary,.rate-math,.account-info,.account-stats,.trend-impact,.bench-figures div:first-child,.aff-results) {
+  background: var(--wk-wash);
+  box-shadow: inset 0 0 0 1px #dae9f6;
+  color: var(--ink);
+  border-radius: 15px;
+}
+.workshop :is(.account-stats dt,.trend-impact dt,.trend-impact p) { color: var(--muted); }
+.workshop .account-stats div:first-child dd,
+.workshop .wk-summary dd { color: var(--accent); }
+.workshop .trend-impact dl { border-color: var(--wk-edge); }
+.workshop :is(.account-info,.account-stats,.wk-summary,.opt-totals,.reconcile-totals,.trend-impact,.perf-kpis,.rate-big,.bench-figures) {
+  font-variant-numeric: tabular-nums;
+}
+.workshop :is(.opt-totals,.reconcile-totals) { border-radius: 14px; }
+.workshop :is(.opt-totals,.reconcile-totals) div { background-color: #f2f8ff; }
+.workshop :is(.trend-bar:last-of-type,.opt-bar) span {
+  background: linear-gradient(90deg, #1460d5, #1091d9 72%, #0eaaa9);
+}
+.workshop :is(.wk-scroll,.perf-scroll,.cr-scroll,.reconcile-table-wrap,.wk-links,.aff-options,.bench-matches) {
+  scrollbar-width: thin;
+  scrollbar-color: #a2bad3 #edf3fa;
+  max-width: 100%;
+  min-width: 0;
+}
+.workshop :is(.wk-scroll,.cr-scroll,.perf-scroll,.reconcile-table-wrap) {
+  border-radius: 12px;
+  overscroll-behavior-inline: contain;
+}
+.workshop table { font-variant-numeric: tabular-nums; }
+.workshop :is(.rate-table,.wk-scroll,.cr-scroll,.perf-scroll,.reconcile-table-wrap) thead th {
+  color: #3d516d;
+  background: #edf5fe;
+}
+.workshop .rate-table tbody tr:not(.rate-active):hover { background: #f4f9ff; }
+.workshop .rate-table tbody tr.rate-active {
+  background: #e7f3ff;
+  box-shadow: inset 3px 0 0 var(--blue);
+}
+.workshop .rate-table .sample-flag { color: #8b4806; }
+.workshop .rate-table .rate-pager { background: #fbfdff; }
+.workshop .bench-table td span { background: #1780ed19; }
+.workshop .bench-table td:nth-child(2) span { background: #1680e629; }
+
+/* The planner is mounted next to each main route, including non-tool pages. */
+dialog[aria-labelledby='planner-title'], .workshop dialog.cr-dialog {
+  width: min(550px, 94vw);
+  background: linear-gradient(155deg, #eff8ff 0, white 180px, #f6faff 100%);
+  color: var(--ink);
+  border-radius: 26px;
+  border: 1px solid #ffffffd9;
+  box-shadow: 0 30px 96px #08284e3d, 0 5px 20px #09234114;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.workshop dialog.cr-dialog { width: min(690px, 94vw); }
+dialog[aria-labelledby='planner-title']::backdrop,
+.workshop dialog.cr-dialog::backdrop {
+  backdrop-filter: blur(8px);
+  background: #0b274d50;
+}
+.planner { padding: clamp(18px, 3vw, 30px); }
+.planner .between { align-items: center; }
+.planner .between h2 { font-size: clamp(22px, 2.1vw, 28px); letter-spacing: -.045em; }
+.planner .between .icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid #dde7f4;
+}
+.planner .between .icon:hover { color: var(--accent); background: #e8f3ff; }
+.planner .pair { gap: 12px; }
+.planner :is(label,select,input,textarea,.identity) { min-width: 0; max-width: 100%; }
+.planner :is(select,input,textarea) { font-size: 15px; min-height: 43px; }
+.planner dl { border-top: 1px solid var(--line); }
+.planner dl > div { grid-template-columns: 34% minmax(0,1fr); }
+.planner :is(.identity h3,dt,dd) { overflow-wrap: anywhere; }
+.planner .actions { width: 100%; gap: 9px; }
+.planner .actions > * { max-width: 100%; }
+.planner button.wide { border-radius: 13px; }
+@media (max-width: 900px) {
+  .workshop { --wk-radius: 17px; padding-top: 18px; }
+  .workshop .wk-nav {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #b2c8de transparent;
+    padding: 5px;
+    border-radius: 15px;
+    /* Local covers disappear from the corresponding end when there are more links. */
+    background:
+      linear-gradient(90deg, white 42%, transparent) left center / 32px 100% no-repeat local,
+      linear-gradient(-90deg, white 42%, transparent) right center / 32px 100% no-repeat local,
+      radial-gradient(ellipse farthest-side at left, #214f8628, transparent) left center / 13px 100% no-repeat scroll,
+      radial-gradient(ellipse farthest-side at right, #214f8628, transparent) right center / 13px 100% no-repeat scroll,
+      #fff;
+  }
+  .workshop .wk-nav a { min-height: 38px; padding-inline: 12px; }
+  .workshop .wk-nav a:first-child { order: -2; }
+  .workshop .wk-nav a[aria-current] { order: -1; }
+  .workshop .wk-head h1 { font-size: clamp(30px, 5.4vw, 40px); }
+}
+@media (max-width: 759px) {
+  .workshop > .wk-head:first-child::after {
+    width: clamp(65px, 21vw, 110px);
+    height: 68px;
+    top: -4px;
+    right: 0;
+    transform: none;
+    background-size: contain;
+    background-image: url('/lumiere/model-ads.png');
+  }
+  .workshop > .wk-head:first-child h1 { padding-inline-end: 24%; }
+}
+@media (max-width: 600px) {
+  .workshop .bench-entry,
+  .workshop .wk-grid .wk-card { padding: 17px; }
+  .workshop .bench-entry { position: relative; gap: 12px; }
+  .workshop .bench-entry h2 { margin-inline-end: 22px; }
+  .workshop .bench-entry > svg:first-child { display: block; width: 19px; height: 19px; padding: 8px; border-radius: 11px; }
+  .workshop .bench-entry > svg:last-child { position: absolute; right: 16px; top: 18px; margin: 0; }
+  .workshop .wk-card .wk-row { float: none; margin: 0; }
+  .workshop .wk-card .wk-row svg:first-child { display: block; width: 18px; height: 18px; padding: 8px; border-radius: 11px; }
+  .workshop .wk-card h3 { margin-block: 12px 6px; }
+  .workshop .wk-head p { margin-top: 8px; }
+  .workshop .wk-head:first-child { padding-block: 6px; margin-bottom: 20px; }
+  .workshop .wk-nav { font-size: 12.5px; }
+  .workshop .wk-nav a { padding-inline: 10px; }
+  .workshop :is(.rate-types,.policy-counts) button { font-size: 13px; }
+  .workshop .account-stats { padding: 14px; gap: 12px; }
+  .workshop .account-platforms button.panel { border-radius: 14px; }
+  .workshop .wk-campaigns .actions { flex-wrap: wrap; }
+  .workshop .wk-campaigns .outline { padding-inline: 10px; }
+  .workshop :is(.actions,.wk-row,.wk-scroll,.perf-scroll,.cr-scroll,.reconcile-table-wrap) { min-width: 0; max-width: 100%; }
+  .workshop .wk-numbers label,
+  .workshop .wk-summary > div,
+  .workshop .wk-inputs label { min-width: 0; }
+  .planner :is(select,input,textarea) { font-size: 16px; }
+  .planner .pair { gap: 9px; }
+  dialog[aria-labelledby='planner-title'], .workshop dialog.cr-dialog { border-radius: 21px; }
+}
+@media (max-width: 370px) {
+  .planner .pair { grid-template-columns: minmax(0,1fr); gap: 0; }
+  .workshop .bench-entry { display: block; }
+  .workshop .bench-entry > svg:first-child { margin-bottom: 12px; }
+  .workshop .bench-entry h2 { margin-inline-end: 0; }
+  .workshop .wk-head h1 { font-size: 28px; }
+}
+@media (forced-colors: active) {
+  .workshop > .wk-head:first-child h1 em { -webkit-text-fill-color: currentColor; }
+  .workshop .wk-nav a[aria-current] { outline: 2px solid currentColor; outline-offset: -4px; }
+}

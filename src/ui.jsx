@@ -17,27 +17,53 @@ export const nav = [
 
 export function Brand() {
   return (
-    <a className="brand" href="/" aria-label="GlobalFactHub Ads directory">
-      <img src="/mark.svg" alt="" width="39" height="39" />
-      <span>
-        GlobalFactHub<span className="word-ads"> Ads</span>
-      </span>
-    </a>
+    <div className="brand">
+      <a className="brand-main" href="https://globalfacthub.com/" aria-label="GlobalFactHub home">
+        <picture>
+          <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcSet="/lumiere/mark-motion.webp" />
+          <img src="/mark.svg" alt="" width="34" height="34" />
+        </picture>
+        GlobalFactHub
+      </a>
+      <a className="word-ads" href="/" aria-label="GlobalFactHub Ads directory">Ads</a>
+    </div>
   )
 }
 export function Header({ path, count, plan }) {
   const [open, setOpen] = useState(false)
+  const bar = useRef(null)
+  const menu = useRef(null)
+  useEffect(() => {
+    if (!open) return
+    const closeOutside = (event) => {
+      if (!bar.current?.contains(event.target)) setOpen(false)
+    }
+    const escape = (event) => {
+      if (event.key === 'Escape') {
+        setOpen(false)
+        menu.current?.focus()
+      }
+    }
+    document.addEventListener('pointerdown', closeOutside)
+    document.addEventListener('focusin', closeOutside)
+    document.addEventListener('keydown', escape)
+    return () => {
+      document.removeEventListener('pointerdown', closeOutside)
+      document.removeEventListener('focusin', closeOutside)
+      document.removeEventListener('keydown', escape)
+    }
+  }, [open])
   return (
-    <header className="header">
+    <header className="header" ref={bar}>
       <div className="wrap header-inner">
         <Brand />
-        <nav aria-label="Main" className={open ? 'open' : ''}>
+        <nav id="ads-menu" aria-label="Main" className={open ? 'open' : ''}>
           {nav.map(([href, label]) => (
             <a
               key={href}
               href={href}
               aria-current={
-                path === href || (href !== '/' && path.startsWith(href)) ? 'page' : undefined
+                path === href || (href === '/' ? path.startsWith('/channels/') : path.startsWith(href)) ? 'page' : undefined
               }
             >
               {label}
@@ -54,11 +80,13 @@ export function Header({ path, count, plan }) {
             <span>Saved</span>
             {count > 0 && <b>{count}</b>}
           </a>
-          <button className="primary" onClick={() => plan()} aria-label="Plan a campaign">
+          <button className="primary" onClick={() => { setOpen(false); plan() }} aria-label="Plan a campaign">
             <Plus size={18} />
             <span>Plan campaign</span>
           </button>
           <button
+            ref={menu}
+            aria-controls="ads-menu"
             className="mobile-menu icon"
             onClick={() => setOpen(!open)}
             aria-label="Navigation"
@@ -77,6 +105,12 @@ export function Footer() {
       <div className="wrap">
         <div className="footer-line">
           <Brand />
+          <nav className="network-links" aria-label="GlobalFactHub products">
+            <a href="https://seo.globalfacthub.com/">Auto-SEO</a>
+            <a href="https://data.globalfacthub.com/">Open Data</a>
+            <a href="https://radar.globalfacthub.com/">Radar</a>
+            <a href="/">Ads</a>
+          </nav>
           <a
             className="external"
             href="https://globalfacthub.com/"

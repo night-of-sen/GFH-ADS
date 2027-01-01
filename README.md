@@ -4,6 +4,8 @@ The English directory and campaign tools are built as static pages for ads.globa
 
 ## Development
 
+See the [Lumière UI guide](docs/lumiere.zh-CN.md) for the shared navigation, tool templates, 3D fallback and responsive checks. After building, run `node scripts/check-lumiere.mjs` to verify local links and the shared site frame.
+
 Use Node.js 22.12 or later for the site. Use Node.js 24.5 or later for the public feed refresh.
 
 ```sh

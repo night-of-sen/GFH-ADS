@@ -1,0 +1,75 @@
+name: Publish reviewed Ads reports
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 2,8 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-daily.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ads-editorial
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'night-of-sen/GFH-ADS' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Pin data only, keep executable code on main
+        run: |
+          git fetch --no-tags --depth=1 origin refs/heads/daily-inbox
+          echo "INBOX=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_ENV"
+      - name: Replay the first independently reviewed edition on installation
+        if: github.event_name == 'push'
+        run: node scripts/cloud-reports.mjs "$INBOX" --replay
+      - name: Check exact review receipts, public evidence and media
+        id: intake
+        run: node scripts/cloud-reports.mjs "$INBOX" --apply
+      - name: Regression, static rendering and browser checks
+        if: steps.intake.outputs.changed == 'true' || github.event_name == 'push'
+        run: |
+          npm ci --no-audit --no-fund
+          npm test
+          npm run build
+          npx playwright install --with-deps --only-shell chromium
+          npm run test:browser
+      - name: Publish only verified additions to Ads
+        if: steps.intake.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --exit-code
+          git diff --cached --check
+          node scripts/check-daily-commit.mjs
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Publish reviewed English advertising reports and media"
+          gh auth setup-git
+          git push origin HEAD:refs/heads/main
+      - name: Confirm public Ads content after Hostinger deployment
+        if: steps.intake.outputs.changed == 'true' || github.event_name == 'push'
+        run: |
+          for delay in 20 35 50 70 90; do
+            sleep "$delay"
+            if node scripts/check-daily.mjs --live; then exit 0; fi
+          done
+          exit 1
+      - name: Flag withheld submissions without rolling back valid reports
+        if: steps.intake.outputs.held == 'true'
+        run: |
+          echo "::error::Some submissions failed evidence or media checks. Inspect the intake step."
+          exit 1

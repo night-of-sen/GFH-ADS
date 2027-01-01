@@ -1,0 +1,354 @@
+/* Lumière · Reading and channel pages share the directory's type and colour tokens. */
+.hero.reading-hero {
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse at 81% 37%, #d3effd, transparent 52%),
+    linear-gradient(145deg, #f9fcff, #edf5ff);
+}
+.hero.reading-hero::before {
+  background: url('/lumiere/alpine.webp') center 62% / cover no-repeat;
+  mask-image: linear-gradient(transparent 32%, #000 98%);
+  opacity: .35;
+}
+.reading-hero .wrap {
+  padding-block: clamp(40px, 5.25vw, 82px);
+}
+.reading-hero .library-label {
+  display: flex;
+  align-items: center;
+  gap: .74em;
+  font-size: 11px;
+  font-weight: 760;
+  color: #185ba9;
+  margin-bottom: 18px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.reading-hero .library-label::before {
+  content: '';
+  width: 16px;
+  aspect-ratio: 1;
+  background: linear-gradient(155deg, #33ced1, #0063dd);
+  clip-path: polygon(50% 0, 64% 36%, 100% 50%, 64% 64%, 50% 100%, 36% 64%, 0 50%, 36% 36%);
+}
+.hero.reading-hero h1 {
+  color: var(--ink);
+  font-size: clamp(42px, 5.1vw, 82px);
+  letter-spacing: -.065em;
+  line-height: 1.12;
+}
+.reading-hero h1 em {
+  padding-right: .1em;
+  font: italic 400 1.13em/1.08 'Instrument', Georgia, serif;
+  color: var(--blue);
+  letter-spacing: -.026em;
+  background: linear-gradient(120deg, #0a52c3, #0a75df, #008a95);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero.reading-hero p {
+  margin: 17px 0 0;
+  color: var(--muted);
+  max-width: min(55%, 520px);
+  text-wrap: pretty;
+}
+.hero.reading-hero .globe {
+  width: min(37%, 425px);
+  top: 59%;
+  right: 2%;
+}
+
+/* The same inset mark works for individual guide symbols and paired channel logos. */
+.stories .story,
+.profile-content > div,
+.profile-content .panel,
+.reading-contents,
+.reading-copy {
+  background: var(--glass, linear-gradient(128deg, #fff, #f9fcffed));
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: var(--shadow, 0 10px 30px -10px #1c477e17);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+:is(.stories, .reading-heading) .artwork {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+:is(.stories, .reading-heading) .artwork > *,
+.profile .profile-heading .mark {
+  width: 52px;
+  height: 52px;
+  padding: 9px;
+  border-radius: 16px;
+  background-color: white;
+  box-shadow: inset 0 0 0 1px #dbe9f5, 0 6px 12px #06417c0e;
+}
+:is(.stories, .reading-heading) .artwork > svg {
+  color: #0b5fc9;
+  padding: 12px;
+  background: linear-gradient(134deg, #e4f5ff, #e6ebff);
+}
+.stories .story:nth-child(3n + 2) .artwork > svg {
+  color: #007c83;
+  background: linear-gradient(135deg, #e0faf6, #dcf2ff);
+}
+.stories .story:nth-child(3n) .artwork > svg {
+  color: #5b53b9;
+  background: linear-gradient(135deg, #eee9ff, #e7f2ff);
+}
+.stories .story h2 {
+  font-size: clamp(20px, 1.65vw, 25px);
+  text-wrap: pretty;
+  color: var(--ink);
+}
+.stories .story p {
+  font-size: 15px;
+  line-height: 1.65;
+  margin-bottom: 26px;
+}
+.stories .story .external {
+  border-top: 1px solid var(--line);
+  justify-content: space-between;
+  padding-top: 16px;
+}
+.stories .story:is(:focus-visible, :hover) {
+  border-color: #94c2f8;
+  box-shadow: 0 14px 35px -12px #204e8430;
+}
+
+/* Reading layout. Keep each line short and separate cross-links from prose. */
+main.reading,
+main.profile {
+  --reading-gutter: clamp(20px, 3vw, 40px);
+  color: var(--ink);
+  max-width: 1110px;
+  overflow-wrap: anywhere;
+}
+:is(.reading, .profile) .back {
+  margin-bottom: clamp(22px, 2.1vw, 32px);
+  color: #125bba;
+}
+:is(.reading, .profile) h1 {
+  font-size: clamp(33px, 4.2vw, 59px);
+  font-weight: 720;
+  line-height: 1.09;
+  letter-spacing: -.057em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+:is(.reading, .profile) .intro {
+  margin-top: 16px;
+  max-width: 68ch;
+  font-size: clamp(16px, 1.33vw, 19px);
+  line-height: 1.58;
+  text-wrap: pretty;
+}
+main.reading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 30%);
+  column-gap: clamp(20px, 3vw, 44px);
+  align-items: start;
+}
+.reading .back,
+.reading .reading-heading {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+.reading .reading-heading {
+  max-width: 890px;
+  margin-bottom: 32px;
+}
+.reading-contents {
+  grid-column: 2;
+  grid-row: 3;
+  padding: 20px 22px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 550;
+  line-height: 1.5;
+}
+@media (min-width: 851px) and (min-height: 760px) {
+  .reading-contents {
+    position: sticky;
+    top: 100px;
+  }
+}
+.reading-contents summary {
+  font-size: 16px;
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+}
+.reading-contents ol {
+  margin: 12px 0 0;
+  padding-left: 1.3em;
+}
+.reading-contents li::marker {
+  color: #1161bf;
+  font-weight: 720;
+}
+.reading-contents a {
+  display: block;
+  padding: 7px 0 7px 5px;
+}
+.reading-contents a:hover,
+.reading-contents a:focus-visible {
+  color: #095cc4;
+}
+.reading-copy,
+.profile-content > div {
+  padding: var(--reading-gutter);
+  color: #334761;
+  text-wrap: pretty;
+  font-size: clamp(16px, 1.16vw, 17px);
+  line-height: 1.8;
+}
+.reading-copy {
+  grid-column: 1;
+  grid-row: 3;
+}
+.reading-copy section,
+.profile-content section {
+  scroll-margin-top: 100px;
+  padding-top: 0;
+}
+.reading-copy section + section,
+.profile-content section + section {
+  border-top: 1px solid var(--line);
+  margin-top: 28px;
+  padding-top: 28px;
+}
+.reading-copy :target h2 {
+  color: #075bc4;
+}
+.reading-copy h2,
+.profile-content h2 {
+  font-size: clamp(21px, 1.9vw, 26px);
+}
+.reading-copy .outline {
+  margin-top: 12px;
+}
+:is(.reading-copy, .profile) .row-link > svg {
+  color: #1666c7;
+}
+
+.profile-heading .identity {
+  max-width: 100%;
+  min-width: 0;
+}
+.profile-heading .actions {
+  max-width: 100%;
+}
+.profile-content {
+  border-top: 0;
+  align-items: start;
+  gap: 24px;
+  grid-template-columns: minmax(0, 1fr) minmax(275px, 32%);
+}
+.profile-content aside {
+  min-width: 0;
+  width: 100%;
+  display: grid;
+  gap: 18px;
+}
+.profile-content .panel {
+  margin: 0;
+  padding: clamp(18px, 2vw, 26px);
+}
+.profile-content .panel:first-child {
+  background: linear-gradient(135deg, #fff, #edf6ff 68%, #e8f9fb);
+}
+.profile-content .market-links a {
+  border-radius: 16px;
+  font-size: 13px;
+  padding: 7px 11px;
+}
+.profile-content .market-links a:hover {
+  background: #f4faff;
+}
+
+main.wrap.empty {
+  margin-block: clamp(46px, 9vw, 108px);
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  background:
+    linear-gradient(#f8fbfff7 30%, #f6fbffe3 56%, #e6efff94),
+    url('/lumiere/alpine.webp') center / cover;
+}
+main.wrap.empty::before {
+  content: '404';
+  display: block;
+  font: italic 400 clamp(70px, 10vw, 128px)/1.1 'Instrument', Georgia, serif;
+  color: var(--blue);
+}
+main.wrap.empty a {
+  display: inline-flex;
+  background: var(--ink);
+  margin-top: 24px;
+  padding: 12px 22px;
+  border-radius: 32px;
+  font-size: 14px;
+  color: white;
+}
+main.wrap.empty a:hover {
+  background: #085bca;
+}
+
+@media (max-width: 850px) {
+  main.reading {
+    display: block;
+    max-width: 740px;
+  }
+  .reading-contents {
+    margin-bottom: 20px;
+  }
+  .profile-content {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+  }
+  .profile-content aside {
+    order: 0;
+  }
+}
+@media (max-width: 620px) {
+  .hero.reading-hero .globe {
+    width: 65%;
+    right: -19%;
+    top: 44%;
+  }
+  .reading-hero .library-label {
+    font-size: 10px;
+    letter-spacing: .09em;
+  }
+  .hero.reading-hero h1 {
+    font-size: min(9.55vw, 50px);
+  }
+  .hero.reading-hero p {
+    max-width: 66%;
+    width: 66%;
+    line-height: 1.54;
+  }
+  .reading-contents a {
+    padding-block: 9px;
+  }
+  .profile-heading .actions {
+    gap: 7px;
+  }
+  .profile-heading .actions > * {
+    padding-inline: 12px;
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stories .story:hover {
+    transform: none;
+  }
+}
+@media (forced-colors: active) {
+  .reading-hero h1 em {
+    -webkit-text-fill-color: currentColor;
+  }
+}

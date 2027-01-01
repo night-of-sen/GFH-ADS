@@ -4,6 +4,8 @@ import { chromium } from 'playwright'
 import { preview } from 'vite'
 import { readArchive } from './daily-intake.mjs'
 import { reportPath, dailyRoot } from '../src/dailyFormat.js'
+import { reportVideos } from './daily-output.mjs'
+import { buildTopics } from '../src/dailyTopics.js'
 
 const issues=readArchive()
 const latest=issues[0]
@@ -50,7 +52,7 @@ try {
   await page.waitForURL(reportPath(latest))
   assert.equal(await page.locator('h1').innerText(),latest.title)
   assert.equal(await page.locator('.dr-finding').count(),latest.findings.length)
-  assert.equal(await page.locator('.dr-video').count(),Number(latest.english_video.status==='public'))
+  assert.equal(await page.locator('.daily-video').count(),Number(reportVideos().has(latest.issue_id)))
   for (const width of [320,390,768,1280]) await layout('article',width)
   await page.locator('nav[aria-label="Main"] a[href="/daily-reports/"]').click()
   await page.waitForURL(dailyRoot)
@@ -64,6 +66,15 @@ try {
   assert.equal(await result.count(),0)
   await input.fill('')
   assert.equal(await result.count(),issues.length-1)
+  const topics=buildTopics(issues)
+  for(const topic of topics) {
+    await page.goto(topic.path,{waitUntil:'domcontentloaded'})
+    await page.locator('.dt-hero h1').waitFor()
+    assert.equal(await page.locator('h1').count(),1)
+    assert.equal(await page.locator('.dt-finding').count(),topic.items.slice(0,12).flatMap(r=>r.findings).length)
+    for(const width of [320,390,1280]) await layout('topic-'+topic.slug,width)
+  }
+  await page.goto(dailyRoot,{waitUntil:'networkidle'})
   await page.setViewportSize({width:390,height:820})
   await page.locator('.mobile-menu').click()
   await layout('nav',390)

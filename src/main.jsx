@@ -16,6 +16,9 @@ import './creativeResearch.css'
 import './policyReview.css'
 import './optimize.css'
 import './accounts.css'
+import './lumiere.css'
+import './lumiere-tools.css'
+import './lumiere-interiors.css'
 
 const root = document.getElementById('root')
 const path = location.pathname.replace(/\/index\.html$/, '/').replace(/\/$/, '') + '/'

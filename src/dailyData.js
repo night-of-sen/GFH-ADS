@@ -1,13 +1,23 @@
 import { summary } from './dailyFormat.js'
+import { buildTopics, topicIndex } from './dailyTopics.js'
 export { dailyRoot, reportPath } from './dailyFormat.js'
 
 // Production clients only need the current article or the index summaries.
 // The full archive stays in the build process, outside the shared client bundle.
-let archive
+let archive,topics,links
 if (import.meta.env.SSR || import.meta.env.DEV) {
   const issues=Object.values(import.meta.glob('../content/daily/*.json',{eager:true,import:'default'}))
-  archive=issues.sort((a,b)=>b.report_date.localeCompare(a.report_date)).map(i=>({...i,...summary(i)}))
+  const videos=Object.values(import.meta.glob('../content/videos/*.json',{eager:true,import:'default'}))
+  topics=buildTopics(issues)
+  links=topicIndex(topics)
+  archive=issues.sort((a,b)=>b.report_date.localeCompare(a.report_date)).map(i=>({
+    ...i,...summary(i),video:videos.find(v=>v.issue_id===i.issue_id),
+    links:links.filter((_,idx)=>topics[idx].items.some(row=>row.issue===i)),
+  }))
 } else {
-  archive=JSON.parse(document.getElementById('daily-data')?.textContent || '[]')
+  const data=JSON.parse(document.getElementById('daily-data')?.textContent || '{}')
+  archive=data.archive || []
+  topics=data.topic?[data.topic]:[]
+  links=data.links || []
 }
-export { archive }
+export { archive,topics,links }

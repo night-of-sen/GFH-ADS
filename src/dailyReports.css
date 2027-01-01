@@ -16,7 +16,8 @@
   .header .header-inner:has(a[href="/daily-reports/"]) .primary span {display:none}
   .header .header-inner:has(a[href="/daily-reports/"]) .primary {padding:10px;width:42px}
 }
-.daily-strip {color:#102450;background:linear-gradient(105deg,#d4e5ff,#f4f8ff 42%,#e6edff);border-bottom:1px solid #c3d6fc}
+.daily-strip {color:#102450;background:linear-gradient(105deg,#e2efff,#f4f8ff 42%,#e6edff);border-bottom:1px solid #c3d6fc}
+.daily-desk h1 em {font-family:Instrument,Georgia,serif;letter-spacing:-.025em;color:var(--blue);font-weight:400}
 .daily-strip .wrap,.daily-strip a,.daily-strip span,.daily-desk .dr-line,.daily-desk .dr-line a,.daily-desk .dr-bottom,.daily-desk .dr-bottom a,.daily-desk .dr-video {display:flex;align-items:center}
 .daily-strip .wrap,.daily-strip .daily-link {gap:clamp(16px,2vw,32px)}
 .daily-strip .wrap {padding-block:10px}

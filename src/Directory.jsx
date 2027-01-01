@@ -1,7 +1,10 @@
 import React, { useState, useRef, useEffect } from 'react'
 import {
   ArrowRight,
+  ArrowUpRight,
   Bookmark,
+  Calculator,
+  ChartNoAxesCombined,
   ChevronLeft,
   ChevronRight,
   CircleDollarSign,
@@ -10,6 +13,7 @@ import {
   LayoutGrid,
   List,
   Search,
+  Target,
   X,
 } from 'lucide-react'
 import {
@@ -24,6 +28,28 @@ import {
 } from './catalog'
 import { Mark, Flag, Filter, Save, channelHref } from './ui'
 import Globe from './Globe'
+import AdExhibit from './AdExhibit'
+
+const workflow = [
+  ['match', 'Channel finder', 'Match your audience', Target],
+  ['rates', 'Ad costs by market', 'Compare channel rates', CircleDollarSign],
+  ['forecast', 'Budget forecast', 'Estimate leads and sales', Calculator],
+  ['performance', 'Performance audit', 'Review campaign results', ChartNoAxesCombined],
+]
+
+function QuickTools() {
+  return (
+    <nav className="wrap quick-tools" aria-label="Featured ad tools">
+      {workflow.map(([tool, label, hint, Icon]) => (
+        <a href={'/tools/' + tool + '/'} key={tool}>
+          <span className="quick-icon"><Icon size={23} /></span>
+          <span>{label}<small>{hint}</small></span>
+          <ArrowUpRight size={16} />
+        </a>
+      ))}
+    </nav>
+  )
+}
 
 const directories = {
   '/': {
@@ -176,9 +202,11 @@ export default function Directory({ path, saved, toggle }) {
   return (
     <>
       {!favorites && (
-        <section className="hero">
+        <section className="hero directory-hero">
           <div className="wrap">
-            <Globe />
+            <div className="directory-eyebrow">
+              {path === '/' ? 'Advertising intelligence' : 'Partner directory'}
+            </div>
             <h1>
               {heading} <em>{accent}</em>
             </h1>
@@ -186,59 +214,58 @@ export default function Directory({ path, saved, toggle }) {
               Explore <strong>{items.length}</strong> {summary} across{' '}
               <strong>{markets.length}</strong> markets.
             </p>
-            <form
-              role="search"
-              onSubmit={(e) => {
-                e.preventDefault()
-                change({ q: text.trim() }, true)
-              }}
-            >
-              <Search className="search-icon" size={22} />
-              <input
-                type="text"
-                aria-label="Search channels"
-                value={text}
-                onChange={(e) => setText(e.target.value)}
-                placeholder="Platform or country"
-              />
-              {text && (
-                <button
-                  type="button"
-                  className="icon"
-                  aria-label="Clear search"
-                  onClick={() => change({ q: '' })}
-                >
-                  <X size={18} />
-                </button>
-              )}
-              <button className="primary">Search</button>
-            </form>
-            <div className="popular">
-              <span>Popular</span>
-              {shortcuts.map((label) => (
-                <button key={label} onClick={() => change({ ...empty, q: label }, true)}>
-                  {label}
-                </button>
-              ))}
-              {path === '/' && (
-                <a href="/tools/rates/">
-                  Ad costs by market <ArrowRight size={14} />
-                </a>
-              )}
+            {path === '/' ? <AdExhibit /> : <Globe />}
+            <div className="directory-search">
+              <form
+                role="search"
+                onSubmit={(e) => {
+                  e.preventDefault()
+                  change({ q: text.trim() }, true)
+                }}
+              >
+                <Search className="search-icon" size={22} />
+                <input
+                  type="text"
+                  aria-label="Search channels"
+                  value={text}
+                  onChange={(e) => setText(e.target.value)}
+                  placeholder="Platform or country"
+                />
+                {text && (
+                  <button
+                    type="button"
+                    className="icon"
+                    aria-label="Clear search"
+                    onClick={() => change({ q: '' })}
+                  >
+                    <X size={18} />
+                  </button>
+                )}
+                <button className="primary">Search <ArrowRight size={17} /></button>
+              </form>
+              <div className="popular">
+                <span>Popular</span>
+                {shortcuts.map((label) => (
+                  <button key={label} onClick={() => change({ ...empty, q: label }, true)}>
+                    {label}
+                  </button>
+                ))}
+              </div>
               {path === '/affiliates/' && (
-                <a href="/tools/commissions/">
-                  Compare earnings <ArrowRight size={14} />
-                </a>
-              )}
-              {path === '/affiliates/' && (
-                <a href="/tools/rates/?category=Affiliates">
-                  Commission rates <ArrowRight size={14} />
-                </a>
+                <div className="affiliate-actions">
+                  <a href="/tools/commissions/">
+                    Compare earnings <ArrowRight size={14} />
+                  </a>
+                  <a href="/tools/rates/?category=Affiliates">
+                    Commission rates <ArrowRight size={14} />
+                  </a>
+                </div>
               )}
             </div>
           </div>
         </section>
       )}
+      {path === '/' && <QuickTools />}
       <main
         className="wrap directory"
         ref={directory}

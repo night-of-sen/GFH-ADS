@@ -203,7 +203,7 @@ export default function Tools({ Page, ...props }) {
         </nav>
       )}
       <div className="wk-head">
-        <h1>{title}</h1>
+        <h1>{path === '/tools/' ? <>Ad <em>tools</em></> : title}</h1>
         <p>{description}</p>
       </div>
       <Page {...props} features={features} />

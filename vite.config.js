@@ -9,6 +9,8 @@ export default defineConfig(({ isSsrBuild }) =>
           rollupOptions: {
             output: {
               manualChunks(id) {
+                // Only the interactive exhibit needs Three. Keep it out of the shared UI chunk.
+                if (id.includes('/node_modules/three/')) return 'lumiere-renderer'
                 if (id.includes('/node_modules/')) return 'vendor'
                 if (id.endsWith('/rates/history.json')) return 'history'
                 if (id.includes('/rates/') && id.endsWith('.json')) return 'rates'

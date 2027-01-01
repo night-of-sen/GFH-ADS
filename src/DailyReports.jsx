@@ -1,6 +1,8 @@
 import React, { useState } from 'react'
-import { ArrowLeft, ArrowRight, ArrowUpRight, Newspaper, PlayCircle, Rss, Search } from 'lucide-react'
-import { archive, dailyRoot, reportPath } from './dailyData'
+import { ArrowLeft, ArrowRight, ArrowUpRight, Newspaper, Rss, Search } from 'lucide-react'
+import { archive, dailyRoot, links, reportPath } from './dailyData'
+import { DailyTopic, TopicLinks } from './DailyTopics.jsx'
+import DailyVideo from './DailyVideo.jsx'
 import { dateLabel, figure, issueNumber } from './dailyFormat'
 import './dailyReports.css'
 
@@ -46,9 +48,10 @@ function ReportIndex() {
     .some(s=>s.toLowerCase().includes(search))):archive.slice(1)
   return <main className="wrap daily-desk">
     <div className="dr-line"><b>GlobalFactHub Ads</b><a href={dailyRoot+'feed.xml'}><Rss size={16}/> RSS feed</a></div>
-    <h1>Daily Ad Reports</h1>
+    <h1>Daily Ad <em>Reports</em></h1>
     <p className="dr-deck">Advertising results, market signals and tests for cross-border campaigns.</p>
     {archive[0] && <Feature row={archive[0]}/>}
+    <TopicLinks links={links}/>
     <div className="dr-filter">
       <h2>{search?'Search results':'Past reports'}</h2>
       <label><Search size={18}/><input aria-label="Search reports" type="search"
@@ -87,16 +90,13 @@ function Finding({item}) {
 }
 
 function Article({issue:i}) {
-  const video=i.english_video
   return <main className="wrap daily-desk dr-article">
     <div className="dr-line"><a href={dailyRoot}><ArrowLeft size={16}/> Daily Reports</a> {stamp(i)} · No. {issueNumber(i)}</div>
     <article>
       <h1>{i.title}</h1>
       <p className="dr-deck">{i.intro}</p>
       <div className="dr-range">Research window · {dateLabel(i.research_window.start)} – {dateLabel(i.research_window.end)} · GlobalFactHub Ads</div>
-      {video.status==='public' && <a className="dr-video" href={video.public_url} target="_blank" rel="noreferrer">
-        <PlayCircle size={19}/> Watch in English <ArrowUpRight size={16}/>
-      </a>}
+      <DailyVideo video={i.video}/>
       <h2>What the numbers show</h2>
       {i.findings.map((f,j)=><Finding key={j} item={f}/>)}
       <div className="dr-notes">
@@ -106,11 +106,13 @@ function Article({issue:i}) {
         </section>
       </div>
     </article>
+    <TopicLinks links={i.links}/>
     <div className="dr-bottom"><a href={dailyRoot}><ArrowLeft size={16}/> All daily reports</a>
       <a href="/tools/">Explore ad tools <ArrowRight size={16}/></a></div>
   </main>
 }
 
-export function DailyReports({issue}) {
+export function DailyReports({issue,topic}) {
+  if (topic) return <DailyTopic topic={topic} links={links}/>
   return issue?<Article issue={issue}/>:<ReportIndex/>
 }

@@ -121,7 +121,7 @@ export function validateArchive(issues,today=chinaTime().slice(0,10)) {
   return [...issues].sort((a,b)=>b.report_date.localeCompare(a.report_date))
 }
 
-function parse(text) {
+export function parse(text) {
   let result
   try { result=JSON.parse(text) } catch { throw Error('Expected valid JSON in the daily web export.') }
   // JSON.parse normally accepts duplicate fields, including escaped spellings.

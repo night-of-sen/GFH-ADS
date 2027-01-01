@@ -1,0 +1,36 @@
+.daily-desk .daily-video {
+  margin-block: 24px;
+  padding: clamp(18px, 3vw, 32px);
+  color: var(--ink);
+  background: var(--glass, #fff);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: var(--shadow, 0 6px 20px #173b6810);
+}
+.daily-video .dv-kicker { font-size: 14px; font-weight: 650; color: var(--accent); }
+.daily-video h2 { margin-block: 10px; font-size: clamp(21px, 2.4vw, 28px); }
+.daily-video p { line-height: 1.55; color: var(--muted); }
+.daily-video :is(video, iframe) {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  margin-top: 16px;
+  border: 0;
+  border-radius: 14px;
+  background: #091e4a;
+}
+.daily-video .dv-actions { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 16px; }
+.daily-video .dv-actions :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 700;
+}
+.daily-video .dv-actions button { padding: 8px 15px; color: white; background: var(--navy); border-radius: 28px; }
+.daily-video .dv-actions button:hover { background: var(--accent); }
+@media (max-width: 480px) {
+  .daily-video .dv-actions :is(a, button) { width: 100%; justify-content: center; }
+}

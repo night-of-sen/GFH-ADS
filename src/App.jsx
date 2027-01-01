@@ -7,7 +7,7 @@ import Planner from './Planner'
 import Tools, { toolPages } from './Tools'
 import { useCampaigns } from './useCampaigns'
 import { DailyReports, LatestReport } from './DailyReports'
-import { archive, dailyRoot, reportPath } from './dailyData'
+import { archive, dailyRoot, reportPath, topics } from './dailyData'
 
 const homes = {
   '/': [
@@ -26,7 +26,7 @@ const homes = {
 }
 export const paths = [
   ...Object.keys(homes),
-  dailyRoot, ...archive.map(reportPath),
+  dailyRoot, ...archive.map(reportPath), ...topics.map(t=>t.path),
   ...Object.keys(toolPages),
   ...catalog.map(channelHref),
   ...Object.keys(collections).flatMap((section) => [
@@ -41,6 +41,8 @@ export function pageInfo(path) {
   const [section, id] = path.split('/').filter(Boolean)
   const collection = collections[section]
   if (section === 'daily-reports') {
+    const topic = topics.find(t=>t.path===path)
+    if (topic) return {daily:true,topic,title:topic.title,description:topic.description}
     const issue = archive.find(row => reportPath(row) === path)
     return {
       daily: true, issue,
@@ -80,7 +82,7 @@ export default function App({ path, Page }) {
     setPlanning({ channel, defaults, id })
   }
   const [unavailable, setUnavailable] = useState(false)
-  const { item, section, entry, tool, missing, daily, issue } = pageInfo(path)
+  const { item, section, entry, tool, missing, daily, issue, topic } = pageInfo(path)
   useEffect(() => {
     function read() {
       try {
@@ -130,7 +132,7 @@ export default function App({ path, Page }) {
         </main>
       )}
       {path === '/' && <LatestReport />}
-      {daily && <DailyReports issue={issue} />}
+      {daily && <DailyReports issue={issue} topic={topic} />}
       {homes[path] && <Directory path={path} saved={saved} toggle={toggle} />}
       {section && !entry && <Collection section={section} />}
       {entry && <Article entry={entry} section={section} />}
