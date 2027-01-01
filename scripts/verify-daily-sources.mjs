@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto'
 import { readFileSync, statSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
+import { setTimeout as pause } from 'node:timers/promises'
 import { extractIssue, validateIssue } from './daily-intake.mjs'
 
 // Add publishers only after reviewing the original article paths. A submitted
@@ -123,11 +124,27 @@ function articleURL(input) {
     hold('Publisher or article path requires review.')
   return url
 }
-async function readSource(url, fetchImpl) {
-  const response=await fetchImpl(url.href,{
+const transient=new Set(['ECONNRESET','ETIMEDOUT','EAI_AGAIN','UND_ERR_CONNECT_TIMEOUT','UND_ERR_SOCKET','UND_ERR_HEADERS_TIMEOUT'])
+function retryable(error) {
+  const cause=error?.cause
+  return error?.name==='TimeoutError' || transient.has(cause?.code) ||
+    (Array.isArray(cause?.errors) && cause.errors.some(e=>transient.has(e.code)))
+}
+async function readSource(url, fetchImpl, delay) {
+  const request=()=>fetchImpl(url.href,{
     redirect:'error',credentials:'omit',signal:AbortSignal.timeout(20000),
     headers:{accept:'text/html,text/plain','accept-language':'en'},
   })
+  // One fresh GET of the same vetted URL. Never retry evidence mismatches,
+  // redirects, certificates, rate limits or a publisher's request to wait.
+  let response
+  try { response=await request() }
+  catch(error) { if(!retryable(error)) throw error }
+  if(!response || ([502,503,504].includes(response.status) && !response.headers.has('retry-after'))) {
+    await response?.body?.cancel()
+    await delay(1800)
+    response=await request()
+  }
   const type=response.headers.get('content-type')||''
   if (response.status!==200 || response.redirected || (response.url && response.url!==url.href) ||
       !/^text\/(?:html|plain)(?:;|$)/i.test(type) || !response.body ||
@@ -152,7 +169,7 @@ async function readSource(url, fetchImpl) {
 
 // Numeric corroboration is a necessary screen. The editor still verifies
 // ownership, scope, dates, methodology, attribution and the English analysis.
-export async function verifySources(issue,{fetchImpl=globalThis.fetch}={}) {
+export async function verifySources(issue,{fetchImpl=globalThis.fetch,delay=pause}={}) {
   validateIssue(issue)
   editorialCheck(issue)
   const pages=new Map()
@@ -165,8 +182,13 @@ export async function verifySources(issue,{fetchImpl=globalThis.fetch}={}) {
   for (const {url,indices} of pages.values()) {
     const ref='Findings '+indices.map(i=>i+1).join(', ')+' on '+url.hostname
     let source
-    try {source=await readSource(url,fetchImpl)}
-    catch (e) {hold(ref+' could not be read. '+(e.message||'Request failed.').slice(0,100))}
+    try {source=await readSource(url,fetchImpl,delay)}
+    catch (e) {
+      const code=e.cause?.code
+      const reason=transient.has(code)?'Temporary network failure '+code:
+        e.name==='TimeoutError'?'Timeout':e.message||'Request failed.'
+      hold(ref+' could not be read. '+reason.slice(0,100))
+    }
     for (const i of indices) {
       const {value,unit}=issue.findings[i]
       if (!supported(source.text,value,unit))

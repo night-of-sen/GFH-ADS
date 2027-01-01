@@ -125,3 +125,36 @@ test('each URL must support its own observations, independent of other pages',as
   await assert.rejects(verifySources(issue,{fetchImpl:async url=>response(
     html(url.includes('tiktok')?'120% and -53%':'120% only'))}),/Finding 2/)
 })
+
+test('one bounded retry of the same article on temporary transport failure still verifies the number',async()=>{
+  for(const failure of [
+    ()=>{throw new TypeError('fetch failed',{cause:{code:'UND_ERR_CONNECT_TIMEOUT'}})},
+    ()=>{throw new DOMException('timeout','TimeoutError')},
+    ()=>response('gateway unavailable',{status:503}),
+  ]) {
+    const urls=[]
+    const source=await verifySources(row(),{fetchImpl:async(url,opts)=>{
+      urls.push(url)
+      assert.equal(opts.redirect,'error')
+      return urls.length===1?failure():response(html('9%'))
+    },delay:async ms=>assert.equal(ms,1800)})
+    assert.deepEqual(urls,[source.sources[0].url,source.sources[0].url])
+    let attempts=0
+    await assert.rejects(verifySources(row(),{fetchImpl:async()=>++attempts===1?failure():response(html('8%')),
+      delay:async()=>{}}),/no matching signed value/)
+    assert.equal(attempts,2)
+  }
+})
+
+test('respects throttling, TLS failures and publisher wait instructions, caps repeated timeouts',async()=>{
+  for(const [fail,expected] of [
+    [()=>response('wait',{status:429}),1],
+    [()=>response('wait',{status:503,headers:{'retry-after':'300'}}),1],
+    [()=>{throw new TypeError('fetch failed',{cause:{code:'CERT_HAS_EXPIRED'}})},1],
+    [()=>{throw new TypeError('fetch failed',{cause:{code:'ECONNRESET'}})},2],
+  ]){
+    let attempts=0
+    await assert.rejects(verifySources(row(),{fetchImpl:async()=>{attempts++;return fail()},delay:async()=>{}}))
+    assert.equal(attempts,expected)
+  }
+})

@@ -147,7 +147,7 @@ export function Mark({ item }) {
 }
 export function Flag({ code }) {
   return (
-    <img className="flag" src={'/art/' + code + '.svg'} title={country(code)} alt={country(code)} />
+    <img className="flag" loading="lazy" decoding="async" src={'/art/' + code + '.svg'} title={country(code)} alt={country(code)} />
   )
 }
 export function Save({ item, saved, toggle, full = false }) {
