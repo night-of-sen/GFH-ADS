@@ -6,6 +6,8 @@ import { Profile, Collection, Article, collections } from './Reading'
 import Planner from './Planner'
 import Tools, { toolPages } from './Tools'
 import { useCampaigns } from './useCampaigns'
+import { DailyReports, LatestReport } from './DailyReports'
+import { archive, dailyRoot, reportPath } from './dailyData'
 
 const homes = {
   '/': [
@@ -24,6 +26,7 @@ const homes = {
 }
 export const paths = [
   ...Object.keys(homes),
+  dailyRoot, ...archive.map(reportPath),
   ...Object.keys(toolPages),
   ...catalog.map(channelHref),
   ...Object.keys(collections).flatMap((section) => [
@@ -37,6 +40,14 @@ export function pageInfo(path) {
     return { title: 'Page not found', description: 'Return to the directory.', missing: true }
   const [section, id] = path.split('/').filter(Boolean)
   const collection = collections[section]
+  if (section === 'daily-reports') {
+    const issue = archive.find(row => reportPath(row) === path)
+    return {
+      daily: true, issue,
+      title: issue?.title ?? 'Daily Advertising Data Reports',
+      description: issue?.intro ?? 'Explore daily cross-border advertising reports with sourced campaign results, market data and practical tests for advertisers.',
+    }
+  }
   if (toolPages[path]) return { ...toolPages[path], tool: true }
   if (homes[path]) return { title: homes[path][0], description: homes[path][1] }
   if (section === 'channels' && byId.has(id)) {
@@ -69,7 +80,7 @@ export default function App({ path, Page }) {
     setPlanning({ channel, defaults, id })
   }
   const [unavailable, setUnavailable] = useState(false)
-  const { item, section, entry, tool, missing } = pageInfo(path)
+  const { item, section, entry, tool, missing, daily, issue } = pageInfo(path)
   useEffect(() => {
     function read() {
       try {
@@ -118,6 +129,8 @@ export default function App({ path, Page }) {
           <a href="/">Explore channels</a>
         </main>
       )}
+      {path === '/' && <LatestReport />}
+      {daily && <DailyReports issue={issue} />}
       {homes[path] && <Directory path={path} saved={saved} toggle={toggle} />}
       {section && !entry && <Collection section={section} />}
       {entry && <Article entry={entry} section={section} />}

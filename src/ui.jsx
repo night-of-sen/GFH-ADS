@@ -7,6 +7,7 @@ export const site = 'https://ads.globalfacthub.com'
 export const channelHref = (item) => '/channels/' + item.id + '/'
 export const nav = [
   ['/', 'Directory'],
+  ['/daily-reports/', 'Daily Reports'],
   ['/tools/', 'Ad tools'],
   ['/affiliates/', 'Affiliates'],
   ['/publishers/', 'Publishers'],

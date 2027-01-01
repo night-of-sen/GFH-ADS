@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "GFH-ADS-004",
+  "language": "en",
+  "report_date": "2026-12-31",
+  "research_window": {
+    "start": "2026-12-24",
+    "end": "2026-12-30"
+  },
+  "title": "How Reserved tested two purchase signals on TikTok in Poland",
+  "intro": "Reserved ran the same catalog ads against two separate audiences. Budget, creative, bidding and placements stayed constant. The change was the purchase event used to guide delivery.",
+  "findings": [
+    {
+      "market": "Poland",
+      "industry": "Fashion",
+      "platform": "TikTok Ads",
+      "metric": "Increase in return on ad spend",
+      "value": 120,
+      "unit": "%",
+      "comparison_basis": "GA4 purchase optimization versus standard TikTok Pixel purchase optimization.",
+      "measurement_period": "Campaign dates undisclosed",
+      "sample": "One retailer, Reserved. Two equally sized, mutually exclusive audience groups. Counts and spend undisclosed.",
+      "source_name": "TikTok for Business · Reserved",
+      "source_url": "https://ads.tiktok.com/business/en-US/inspiration/reserved-google-analytics-catalog-ads-case-study",
+      "source_date": "2026-12-30",
+      "evidence_grade": "case",
+      "limitations": "One platform-published split test. The case does not provide confidence intervals or an independently audited lift estimate.",
+      "implication": "Reconcile paid orders across GA4 and Pixel before testing a new optimization signal. A mismatch in measurement can change apparent return."
+    },
+    {
+      "market": "Poland",
+      "industry": "Fashion",
+      "platform": "TikTok Ads",
+      "metric": "Change in cost per purchase",
+      "value": -53,
+      "unit": "%",
+      "comparison_basis": "GA4 purchase optimization versus standard TikTok Pixel purchase optimization.",
+      "measurement_period": "Campaign dates undisclosed",
+      "sample": "One retailer, Reserved. Two equally sized, mutually exclusive audience groups. Counts and spend undisclosed.",
+      "source_name": "TikTok for Business · Reserved",
+      "source_url": "https://ads.tiktok.com/business/en-US/inspiration/reserved-google-analytics-catalog-ads-case-study",
+      "source_date": "2026-12-30",
+      "evidence_grade": "case",
+      "limitations": "Both figures come from the same test. No absolute cost per purchase or click price was published.",
+      "implication": "Look at spend per confirmed order alongside return. Check whether a different basket size explains any gap between the two measures."
+    }
+  ],
+  "recommended_tests": [
+    "Match order IDs, currency, time zone and refunds across GA4, TikTok Pixel and your order records. Resolve duplicated events before splitting traffic.",
+    "If your account supports both optimization methods, use equal non-overlapping groups and one catalog. Decide which purchase events count before reading the results."
+  ],
+  "data_gaps": [
+    "The public study does not establish how this setup performs in other countries or at a different spend level. Check account eligibility first."
+  ],
+  "english_video": {
+    "status": "unavailable",
+    "public_url": null
+  }
+}

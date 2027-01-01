@@ -5,6 +5,7 @@ import { validateRates } from './rate-validation.mjs'
 import Papa from 'papaparse'
 import { readFile, writeFile, mkdir, copyFile } from 'node:fs/promises'
 import { render, paths, site } from '../node_modules/.ssr/render.js'
+import { dailyHead, dailyLastmod, writeDailyFeeds } from './daily-output.mjs'
 
 const escape = (value) =>
   value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;')
@@ -12,6 +13,7 @@ const template = await readFile('dist/index.html', 'utf8')
 for (const path of [...paths, '/404/']) {
   const { markup, title, description, missing } = await render(path)
   const head = [
+    ...dailyHead(path, site),
     '<title>' + escape(title) + ' | GlobalFactHub Ads</title>',
     '<meta name="description" content="' + escape(description) + '">',
     '<meta property="og:title" content="' + escape(title) + '">',
@@ -32,6 +34,7 @@ for (const path of [...paths, '/404/']) {
 }
 await copyFile('dist/404/index.html', 'dist/404.html')
 await copyFile('reports.json', 'dist/reports/index.json')
+await writeDailyFeeds(site)
 await copyFile('benchmarks.json', 'dist/tools/benchmarks/index.json')
 await copyFile('rates/history.json', 'dist/tools/trends/history.json')
 validateRates(datasets)
@@ -50,7 +53,7 @@ await writeFile(
 )
 const urls = paths
   .filter((path) => path !== '/saved/')
-  .map((path) => '<url><loc>' + site + path + '</loc></url>')
+  .map((path) => '<url><loc>' + site + path + '</loc>' + dailyLastmod(path) + '</url>')
 await writeFile(
   'dist/sitemap.xml',
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +

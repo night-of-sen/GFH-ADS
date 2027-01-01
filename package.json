@@ -6,11 +6,11 @@
     "predev": "node scripts/assets.mjs",
     "dev": "vite",
     "build": "node scripts/assets.mjs && vite build && vite build --ssr src/render.jsx --outDir node_modules/.ssr && node scripts/pages.mjs",
-    "postbuild": "node scripts/verify-site.mjs",
+    "postbuild": "node scripts/verify-site.mjs && node scripts/check-daily.mjs",
     "preview": "vite preview",
     "test": "node --test",
     "rates:refresh": "node --use-env-proxy scripts/refresh-rates.mjs",
-    "test:browser": "node scripts/browser-check.mjs && node scripts/account-browser.mjs",
+    "test:browser": "node scripts/browser-check.mjs && node scripts/account-browser.mjs && node scripts/daily-browser.mjs",
     "start": "node server/index.mjs",
     "package:node": "npm run build && node scripts/pack-server.mjs"
   },

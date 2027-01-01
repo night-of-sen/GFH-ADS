@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "GFH-ADS-003",
+  "language": "en",
+  "report_date": "2026-12-30",
+  "research_window": {
+    "start": "2026-12-23",
+    "end": "2026-12-29"
+  },
+  "title": "US holiday shoppers went online. Which visits turned into orders?",
+  "intro": "US online sales grew faster than store sales during the holiday rush. A separate TikTok Shop case from Thailand shows how to investigate the gap between people considering a product and people buying it.",
+  "findings": [
+    {
+      "market": "United States",
+      "industry": "Retail",
+      "platform": "Market data",
+      "metric": "Online retail sales growth",
+      "value": 13.7,
+      "unit": "%",
+      "comparison_basis": "Year over year. In-store sales rose 2.9% over the same comparison.",
+      "measurement_period": "Nov 1 to Dec 20, 2026",
+      "sample": "US retail across payment types, excluding fuel and autos. Transaction count undisclosed.",
+      "source_name": "Mastercard SpendingPulse",
+      "source_url": "https://www.mastercard.com/global/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
+      "source_date": "2026-12-22",
+      "evidence_grade": "estimate",
+      "limitations": "Preliminary nominal spending estimates from just before the research window. They cannot isolate the effect of advertising.",
+      "implication": "Separate an increase in category demand from a change in conversion rate. Check the same dates and product mix in your order history."
+    },
+    {
+      "market": "Thailand",
+      "industry": "Home and living",
+      "platform": "TikTok Shop",
+      "metric": "Average monthly buyer growth",
+      "value": 67,
+      "unit": "%",
+      "comparison_basis": "Average month-over-month change among users TikTok classified as considering Satinbed products.",
+      "measurement_period": "Mar to May 2026, following the February launch of Consideration Ads",
+      "sample": "One brand, Satinbed. The case does not disclose audience or order counts.",
+      "source_name": "TikTok for Business · Satinbed",
+      "source_url": "https://ads.tiktok.com/business/en/inspiration/Satinbed-Bake-Bread-Digital",
+      "source_date": null,
+      "evidence_grade": "case",
+      "limitations": "The advertiser combined Consideration Ads with GMV Max. Changes in season, promotions and audience size could affect the result.",
+      "implication": "Compare new buyers and repeat buyers separately before crediting an upper-funnel campaign with additional sales."
+    }
+  ],
+  "recommended_tests": [
+    "Split holiday traffic by landing page and compare completed orders per visitor against the same days last year. Keep changes in product availability visible.",
+    "If a prospecting test is feasible, hold the offer and measurement window constant. Evaluate paid orders in both groups after returns have settled."
+  ],
+  "data_gaps": [
+    "No comparable cost per click was reported for these two markets. The Thai campaign ran months before the US shopping window."
+  ],
+  "english_video": {
+    "status": "unavailable",
+    "public_url": null
+  }
+}
