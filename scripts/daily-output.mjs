@@ -1,13 +1,15 @@
 import { writeFile } from 'node:fs/promises'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { dailyRoot, reportPath, summary } from '../src/dailyFormat.js'
-import { buildTopics, topicIndex } from '../src/dailyTopics.js'
+import { buildTopics, topicIndex, scopeIndex } from '../src/dailyTopics.js'
 import { validateVideo, videoObject } from '../src/dailyVideo.js'
 import { readArchive, parse } from './daily-intake.mjs'
+import { byId, isAffiliate, isPublisher } from '../src/catalog.js'
 
 const issues=readArchive()
 if (!issues.length) throw Error('At least one reviewed daily issue is required.')
 const cards=issues.map(summary)
+const scopes=scopeIndex(issues)
 const articles=new Map(issues.map(i=>[reportPath(i),i]))
 const topics=buildTopics(issues)
 const links=topicIndex(topics)
@@ -27,18 +29,23 @@ for(const issue of issues) if(issue.english_video.status!=='unavailable')
 export function reportVideos() { return new Map(videos) }
 function viewFor(path,item,topic) {
   if (path==='/') return {archive:cards.slice(0,1)}
-  if (item) return {archive:[{...item,video:videos.get(item.issue_id),
+  if (item) return {archive:[{...item,scopes:scopes.get(item.issue_id),video:videos.get(item.issue_id),
     links:links.filter((_,i)=>topics[i].items.some(row=>row.issue===item))}]}
   if (topic) return {links,topic:{...topic,items:topic.items.map(({issue,findings})=>({
     issue:{issue_id:issue.issue_id,report_date:issue.report_date},findings,
   }))}}
-  return {links,archive:cards}
+  return {links,archive:cards.map(card=>({...card,scopes:scopes.get(card.issue_id)}))}
 }
 const scriptData=value=>JSON.stringify(value).replaceAll('<','\\u003c').replaceAll('>','\\u003e').replaceAll('&','\\u0026')
 const xml=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const name='GlobalFactHub Ads'
 const title='Daily Advertising Data Reports'
 export function dailyHead(path,site) {
+  const channel=byId.get(path.match(/^\/channels\/([\w-]+)\/$/)?.[1])
+  if(channel && !isAffiliate(channel) && !isPublisher(channel)) {
+    const matched=links.filter(t=>t.kind==='platform' && t.name===channel.name)
+    if(matched.length) return ['<script type="application/json" id="daily-data">'+scriptData({links:matched})+'</script>']
+  }
   if(path!=='/' && !path.startsWith(dailyRoot)) return []
   const item=articles.get(path)
   const topic=byPath.get(path)

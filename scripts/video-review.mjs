@@ -17,16 +17,20 @@ async function inspect(fetchImpl,url,mime,limit,partial=false) {
   try {
     requireValue(reader && !response.redirected && (!response.url || response.url===url) &&
       (response.status===200 || (partial && response.status===206)) &&
+      !/^\s*attachment\b/i.test(response.headers.get('content-disposition')) &&
       response.headers.get('content-type')?.split(';')[0].toLowerCase().trim()===mime,
     'The video resource is unavailable, redirected or has the wrong media type.')
     let total=Number(response.headers.get('content-length'))
     if (response.status===206) {
       const parts=/^bytes 0-(\d+)\/(\d+)$/.exec(response.headers.get('content-range'))
-      requireValue(parts && Number(parts[1])+1===Math.min(limit,Number(parts[2])),
+      requireValue(parts && Number(parts[1])+1===Math.min(limit,Number(parts[2])) &&
+        (!response.headers.has('content-length') || total===Number(parts[1])+1),
         'The media server returned a partial or inconsistent video range.')
       total=Number(parts[2])
     }
-    if (partial) requireValue(Number.isSafeInteger(total) && total>0,'Missing movie size.')
+    if (partial) requireValue(Number.isSafeInteger(total) && total>0 &&
+      (response.headers.get('content-encoding') || 'identity').toLowerCase()==='identity',
+    'The original movie bytes and file size are required.')
     const chunks=[]
     let length=0
     while (true) {
@@ -67,8 +71,9 @@ function checkMovie({data,total},seconds) {
   }
   const root=boxes(0,total)
   const movie=root.find(b=>b.type==='moov')
+  const payload=root.find(b=>b.type==='mdat')
   requireValue(root[0]?.type==='ftyp' && root[0].end>=16 &&
-    root.some(b=>b.type==='mdat' && b.end>b.start) && movie && movie.end<=data.length,
+    payload && payload.end>payload.start && movie && movie.end<=data.length,
   'Expected a streaming MP4 with the movie index at the front.')
   const parts=boxes(movie.start,movie.end)
   const meta=parts.find(b=>b.type==='mvhd')
@@ -79,13 +84,40 @@ function checkMovie({data,total},seconds) {
   const units=version?Number(data.readBigUInt64BE(scale+4)):data.readUInt32BE(scale+4)
   const actual=units/data.readUInt32BE(scale)
   requireValue(actual>0 && Math.round(actual)===seconds,'Movie duration does not match the review.')
-  const tracks=parts.filter(b=>b.type==='trak').map(track=>{
-    const media=boxes(track.start,track.end).find(b=>b.type==='mdia')
-    const handler=media && boxes(media.start,media.end).find(b=>b.type==='hdlr')
-    if (handler && handler.start+12<=handler.end)
-      return data.toString('latin1',handler.start+8,handler.start+12)
-  })
-  requireValue(tracks.includes('vide') && tracks.includes('soun'),'The MP4 needs video and narration tracks.')
+  // A handler alone is insufficient. Both tracks must describe real samples
+  // and point into the media payload. This is a bounded check, not a decoder.
+  const child=(parent,type)=>parent && boxes(parent.start,parent.end).find(b=>b.type===type)
+  const tracks=new Map()
+  for (const track of parts.filter(b=>b.type==='trak')) {
+    const media=child(track,'mdia')
+    const handler=child(media,'hdlr')
+    if (!handler || handler.start+12>handler.end) continue
+    const kind=data.toString('latin1',handler.start+8,handler.start+12)
+    if (!['vide','soun'].includes(kind)) continue
+    const table=child(child(media,'minf'),'stbl')
+    const sizes=child(table,'stsz')
+    const offsets=child(table,'stco') || child(table,'co64')
+    const descriptions=child(table,'stsd')
+    requireValue(sizes && sizes.start+12<=sizes.end && offsets && offsets.start+8<=offsets.end &&
+      descriptions && descriptions.start+16<=descriptions.end && data.readUInt32BE(descriptions.start+4)>0,
+    'The MP4 needs complete audio and video sample tables.')
+    const codec=boxes(descriptions.start+8,descriptions.end)[0].type
+    requireValue(kind==='vide'?['avc1','avc3','hvc1','hev1','av01','vp09'].includes(codec):
+      ['mp4a','Opus','ac-3','ec-3'].includes(codec),'Unrecognized or encrypted MP4 track. Prefer H.264 and AAC.')
+    const fixed=data.readUInt32BE(sizes.start+4)
+    const count=data.readUInt32BE(sizes.start+8)
+    const step=offsets.type==='stco'?4:8
+    const chunks=data.readUInt32BE(offsets.start+4)
+    requireValue(chunks>0 && chunks<=count && offsets.start+8+step*chunks===offsets.end &&
+      sizes.start+12+(fixed?0:4*count)===sizes.end,'The MP4 sample count or chunk table is inconsistent.')
+    const size=fixed || data.readUInt32BE(sizes.start+12)
+    const start=step===4?data.readUInt32BE(offsets.start+8):Number(data.readBigUInt64BE(offsets.start+8))
+    requireValue(size>0 && start>=payload.start && start+size<=payload.end,
+      'The first MP4 sample is empty or outside the media payload.')
+    tracks.set(kind,start)
+  }
+  requireValue(tracks.has('vide') && tracks.has('soun') && tracks.get('vide')!==tracks.get('soun'),
+    'The MP4 needs distinct video and narration tracks.')
 }
 
 // A successful watch-page response can be a sign-in prompt, consent wall or
@@ -97,10 +129,45 @@ function checkPlayer(page,id,v) {
   const info=player.videoDetails
   const meta=player.microformat?.playerMicroformatRenderer
   const date=meta?.publishDate ?? meta?.uploadDate
-  requireValue(player.playabilityStatus?.status==='OK' && player.playabilityStatus.playableInEmbed!==false &&
+  requireValue(player.playabilityStatus?.status==='OK' && player.playabilityStatus.playableInEmbed===true &&
     info?.videoId===id && !info.isPrivate && !info.isLiveContent && meta?.isUnlisted===false &&
     info.title===v.title && Number(info.lengthSeconds)===v.duration_seconds &&
     typeof date==='string' && date.slice(0,10)===v.upload_date,'Verify public YouTube status, identity, date and duration.')
+}
+
+// Reject a login page, a renamed file or a header-only placeholder even when
+// the server advertises the requested MIME type.
+function isPoster(image,ext) {
+  if (image.length<128) return false
+  const tag=offset=>image.toString('latin1',offset,offset+4)
+  const dimensions=(w,h)=>w>0 && h>0 && w*h<=64*1024*1024
+  if (ext==='jpg') {
+    if (image.readUInt16BE(0)!==0xffd8 || image.readUInt16BE(image.length-2)!==0xffd9) return false
+    let frame=false,pos=2
+    while (pos+4<image.length && image[pos]===0xff) {
+      const code=image[pos+1]
+      const size=image.readUInt16BE(pos+2)
+      if (size<2 || pos+2+size>image.length-2) return false
+      if ([0xc0,0xc1,0xc2].includes(code) && size>=8)
+        frame=dimensions(image.readUInt16BE(pos+5),image.readUInt16BE(pos+7))
+      if (code===0xda) return frame && size>=6 && pos+2+size<image.length-2
+      pos+=2+size
+    }
+    return false
+  }
+  if (ext==='png') return image.subarray(0,8).toString('hex')==='89504e470d0a1a0a' &&
+    image.readUInt32BE(8)===13 && tag(12)==='IHDR' && dimensions(image.readUInt32BE(16),image.readUInt32BE(20)) &&
+    image.indexOf('IDAT',33)>=0 && image.subarray(-12).toString('hex')==='0000000049454e44ae426082'
+  if (tag(0)!=='RIFF' || tag(8)!=='WEBP' || image.readUInt32LE(4)+8!==image.length) return false
+  for (let pos=12;pos+8<=image.length;) {
+    const size=image.readUInt32LE(pos+4)
+    if (pos+8+size>image.length) return false
+    if (tag(pos)==='VP8 ') return size>10 && image.readUIntBE(pos+11,3)===0x9d012a &&
+      dimensions(image.readUInt16LE(pos+14)&0x3fff,image.readUInt16LE(pos+16)&0x3fff)
+    if (tag(pos)==='VP8L') return size>5 && image[pos+8]===0x2f
+    pos+=8+size+(size%2)
+  }
+  return false
 }
 
 export async function verifyPublicVideo(video,issue,{fetchImpl=fetch,today}={}) {
@@ -118,11 +185,7 @@ export async function verifyPublicVideo(video,issue,{fetchImpl=fetch,today}={}) 
   }
   const ext=v.thumbnail_url.split('.').at(-1)
   const thumb=await inspect(fetchImpl,v.thumbnail_url,ext==='jpg'?'image/jpeg':'image/'+ext,4*1024*1024)
-  const image=thumb.data
-  const valid=ext==='jpg'?image.subarray(0,3).toString('hex')==='ffd8ff' && image.subarray(-2).toString('hex')==='ffd9':
-    ext==='png'?image.subarray(0,8).toString('hex')==='89504e470d0a1a0a' && image.toString('latin1',12,16)==='IHDR':
-      image.toString('latin1',0,4)==='RIFF' && image.toString('latin1',8,12)==='WEBP'
-  requireValue(image.length>=128 && valid,'The thumbnail does not match its image type.')
+  requireValue(isPoster(thumb.data,ext),'The thumbnail is incomplete or does not match its image type.')
   return v
 }
 

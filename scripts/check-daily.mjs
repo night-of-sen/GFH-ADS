@@ -64,15 +64,19 @@ function checkPage(path, html) {
 }
 
 async function verify() {
-  requireCheck(process.argv.length === (live ? 3 : 2), 'Usage: node scripts/check-daily.mjs [--live]')
+  const args=process.argv.slice(live?3:2)
+  requireCheck(!args.length || (args.length===2 && args[0]==='--issue' && /^GFH-ADS-\d{3,8}$/.test(args[1])),
+    'Usage: node scripts/check-daily.mjs [--live] [--issue GFH-ADS-NNN]')
   const issues = readArchive()
+  const target=issues.find(i=>i.issue_id===args[1])
+  requireCheck(!args.length || target, 'Requested edition has not been published.')
   const issue = issues[0]
   requireCheck(issue, 'No validated English reports in the local archive.')
   const latest = reportPath(issue)
   const url = origin + latest
   const media=reportVideos()
   const pages=new Set(['/', dailyRoot, latest, '/reports/', '/tools/',
-    ...issues.filter(i=>!live || media.has(i.issue_id)).map(reportPath)])
+    ...issues.filter((i,n)=>!live || n<7 || i===target || media.has(i.issue_id)).map(reportPath)])
   for (const path of pages) {
     const html = await get(path)
     const main = checkPage(path, html)
@@ -83,6 +87,10 @@ async function verify() {
     const article=issues.find(i=>reportPath(i)===path)
     if (!article) continue
     const issue=article
+    const payload=JSON.parse(html.match(/id="daily-data">([^<]+)<\/script>/)?.[1] || '{}')
+    const {video:attached,links:related,scopes,...content}=payload.archive?.[0] || {}
+    requireCheck(isDeepStrictEqual(content,issue) && isDeepStrictEqual(attached,media.get(issue.issue_id)),
+      'Published report differs from reviewed data on '+path)
     const graphs=[...html.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)].map(m=>JSON.parse(m[1]))
     const schema=graphs.find(s=>s['@type']==='Article')
     requireCheck(schema?.headline===issue.title && schema.mainEntityOfPage===origin+path &&
@@ -122,7 +130,20 @@ async function verify() {
     decode(first.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? '') === issue.title,
     'Latest issue missing or stale in the daily RSS feed')
   const sitemap = await get('/sitemap.xml')
+  for(const [n,item] of issues.entries()) {
+    const address=origin+reportPath(item)
+    requireCheck(sitemap.includes('<loc>'+address+'</loc>'),'Missing from sitemap '+address)
+    if(n<40) requireCheck(rss.includes('<link>'+address+'</link>'),'Missing from RSS '+address)
+  }
+  if(target) console.log('Verified requested issue '+target.issue_id+' at '+origin+reportPath(target))
   const topics=buildTopics(issues)
+  const mapPath=dailyRoot+'sitemap.xml'
+  const map=await get(mapPath)
+  const mapTargets=[...map.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]).sort()
+  const expectedTargets=[dailyRoot,...issues.map(reportPath),...topics.map(t=>t.path)].map(p=>origin+p).sort()
+  requireCheck(isDeepStrictEqual(mapTargets,expectedTargets),'Report sitemap missing, duplicated or mixed with other pages')
+  const robots=await get('/robots.txt')
+  requireCheck([mapPath,'/sitemap.xml'].every(path=>robots.includes('Sitemap: '+origin+path)),'Sitemap missing from robots.txt')
   const expected=topicIndex(topics).map(t=>({...t,url:origin+t.path}))
   requireCheck(isDeepStrictEqual(JSON.parse(await get(dailyRoot+'topics.json')),expected),'Topic directory drift')
   for(const t of topics) {

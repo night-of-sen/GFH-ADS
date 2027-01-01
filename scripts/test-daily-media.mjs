@@ -77,6 +77,7 @@ async function runBrowser() {
     for (const {video,html,schema} of cases) {
       const context=await browser.newContext({offline:true,serviceWorkers:'block',viewport:{width:320,height:800}})
       const requests=[],errors=[]
+      const pending=Promise.withResolvers()
       // Every fetch is intercepted. Respond with empty local stand-ins. This
       // verifies opt-in and resource selection, never third-party playback.
       await context.route('**/*',async route=>{
@@ -86,6 +87,7 @@ async function runBrowser() {
           return route.fulfill({contentType:'text/html',body:'<!doctype html><title>Offline frame</title>'})
         if (url===direct.thumbnail_url)
           return route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg"/>'})
+        await pending.promise
         return route.fulfill({contentType:'video/mp4',body:''})
       })
       const page=await context.newPage()
@@ -124,20 +126,32 @@ async function runBrowser() {
         await Promise.all([page.waitForRequest(expected),button.click()])
         const player=page.locator(schema.embedUrl?'iframe':'video')
         assert.equal(await player.getAttribute('src'),expected)
-        assert.equal(await button.count(),0)
+        assert.equal(await button.count(),Number(Boolean(schema.embedUrl)))
         assert.equal(await page.locator('.daily-video a').getAttribute('href'),video.public_url)
         if (video===direct) {
           assert.equal(await player.getAttribute('poster'),direct.thumbnail_url)
           assert.equal(await player.evaluate(el=>el.controls && el.playsInline && !el.autoplay),true)
-        }
+        } else assert.match(await page.getByRole('status').innerText(),/If playback is blocked/)
         await layout()
+        if (video===direct) {
+          pending.resolve()
+          await page.getByRole('button',{name:'Try again'}).waitFor()
+          assert.equal(await player.count(),0)
+        } else {
+          // Cross-origin iframe playback errors are opaque to the host.
+          await page.getByRole('button',{name:'Reload player'}).waitFor()
+        }
+        assert.match(await page.getByRole('status').innerText(),/read the findings below/)
+        assert.equal(await page.locator('.daily-video a').getAttribute('href'),video.public_url)
+        await layout()
+        await Promise.all([page.waitForRequest(expected),button.click()])
         assert.ok(requests.every(url=>url===expected || (video===direct && url===direct.thumbnail_url)))
       }
       assert.deepEqual(errors,[])
       await context.close()
     }
   } finally { await browser.close() }
-  console.log('Offline media passed at 320, 390 and 1280 px, including hydration and click-to-load.')
+  console.log('Offline media passed at 320, 390 and 1280 px, including hydration, click-to-load, error handling and retry.')
 }
 
 if (process.argv.includes('--browser')) await runBrowser()

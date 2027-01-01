@@ -1,5 +1,5 @@
 import { catalog, isAffiliate, isPublisher } from './catalog.js'
-import { dailyRoot } from './dailyFormat.js'
+import { dailyRoot, dateLabel, issueNumber } from './dailyFormat.js'
 
 // Restrict topics to countries and territories with a known two-letter code.
 // Accepting arbitrary English labels would turn regional aggregates into countries.
@@ -96,4 +96,26 @@ export function buildTopics(issues=[]) {
 
 export function topicIndex(topics) {
   return topics.map(({kind,slug,name,path,items})=>({kind,slug,name,path,count:items.length}))
+}
+
+// Preserve each observation's country/platform pairing without sending the full
+// text of every article to the archive. Unknown geography stays unclassified.
+export function scopeIndex(issues) {
+  const {country,platform}=makeDirectories()
+  return new Map(issues.map(issue=>[issue.issue_id,issue.findings.map(f=>[
+    country(f.market)?.slug || null,platform(f.platform)?.slug || null,
+  ])]))
+}
+
+export function filterReports(rows,{query='',country='',platform=''}) {
+  const search=key(query)
+  const id=search.match(/^(?:#|no\.?\s*|gfh-ads-)\s*(\d{1,8})$/)?.[1]
+    || (/^\d{1,8}$/.test(search) && !/^(19|20)\d{2}$/.test(search) ? search : null)
+  return rows.filter(row=>{
+    if ((country || platform) && !row.scopes.some(([c,p])=>(!country || country===c) && (!platform || platform===p))) return false
+    if (!search) return true
+    if (id) return Number(issueNumber(row))===Number(id)
+    return [row.title,row.intro,row.issue_id,row.report_date,dateLabel(row.report_date),...row.topics,
+      ...row.scopes.flat().filter(Boolean).map(slug=>slug.replaceAll('-',' '))].some(label=>key(label).includes(search))
+  })
 }

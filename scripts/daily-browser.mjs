@@ -5,7 +5,8 @@ import { preview } from 'vite'
 import { readArchive } from './daily-intake.mjs'
 import { reportPath, dailyRoot } from '../src/dailyFormat.js'
 import { reportVideos } from './daily-output.mjs'
-import { buildTopics } from '../src/dailyTopics.js'
+import { catalog, isAffiliate, isPublisher } from '../src/catalog.js'
+import { buildTopics,scopeIndex } from '../src/dailyTopics.js'
 
 const issues=readArchive()
 const latest=issues[0]
@@ -52,6 +53,11 @@ try {
   await page.waitForURL(reportPath(latest))
   assert.equal(await page.locator('h1').innerText(),latest.title)
   assert.equal(await page.locator('.dr-finding').count(),latest.findings.length)
+  const scopes=scopeIndex(issues)
+  const latestLinks=await page.locator('.dr-finding .dr-line a').evaluateAll(els=>els.map(a=>a.getAttribute('href')))
+  assert.deepEqual(latestLinks,scopes.get(latest.issue_id).flatMap(([c,p])=>[
+    c && dailyRoot+'country/'+c+'/',p && dailyRoot+'platform/'+p+'/',
+  ].filter(Boolean)))
   assert.equal(await page.locator('.daily-video').count(),Number(reportVideos().has(latest.issue_id)))
   for (const width of [320,390,768,1280]) await layout('article',width)
   await page.locator('nav[aria-label="Main"] a[href="/daily-reports/"]').click()
@@ -64,15 +70,45 @@ try {
   assert.equal(await result.getAttribute('href'),reportPath(issues.at(-1)))
   await input.fill('no-such-report-00')
   assert.equal(await result.count(),0)
-  await input.fill('')
+  assert.match(await page.locator('#find-reports [role="status"]').innerText(),/No reports match/)
+  const clear=page.getByRole('button',{name:'Clear filters',exact:true})
+  await clear.click()
+  assert.ok(await input.evaluate(el=>document.activeElement===el))
   assert.equal(await result.count(),issues.length-1)
+  await input.fill('#'+Number(latest.issue_id.slice(8)))
+  assert.equal(await result.count(),1)
+  assert.equal(await result.getAttribute('href'),reportPath(latest))
+  await clear.click()
   const topics=buildTopics(issues)
+  const country=page.getByRole('combobox',{name:'Country',exact:true})
+  const platform=page.getByRole('combobox',{name:'Platform',exact:true})
+  const pair=[...scopes.values()].flat().find(([c,p])=>c && p)
+  if(pair) {
+    const [c,p]=pair
+    await country.selectOption(c)
+    await platform.selectOption(p)
+    const matching=issues.filter(i=>scopes.get(i.issue_id).some(([m,n])=>m===c && n===p))
+    assert.deepEqual(await result.evaluateAll(els=>els.map(a=>a.getAttribute('href'))),matching.map(reportPath))
+    await layout('filters',320)
+    await clear.click()
+    assert.equal(await country.inputValue(),'')
+    assert.equal(await platform.inputValue(),'')
+    assert.equal(await result.count(),issues.length-1)
+  }
   for(const topic of topics) {
     await page.goto(topic.path,{waitUntil:'domcontentloaded'})
     await page.locator('.dt-hero h1').waitFor()
     assert.equal(await page.locator('h1').count(),1)
     assert.equal(await page.locator('.dt-finding').count(),topic.items.slice(0,12).flatMap(r=>r.findings).length)
     for(const width of [320,390,1280]) await layout('topic-'+topic.slug,width)
+    const channel=topic.kind==='platform' && catalog.find(i=>i.name===topic.name && !isAffiliate(i) && !isPublisher(i))
+    if(channel) {
+      const profile='/channels/'+channel.id+'/'
+      await page.locator('main a[href="'+profile+'"]').click()
+      await page.waitForURL(profile)
+      await page.locator('main a[href="'+topic.path+'"]').waitFor()
+      await layout('linked-profile-'+channel.id,390)
+    }
   }
   await page.goto(dailyRoot,{waitUntil:'networkidle'})
   await page.setViewportSize({width:390,height:820})

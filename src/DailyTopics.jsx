@@ -2,6 +2,8 @@ import React from 'react'
 import { ArrowLeft, ArrowRight, ArrowUpRight, Globe2, Layers3 } from 'lucide-react'
 import { dailyRoot, dateLabel, figure, issueNumber, reportPath } from './dailyFormat.js'
 import './dailyTopics.css'
+import { catalog, isAffiliate, isPublisher } from './catalog.js'
+import { channelHref } from './ui'
 
 const grades={case:'Campaign case',study:'Research study',estimate:'Estimate',official:'Official data'}
 const countLabel=n=>n+' '+(n===1?'report':'reports')
@@ -63,6 +65,7 @@ export function DailyTopic({topic,links=[]}) {
   const dimensions=new Set(items.flatMap(row=>row.findings.map(f=>kind==='country'?f.platform:f.market)))
   const compact=[...dimensions].slice(0,4).join(' · ')
   const older=items.slice(12)
+  const channel=kind==='platform' && catalog.find(c=>c.name===name && !isAffiliate(c) && !isPublisher(c))
   return <main className="daily-topic">
     <div className="dt-hero">
       <div className="wrap">
@@ -91,6 +94,10 @@ export function DailyTopic({topic,links=[]}) {
           <a href={reportPath(issue)}>{date(issue.report_date)} · {findings.map(f=>f.metric).join(' · ')}</a>
         </li>)}</ul>
       </section>}
+      {channel && <div className="dt-issue">
+        <h2>Planning a campaign?</h2>
+        <a href={channelHref(channel)}>{name} setup and eligibility <ArrowRight size={16}/></a>
+      </div>}
       <TopicLinks links={links.filter(t=>t.path!==path)}/>
     </div>
   </main>

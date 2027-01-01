@@ -20,6 +20,7 @@ import { byId, isAffiliate, isPublisher, billing, country } from './catalog'
 import reports from '../reports.json'
 import guides from '../guides.json'
 import references from './referenceIndex.json'
+import { links as dailyLinks } from './dailyData'
 
 const guideIcons = {
   'account-setup': BadgeCheck,
@@ -214,6 +215,7 @@ export function Article({ section, entry }) {
 }
 export function Profile({ item, toggle, saved, plan }) {
   const matches = reports.filter((entry) => entry.channels.includes(item.id))
+  const daily = !isPublisher(item) && !isAffiliate(item) && dailyLinks.find(t=>t.kind==='platform' && t.name===item.name)
   const rate = references.rateLinks[item.id]
   const affiliate = isAffiliate(item)
   const publisher = isPublisher(item)
@@ -301,9 +303,12 @@ export function Profile({ item, toggle, saved, plan }) {
               {item.launch ? 'Open ad platform' : affiliate ? 'Visit program' : 'Visit provider'}
             </External>
           </div>
-          {matches.length > 0 && (
+          {(daily || matches.length > 0) && (
             <div className="panel">
               <h3>Platform reports</h3>
+              {daily && <a className="row-link" href={daily.path}>
+                {daily.name} campaign results and sources <ArrowRight size={17}/>
+              </a>}
               {matches.map((entry) => (
                 <ReportLink key={entry.id} entry={entry} />
               ))}

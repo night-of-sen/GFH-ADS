@@ -60,5 +60,9 @@ await writeFile(
     urls.join('\n') +
     '\n</urlset>',
 )
-await writeFile('dist/robots.txt', 'User-agent: *\nAllow: /\nSitemap: ' + site + '/sitemap.xml\n')
+const dailyMap='/daily-reports/sitemap.xml'
+const reportsOnly=urls.filter(row=>row.startsWith('<url><loc>'+site+'/daily-reports/'))
+await writeFile('dist'+dailyMap,'<?xml version="1.0" encoding="UTF-8"?>\n'+
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+reportsOnly.join('\n')+'\n</urlset>\n')
+await writeFile('dist/robots.txt', 'User-agent: *\nAllow: /\nSitemap: '+site+'/sitemap.xml\nSitemap: '+site+dailyMap+'\n')
 console.log('Generated ' + paths.length + ' pages plus 404, reports feed and sitemap.')

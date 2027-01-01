@@ -10,6 +10,8 @@
 .daily-video .dv-kicker { font-size: 14px; font-weight: 650; color: var(--accent); }
 .daily-video h2 { margin-block: 10px; font-size: clamp(21px, 2.4vw, 28px); }
 .daily-video p { line-height: 1.55; color: var(--muted); }
+.daily-video .dv-help { margin-top: 12px; font-size: 15px; color: var(--ink); }
+.daily-video :is(h2, p) { overflow-wrap: anywhere; }
 .daily-video :is(video, iframe) {
   display: block;
   width: 100%;

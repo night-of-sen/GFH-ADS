@@ -1,0 +1,72 @@
+name: Ads private search metrics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ads-private-search
+  cancel-in-progress: false
+
+jobs:
+  baseline:
+    if: github.repository == 'night-of-sen/GFH-ADS' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    outputs:
+      ready: ${{ steps.config.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check public Ads pages, RSS, canonicals and sitemap
+        run: node scripts/check-daily.mjs --live
+      - name: Confirm private Google reporting is configured
+        id: config
+        env:
+          CONFIGURED: ${{ secrets.ADS_PRIVATE_SHEET_ID != '' && secrets.ADS_GCP_PROVIDER != '' && secrets.ADS_GCP_ACCOUNT != '' }}
+        run: |
+          echo "ready=$CONFIGURED" >> "$GITHUB_OUTPUT"
+          if [ "$CONFIGURED" != true ]; then
+            echo "::warning::Google reporting is not connected. Technical checks only."
+            echo "Google metrics unavailable. Public checks do not measure indexing, clicks or traffic." >> "$GITHUB_STEP_SUMMARY"
+          fi
+  google:
+    needs: baseline
+    if: needs.baseline.outputs.ready == 'true' && github.ref == 'refs/heads/main'
+    timeout-minutes: 15
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - id: auth
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
+        with:
+          workload_identity_provider: ${{ secrets.ADS_GCP_PROVIDER }}
+          service_account: ${{ secrets.ADS_GCP_ACCOUNT }}
+          token_format: access_token
+          create_credentials_file: false
+          export_environment_variables: false
+          access_token_scopes: |
+            https://www.googleapis.com/auth/webmasters.readonly
+            https://www.googleapis.com/auth/analytics.readonly
+            https://www.googleapis.com/auth/spreadsheets
+      - name: Write only to the dedicated private sheet
+        env:
+          ADS_GOOGLE_TOKEN: ${{ steps.auth.outputs.access_token }}
+          ADS_GA4_PROPERTY: ${{ secrets.ADS_GA4_PROPERTY }}
+          ADS_PRIVATE_SHEET_ID: ${{ secrets.ADS_PRIVATE_SHEET_ID }}
+        run: node scripts/ads-search.mjs

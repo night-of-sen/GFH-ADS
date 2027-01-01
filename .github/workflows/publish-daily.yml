@@ -2,6 +2,11 @@ name: Publish reviewed Ads reports
 
 on:
   workflow_dispatch:
+    inputs:
+      replay:
+        type: boolean
+        description: Recheck historical source pages separately from publishing
+        default: false
   schedule:
     - cron: '47 2,8 * * *'
   push:
@@ -33,11 +38,12 @@ jobs:
         run: |
           git fetch --no-tags --depth=1 origin refs/heads/daily-inbox
           echo "INBOX=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_ENV"
-      - name: Replay the first independently reviewed edition on installation
-        if: github.event_name == 'push'
+      - name: Replay historical sources on request
+        if: inputs.replay == true
         run: node scripts/cloud-reports.mjs "$INBOX" --replay
       - name: Check exact review receipts, public evidence and media
         id: intake
+        if: inputs.replay != true
         run: node scripts/cloud-reports.mjs "$INBOX" --apply
       - name: Regression, static rendering and browser checks
         if: steps.intake.outputs.changed == 'true' || github.event_name == 'push'
@@ -60,14 +66,25 @@ jobs:
           git commit -m "Publish reviewed English advertising reports and media"
           gh auth setup-git
           git push origin HEAD:refs/heads/main
-      - name: Confirm public Ads content after Hostinger deployment
-        if: steps.intake.outputs.changed == 'true' || github.event_name == 'push'
+      - name: Confirm public Ads content even if the inbox was unchanged
+        if: inputs.replay != true
         run: |
-          for delay in 20 35 50 70 90; do
+          for delay in 0 20 35 50 70 90; do
             sleep "$delay"
             if node scripts/check-daily.mjs --live; then exit 0; fi
           done
           exit 1
+      - name: Check delivery deadline, audit chain and recent public videos
+        if: always() && inputs.replay != true && steps.intake.outcome == 'success'
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          slot=manual
+          if [ "$EVENT" = schedule ]; then
+            slot=early
+            if [ "$(TZ=Asia/Shanghai date +%H)" -ge 16 ]; then slot=late; fi
+          fi
+          node scripts/daily-health.mjs "$INBOX" "$slot"
       - name: Flag withheld submissions without rolling back valid reports
         if: steps.intake.outputs.held == 'true'
         run: |

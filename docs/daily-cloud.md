@@ -27,7 +27,9 @@ The initial [domain and path list](../scripts/verify-daily-sources.mjs) covers s
 
 Provide only issue_id, language (en), title (including the full issue ID), description, public_url, thumbnail_url, upload_date (YYYY-MM-DD), duration_seconds (integer 1–180), english_verified and publication_rights. Confirm the spoken language, subtitles, issue match and publishing rights before setting either flag. A second review is required. Use a public, embeddable YouTube watch URL with the matching i.ytimg.com high-quality thumbnail, or a publicly served fast-start MP4 with audio and a valid JPG, PNG or WebP poster on ads.globalfacthub.com or cdn.globalfacthub.com. Both self-hosted filenames must include the issue ID and EN as distinct tokens. Do not submit expiring or private URLs.
 
-The site references approved media. It does not upload private files to a host or create third-party posts. An unavailable or unverifiable video stays hidden. The reader chooses whether to load the player. Only an accepted attachment generates VideoObject metadata.
+The site references approved media. It does not upload private files to a host or create third-party posts. Unverified submissions stay hidden. The reader chooses whether to load the player. Only an accepted attachment generates VideoObject metadata.
+
+For a self-hosted movie, supply an unencrypted, non-fragmented MP4 with a front-loaded index, real audio and video sample tables and a valid poster. Use a browser-compatible encoding such as H.264 with AAC. An editor must still play the clip and verify the language, captions and rights. For YouTube, check that public playback and embedding are enabled. A replaced or unavailable attachment is flagged for review. Existing articles are retained. Readers can retry playback, open the original video or continue reading.
 
 ## Cloud operation and checks
 
@@ -45,3 +47,11 @@ node scripts/check-daily.mjs --live
 ```
 
 The offline build validates the public JSON index, per-country and per-platform routes, HTML metadata, archive links, RSS and the sitemap. Source rechecks are isolated from normal builds. The data-only importer can be tested against a previously fetched inbox commit with `node scripts/cloud-reports.mjs <commit> --replay`. Replay reads public sources and writes no editorial files.
+
+## Publication monitoring
+
+Both scheduled runs check production even with an empty inbox. A missing written edition or outstanding review generates a morning warning and an afternoon failure. The first scheduled issue is GFH-ADS-006. A missing optional English movie is informational. A failed recheck of a linked movie on one of the seven latest editions is an error. No article or video is silently removed. The audit compares the accepted JSON, original submission, exact approval, source hashes and per-finding references. Retain the inbox blobs. The original three articles predate these receipts.
+
+Run `node scripts/check-daily.mjs --live --issue GFH-ADS-006` on current main to check a specific issue, including a delayed delivery. A missing ID fails. The manual replay option on GitHub checks historic evidence without applying changes. A normal manual run processes the inbox. Review both the public check and the receipt check before marking any delivery as verified.
+
+The [reports sitemap](https://ads.globalfacthub.com/daily-reports/sitemap.xml) lists the archive, editions and topic pages. See [Search monitoring](ads-search.md) for private reporting and access requirements.

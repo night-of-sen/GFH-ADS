@@ -15,6 +15,9 @@ export function youtubeId(url) {
   return typeof url==='string' ? youtube.exec(url)?.[1] : undefined
 }
 
+// An approval for one edition cannot also identify another edition.
+const exactIssue=(s,id)=>s.match(/GFH-ADS-\d+/gi)?.every(token=>token===id)
+
 export function validateVideo(v,issue,today=new Date(Date.now()+8*3600000).toISOString().slice(0,10)) {
   if (!v || Object.getPrototypeOf(v)!==Object.prototype || Object.keys(v).length!==fields.length ||
       !fields.every(k=>Object.hasOwn(v,k))) throw Error('Invalid English video fields.')
@@ -26,7 +29,8 @@ export function validateVideo(v,issue,today=new Date(Date.now()+8*3600000).toISO
       v.upload_date<issue.report_date || v.upload_date>today) throw Error('Check the video publication date.')
   if (!Number.isInteger(v.duration_seconds) || v.duration_seconds<1 || v.duration_seconds>180)
     throw Error('Use the measured video duration in seconds, up to three minutes.')
-  if (!text(v.title,140) || !v.title.split(/[^a-z0-9-]+/i).includes(v.issue_id) || !text(v.description,500))
+  if (!text(v.title,140) || !v.title.split(/[^a-z0-9-]+/i).includes(v.issue_id) ||
+      !exactIssue(v.title,v.issue_id) || !text(v.description,500))
     throw Error('Use an English title containing the exact issue ID and a plain English description.')
 
   const id=youtubeId(v.public_url)
@@ -36,7 +40,8 @@ export function validateVideo(v,issue,today=new Date(Date.now()+8*3600000).toISO
   } else {
     for (const [url,types] of [[v.public_url,['mp4']],[v.thumbnail_url,['jpg','png','webp']]]) {
       const path=typeof url==='string' && url.length<=480 && asset.exec(url)
-      if (!path || !types.includes(path[2]) || !new RegExp('(?:^|[_-])'+v.issue_id+'(?:$|[_-])').test(path[1]) ||
+      if (!path || !types.includes(path[2]) || !exactIssue(url,v.issue_id) ||
+          !new RegExp('(?:^|[_-])'+v.issue_id+'(?:$|[_-])').test(path[1]) ||
           !/(?:^|[_-])EN(?:$|[_-])/.test(path[1]) || /\/(?:private|auth|token|login|drafts?|api|account)\//i.test(url))
         throw Error('Use a permanent public video and thumbnail with the exact issue ID and EN in both filenames.')
     }

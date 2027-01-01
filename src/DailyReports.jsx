@@ -1,7 +1,8 @@
-import React, { useState } from 'react'
+import React, { useRef, useState } from 'react'
 import { ArrowLeft, ArrowRight, ArrowUpRight, Newspaper, Rss, Search } from 'lucide-react'
 import { archive, dailyRoot, links, reportPath } from './dailyData'
 import { DailyTopic, TopicLinks } from './DailyTopics.jsx'
+import { filterReports } from './dailyTopics.js'
 import DailyVideo from './DailyVideo.jsx'
 import { dateLabel, figure, issueNumber } from './dailyFormat'
 import './dailyReports.css'
@@ -41,33 +42,67 @@ function Feature({row}) {
   </a>
 }
 
+function ScopeSelect({kind,value,onChange}) {
+  const options=links.filter(link=>link.kind===kind)
+  if (!options.length) return null
+  return <select aria-label={kind==='country'?'Country':'Platform'} value={value} onChange={e=>onChange(e.target.value)}>
+    <option value="">{kind==='country'?'All countries':'All platforms'}</option>
+    {options.map(t=><option key={t.slug} value={t.slug}>{t.name}</option>)}
+  </select>
+}
+
 function ReportIndex() {
-  const [query, setQuery]=useState('')
-  const search=query.trim().toLowerCase()
-  const matches=search?archive.filter(i=>[i.title,i.intro,...i.topics,i.issue_id,i.report_date]
-    .some(s=>s.toLowerCase().includes(search))):archive.slice(1)
+  const input=useRef(null)
+  const [query,setQuery]=useState('')
+  const [country,setCountry]=useState('')
+  const [platform,setPlatform]=useState('')
+  const active=Boolean(query.trim() || country || platform)
+  const matches=active?filterReports(archive,{query,country,platform}):archive.slice(1)
+  function clear() {
+    setCountry('')
+    setPlatform('')
+    setQuery('')
+    input.current.focus()
+  }
   return <main className="wrap daily-desk">
-    <div className="dr-line"><b>GlobalFactHub Ads</b><a href={dailyRoot+'feed.xml'}><Rss size={16}/> RSS feed</a></div>
+    <div className="dr-line"><b>GlobalFactHub Ads</b><a href="#find-reports"><Search size={16}/> Find a report</a>
+      <a href={dailyRoot+'feed.xml'}><Rss size={16}/> RSS feed</a></div>
     <h1>Daily Ad <em>Reports</em></h1>
     <p className="dr-deck">Advertising results, market signals and tests for cross-border campaigns.</p>
     {archive[0] && <Feature row={archive[0]}/>}
     <TopicLinks links={links}/>
-    <div className="dr-filter">
-      <h2>{search?'Search results':'Past reports'}</h2>
-      <label><Search size={18}/><input aria-label="Search reports" type="search"
-        placeholder="Search by market, platform or topic" value={query} onChange={e=>setQuery(e.target.value)}/></label>
+    <div className="dr-filter" id="find-reports" role="search" aria-label="All daily reports" tabIndex={-1}>
+      <div className="dr-filter-title">
+        <h2>{active?'Search results':'Past reports'}</h2>
+        <button type="button" disabled={!active && !query} onClick={clear}>Clear filters</button>
+      </div>
+      <div className="dr-fields">
+        <label><Search size={18} aria-hidden="true"/><input aria-label="Search reports" type="search" ref={input}
+          placeholder="Topic, date or issue number" value={query} onChange={e=>setQuery(e.target.value)}/></label>
+        <ScopeSelect kind="country" value={country} onChange={setCountry}/>
+        <ScopeSelect kind="platform" value={platform} onChange={setPlatform}/>
+      </div>
+      <p role="status" aria-atomic="true">{active
+        ? matches.length ? matches.length+(matches.length===1?' report found.':' reports found.') : 'No reports match. Try a broader search or clear the filters.'
+        : 'Search all editions, including the latest report.'}
+        {country && platform && ' Both filters must match the same finding.'}</p>
     </div>
     {matches.map(i=><a className="dr-row" key={i.issue_id} href={reportPath(i)}>
       <div>{stamp(i)}<span>No. {issueNumber(i)}</span></div>
       <div><h3>{i.title}</h3><p>{i.intro}</p></div>
       <ArrowRight size={22}/>
     </a>)}
-    {!matches.length && <p role="status">{search?'No reports match your search. Try another topic.':'The first edition is above.'}</p>}
+    {!active && !matches.length && <p>The first edition is above.</p>}
     <p className="dr-foot">Looking for channel comparisons? <a href="/reports/">Browse platform reports <ArrowRight size={16}/></a></p>
   </main>
 }
 
-function Finding({item}) {
+function ScopeLink({kind,slug,topics,children}) {
+  const topic=slug && topics.find(t=>t.kind===kind && t.slug===slug)
+  return topic?<a href={topic.path}>{children}<ArrowRight size={14} aria-hidden="true"/></a>:children
+}
+
+function Finding({item,scope,topics}) {
   const f=item
   return <section className="dr-finding">
     <div className="dr-number">
@@ -77,7 +112,11 @@ function Finding({item}) {
       <p>{f.comparison_basis}</p>
     </div>
     <div className="dr-evidence">
-      <div className="dr-line">{f.market} · {f.industry} · {f.platform}</div>
+      <div className="dr-line">
+        <ScopeLink kind="country" slug={scope[0]} topics={topics}>{f.market}</ScopeLink>
+        <span>· {f.industry} ·</span>
+        <ScopeLink kind="platform" slug={scope[1]} topics={topics}>{f.platform}</ScopeLink>
+      </div>
       <p>{f.implication}</p>
       <dl>
         <dt>Period</dt><dd>{f.measurement_period}</dd>
@@ -98,7 +137,7 @@ function Article({issue:i}) {
       <div className="dr-range">Research window · {dateLabel(i.research_window.start)} – {dateLabel(i.research_window.end)} · GlobalFactHub Ads</div>
       <DailyVideo video={i.video}/>
       <h2>What the numbers show</h2>
-      {i.findings.map((f,j)=><Finding key={j} item={f}/>)}
+      {i.findings.map((f,j)=><Finding key={j} item={f} scope={i.scopes[j]} topics={i.links}/>)}
       <div className="dr-notes">
         <section><h2>Tests to consider</h2><ol>{i.recommended_tests.map((test,j)=><li key={j}>{test}</li>)}</ol></section>
         <section><h2>Evidence gaps</h2><ul>{i.data_gaps.map((gap,j)=><li key={j}>{gap}</li>)}</ul>

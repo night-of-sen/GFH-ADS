@@ -1,5 +1,5 @@
 import { summary } from './dailyFormat.js'
-import { buildTopics, topicIndex } from './dailyTopics.js'
+import { buildTopics, topicIndex, scopeIndex } from './dailyTopics.js'
 export { dailyRoot, reportPath } from './dailyFormat.js'
 
 // Production clients only need the current article or the index summaries.
@@ -10,8 +10,9 @@ if (import.meta.env.SSR || import.meta.env.DEV) {
   const videos=Object.values(import.meta.glob('../content/videos/*.json',{eager:true,import:'default'}))
   topics=buildTopics(issues)
   links=topicIndex(topics)
+  const scopes=scopeIndex(issues)
   archive=issues.sort((a,b)=>b.report_date.localeCompare(a.report_date)).map(i=>({
-    ...i,...summary(i),video:videos.find(v=>v.issue_id===i.issue_id),
+    ...i,...summary(i),scopes:scopes.get(i.issue_id),video:videos.find(v=>v.issue_id===i.issue_id),
     links:links.filter((_,idx)=>topics[idx].items.some(row=>row.issue===i)),
   }))
 } else {
