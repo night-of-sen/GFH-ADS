@@ -249,12 +249,12 @@
     "rows": 586
   },
   "adsux": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "repo": "https://www.adsux.com/traffic-inventory",
     "url": "https://www.adsux.com/traffic-inventory",
-    "parent": "e6dbdcccfdc7f1ef7ca80f75fe9e88ca0b519154f9e272e29957fd8164a416fb",
-    "revision": "a0aca3eb5f5903b23345e73d9b61213f849970a2eaea69b26f88770cf4f859a2",
-    "tableDigest": "7f8bea0c1b1c9f339a3886194f838ae9cc10d3413fd742e632aab1426c5df5b1",
+    "parent": "a0aca3eb5f5903b23345e73d9b61213f849970a2eaea69b26f88770cf4f859a2",
+    "revision": "9c2c81e43b8e3cb7b50105a52381ff25ce2796c56d08a2b97b921d58079068cf",
+    "tableDigest": "293f1ef44ff5a080b0b256a71557c593f4298ef736621355e5de466777537319",
     "rows": 185
   },
   "apptweak-apple": {
@@ -322,13 +322,13 @@
     "rows": 44
   },
   "dao-push": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "repo": "https://dao.ad/traffic-volumes/",
     "url": "https://dao.ad/traffic-volumes/",
-    "parent": "8f429fadb37e8fd73168202cb7c6474994924320b836e9f3d9acf06eb472c822",
-    "revision": "747fe2b61b3b0c1c05b7ae3137028e92383f19daf878026ce0e872fea3e0dda3",
-    "tableDigest": "028441fbfa3e69d5a203fb3bef0493b9fc6b893c272dc322b1da142bdbedce72",
-    "rows": 198
+    "parent": "747fe2b61b3b0c1c05b7ae3137028e92383f19daf878026ce0e872fea3e0dda3",
+    "revision": "f12e500e3c46baa50c0c18980e91894316dbb8db0d10e050e6f5ca18920ece6e",
+    "tableDigest": "74e6e81480b52de5d95ffe5ac84e1e4dd062436cf04e7d6cfb1fb506dc62fb6c",
+    "rows": 199
   },
   "dao-pops": {
     "checked": "2026-12-30",
@@ -339,13 +339,13 @@
     "rows": 231
   },
   "dao-inpage": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "repo": "https://dao.ad/traffic-volumes/?adFormat=inpage",
     "url": "https://dao.ad/traffic-volumes/?adFormat=inpage",
-    "parent": "e226c9329caf001283454da065951a1433898ea9b04a01fbd68ba41125ad634d",
-    "revision": "9520c4d2b8e31e0976320174386e8db93098b5688ca6a156bbfa0d08d732be6c",
-    "tableDigest": "b80e8ec340924fa562a840df6ab4da672b16e4a22cb15692451f7b75c52537be",
-    "rows": 152
+    "parent": "9520c4d2b8e31e0976320174386e8db93098b5688ca6a156bbfa0d08d732be6c",
+    "revision": "cb481874364cdbf051596660bf96dd6d1d892bfb88eb6d2ad6493d4f7305ab01",
+    "tableDigest": "283a7b6ed33009f427cf469ef84cf843ca43a124be4202897093138df81a3537",
+    "rows": 160
   },
   "dao-video": {
     "checked": "2026-12-30",
