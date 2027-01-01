@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "GFH-ADS-005",
+  "language": "en",
+  "report_date": "2027-01-01",
+  "research_window": {
+    "start": "2026-12-25",
+    "end": "2026-12-31"
+  },
+  "title": "Where online spending grew in South Korea and the UK",
+  "intro": "South Korean food orders grew faster than online retail overall. UK holiday shoppers also shifted online. For advertisers, the next question is whether stronger demand brings more qualified orders at the same spend.",
+  "findings": [
+    {
+      "market": "South Korea",
+      "industry": "Food",
+      "platform": "Market data",
+      "metric": "Online food order growth",
+      "value": 13,
+      "unit": "%",
+      "comparison_basis": "Year over year. Online retail sales across the same panel rose 6.7%.",
+      "measurement_period": "November 2026",
+      "sample": "The ministry tracked 11 online and 15 offline retailers. The online figure covers the online panel only.",
+      "source_name": "Korean Ministry of Trade, Industry and Resources",
+      "source_url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172601/view",
+      "source_date": "2026-12-30",
+      "evidence_grade": "official",
+      "limitations": "A retailer panel leaves out part of the market. The ministry cites colder weather and more demand for delivery as possible factors.",
+      "implication": "For local food delivery, compare the timing of orders with the hours when you can actually deliver. A rush of clicks outside that window may be expensive."
+    },
+    {
+      "market": "United Kingdom",
+      "industry": "Retail",
+      "platform": "Market data",
+      "metric": "Online retail sales growth",
+      "value": 9,
+      "unit": "%",
+      "comparison_basis": "Year over year. In-store sales rose 3.5% over the same holiday period.",
+      "measurement_period": "Nov 1 to Dec 26, 2026",
+      "sample": "SpendingPulse estimates across payment methods, excluding cars and petrol. Transaction count undisclosed.",
+      "source_name": "365 Retail · Mastercard SpendingPulse",
+      "source_url": "https://365retail.co.uk/uk-festive-retail-sales-2026-tech-spending/",
+      "source_date": "2026-12-31",
+      "evidence_grade": "estimate",
+      "limitations": "Preliminary figures reported by a trade publication. They include price changes. Other coverage of the same release is a single evidence source.",
+      "implication": "Check whether orders grew alongside revenue. A higher selling price can increase sales value without bringing in more buyers."
+    },
+    {
+      "market": "Market undisclosed",
+      "industry": "Financial services",
+      "platform": "TikTok Ads",
+      "metric": "Higher return on ad spend",
+      "value": 21,
+      "unit": "%",
+      "comparison_basis": "365.bank compared its approved-loan campaign with another paid social campaign.",
+      "measurement_period": "TikTok ran Jul 1 to Oct 31, 2026. The other campaign ran Aug 10 to Oct 9, 2026.",
+      "sample": "One bank. No absolute spend or loan count disclosed.",
+      "source_name": "TikTok for Business · 365.bank",
+      "source_url": "https://ads.tiktok.com/business/en-US/inspiration/365-bank-smart-plus-lead-generation-case-study",
+      "source_date": "2026-12-21",
+      "evidence_grade": "case",
+      "limitations": "Historical context. The dates and attribution settings differed, so this comparison cannot establish incremental lift or rank platforms.",
+      "implication": "For lead generation, compare cost per approved application after the same follow-up interval. Cheap form submissions can hide a low approval rate."
+    }
+  ],
+  "recommended_tests": [
+    "In South Korea, test delivery-area and cutoff details on the landing page. Track completed orders per eligible visitor and cancellations across matching weekdays.",
+    "In the UK, hold product prices constant while testing a single product benefit against a seasonal message. Compare new paid orders after the same return window.",
+    "For lead campaigns, reconcile approved outcomes to their original lead dates. Wait for both groups to mature before comparing cost per approval."
+  ],
+  "data_gaps": [
+    "The retail surveys cover different markets, dates and categories. They cannot tell us which market has cheaper ads.",
+    "These sources provide no comparable current CPC for Google, Meta or TikTok."
+  ],
+  "english_video": {
+    "status": "unavailable",
+    "public_url": null
+  }
+}
