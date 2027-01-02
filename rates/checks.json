@@ -255,7 +255,8 @@
     "parent": "a0aca3eb5f5903b23345e73d9b61213f849970a2eaea69b26f88770cf4f859a2",
     "revision": "9c2c81e43b8e3cb7b50105a52381ff25ce2796c56d08a2b97b921d58079068cf",
     "tableDigest": "293f1ef44ff5a080b0b256a71557c593f4298ef736621355e5de466777537319",
-    "rows": 185
+    "rows": 185,
+    "lastFailure": "2027-01-02"
   },
   "apptweak-apple": {
     "checked": "2026-12-30",
@@ -322,13 +323,13 @@
     "rows": 44
   },
   "dao-push": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "repo": "https://dao.ad/traffic-volumes/",
     "url": "https://dao.ad/traffic-volumes/",
-    "parent": "747fe2b61b3b0c1c05b7ae3137028e92383f19daf878026ce0e872fea3e0dda3",
-    "revision": "f12e500e3c46baa50c0c18980e91894316dbb8db0d10e050e6f5ca18920ece6e",
-    "tableDigest": "74e6e81480b52de5d95ffe5ac84e1e4dd062436cf04e7d6cfb1fb506dc62fb6c",
-    "rows": 199
+    "parent": "f12e500e3c46baa50c0c18980e91894316dbb8db0d10e050e6f5ca18920ece6e",
+    "revision": "257b680941dd3b14971410e769c5d6a98b08c236ecfd3585120a35ff8d47ae64",
+    "tableDigest": "eaf194e673783bf6d51b931c70c8f64105037148270cc4d3e3c0307bb63d99c2",
+    "rows": 200
   },
   "dao-pops": {
     "checked": "2026-12-30",
@@ -339,13 +340,13 @@
     "rows": 231
   },
   "dao-inpage": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "repo": "https://dao.ad/traffic-volumes/?adFormat=inpage",
     "url": "https://dao.ad/traffic-volumes/?adFormat=inpage",
-    "parent": "9520c4d2b8e31e0976320174386e8db93098b5688ca6a156bbfa0d08d732be6c",
-    "revision": "cb481874364cdbf051596660bf96dd6d1d892bfb88eb6d2ad6493d4f7305ab01",
-    "tableDigest": "283a7b6ed33009f427cf469ef84cf843ca43a124be4202897093138df81a3537",
-    "rows": 160
+    "parent": "cb481874364cdbf051596660bf96dd6d1d892bfb88eb6d2ad6493d4f7305ab01",
+    "revision": "b4d87309020557dae5f70c85f663ef3cd98fdc6865cd6fb5b0579ac3bd2e0fd6",
+    "tableDigest": "45a37cb57644328947886e71339dacef31f8e80b20643632092ebe01a8fe926b",
+    "rows": 164
   },
   "dao-video": {
     "checked": "2026-12-30",
