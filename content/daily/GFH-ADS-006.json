@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "GFH-ADS-006",
+  "language": "en",
+  "report_date": "2027-01-02",
+  "research_window": {
+    "start": "2026-12-26",
+    "end": "2027-01-01"
+  },
+  "title": "Retail demand and TikTok brand lift in Britain, the US, Germany and Denmark",
+  "intro": "Online spending in Great Britain grew in November, while two TikTok campaigns measured changes in recall and purchase intent. Here is how to use each finding when planning a January test. These December publications describe earlier results, not current ad prices.",
+  "findings": [
+    {
+      "market": "United Kingdom",
+      "industry": "Retail and e-commerce",
+      "platform": "Market data",
+      "metric": "Online retail sales value growth",
+      "value": 11.6,
+      "unit": "%",
+      "comparison_basis": "Online sales value in Great Britain compared with November 2025",
+      "measurement_period": "November 2026 reporting period, 1 to 28 November",
+      "sample": null,
+      "source_name": "Office for National Statistics",
+      "source_url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026",
+      "source_date": "2026-12-18",
+      "evidence_grade": "official",
+      "limitations": "The Retail Sales Index covers Great Britain and excludes Northern Ireland. The change in online sales value does not establish higher order volume or better advertising efficiency.",
+      "implication": "Compare online orders with average order value before adjusting bids for a retail campaign."
+    },
+    {
+      "market": "United States",
+      "industry": "Retail and food services",
+      "platform": "Market data",
+      "metric": "Retail and food services sales growth",
+      "value": 6.2,
+      "unit": "%",
+      "comparison_basis": "Compared with November 2025",
+      "measurement_period": "November 2026",
+      "sample": null,
+      "source_name": "US Census Bureau",
+      "source_url": "https://www.census.gov/retail/sales.html",
+      "source_date": "2026-12-16",
+      "evidence_grade": "official",
+      "limitations": "This advance estimate has a reported margin of ±0.7 percentage points. It adjusts for seasonal and calendar effects but includes price changes. The release page rolls over each month.",
+      "implication": "Check category demand and cost per acquired customer before increasing spend."
+    },
+    {
+      "market": "Germany",
+      "industry": "Consumer electronics",
+      "platform": "TikTok Ads",
+      "metric": "Purchase intent lift",
+      "value": 4.3,
+      "unit": "%",
+      "comparison_basis": "Brand Lift Study on intent to buy a Samsung smartphone within the next six months",
+      "measurement_period": "Galaxy launch and summer festival campaign, exact dates undisclosed",
+      "sample": null,
+      "source_name": "TikTok for Business",
+      "source_url": "https://ads.tiktok.com/business/en/inspiration/samsung-cps-case-study",
+      "source_date": "2026-12-18",
+      "evidence_grade": "case",
+      "limitations": "TikTok reports a combined campaign with creators, live content, paid media and an offline festival. A change in stated intent does not tell us how many people bought a phone.",
+      "implication": "Test product demonstrations and creator content while measuring actual incremental sales separately."
+    },
+    {
+      "market": "Denmark",
+      "industry": "Food delivery and local commerce",
+      "platform": "TikTok Ads",
+      "metric": "Ad recall lift for Sponsored Search Hubs",
+      "value": 25.1,
+      "unit": "%",
+      "comparison_basis": "Sponsored Search Hub Brand Lift Study as reported by TikTok",
+      "measurement_period": "2026 FIFA World Cup campaign",
+      "sample": null,
+      "source_name": "TikTok for Business",
+      "source_url": "https://ads.tiktok.com/business/en/inspiration/wolt-fifa-world-cup-2026-case-study",
+      "source_date": "2026-12-17",
+      "evidence_grade": "case",
+      "limitations": "TikTok reports this result for the Danish Sponsored Search Hub study only. The separate media study has a different scope. The case does not establish incremental orders or cost per order. The publication date follows the TikTok case index.",
+      "implication": "Align search-led creative with local consumption occasions and evaluate brand lift separately from purchase efficiency."
+    }
+  ],
+  "recommended_tests": [
+    "Compare localized product descriptions with the current copy while holding the audience, budget and offer constant. Track completed orders and cost per order.",
+    "Test a creator demonstration against a product-only video. Review purchase intent and attributed sales separately.",
+    "Compare search creative tied to a local event with evergreen copy. Use the same attribution window and check incremental orders."
+  ],
+  "data_gaps": [
+    "These sources provide no comparable current auction costs across Google Ads, Meta Ads and TikTok Ads.",
+    "The reported changes in awareness and intent cannot establish incremental purchases.",
+    "Market-level customer acquisition costs and comparable campaign sample sizes remain unavailable."
+  ],
+  "english_video": {
+    "status": "unavailable",
+    "public_url": null
+  }
+}

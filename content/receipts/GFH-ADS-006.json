@@ -1,0 +1,43 @@
+{
+  "issue_id": "GFH-ADS-006",
+  "input_blob": "772c477e8c808d5f3264813feb36e83b6d973b27",
+  "approval_blob": "5390a3bfa846cde617ac4cc21ae9d69a9e25863e",
+  "evidence": {
+    "issue_id": "GFH-ADS-006",
+    "findings": 4,
+    "sources": [
+      {
+        "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026",
+        "sha256": "cdf4dd3cea9b0eb3bf0cf003dcece245a15ccfa7f5d344ee1b4346d83ce20612",
+        "checked_at": "2027-01-02T02:27:22.093Z",
+        "findings": [
+          1
+        ]
+      },
+      {
+        "url": "https://www.census.gov/retail/sales.html",
+        "sha256": "5cb865944781b4552c51c775642738cc5bbd304a1796b11eba9fe1eccc37182b",
+        "checked_at": "2027-01-02T02:27:22.183Z",
+        "findings": [
+          2
+        ]
+      },
+      {
+        "url": "https://ads.tiktok.com/business/en/inspiration/samsung-cps-case-study",
+        "sha256": "3cb2b8bd420c0392d878e73457660f759b27b32c1a11294e499bbd616b5bc448",
+        "checked_at": "2027-01-02T02:27:25.610Z",
+        "findings": [
+          3
+        ]
+      },
+      {
+        "url": "https://ads.tiktok.com/business/en/inspiration/wolt-fifa-world-cup-2026-case-study",
+        "sha256": "1973acd1bdc7997729c064e4334abe8408a8f647725e7df93adc8515b5e20eb7",
+        "checked_at": "2027-01-02T02:27:28.917Z",
+        "findings": [
+          4
+        ]
+      }
+    ]
+  }
+}
