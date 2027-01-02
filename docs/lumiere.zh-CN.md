@@ -6,7 +6,7 @@
 
 - `src/App.jsx` 统一挂载页头、内容、计划弹窗和页脚。新页面复用这个外框，并保留唯一的主标题与可直接访问的 URL。
 - `src/ui.jsx` 中 GlobalFactHub 图标与文字回主站，旁边的 Ads 回本站目录。页头依次为 Directory、Daily Reports、Ad tools、Affiliates、Publishers、Platform Reports、Guides。收藏和新建计划位于右侧。手机菜单支持 Esc 关闭。
-- `index.html` 只加载一次 `/lumiere/gfh-switcher.js`，通过 `data-site="ads"` 标记当前位置。侧栏顺序为主站、Auto-SEO、Open Data、Radar、Ads。页脚保留同序的四个产品链接。品牌和侧栏来自主站的本地副本。主站调整产品时，同步脚本、页脚和校验脚本中的产品清单。
+- `index.html` 只加载一次 `/lumiere/gfh-switcher.js`，通过 `data-site="ads"` 标记当前位置。侧栏顺序为主站、Auto-SEO、Open Data、Radar、Ads、Press Release。页脚保留同序的五个产品链接。品牌和侧栏来自主站的本地副本。主站调整产品时，同步脚本、脚本版本、页脚和校验脚本中的产品清单。保留主站 News 和本站 Daily Reports 的独立入口。
 - `src/Directory.jsx` 首页首屏依次呈现站点定位、标题与实时目录计数、模型及搜索区。下方四个快捷入口对应渠道匹配、市场成本、预算预测、投放诊断。更换入口时调整 `workflow`，保持路径与工具路由一致。筛选结果、收藏和翻页沿用原逻辑。
 - `src/Tools.jsx` 的 `features` 统一登记工具路径、名称、简介、图标、动态加载器、分组和短标题。使用 `wrap workshop`、`wk-head`、`wk-nav`、`panel`、`wk-grid` 等现有结构即可继承样式。工具导航在窄屏单独横滑，数据表使用自身的滚动容器。
 - 渠道详情、报告和指南复用 `src/Reading.jsx`。文章目录从内容段落生成，修改标题后检查页内锚点。广告价格数据留在工具的按需加载路径中。

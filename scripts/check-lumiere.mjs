@@ -17,7 +17,7 @@ const attr = (tag, key) => tag.match(new RegExp('\\s' + key + '=(["\'])(.*?)\\1'
 const hasClass = (tag, name) => attr(tag, 'class')?.split(/\s+/).includes(name)
 const links = text => [...text.matchAll(/<a\b[^>]*>/gi)].map(m => m[0])
 const menu = ['/', '/daily-reports/', '/tools/', '/affiliates/', '/publishers/', '/reports/', '/guides/']
-const products = ['https://seo.globalfacthub.com/', 'https://data.globalfacthub.com/', 'https://radar.globalfacthub.com/', '/']
+const products = ['https://seo.globalfacthub.com/', 'https://data.globalfacthub.com/', 'https://radar.globalfacthub.com/', '/', 'https://news.globalfacthub.com/']
 for (const required of ['index.html', '404.html', '404/index.html']) {
   if (!files.has(required)) errors.push('Missing ' + required)
 }

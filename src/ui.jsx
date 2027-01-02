@@ -110,6 +110,7 @@ export function Footer() {
             <a href="https://data.globalfacthub.com/">Open Data</a>
             <a href="https://radar.globalfacthub.com/">Radar</a>
             <a href="/">Ads</a>
+            <a href="https://news.globalfacthub.com/">Press Release</a>
           </nav>
           <a
             className="external"
